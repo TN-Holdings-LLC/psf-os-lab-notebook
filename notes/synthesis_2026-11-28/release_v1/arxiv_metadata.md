@@ -12,3 +12,11 @@
 - Licence: CC BY 4.0 (the owner chooses on the form).
 - Endorsement: arXiv asks for it during the first submission to quant-ph and shows a code; the request to the endorser
   carries that code (`email_endorsement.txt`).
+
+## Endorsement request, sent
+
+- 2026-11-29 04:38 CET: the owner sent the request (`email_endorsement.txt`, with arXiv's own endorsement message
+  forwarded below it) to T. Proctor, Sandia National Laboratories (the address in arXiv:2312.14107). One message only.
+  The endorsement code is kept out of this record.
+- Next: if there is no reply in two to three weeks, one request to a candidate outside the same group; no second
+  request to the same person.
