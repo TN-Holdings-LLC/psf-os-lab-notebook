@@ -1,0 +1,27 @@
+Subject: arXiv endorsement request (quant-ph): declared device tests without the calibration map
+
+Dear Dr. Proctor,
+
+I am writing to ask whether you would consider endorsing me for arXiv quant-ph.
+
+I am not a quantum physicist. I worked for nearly twenty years as a private banker and now work at an economic
+research institute; this research is an independent project of my own (TN Holdings), begun from a question about
+placing circuits by formula rather than by search. I carried it out with AI assistants (Claude), which wrote much of
+the code and drafts under my direction; the independent re-checks were also made by a separate AI instance. I say
+this plainly because it matters for how the work should be judged.
+
+What I can offer is a record that anyone can check. Every device test on IBM Heron devices was declared in git
+before its data existed, with answers sealed by hash; raw counts and scorers are public, and all 98 recorded results
+re-score to the committed numbers. Failures are kept: of 236 decided predictions, 78 failed. The paper asks what a
+user-side layer can learn without the calibration map; your work on mirror circuits, application-shaped benchmarks
+and drift is what it builds on.
+
+Paper: https://doi.org/[Zenodo DOI]
+Records and code: https://github.com/TN-Holdings-LLC/psf-os-lab-notebook
+Endorsement code: [code]
+
+I am asking only for the endorsement, and I understand if you decline or do not reply.
+
+With thanks and respect,
+[Your full name]
+Representative, TN Holdings LLC (Japan)
