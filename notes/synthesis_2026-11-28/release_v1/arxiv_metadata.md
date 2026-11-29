@@ -8,7 +8,7 @@
 - Authors: [FULL NAME] (TN Holdings LLC).
 - Abstract (1,721 characters; arXiv's limit 1,920): `arxiv_abstract.txt`.
 - Comments: 6 pages, 4 tables. Records, analyses and code: https://github.com/TN-Holdings-LLC/psf-os-lab-notebook ;
-  also on Zenodo, doi:[Zenodo DOI of version 1].
+  also on Zenodo, doi:10.5281/zenodo.24641066.
 - Licence: CC BY 4.0 (the owner chooses on the form).
 - Endorsement: arXiv asks for it during the first submission to quant-ph and shows a code; the request to the endorser
   carries that code (`email_endorsement.txt`).

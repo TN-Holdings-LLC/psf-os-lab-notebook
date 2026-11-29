@@ -16,7 +16,7 @@ re-score to the committed numbers. Failures are kept: of 236 decided predictions
 user-side layer can learn without the calibration map; your work on mirror circuits, application-shaped benchmarks
 and drift is what it builds on.
 
-Paper: https://doi.org/[Zenodo DOI]
+Paper: https://doi.org/10.5281/zenodo.24641066
 Records and code: https://github.com/TN-Holdings-LLC/psf-os-lab-notebook
 Endorsement code: [code]
 

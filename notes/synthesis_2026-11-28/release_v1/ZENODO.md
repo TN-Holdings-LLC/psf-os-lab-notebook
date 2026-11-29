@@ -1,6 +1,7 @@
 # Synthesis paper, version 1: Zenodo input (home, 2026-11-29)
 
-To be published by the owner. Not numbered in the series (paper 12, the rulers inside the circuit, keeps its number
+Published by the owner on 2026-11-29 (12:04 JST): **doi:10.5281/zenodo.24641066** (version 1; the DOI resolves to
+zenodo.org/records/24641066; the record page itself was not read from home's workspace). Not numbered in the series (paper 12, the rulers inside the circuit, keeps its number
 and its plan in `notes/paper12/`).
 
 - Upload (one file): `TN-Holdings_Synthesis_v1_What-a-User-Side-Layer-Can-Know.pdf` (sha256 267f410c...), built from
