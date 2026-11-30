@@ -1,10 +1,9 @@
 # Paper 12: the numbers the text uses, and where each comes from (workplace, 2026-11-27)
 
-One row per number. `source` is a file in the notebook at the stated ref (`HEAD` = this branch's base c32e1f56, which
-equals home's main for these files; `calib` = the workplace VS's branch calib-compare2-2026-11-27 at 786ae051, now in
-home's main). `literal` is a string that stands word for word in the source and carries the number;
-`numbers_check.py` checks every literal (exit 1 on any miss). Rows marked `[NIGHT 5]` are filled after the fifth night.
-Numbers from outside the notebook (the twirl dry runs) are marked `PENDING COMMIT` until home commits them.
+One row per number. `source` is a file in the notebook at the stated ref (`HEAD` = this branch, based on home's main
+39cdcde6, which holds the calibration comparison too: run `numbers_check.py --calib-ref HEAD`). `literal` is a string that stands word for word in the source and carries the number;
+`numbers_check.py` checks every literal (exit 1 on any miss). Rows marked `[NIGHT 6]` / `[NIGHT 7]` are filled after those nights.
+The twirl dry runs are in `notes/twirl_dry_2026-11-27/` (committed by home).
 
 | id | value | used in | ref | source | literal |
 |---|---|---|---|---|---|
@@ -32,7 +31,21 @@ Numbers from outside the notebook (the twirl dry runs) are marked `PENDING COMMI
 | ver-1 | largest difference 3.3e-16 (11-24) | 3.8 | HEAD | results/ohm-ruler-night-2026-11-24/README.md | difference 3.3e-16 |
 | ver-3 | largest difference 5.7e-14 (11-25) | 3.8 | HEAD | results/ohm-ruler3-night-2026-11-25/README.md | largest difference 5.7e-14 |
 | ver-4 | largest difference 1.1e-16 (11-26) | 3.8 | HEAD | results/ohm-ruler4-night-2026-11-26/README.md | 1.1e-16; no word differs |
-| pred | 73 declared, 53 held, 20 failed (to 11-26) | 5 | HEAD | results/ohm-ruler4-night-2026-11-26/README.md | 73 declared; 53 held, 20 failed |
+| pred | 73 declared, 53 held, 20 failed (to 11-26; superseded by pred5) | 5 | HEAD | results/ohm-ruler4-night-2026-11-26/README.md | 73 declared; 53 held, 20 failed |
 | cost4 | 173 circuits, 48 s charged (11-26) | 2 | HEAD | results/ohm-ruler4-night-2026-11-26/README.md | \| job \| `or4/job/` \| dc40l0ls2omc738edlcg \| 173 \| 1000 \| 55.9 \| **48** \| |
-| twirl | fixed ZZ: (de) -0.008 / -0.034; mirror twirl -0.009 / -0.039; full twirl (e) +0.083 | 3.4 | PENDING COMMIT | the workplace VS's twirl report, 2026-11-27 (take-home 27a, `VSから職場_2026-11-27/twirl空回し/`) | - |
-| n5 | `[NIGHT 5]`: raw W, rulers' words, head-tail readout, OR5-1, OR5-2 | 3.1-3.6 | - | results/ohm-ruler5-night-YYYY-MM-DD/ | - |
+| twirl | fixed ZZ: (de) -0.008 / -0.034 at theta 0.05 / 0.10 (no twirl) | 3.4 | HEAD | notes/twirl_dry_2026-11-27/VSから職場へ_twirl空回し_2026-11-27.md | coh0.05 で −0.008、coh0.10 で −0.034 |
+| or5-reads | all 18 raw cells READ (11-27, kingston) | 3.1 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | All 18 raw cells READ (11-26 on ibm_fez: A2 t = 4 did not, 0.529 / 0.526). |
+| or51 | OR5-1 held, 0.033 / 0.067 / 0.118 | 3.1 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | **OR5-1 (the raw W READS at t = 3 in every arm): held** (0.033 / 0.067 / 0.118) |
+| or5-w | W excess +0.130 .. +0.224 at t >= 3 (11-27) | 3.1 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | \| A2 t = 4 \| 0.193 READS \| 0.191 READS \| 0.537 / 0.312 \| +0.224 (0.119) \| |
+| or5-counts | (de) 5 of 6, (a') 3 of 6 at t >= 3 (11-27) | 3.2 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | At t >= 3: (de) AGREES in five of six cells (DIFFERS at A0 t = 3 |
+| or5-noleft | no qubit left out at tau 0.3 (11-27) | 3.2 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | (a') leaves out no qubit in any cell at tau 0.3 |
+| or5-de-d | (de)'s \|d\| below (d)'s in 4 of 6 (11-27) | 3.3 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | (de)'s \|d\| is smaller than (d)'s in four of six |
+| or5-th | tail minus head within 2 SE on all 22 qubits (11-27) | 3.3 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | within 2 SE on all 22 |
+| or5-signs | t = 3 signs per night on fez (11-24 (a), 11-25 (a) and (b) negative in some arms) | 3.4 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | on 11-24 ruler (a) and on 11-25 rulers (a) and (b) were negative in some arms there |
+| or5-t3 | 11-27 t = 3: (de) +0.023 / -0.004 / +0.003, (b) +0.042 / -0.032 / +0.006 | 3.4 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | (de) is +0.023 / −0.004 / |
+| or5-qub | no row MIRROR LOW; r / e 0.848 to 0.996 at t >= 3 (11-27) | 3.6 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | r / e at t >= 3: 0.848 to 0.996 |
+| or5-sent | sentinel ON USER QUBITS, overlap 8 (11-27) | 3.8 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | **ON USER QUBITS** (overlap 8 of the user circuits' 22 qubits |
+| pred5 | 75 declared, 54 held, 20 failed, 1 not read (to 11-27) | 5 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | 75 declared; 54 held, 20 failed, 1 not read |
+| cost5 | 175 circuits, 49 s charged (11-27) | 2 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | \| job \| `or5/job/` \| dc4m0jds2omc738fkhf0 \| 175 \| 1000 \| 56.5 \| **49** \| |
+| n6 | `[NIGHT 6]`: OR6-1, OR6-2, raw W, rulers' words, the device side by side | 3.1-3.6 | - | results/ohm-ruler6-night-YYYY-MM-DD/ | - |
+| n7 | `[NIGHT 7]`: OR7-1, raw W, rulers' words, the device side by side | 3.1-3.6 | - | results/ohm-ruler7-night-YYYY-MM-DD/ | - |
