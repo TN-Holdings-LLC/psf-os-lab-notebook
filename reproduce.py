@@ -282,6 +282,10 @@ RESULTS = {
         ["gpu/ohm_ruler_night5.py", "score5", "{T}/or5", "{T}/answers/ohm_ruler5_answers_by_label.json",
          "--tau", "0.3"],
         "or5/scores5.json"),
+    "ohm-ruler7-night-2026-11-30": ("results/ohm-ruler7-night-2026-11-30", ["or7", "answers"],
+        ["gpu/ohm_ruler_night5.py", "score5", "{T}/or7", "{T}/answers/ohm_ruler7_answers_by_label.json",
+         "--tau", "0.3"],
+        "or7/scores5.json"),
 }
 
 
