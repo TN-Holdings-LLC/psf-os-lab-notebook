@@ -2,7 +2,7 @@
 
 One row per number. `source` is a file in the notebook at the stated ref (`HEAD` = this branch, based on home's main
 39cdcde6, which holds the calibration comparison too: run `numbers_check.py --calib-ref HEAD`). `literal` is a string that stands word for word in the source and carries the number;
-`numbers_check.py` checks every literal (exit 1 on any miss). Rows marked `[NIGHT 6]` / `[NIGHT 7]` are filled after those nights.
+`numbers_check.py` checks every literal (exit 1 on any miss). Rows marked `[NIGHT 6]` are filled after that night; the seventh night's rows (or7-*, dir7, cost7, ver-7, pred7) were added 2026-12-01.
 The twirl dry runs are in `notes/twirl_dry_2026-11-27/` (committed by home).
 
 | id | value | used in | ref | source | literal |
@@ -51,4 +51,23 @@ The twirl dry runs are in `notes/twirl_dry_2026-11-27/` (committed by home).
 | dir4 | 11-26, judged with rho_a': MORE at t = 3 in every arm; NOT SEEN at A1, A2 t = 4 while rho_a read LESS | 3.5 | HEAD | results/ohm-ruler4-night-2026-11-26/README.md | \| A1 t = 4 \| −0.042 (0.051) \| NOT SEEN \| WINDOW SHRINKS LESS (+0.039) \| |
 | dir5 | 11-27: MORE at t = 3 in every arm, NOT SEEN at t = 4 | 3.5 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | \| A0 t = 3 \| −0.013 (0.007) \| WINDOW SHRINKS MORE \| WINDOW SHRINKS MORE \| |
 | n6 | `[NIGHT 6]`: OR6-1, OR6-2, raw W, rulers' words, the device side by side | 3.1-3.6 | - | results/ohm-ruler6-night-YYYY-MM-DD/ | - |
-| n7 | `[NIGHT 7]`: OR7-1, raw W, rulers' words, the device side by side | 3.1-3.6 | - | results/ohm-ruler7-night-YYYY-MM-DD/ | - |
+| or7-order | the seventh night ran before the sixth (fez 64 pending) | 1 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | **The seventh night ran before the sixth** |
+| or7-place | 11-30 chain on copy drow 0, the same physical qubits as 11-27 | 2 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | the chain on copy drow 0, the same |
+| cost7 | 175 circuits, 49 s charged (11-30) | 2 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | \| job \| `or7/job/` \| dc6l24ls2omc738i77bg \| 175 \| 1000 \| 56.5 \| **49** \| |
+| ver-7 | largest difference 3.6e-15, no word differs (11-30, home VS) | 2, 3.8 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | difference 3.6e-15; no word differs |
+| or71 | OR7-1 held, 0.033 / 0.072 / 0.146 | 3.1 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | **OR7-1 (the raw W READS at t = 3 in every arm): held** (0.033 / 0.072 / 0.146) |
+| or7-reads | all 18 raw cells READ (11-30) | 3.1 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | All 18 raw cells READ. |
+| or7-w | W excess +0.129 .. +0.236 at t >= 3, each beyond 2 SE (11-30) | 3.1 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | each beyond 2 SE (+0.129 to +0.236) |
+| or7-counts | (de) 5 of 6 (DIFFERS A2 t = 3, +0.022 against 0.019), (a') 3 of 6 at t >= 3 (11-30) | 3.2 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | At t >= 3: (de) AGREES in five of six cells (DIFFERS at A2 t = 3, d +0.022 against the width 0.019), (a') in three |
+| or7-e | (a') the three at t = 4; (e) in none (11-30) | 3.2 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | (the three at t = 4), (e) in none. |
+| or7-noleft | no qubit left out at tau 0.3 (11-30) | 3.2 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | (a') leaves out no qubit in any cell at tau 0.3 |
+| or7-de-d | (de)'s \|d\| below (d)'s in 4 of 6 (11-30) | 3.3 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | (de)'s \|d\| is smaller than (d)'s in four of six |
+| or7-th | tail minus head within 2 SE on all 22, largest -0.015 (11-30) | 3.3 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | within 2 SE on all 22 (largest −0.015, position 33; mean −0.0035) |
+| or7-t3a | 11-30 t = 3: (a), (c), (d), (a'), (e) positive, +0.011 to +0.154; (de) +0.006 / -0.004 / ... | 3.4 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | At t = 3, d is positive for (a), (c), (d), (a') and (e) in every arm (+0.011 to +0.154); (de) is +0.006 / −0.004 / |
+| or7-t3b | ... (de) +0.022 (A2); (b) +0.052 / -0.036 / +0.017 (11-30) | 3.4 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | +0.022 and (b) +0.052 / −0.036 / +0.017 (A0 / A1 / A2). |
+| dir7 | 11-30: MORE at t = 3 in every arm, NOT SEEN at t = 4 (rho_a' = rho_a) | 3.5 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | \| A2 t = 3 \| −0.029 (0.011) \| WINDOW SHRINKS MORE \| WINDOW SHRINKS MORE \| |
+| or7-qub | no row MIRROR LOW; r / e 0.708 to 1.000 at t >= 3 (11-30) | 3.6 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | r / e at t >= 3: 0.708 to 1.000 |
+| or7-sent | sentinel ON USER QUBITS, overlap 8, as on 11-27 (11-30) | 3.8 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | ON USER QUBITS (overlap 8 of the user circuits' 22 qubits: physical 21, 22, 23, 27, 28, 29, 36, 41), |
+| or7-t1 | t = 1, A1 and A2: (c), (d) DIFFER +0.009 .. +0.011 (widths 0.009 .. 0.010), (e) +0.012 (widths 0.011, 0.009); (de) agrees | 5 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | DIFFER (d +0.009 to +0.011, widths 0.009 to 0.010) and (e) DIFFERS (+0.012, widths 0.011 and 0.009), while (b) and |
+| or7-pick | under 11-30's queue the pick rule would also have chosen kingston | 5 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | the fifth night's pick rule would also have chosen kingston |
+| pred7 | 76 declared, 55 held, 20 failed, 1 not read (to 11-30) | 5 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | 76 declared; 55 held, 20 failed, 1 not read |
