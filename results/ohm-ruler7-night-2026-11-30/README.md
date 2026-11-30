@@ -125,6 +125,17 @@ Beside, never judged:
   in them.
 - The rulers' readings of the kind of shrink are readings of their directions; nothing here measures the noise.
 
+## Independent check (home VS, 2026-11-30)
+
+Re-counted from the raw counts, the sent circuits and the sealed answers with qiskit, Aer and numpy only (the home VS's
+tool of 11-27, unchanged in design): every value and word of `or7/scores3.json` and `or7/scores5.json` agrees (largest
+difference 3.6e-15; no word differs), and all 126 rows of `or7/qubits.csv`; the sent circuits (175, the readout pubs at
+0, 1 and 171 to 174), the answers by label (byte for byte the 11-27 file), OR7-1 and the README's numbers agree;
+reproduce SAME for nights 7 and 5; the side-by-side table of the two kingston nights builds. One note, not a
+discrepancy: under tonight's queue (fez 64, kingston 2) the fifth night's pick rule would also have chosen kingston, so
+the record's files alone cannot tell the fixed device from a pick; the run script, which holds no pick call, is kept at
+`notes/ohm_ruler67_2026-11-30/run_ohm_ruler7_night_2026-11-30.sh`. Tool and output: `notes/verify_2026-11-30/`.
+
 ## Reproduce
 
 `python reproduce.py --psf-os <psf-os 0.3.3> ohm-ruler7-night-2026-11-30` (SAME at home; ohm-ruler5 SAME again).

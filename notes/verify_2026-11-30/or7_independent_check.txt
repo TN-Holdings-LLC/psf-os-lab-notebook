@@ -1,0 +1,1559 @@
+{
+ "strings_draws_for_9": 31,
+ "strings_equal_answers": true,
+ "strings_equal_build": true,
+ "first7_equal_11_24": true,
+ "answers_sha256": "e581df9d4fbb99ca219f3beb1e3efbf6b2d34be0477d32fc7bf51071207497ac",
+ "qpy_sha256_matches_manifest": true,
+ "n_circuits": 175,
+ "shots": [
+  1000,
+  [
+   1000
+  ]
+ ],
+ "F_offset": 0,
+ "F_copy": {
+  "drow": 0,
+  "dcol": 0,
+  "passed_over": []
+ },
+ "F_is_device_path": true,
+ "pubs": {
+  "users": true,
+  "readout": true,
+  "readout_pub_index": {
+   "a_readout_s00_head": 1,
+   "a_readout_c00_head": 0,
+   "z_readout_s00_tail": 173,
+   "z_readout_c00_tail": 171,
+   "z_readout_s01_tail": 174,
+   "z_readout_c01_tail": 172
+  },
+  "n_pubs": 175,
+  "zero_mirrors": true,
+  "string_mirrors": true,
+  "floors": [],
+  "sentinel": 4,
+  "others": [
+   "a_readout_c00_head",
+   "a_readout_s00_head",
+   "z_readout_c00_tail",
+   "z_readout_c01_tail",
+   "z_readout_s00_tail",
+   "z_readout_s01_tail"
+  ]
+ },
+ "L_on_F_physical": true,
+ "noise_free_vs_answers_worst": 9.870954054136405e-11,
+ "answers_vs_by_label_worst": 0.0,
+ "structure": {
+  "after": 0,
+  "delays": 0,
+  "ops": [
+   "cz",
+   "rz",
+   "sx",
+   "x"
+  ]
+ },
+ "cz": {
+  "A0_t1": [
+   [
+    6,
+    4
+   ]
+  ],
+  "A0_t3": [
+   [
+    66,
+    12
+   ]
+  ],
+  "A0_t4": [
+   [
+    120,
+    16
+   ]
+  ],
+  "A1_t1": [
+   [
+    9,
+    6
+   ]
+  ],
+  "A1_t3": [
+   [
+    99,
+    18
+   ]
+  ],
+  "A1_t4": [
+   [
+    180,
+    24
+   ]
+  ],
+  "A2_t1": [
+   [
+    9,
+    6
+   ]
+  ],
+  "A2_t3": [
+   [
+    99,
+    18
+   ]
+  ],
+  "A2_t4": [
+   [
+    180,
+    24
+   ]
+  ]
+ },
+ "mirrors_noise_free_worst": 3.8413716652030416e-14,
+ "mirror_cz": {
+  "A0_t1": [
+   12,
+   12
+  ],
+  "A0_t3": [
+   132,
+   132
+  ],
+  "A0_t4": [
+   240,
+   240
+  ],
+  "A1_t1": [
+   18,
+   18
+  ],
+  "A1_t3": [
+   198,
+   198
+  ],
+  "A1_t4": [
+   360,
+   360
+  ],
+  "A2_t1": [
+   18,
+   18
+  ],
+  "A2_t3": [
+   198,
+   198
+  ],
+  "A2_t4": [
+   360,
+   360
+  ]
+ },
+ "readout_circuits": {
+  "a_readout_s00_head": {
+   "measured_is_cone": true,
+   "ops": [
+    "x"
+   ],
+   "after": 0,
+   "delays": 0,
+   "x_on": true,
+   "map_as_user_t4": true,
+   "barriers": 1,
+   "noise_free_worst": 0.0
+  },
+  "a_readout_c00_head": {
+   "measured_is_cone": true,
+   "ops": [
+    "x"
+   ],
+   "after": 0,
+   "delays": 0,
+   "x_on": true,
+   "map_as_user_t4": true,
+   "barriers": 1,
+   "noise_free_worst": 0.0
+  },
+  "z_readout_s00_tail": {
+   "measured_is_cone": true,
+   "ops": [
+    "x"
+   ],
+   "after": 0,
+   "delays": 0,
+   "x_on": true,
+   "map_as_user_t4": true,
+   "barriers": 1,
+   "noise_free_worst": 0.0
+  },
+  "z_readout_c00_tail": {
+   "measured_is_cone": true,
+   "ops": [
+    "x"
+   ],
+   "after": 0,
+   "delays": 0,
+   "x_on": true,
+   "map_as_user_t4": true,
+   "barriers": 1,
+   "noise_free_worst": 0.0
+  },
+  "z_readout_s01_tail": {
+   "measured_is_cone": true,
+   "ops": [
+    "x"
+   ],
+   "after": 0,
+   "delays": 0,
+   "x_on": true,
+   "map_as_user_t4": true,
+   "barriers": 1,
+   "noise_free_worst": 0.0
+  },
+  "z_readout_c01_tail": {
+   "measured_is_cone": true,
+   "ops": [
+    "x"
+   ],
+   "after": 0,
+   "delays": 0,
+   "x_on": true,
+   "map_as_user_t4": true,
+   "barriers": 1,
+   "noise_free_worst": 0.0
+  }
+ },
+ "readout_build": true,
+ "readout_beside": {
+  "12": {
+   "e_head": 0.947,
+   "e_tail": 0.9339999999999999,
+   "tail_minus_head": -0.013000000000000012,
+   "tail_minus_head_se": 0.010738761567331685,
+   "e_s01c01_tail": 0.947,
+   "s01_minus_s00_tail": 0.013000000000000012
+  },
+  "13": {
+   "e_head": 0.992,
+   "e_tail": 0.989,
+   "tail_minus_head": -0.0030000000000000027,
+   "tail_minus_head_se": 0.004346607872813005,
+   "e_s01c01_tail": 0.986,
+   "s01_minus_s00_tail": -0.0030000000000000027
+  },
+  "14": {
+   "e_head": 0.973,
+   "e_tail": 0.961,
+   "tail_minus_head": -0.01200000000000001,
+   "tail_minus_head_se": 0.008054439769468765,
+   "e_s01c01_tail": 0.964,
+   "s01_minus_s00_tail": 0.0030000000000000027
+  },
+  "15": {
+   "e_head": 0.991,
+   "e_tail": 0.993,
+   "tail_minus_head": 0.0020000000000000018,
+   "tail_minus_head_se": 0.0039907392798828635,
+   "e_s01c01_tail": 0.995,
+   "s01_minus_s00_tail": 0.0020000000000000018
+  },
+  "16": {
+   "e_head": 0.98,
+   "e_tail": 0.983,
+   "tail_minus_head": 0.0030000000000000027,
+   "tail_minus_head_se": 0.006048057539408835,
+   "e_s01c01_tail": 0.983,
+   "s01_minus_s00_tail": 0.0
+  },
+  "17": {
+   "e_head": 0.952,
+   "e_tail": 0.943,
+   "tail_minus_head": -0.009000000000000008,
+   "tail_minus_head_se": 0.010109945598271044,
+   "e_s01c01_tail": 0.946,
+   "s01_minus_s00_tail": 0.0030000000000000027
+  },
+  "18": {
+   "e_head": 0.961,
+   "e_tail": 0.965,
+   "tail_minus_head": 0.0040000000000000036,
+   "tail_minus_head_se": 0.008518567954767988,
+   "e_s01c01_tail": 0.976,
+   "s01_minus_s00_tail": 0.01100000000000001
+  },
+  "19": {
+   "e_head": 0.98,
+   "e_tail": 0.981,
+   "tail_minus_head": 0.0010000000000000009,
+   "tail_minus_head_se": 0.00621329220301122,
+   "e_s01c01_tail": 0.981,
+   "s01_minus_s00_tail": 0.0
+  },
+  "20": {
+   "e_head": 0.964,
+   "e_tail": 0.961,
+   "tail_minus_head": -0.0030000000000000027,
+   "tail_minus_head_se": 0.00857490524728991,
+   "e_s01c01_tail": 0.946,
+   "s01_minus_s00_tail": -0.015000000000000013
+  },
+  "21": {
+   "e_head": 0.972,
+   "e_tail": 0.968,
+   "tail_minus_head": -0.0040000000000000036,
+   "tail_minus_head_se": 0.0076847901728023795,
+   "e_s01c01_tail": 0.971,
+   "s01_minus_s00_tail": 0.0030000000000000027
+  },
+  "22": {
+   "e_head": 0.992,
+   "e_tail": 0.987,
+   "tail_minus_head": -0.0050000000000000044,
+   "tail_minus_head_se": 0.004564537216410881,
+   "e_s01c01_tail": 0.981,
+   "s01_minus_s00_tail": -0.006000000000000005
+  },
+  "23": {
+   "e_head": 0.969,
+   "e_tail": 0.965,
+   "tail_minus_head": -0.0040000000000000036,
+   "tail_minus_head_se": 0.008051211089022575,
+   "e_s01c01_tail": 0.984,
+   "s01_minus_s00_tail": 0.019000000000000017
+  },
+  "24": {
+   "e_head": 0.99,
+   "e_tail": 0.989,
+   "tail_minus_head": -0.0010000000000000009,
+   "tail_minus_head_se": 0.00456694646344798,
+   "e_s01c01_tail": 0.977,
+   "s01_minus_s00_tail": -0.01200000000000001
+  },
+  "25": {
+   "e_head": 0.973,
+   "e_tail": 0.969,
+   "tail_minus_head": -0.0040000000000000036,
+   "tail_minus_head_se": 0.007553409826032215,
+   "e_s01c01_tail": 0.983,
+   "s01_minus_s00_tail": 0.014000000000000012
+  },
+  "26": {
+   "e_head": 0.979,
+   "e_tail": 0.977,
+   "tail_minus_head": -0.0020000000000000018,
+   "tail_minus_head_se": 0.006581641132726704,
+   "e_s01c01_tail": 0.98,
+   "s01_minus_s00_tail": 0.0030000000000000027
+  },
+  "27": {
+   "e_head": 0.962,
+   "e_tail": 0.965,
+   "tail_minus_head": 0.0030000000000000027,
+   "tail_minus_head_se": 0.008416709570847742,
+   "e_s01c01_tail": 0.965,
+   "s01_minus_s00_tail": 0.0
+  },
+  "28": {
+   "e_head": 0.974,
+   "e_tail": 0.974,
+   "tail_minus_head": 0.0,
+   "tail_minus_head_se": 0.007158351765595208,
+   "e_s01c01_tail": 0.97,
+   "s01_minus_s00_tail": -0.0040000000000000036
+  },
+  "29": {
+   "e_head": 0.994,
+   "e_tail": 0.993,
+   "tail_minus_head": -0.0010000000000000009,
+   "tail_minus_head_se": 0.0035979160635012017,
+   "e_s01c01_tail": 0.988,
+   "s01_minus_s00_tail": -0.0050000000000000044
+  },
+  "30": {
+   "e_head": 0.965,
+   "e_tail": 0.961,
+   "tail_minus_head": -0.0040000000000000036,
+   "tail_minus_head_se": 0.008518333170286312,
+   "e_s01c01_tail": 0.964,
+   "s01_minus_s00_tail": 0.0030000000000000027
+  },
+  "31": {
+   "e_head": 0.988,
+   "e_tail": 0.987,
+   "tail_minus_head": -0.0010000000000000009,
+   "tail_minus_head_se": 0.004981064143333232,
+   "e_s01c01_tail": 0.988,
+   "s01_minus_s00_tail": 0.0010000000000000009
+  },
+  "32": {
+   "e_head": 0.989,
+   "e_tail": 0.98,
+   "tail_minus_head": -0.009000000000000008,
+   "tail_minus_head_se": 0.005541389717390396,
+   "e_s01c01_tail": 0.983,
+   "s01_minus_s00_tail": 0.0030000000000000027
+  },
+  "33": {
+   "e_head": 0.968,
+   "e_tail": 0.9530000000000001,
+   "tail_minus_head": -0.014999999999999902,
+   "tail_minus_head_se": 0.008742024937049769,
+   "e_s01c01_tail": 0.971,
+   "s01_minus_s00_tail": 0.017999999999999905
+  }
+ },
+ "sentinel_overlap": {
+  "sentinel_qubits": 40,
+  "user_qubits": 22,
+  "overlap": [
+   21,
+   22,
+   23,
+   27,
+   28,
+   29,
+   36,
+   41
+  ]
+ },
+ "queue": {
+  "read": "2026-11-30T10:32:13.561116+00:00",
+  "pending": {
+   "ibm_marrakesh": 0,
+   "ibm_fez": 64,
+   "ibm_kingston": 2
+  },
+  "pick": "ibm_kingston"
+ },
+ "charge_formula_s": 49.67,
+ "usage": [
+  49,
+  0.803086,
+  "dc6l24ls2omc738i77bg"
+ ],
+ "direction": {
+  "A0_t3": {
+   "r_minus_rho_a": -0.013896476254455812,
+   "se": 0.001553935525363204,
+   "t_se": 0.0038024802305637604,
+   "word": "WINDOW SHRINKS MORE",
+   "ruler_a": "DIFFERS"
+  },
+  "A0_t4": {
+   "r_minus_rho_a": -0.004650493677158998,
+   "se": 0.008607396361775477,
+   "t_se": 0.01984865601025425,
+   "word": "NOT SEEN",
+   "ruler_a": "AGREES"
+  },
+  "A1_t3": {
+   "r_minus_rho_a": -0.026179084271726882,
+   "se": 0.007128404323996723,
+   "t_se": 0.017443205380819983,
+   "word": "WINDOW SHRINKS MORE",
+   "ruler_a": "DIFFERS"
+  },
+  "A1_t4": {
+   "r_minus_rho_a": -0.011564124080720939,
+   "se": 0.007875821976000865,
+   "t_se": 0.018161645476657995,
+   "word": "NOT SEEN",
+   "ruler_a": "AGREES"
+  },
+  "A2_t3": {
+   "r_minus_rho_a": -0.02870449921101884,
+   "se": 0.0046867608791496505,
+   "t_se": 0.011468503871279194,
+   "word": "WINDOW SHRINKS MORE",
+   "ruler_a": "DIFFERS"
+  },
+  "A2_t4": {
+   "r_minus_rho_a": 0.0018678208545866376,
+   "se": 0.0077375789653978365,
+   "t_se": 0.017842857094207413,
+   "word": "NOT SEEN",
+   "ruler_a": "AGREES"
+  }
+ },
+ "tableB": {
+  "A0_t3": "the total understates the window's shrink",
+  "A0_t4": "the window and the total shrink alike",
+  "A1_t3": "the total understates the window's shrink",
+  "A1_t4": "the window and the total shrink alike",
+  "A2_t3": "the total understates the window's shrink",
+  "A2_t4": "the window and the total shrink alike"
+ },
+ "order": {
+  "W_dev_t3": "yes",
+  "W_ex_t3": "yes",
+  "W_a_t3": "yes",
+  "W_b_t3": "yes",
+  "W_b_out_t3": "yes",
+  "W_c_t3": "yes",
+  "W_d_t3": "yes",
+  "W_dev_t4": "yes",
+  "W_ex_t4": "yes",
+  "W_a_t4": "yes",
+  "W_b_t4": "yes",
+  "W_b_out_t4": "yes",
+  "W_c_t4": "yes",
+  "W_d_t4": "yes"
+ },
+ "growth": {
+  "A0_W3/W1": {
+   "raw": 2.2083798882681567,
+   "exact": 1.74107142857143
+  },
+  "A0_W4/W1": {
+   "raw": 2.7063625077591564,
+   "exact": 2.105902777846899
+  },
+  "A1_W3/W1": {
+   "raw": 2.022353891731753,
+   "exact": 1.4733537946428572
+  },
+  "A1_W4/W1": {
+   "raw": 2.3523954873268096,
+   "exact": 1.5517663955688465
+  },
+  "A2_W3/W1": {
+   "raw": 1.7533620225927915,
+   "exact": 1.1148734351374596
+  },
+  "A2_W4/W1": {
+   "raw": 2.0540613232920926,
+   "exact": 1.2492566005471315
+  }
+ },
+ "vs_declared": {
+  "worst_abs_difference": 3.552713678800501e-15,
+  "words_equal": true,
+  "differences": []
+ },
+ "or5_2": {
+  "word": "NOT READ",
+  "device": "ibm_kingston",
+  "copy_drow": 0,
+  "on_cone": []
+ },
+ "raw_t3_W": {
+  "A0": [
+   0.0331,
+   "READS"
+  ],
+  "A1": [
+   0.0717,
+   "READS"
+  ],
+  "A2": [
+   0.1457,
+   "READS"
+  ]
+ },
+ "or7_1": "HELD",
+ "tau_beside": {
+  "A0_t3 0.2": [
+   "DIFFERS",
+   "DIFFERS",
+   []
+  ],
+  "A0_t3 0.3": [
+   "DIFFERS",
+   "DIFFERS",
+   []
+  ],
+  "A0_t3 0.4": [
+   "DIFFERS",
+   "DIFFERS",
+   []
+  ],
+  "A0_t4 0.2": [
+   "AGREES",
+   "AGREES",
+   []
+  ],
+  "A0_t4 0.3": [
+   "AGREES",
+   "AGREES",
+   []
+  ],
+  "A0_t4 0.4": [
+   "AGREES",
+   "AGREES",
+   []
+  ],
+  "A1_t3 0.2": [
+   "DIFFERS",
+   "DIFFERS",
+   []
+  ],
+  "A1_t3 0.3": [
+   "DIFFERS",
+   "DIFFERS",
+   []
+  ],
+  "A1_t3 0.4": [
+   "DIFFERS",
+   "DIFFERS",
+   []
+  ],
+  "A1_t4 0.2": [
+   "AGREES",
+   "DIFFERS",
+   []
+  ],
+  "A1_t4 0.3": [
+   "AGREES",
+   "DIFFERS",
+   []
+  ],
+  "A1_t4 0.4": [
+   "AGREES",
+   "DIFFERS",
+   [
+    18
+   ]
+  ],
+  "A2_t3 0.2": [
+   "DIFFERS",
+   "AGREES",
+   []
+  ],
+  "A2_t3 0.3": [
+   "DIFFERS",
+   "AGREES",
+   []
+  ],
+  "A2_t3 0.4": [
+   "DIFFERS",
+   "AGREES",
+   []
+  ],
+  "A2_t4 0.2": [
+   "AGREES",
+   "DIFFERS",
+   []
+  ],
+  "A2_t4 0.3": [
+   "AGREES",
+   "DIFFERS",
+   []
+  ],
+  "A2_t4 0.4": [
+   "AGREES",
+   "DIFFERS",
+   []
+  ]
+ },
+ "qubits_csv_path": "results/ohm-ruler7-night-2026-11-30/qubits.csv",
+ "qubits_csv": {
+  "rows_declared": 126,
+  "rows_mine": 126,
+  "matched": 126,
+  "differences": [],
+  "calibration_time": [
+   "2026-11-30 11:09:25+01:00"
+  ],
+  "flags": {
+   "MIRROR_LOW": [],
+   "R_LOW": [
+    [
+     "A0",
+     3,
+     25
+    ],
+    [
+     "A0",
+     3,
+     29
+    ],
+    [
+     "A0",
+     4,
+     41
+    ],
+    [
+     "A1",
+     3,
+     33
+    ],
+    [
+     "A1",
+     4,
+     33
+    ],
+    [
+     "A1",
+     4,
+     41
+    ],
+    [
+     "A2",
+     4,
+     25
+    ],
+    [
+     "A2",
+     4,
+     33
+    ],
+    [
+     "A2",
+     4,
+     41
+    ]
+   ],
+   "R_HIGH": [
+    [
+     "A0",
+     3,
+     14
+    ],
+    [
+     "A0",
+     3,
+     15
+    ],
+    [
+     "A0",
+     3,
+     23
+    ],
+    [
+     "A0",
+     3,
+     24
+    ],
+    [
+     "A0",
+     3,
+     27
+    ],
+    [
+     "A0",
+     4,
+     12
+    ],
+    [
+     "A0",
+     4,
+     13
+    ],
+    [
+     "A0",
+     4,
+     14
+    ],
+    [
+     "A0",
+     4,
+     15
+    ],
+    [
+     "A0",
+     4,
+     19
+    ],
+    [
+     "A0",
+     4,
+     21
+    ],
+    [
+     "A0",
+     4,
+     22
+    ],
+    [
+     "A0",
+     4,
+     23
+    ],
+    [
+     "A0",
+     4,
+     34
+    ],
+    [
+     "A0",
+     4,
+     36
+    ],
+    [
+     "A1",
+     3,
+     14
+    ],
+    [
+     "A1",
+     3,
+     15
+    ],
+    [
+     "A1",
+     3,
+     23
+    ],
+    [
+     "A1",
+     3,
+     24
+    ],
+    [
+     "A1",
+     3,
+     25
+    ],
+    [
+     "A1",
+     3,
+     26
+    ],
+    [
+     "A1",
+     3,
+     27
+    ],
+    [
+     "A1",
+     3,
+     30
+    ],
+    [
+     "A1",
+     3,
+     35
+    ],
+    [
+     "A1",
+     4,
+     12
+    ],
+    [
+     "A1",
+     4,
+     13
+    ],
+    [
+     "A1",
+     4,
+     14
+    ],
+    [
+     "A1",
+     4,
+     19
+    ],
+    [
+     "A1",
+     4,
+     21
+    ],
+    [
+     "A1",
+     4,
+     22
+    ],
+    [
+     "A1",
+     4,
+     23
+    ],
+    [
+     "A1",
+     4,
+     24
+    ],
+    [
+     "A1",
+     4,
+     30
+    ],
+    [
+     "A1",
+     4,
+     36
+    ],
+    [
+     "A2",
+     3,
+     14
+    ],
+    [
+     "A2",
+     3,
+     15
+    ],
+    [
+     "A2",
+     3,
+     23
+    ],
+    [
+     "A2",
+     3,
+     24
+    ],
+    [
+     "A2",
+     3,
+     25
+    ],
+    [
+     "A2",
+     3,
+     26
+    ],
+    [
+     "A2",
+     3,
+     30
+    ],
+    [
+     "A2",
+     4,
+     12
+    ],
+    [
+     "A2",
+     4,
+     13
+    ],
+    [
+     "A2",
+     4,
+     14
+    ],
+    [
+     "A2",
+     4,
+     15
+    ],
+    [
+     "A2",
+     4,
+     21
+    ],
+    [
+     "A2",
+     4,
+     22
+    ],
+    [
+     "A2",
+     4,
+     23
+    ],
+    [
+     "A2",
+     4,
+     24
+    ],
+    [
+     "A2",
+     4,
+     36
+    ]
+   ]
+  }
+ },
+ "vs_declared5": {
+  "worst_abs_difference": 3.469446951953614e-18,
+  "differences": []
+ },
+ "night4": {
+  "A0_t1": {
+   "e": {
+    "rho": 0.9624999999999999,
+    "d": 0.001762523191094664,
+    "se": 0.0042777624168792985,
+    "t_se": 0.010467684634103644,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de": {
+    "rho_q": [
+     0.9374233301982622
+    ],
+    "d": -0.0010564677097892566,
+    "se": 0.0044480463770386145,
+    "t_se": 0.01088436948461349,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "NOT SMALLER",
+   "tau": {},
+   "r_pool_window": 0.95
+  },
+  "A0_t3": {
+   "e": {
+    "rho": 0.9757,
+    "d": 0.09903718392655796,
+    "se": 0.012730638554992534,
+    "t_se": 0.03115187254406673,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de": {
+    "rho_q": [
+     0.8894801852767716,
+     0.9191681021445425,
+     0.9342050096204794,
+     0.9044788554742449,
+     0.9046084788459591
+    ],
+    "d": 0.006325700375217418,
+    "se": 0.006564399593536004,
+    "t_se": 0.016063085805382602,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "SMALLER",
+   "tau": {
+    "0.2": {
+     "a_prime": "DIFFERS",
+     "b_prime": "DIFFERS",
+     "left_out": []
+    },
+    "0.3": {
+     "a_prime": "DIFFERS",
+     "b_prime": "DIFFERS",
+     "left_out": []
+    },
+    "0.4": {
+     "a_prime": "DIFFERS",
+     "b_prime": "DIFFERS",
+     "left_out": []
+    }
+   },
+   "a_prime": {
+    "kept": 16,
+    "of": 16,
+    "left_out": [],
+    "rho_mean": 0.9161511904761905,
+    "d": 0.015921074946057736,
+    "se": 0.004886911606685513,
+    "t_se": 0.011958272701559452,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "direction": {
+     "r_minus_rho": -0.013896476254455796,
+     "se": 0.0015539355253632176,
+     "t_se": 0.0038024802305637933,
+     "word": "WINDOW SHRINKS MORE"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "r_pool_window": 0.9012619340545788
+  },
+  "A0_t4": {
+   "e": {
+    "rho": 0.9753571428571428,
+    "d": 0.1311303920348782,
+    "se": 0.036603497530347515,
+    "t_se": 0.08440766530498137,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de": {
+    "rho_q": [
+     0.8807809035168734,
+     0.9069509358283941,
+     0.9078840785034177,
+     0.8980412017274041,
+     0.9181797209697021,
+     0.8982766834333394,
+     0.9160371171519198
+    ],
+    "d": 0.022139216588755877,
+    "se": 0.01365321590772296,
+    "t_se": 0.03148431588320915,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "SMALLER",
+   "tau": {
+    "0.2": {
+     "a_prime": "AGREES",
+     "b_prime": "AGREES",
+     "left_out": []
+    },
+    "0.3": {
+     "a_prime": "AGREES",
+     "b_prime": "AGREES",
+     "left_out": []
+    },
+    "0.4": {
+     "a_prime": "AGREES",
+     "b_prime": "AGREES",
+     "left_out": []
+    }
+   },
+   "a_prime": {
+    "kept": 22,
+    "of": 22,
+    "left_out": [],
+    "rho_mean": 0.8900435185185186,
+    "d": -0.025684758162291283,
+    "se": 0.014846706311376771,
+    "t_se": 0.034236504754034836,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "direction": {
+     "r_minus_rho": -0.0046504936771590965,
+     "se": 0.008607396361775455,
+     "t_se": 0.0198486560102542,
+     "word": "NOT SEEN"
+    },
+    "expected": "MIXED",
+    "against_expectation": "within what the dry runs allow"
+   },
+   "r_pool_window": 0.8850903040350311
+  },
+  "A1_t1": {
+   "e": {
+    "rho": 0.9624999999999999,
+    "d": 0.011632653061224527,
+    "se": 0.004338816448708433,
+    "t_se": 0.010617083849989536,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "against the dry runs: the device holds a fault that none of the dry runs' illustrative noises holds"
+   },
+   "de": {
+    "rho_q": [
+     0.9255403826954284
+    ],
+    "d": 0.00781864271922488,
+    "se": 0.0038329954559007426,
+    "t_se": 0.009379339880589118,
+    "words": {
+     "t": "AGREES",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "SMALLER",
+   "tau": {},
+   "r_pool_window": 0.9128000000000001
+  },
+  "A1_t3": {
+   "e": {
+    "rho": 0.9757,
+    "d": 0.13690320934306324,
+    "se": 0.019687636500943288,
+    "t_se": 0.04817564651780823,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de": {
+    "rho_q": [
+     0.8552777326693358,
+     0.841486779456457,
+     0.9024181403318531,
+     0.8806440824760023,
+     0.9078840785034177
+    ],
+    "d": -0.004354572824094809,
+    "se": 0.010119506169489883,
+    "t_se": 0.024762431596741744,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "SMALLER",
+   "tau": {
+    "0.2": {
+     "a_prime": "DIFFERS",
+     "b_prime": "DIFFERS",
+     "left_out": []
+    },
+    "0.3": {
+     "a_prime": "DIFFERS",
+     "b_prime": "DIFFERS",
+     "left_out": []
+    },
+    "0.4": {
+     "a_prime": "DIFFERS",
+     "b_prime": "DIFFERS",
+     "left_out": []
+    }
+   },
+   "a_prime": {
+    "kept": 16,
+    "of": 16,
+    "left_out": [],
+    "rho_mean": 0.9044738095238094,
+    "d": 0.03307519681317724,
+    "se": 0.009523588104039532,
+    "t_se": 0.023304220090584735,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "direction": {
+     "r_minus_rho": -0.0261790842717269,
+     "se": 0.007128404323996703,
+     "t_se": 0.017443205380819934,
+     "word": "WINDOW SHRINKS MORE"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "r_pool_window": 0.880621549808279
+  },
+  "A1_t4": {
+   "e": {
+    "rho": 0.9753571428571428,
+    "d": 0.19977555803036456,
+    "se": 0.0509197660147474,
+    "t_se": 0.11742098043000751,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de": {
+    "rho_q": [
+     0.8266649865574325,
+     0.8246029347510231,
+     0.8637609623038078,
+     0.8527508428609144,
+     0.8717430814179141,
+     0.8510969392495781,
+     0.8581573282329995
+    ],
+    "d": -0.016667506056911252,
+    "se": 0.01370572301214879,
+    "t_se": 0.03160539726601511,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "NOT SMALLER",
+   "tau": {
+    "0.2": {
+     "a_prime": "AGREES",
+     "b_prime": "DIFFERS",
+     "left_out": []
+    },
+    "0.3": {
+     "a_prime": "AGREES",
+     "b_prime": "DIFFERS",
+     "left_out": []
+    },
+    "0.4": {
+     "a_prime": "AGREES",
+     "b_prime": "DIFFERS",
+     "left_out": [
+      18
+     ]
+    }
+   },
+   "a_prime": {
+    "kept": 22,
+    "of": 22,
+    "left_out": [],
+    "rho_mean": 0.8678212962962962,
+    "d": -0.0009261474639456048,
+    "se": 0.01821666864686611,
+    "t_se": 0.04200763789967325,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "direction": {
+     "r_minus_rho": -0.011564124080720951,
+     "se": 0.007875821976000843,
+     "t_se": 0.018161645476657943,
+     "word": "NOT SEEN"
+    },
+    "expected": "MIXED",
+    "against_expectation": "within what the dry runs allow"
+   },
+   "r_pool_window": 0.8547476847439294
+  },
+  "A2_t1": {
+   "e": {
+    "rho": 0.9624999999999999,
+    "d": 0.012003710575139215,
+    "se": 0.003581335573570718,
+    "t_se": 0.008763528148527547,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "against the dry runs: the device holds a fault that none of the dry runs' illustrative noises holds"
+   },
+   "de": {
+    "rho_q": [
+     0.9182319968286882
+    ],
+    "d": 0.007417048319280798,
+    "se": 0.004541606805406591,
+    "t_se": 0.011113311852829929,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "SMALLER",
+   "tau": {},
+   "r_pool_window": 0.9263999999999999
+  },
+  "A2_t3": {
+   "e": {
+    "rho": 0.9757,
+    "d": 0.15404786034036608,
+    "se": 0.022814837310632802,
+    "t_se": 0.05582790689911847,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de": {
+    "rho_q": [
+     0.8642337646724988,
+     0.8748314123303986,
+     0.9046084788459591,
+     0.8833849670443797,
+     0.9073389664287542
+    ],
+    "d": 0.022462782508178774,
+    "se": 0.0077793650370916526,
+    "t_se": 0.019036106245763275,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "against the dry runs: the device holds a fault that none of the dry runs' illustrative noises holds"
+   },
+   "de_vs_d": "SMALLER",
+   "tau": {
+    "0.2": {
+     "a_prime": "DIFFERS",
+     "b_prime": "AGREES",
+     "left_out": []
+    },
+    "0.3": {
+     "a_prime": "DIFFERS",
+     "b_prime": "AGREES",
+     "left_out": []
+    },
+    "0.4": {
+     "a_prime": "DIFFERS",
+     "b_prime": "AGREES",
+     "left_out": []
+    }
+   },
+   "a_prime": {
+    "kept": 16,
+    "of": 16,
+    "left_out": [],
+    "rho_mean": 0.9017904761904763,
+    "d": 0.0399494092018284,
+    "se": 0.006887510006717747,
+    "t_se": 0.016853736986438328,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "direction": {
+     "r_minus_rho": -0.028704499211018857,
+     "se": 0.004686760879149647,
+     "t_se": 0.011468503871279187,
+     "word": "WINDOW SHRINKS MORE"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "r_pool_window": 0.8743567608254702
+  },
+  "A2_t4": {
+   "e": {
+    "rho": 0.9753571428571428,
+    "d": 0.19503358573530297,
+    "se": 0.05453468736621808,
+    "t_se": 0.1257569890664989,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de": {
+    "rho_q": [
+     0.8096063858443805,
+     0.8163271403058948,
+     0.885817983560957,
+     0.8527508428609144,
+     0.8762716473788251,
+     0.8624302870377408,
+     0.8524400272159914
+    ],
+    "d": -0.022581067011804686,
+    "se": 0.016817369806604192,
+    "t_se": 0.03878085477402927,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "NOT SMALLER",
+   "tau": {
+    "0.2": {
+     "a_prime": "AGREES",
+     "b_prime": "DIFFERS",
+     "left_out": []
+    },
+    "0.3": {
+     "a_prime": "AGREES",
+     "b_prime": "DIFFERS",
+     "left_out": []
+    },
+    "0.4": {
+     "a_prime": "AGREES",
+     "b_prime": "DIFFERS",
+     "left_out": []
+    }
+   },
+   "a_prime": {
+    "kept": 22,
+    "of": 22,
+    "left_out": [],
+    "rho_mean": 0.860737962962963,
+    "d": -0.02421165978233443,
+    "se": 0.017568340349124408,
+    "t_se": 0.04051259284508089,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "direction": {
+     "r_minus_rho": 0.0018678208545866621,
+     "se": 0.007737578965397867,
+     "t_se": 0.017842857094207482,
+     "word": "NOT SEEN"
+    },
+    "expected": "MIXED",
+    "against_expectation": "within what the dry runs allow"
+   },
+   "r_pool_window": 0.8663411524669311
+  }
+ }
+}
+A0_t1 M 0.001 W 0.001 Wdev 0.256 Wex 0.250 exc +0.006 (2SE 0.011)
+   b     rho 0.969 d +0.0025 tSE 0.0107 2SE 0.0087 {'t': 'AGREES', '2se': 'AGREES'}
+   b_out rho 0.969 d +0.0025 tSE 0.0107 2SE 0.0087 {'t': 'AGREES', '2se': 'AGREES'} left []
+   c     rho 0.971 d +0.0026 tSE 0.0108 2SE 0.0089 {'t': 'AGREES', '2se': 'AGREES'}
+   d     rho 0.956 d +0.0010 tSE 0.0104 2SE 0.0085 {'t': 'AGREES', '2se': 'AGREES'}
+A0_t3 M 0.034 W 0.033 Wdev 0.565 Wex 0.435 exc +0.129 (2SE 0.033)
+   a     rho nan d +0.0159 tSE 0.0120 2SE 0.0098 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   b     rho 0.940 d +0.0520 tSE 0.0182 2SE 0.0149 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   b_out rho 0.940 d +0.0520 tSE 0.0182 2SE 0.0149 {'t': 'DIFFERS', '2se': 'DIFFERS'} left []
+   c     rho 0.945 d +0.0579 tSE 0.0217 2SE 0.0177 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   d     rho 0.922 d +0.0258 tSE 0.0153 2SE 0.0125 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+A0_t4 M 0.044 W 0.043 Wdev 0.692 Wex 0.526 exc +0.166 (2SE 0.091)
+   a     rho nan d -0.0257 tSE 0.0342 2SE 0.0297 {'t': 'AGREES', '2se': 'AGREES'}
+   b     rho 0.903 d +0.0186 tSE 0.0308 2SE 0.0267 {'t': 'AGREES', '2se': 'AGREES'}
+   b_out rho 0.903 d +0.0186 tSE 0.0308 2SE 0.0267 {'t': 'AGREES', '2se': 'AGREES'} left []
+   c     rho 0.919 d +0.0457 tSE 0.0413 2SE 0.0358 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   d     rho 0.915 d +0.0391 tSE 0.0371 2SE 0.0322 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+A1_t1 M 0.004 W 0.002 Wdev 0.265 Wex 0.250 exc +0.015 (2SE 0.012)
+   b     rho 0.915 d +0.0066 tSE 0.0100 2SE 0.0082 {'t': 'AGREES', '2se': 'AGREES'}
+   b_out rho 0.915 d +0.0066 tSE 0.0100 2SE 0.0082 {'t': 'AGREES', '2se': 'AGREES'} left []
+   c     rho 0.959 d +0.0113 tSE 0.0104 2SE 0.0085 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   d     rho 0.943 d +0.0097 tSE 0.0094 2SE 0.0077 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+A1_t3 M 0.073 W 0.072 Wdev 0.536 Wex 0.368 exc +0.168 (2SE 0.047)
+   a     rho nan d +0.0331 tSE 0.0233 2SE 0.0190 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   b     rho 0.860 d -0.0358 tSE 0.0300 2SE 0.0245 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   b_out rho 0.860 d -0.0358 tSE 0.0300 2SE 0.0245 {'t': 'DIFFERS', '2se': 'DIFFERS'} left []
+   c     rho 0.905 d +0.0370 tSE 0.0285 2SE 0.0233 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   d     rho 0.889 d +0.0114 tSE 0.0247 2SE 0.0202 {'t': 'AGREES', '2se': 'AGREES'}
+A1_t4 M 0.113 W 0.108 Wdev 0.624 Wex 0.388 exc +0.236 (2SE 0.119)
+   a     rho nan d -0.0009 tSE 0.0420 2SE 0.0364 {'t': 'AGREES', '2se': 'AGREES'}
+   b     rho 0.818 d -0.0832 tSE 0.0585 2SE 0.0507 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   b_out rho 0.818 d -0.0832 tSE 0.0585 2SE 0.0507 {'t': 'DIFFERS', '2se': 'DIFFERS'} left []
+   c     rho 0.868 d +0.0189 tSE 0.0354 2SE 0.0307 {'t': 'AGREES', '2se': 'AGREES'}
+   d     rho 0.861 d +0.0040 tSE 0.0301 2SE 0.0261 {'t': 'AGREES', '2se': 'AGREES'}
+A2_t1 M 0.002 W 0.002 Wdev 0.266 Wex 0.250 exc +0.016 (2SE 0.010)
+   b     rho 0.907 d +0.0062 tSE 0.0127 2SE 0.0104 {'t': 'AGREES', '2se': 'AGREES'}
+   b_out rho 0.907 d +0.0062 tSE 0.0127 2SE 0.0104 {'t': 'AGREES', '2se': 'AGREES'} left []
+   c     rho 0.943 d +0.0101 tSE 0.0089 2SE 0.0073 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   d     rho 0.936 d +0.0093 tSE 0.0093 2SE 0.0076 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+A2_t3 M 0.137 W 0.146 Wdev 0.466 Wex 0.279 exc +0.187 (2SE 0.055)
+   a     rho nan d +0.0399 tSE 0.0169 2SE 0.0138 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   b     rho 0.886 d +0.0168 tSE 0.0212 2SE 0.0173 {'t': 'AGREES', '2se': 'AGREES'}
+   b_out rho 0.886 d +0.0168 tSE 0.0212 2SE 0.0173 {'t': 'AGREES', '2se': 'AGREES'} left []
+   c     rho 0.908 d +0.0538 tSE 0.0284 2SE 0.0232 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   d     rho 0.898 d +0.0368 tSE 0.0221 2SE 0.0180 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+A2_t4 M 0.214 W 0.214 Wdev 0.545 Wex 0.312 exc +0.233 (2SE 0.130)
+   a     rho nan d -0.0242 tSE 0.0405 2SE 0.0351 {'t': 'AGREES', '2se': 'AGREES'}
+   b     rho 0.838 d -0.0593 tSE 0.0520 2SE 0.0451 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   b_out rho 0.838 d -0.0593 tSE 0.0520 2SE 0.0451 {'t': 'DIFFERS', '2se': 'DIFFERS'} left []
+   c     rho 0.882 d +0.0316 tSE 0.0400 2SE 0.0347 {'t': 'AGREES', '2se': 'AGREES'}
+   d     rho 0.862 d -0.0091 tSE 0.0332 2SE 0.0288 {'t': 'AGREES', '2se': 'AGREES'}
+uniform A0_t3 NOT UNIFORM p 0.001441 outlying [23] r_pool 0.901
+uniform A0_t4 UNIFORM p 0.6194 outlying [] r_pool 0.885
+uniform A1_t3 NOT UNIFORM p 0.0005328 outlying [22] r_pool 0.881
+uniform A1_t4 NOT UNIFORM p 0.02134 outlying [22] r_pool 0.855
+uniform A2_t3 UNIFORM p 0.2866 outlying [22] r_pool 0.874
+uniform A2_t4 UNIFORM p 0.1612 outlying [] r_pool 0.866
