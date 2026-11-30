@@ -14,8 +14,8 @@ not said to differ is the fifth night's declaration word for word.
   PASS, **no run**: the night does not move to ibm_kingston or any other device.
 - **Predictions**: only those an earlier record grounds (the rule since 11-20), each with its nights (below).
 - **Beside**: after both nights have run, one table sets ibm_fez and ibm_kingston side by side, two nights each with
-  the same 175-circuit design (fez: 11-26, whose 173 circuits hold the same gates and one readout pair, and the sixth night;
-  kingston: 11-27 and the seventh night), cell by cell; never judged (below).
+  the same gates (fez: 11-26, 173 circuits, and the sixth night, 175; kingston: 11-27 and the seventh night, both 175),
+  cell by cell, under the pairing rule below; never judged.
 - Nothing else: the circuits, the rulers, the words, the expected-word table and reading table D, the sealed answers,
   the tool and its arguments are the fifth night's.
 
@@ -23,6 +23,8 @@ not said to differ is the fifth night's declaration word for word.
 
 - 11-24 to 11-26 ran on ibm_fez at copy drow 4; 11-27 ran on ibm_kingston (copy drow 0) because fez had one pending
   job. OR5-2 (101 to 104 on fez) was therefore NOT READ; this night reads it again on fez.
+- OR6-2's margin is small: on 11-26 the largest of its twelve values was 0.29 (101 in A2), just below tau = 0.3; a
+  101 in one arm at or above 0.3 makes it NOT HELD.
 - On fez, d at t = 3 was positive for every ruler on 11-26; on 11-24 ruler (a) and on 11-25 rulers (a) and (b) were
   negative in some arms (`results/ohm-ruler5-night-2026-11-27/README.md`, corrected 2026-11-28). On kingston (11-27),
   (de) at t = 3 was near 0 in A1 and A2 (-0.004, +0.003).
@@ -112,12 +114,18 @@ score5 writes, per judged cell, the class and table D's reading beside the word.
   **R_LOW and R_HIGH are tested at t >= 3 only** (where the window has a pooled r; at t = 1 they read False), as the
   11-26 tool does. Values to 3 decimals.
 - 11-25's beside values (order, growth, smallest difference, (b'), outlying positions, sentinel) as declared then.
-- **The two devices side by side** (after the sixth and seventh nights; read only, never judged): per cell, the raw M
-  and W ratios, each ruler's d, t width and word, (de) against (d), the direction, the one-factor word, the readout's
-  tail minus head, the qubits left out at tau; per device the mean over its two nights and the difference between the
-  nights against its shot-noise SE. The workplace VS's `tools/ruler_nights_side.py` (branch devices-side-2026-11-30)
-  writes it. Nights of another design (11-24, 11-25: no readout circuits; 11-26: 4 readout circuits) stand in their own
-  columns or are left out.
+- **The two devices side by side** (after the sixth and seventh nights; read only, never judged), by the owner's pairing
+  rule of 2026-11-30:
+  - pairs: fez 11-26 (173 circuits) with the sixth night (175); kingston 11-27 (175) with the seventh night (175). The
+    173- and 175-circuit jobs hold the same 169 circuits (gates, mirrors, string mirrors) and differ only in their
+    readout circuits; 11-25 (169 circuits, no readout) stands in its own column;
+  - values made from the common 169 circuits (raw M and W, rulers (a) to (d), (a') and (b'), the direction, the
+    one-factor word, the qubits left out at tau) are paired as they are;
+  - values made from the readout circuits ((e), (de), (de) against (d), the readout's tail minus head) are paired too,
+    marked "readout circuits differ" in the fez pair (11-26: one readout pair, 4 circuits; the sixth night: 6
+    circuits, s00 / c00 at the head and the tail); the kingston pair carries no mark;
+  - per cell: each ruler's d, t width and word; per device: the mean over its two nights and the difference between the
+    nights against its shot-noise SE. The workplace VS's `tools/ruler_nights_side.py` writes it.
 
 ## Job and seconds (2.6 s + 0.000269 s x circuits x shots; psf-os's model beside; 11-27 ran 175 circuits in 49 s)
 
@@ -234,8 +242,9 @@ python gpu/ohm_ruler_night5.py score5 OUT/or6 OUT/or6_answers --tau 0.3
 `score5` writes scores3.json first, then scores5.json and qubits.csv; copy qubits.csv to `results/<night>/qubits.csv`.
 If ibm_fez does not build, or check5 is not ALL PASS, no run (no other device). Rule 6: before the push, this block was
 run word for word on a try-build (`tools/procedure_dry.py`, the 11-26 ibm_fez record, the sealed 9-pair answers):
-`notes/ohm_ruler67_2026-11-30/procedure_dry_night6_workplace.txt`. A run script in the 11-27 form:
-`notes/ohm_ruler67_2026-11-30/run_ohm_ruler6_night_DRAFT.sh`.
+`notes/ohm_ruler67_2026-11-30/procedure_dry_night6_workplace.txt`. The run script is home's 11-27 form (it checks out the
+declaring commit and checks psf-os e652257) with the device fixed and "no run if it does not build" added, made by home
+on the day; the workplace's `notes/ohm_ruler67_2026-11-30/run_ohm_ruler6_night_DRAFT.sh` is kept for reference only.
 
 ## Two nights, then stop
 
