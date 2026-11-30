@@ -124,3 +124,55 @@ def test_a_night_without_scores3_is_not_read(tmp_path):
     (tmp_path / "old" / "or").mkdir(parents=True)
     (tmp_path / "old" / "or" / "scores.json").write_text("{}")
     assert "not_read" in RNS.read_night(str(tmp_path / "old"))
+
+
+# ---- 2026-12-01: analysis D's counting and the pooled d (home instruction 4; workplace Claude's column names) ------
+N7 = os.path.join(ROOT, "results", "ohm-ruler7-night-2026-11-30")
+N3 = os.path.join(ROOT, "results", "ohm-ruler3-night-2026-11-25")
+
+
+def test_chi2_of_two_nights_is_the_square_of_the_difference_over_its_error():
+    import math as m
+    rows = [dict(d=0.03, se=0.01), dict(d=0.0, se=0.02)]          # made-up values
+    s = RNS.spread(rows)
+    z = 0.03 / m.sqrt(0.01 ** 2 + 0.02 ** 2)
+    assert abs(s["chi2"] - z * z) < 1e-12 and s["df"] == 1 and abs(s["ratio"] - z) < 1e-12
+    assert abs(s["p"] - m.erfc(z / m.sqrt(2))) < 1e-9
+    assert abs(s["d_pooled"] - 0.015) < 1e-12 and abs(s["d_pooled_se"] - m.sqrt(0.01 ** 2 + 0.02 ** 2) / 2) < 1e-12
+
+
+@pytest.mark.skipif(not (os.path.exists(os.path.join(N5, "or5", "scores5.json")) and
+                         os.path.exists(os.path.join(N7, "or7", "scores5.json"))),
+                    reason="the 11-27 / 11-30 records are not here")
+def test_kingston_two_nights_counts_and_pooled(tmp_path):
+    import math as m
+    out = tmp_path / "side"
+    res = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "ruler_nights_side.py"), N5, N7, "--out", str(out)],
+                         capture_output=True, text=True)
+    assert res.returncode == 0, res.stderr
+    groups = RNS.summary([RNS.read_night(N5), RNS.read_night(N7)])
+    assert len(groups) == 1 and len(groups[0]["nights"]) == 2 and not groups[0]["readout_differs"]
+    c = RNS.counts_line(groups[0]["rows"])
+    assert c and c["rows"] > 0 and 0 <= c["beyond"] <= c["rows"] and c["median_ratio"] > 0
+    md = (out / "summary.md").read_text(encoding="utf-8")
+    assert "every row:" in md and "rows without readout_differs:" in md
+    pooled = list(csv.DictReader(open(out / "pooled.csv", encoding="utf-8")))
+    assert list(pooled[0]) == ["group", "cell", "ruler", "source", "nights", "d_pooled", "d_pooled_se",
+                               "d_pooled_over_se", "readout_differs"]
+    # (de) at A0 t = 3 by hand from the two records
+    a = json.load(open(os.path.join(N5, "or5", "scores5.json")))["cells"]["A0_t3_L"]["de"]
+    b = json.load(open(os.path.join(N7, "or7", "scores5.json")))["cells"]["A0_t3_L"]["de"]
+    dp, sp = (a["d"] + b["d"]) / 2, m.sqrt(a["se"] ** 2 + b["se"] ** 2) / 2
+    row = [p for p in pooled if (p["cell"], p["ruler"]) == ("A0_t3_L", "de")]
+    assert len(row) == 1 and row[0]["nights"] == "2"
+    assert row[0]["d_pooled"] == f"{dp:.3f}" and row[0]["d_pooled_se"] == f"{sp:.3f}"
+    assert row[0]["d_pooled_over_se"] == f"{dp / sp:.3f}"
+
+
+@pytest.mark.skipif(not (os.path.exists(os.path.join(N4, "or4", "scores3.json")) and
+                         os.path.exists(os.path.join(N3, "or3", "scores3.json"))),
+                    reason="the 11-25 / 11-26 records are not here")
+def test_11_26_and_11_25_stay_apart():
+    groups = RNS.summary([RNS.read_night(N4), RNS.read_night(N3)])
+    assert sorted(len(g["nights"]) for g in groups) == [1, 1]
+    assert all(RNS.counts_line(g["rows"]) is None for g in groups)        # one night: no counting
