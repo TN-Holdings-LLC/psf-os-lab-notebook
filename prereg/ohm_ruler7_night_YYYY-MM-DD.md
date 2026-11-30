@@ -1,0 +1,247 @@
+# Ohm with rulers inside the circuit, the seventh night, YYYY-MM-DD (Heron) — DRAFT, not declared
+
+Draft by the workplace (2026-11-30) for home to declare; the date is filled in on the day it runs. The owner's decision
+of 2026-11-29: **two more device nights, then stop** — the sixth fixed on ibm_fez, the seventh fixed on ibm_kingston,
+both with the fifth night's design (`prereg/ohm_ruler5_night_2026-11-27.md`, 75787d8c) unchanged; whatever they show,
+the Ohm ruler nights end with the seventh. This is the **seventh** night, on **ibm_kingston**. Tool `gpu/ohm_ruler_night5.py`
+unchanged (declared 75787d8c), psf-os 0.3.3 (e652257), under `prereg/README.md` rules 3 to 6. Everything below that is
+not said to differ is the fifth night's declaration word for word.
+
+## What differs from the fifth night
+
+- **The device is fixed: ibm_kingston.** The procedure sets `DEV=ibm_kingston` in place of the pick by pending jobs. The queue is
+  fetched and recorded (`fetch_in/queue.json`) and decides nothing. If ibm_kingston does not build or check5 is not ALL
+  PASS, **no run**: the night does not move to ibm_fez or any other device.
+- **Predictions**: only those an earlier record grounds (the rule since 11-20), each with its nights (below).
+- **Beside**: after both nights have run, one table sets ibm_fez and ibm_kingston side by side, two nights each with
+  the same 175-circuit design (fez: 11-26, whose 173 circuits hold the same gates and one readout pair, and the sixth night;
+  kingston: 11-27 and the seventh night), cell by cell; never judged (below).
+- Nothing else: the circuits, the rulers, the words, the expected-word table and reading table D, the sealed answers,
+  the tool and its arguments are the fifth night's.
+
+## Why (after the 11-24 to 11-27 records)
+
+- 11-27 ran on ibm_kingston (copy drow 0): OR5-1 held (raw W at t = 3: 0.033 / 0.067 / 0.118); (de) AGREES in five of
+  six cells at t >= 3, (a') in three; no qubit left out at tau 0.3; the readout's tail minus head within 2 SE on all
+  22 cone qubits; the sentinel ON USER QUBITS (overlap 8).
+- On kingston, (de) at t = 3 was near 0 in A1 and A2 (-0.004, +0.003), +0.023 in A0; on fez (11-26) every ruler's d at
+  t = 3 was positive. A second kingston night in the same design sets the two devices two nights each.
+- The owner (2026-11-29): with two nights on each device in the same design, whether the positive d at t = 3 belongs to
+  the device is read beside; then the nights stop and the record goes into paper 12.
+
+## Question
+
+On the 11-12 Ohm circuits (as 11-24 to 11-26: light-cone circuits, strings by a bits-only rule, t = 1, 3, 4):
+- does the window's transfer, divided by a ruler carried inside the circuit or its job, agree with the exact value?
+- which way does the window's shrink lean against the circuit's total over the kept qubits?
+- beside: does the readout change between the head and the tail of the job?
+The raw M, W and S are read and reported as on 11-23 to 11-26.
+
+## Circuits
+
+- The 11-25 job unchanged (`build3 --smirrors sc --pairs-t 1:7 3:7 4:9`): A0, A1, A2, t = 1, 3, 4, seed **20261124**;
+  **7 pairs at t = 1 and 3, 9 at t = 4**; one |0> mirror and two string mirrors (s00, c00) per (arm, t); 169 circuits.
+- **6 readout circuits** on the t = 4 cone's 22 physical qubits (positions 12 to 33), each the string prepared with X
+  alone, a barrier, then measured at once in the user records' label order (as 11-26):
+  - at the head of the job: s00 and c00 (records `a_readout_s00_head`, `a_readout_c00_head`);
+  - at the tail: s00, c00, s01, c01 (records `z_readout_*_tail`).
+  psf-os 0.3.3 orders a job's pubs by its records' file names (`job.assemble`, sorted), so `a_` sorts before the
+  sentinel (`ksent_`) and every user record (`p2d_`), and `z_` after them. build5 reads the assembled order and stops
+  unless the head pair is pubs 0 and 1 and the tail four are the last four.
+- No floors; no mid-circuit measurement, no delay (nothing to park). **175 circuits** (169 + 6; the 11-26 job's 4 readout
+  circuits are replaced by these 6).
+
+## The rulers (rule 3; written before the data)
+
+As 11-26 (`prereg/ohm_ruler4_night_2026-11-26.md`, "The rulers"), with one change in e_q:
+- **e_q = the mean of the head pair's and the tail pair's odd parts**, each (Z_s00,q - Z_c00,q) / 2 x (1 - 2 b_s00,q);
+  its shot variance (var_head + var_tail) / 4 per qubit, summed over the window with the qubits taken as independent.
+  Without noise e_q = 1; a readout that changes during the job enters the ruler at its mean over the job.
+- **(de)**, per window qubit rho_q = sqrt(m_q e_q): judged. **(a')** at tau = 0.3: judged (read at t >= 3). The
+  direction with rho_a': judged; with rho_a: beside. **(e)** = mean of e_q over the window: beside. (a), (b), (c), (d)
+  as 11-25 (score3, unchanged); (b') beside.
+- Words per cell as 11-26: AGREES when |d| < t_{0.975,K-1} SE (rule 4: 2.447 with K = 7, 2.306 with K = 9), DIFFERS
+  otherwise, NOT READ when SE = 0 (rule 5) or as 11-26 writes; the 2 SE word beside.
+
+## What the dry runs expect (fixed before the data)
+
+The fifth night's job is the fourth night's with its readout circuits moved; no gate changed, so the fourth night's
+dry runs carry over. Per ruler and t, the share (%) of cells that AGREE at the t quantile in each dry-run case
+(workplace: none, the readout faults ro1, ro2, bo04, 2026-11-26; the workplace VS: dep, damp, rop2, 2026-11-26), and
+the class by a rule fixed here: **EXPECTED TO AGREE** when the share is at least 85 % in every case; **EXPECTED TO
+DIFFER** when it is at most 15 % in every gate-noise or damping case (dep, damp, rop2); **MIXED** otherwise. Written by
+`notes/ohm_ruler5_2026-11-27/expect5.py` (its --check finds every row below); `-` where a case was not run (t = 4
+with damping).
+
+| ruler | t | none | ro1 | ro2 | bo04 | dep0.01 | dep0.02 | damp0.005 | damp0.01 | rop2 | class |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| (de) | 1 | 94 | 92 | 98 | 96 | 97 | 93 | 97 | 93 | 97 | EXPECTED TO AGREE |
+| (de) | 3 | 96 | 96 | 96 | 94 | 97 | 93 | 100 | 93 | 100 | EXPECTED TO AGREE |
+| (de) | 4 | 95 | 98 | 98 | 100 | 89 | 100 | - | - | 89 | EXPECTED TO AGREE |
+| (a') | 3 | 96 | 94 | 94 | 98 | 0 | 0 | 3 | 0 | 0 | EXPECTED TO DIFFER |
+| (a') | 4 | 95 | 96 | 96 | 98 | 56 | 100 | - | - | 67 | MIXED |
+| (d) | 1 | 94 | 92 | 92 | 96 | 97 | 93 | 97 | 93 | 97 | EXPECTED TO AGREE |
+| (d) | 3 | 96 | 48 | 8 | 94 | 97 | 93 | 100 | 93 | 90 | MIXED |
+| (d) | 4 | 95 | 42 | 12 | 100 | 89 | 89 | - | - | 89 | MIXED |
+| (e) | 1 | 94 | 94 | 96 | 96 | 97 | 97 | 93 | 87 | 97 | EXPECTED TO AGREE |
+| (e) | 3 | 96 | 96 | 92 | 94 | 0 | 0 | 0 | 0 | 0 | EXPECTED TO DIFFER |
+| (e) | 4 | 95 | 100 | 98 | 100 | 0 | 0 | - | - | 0 | EXPECTED TO DIFFER |
+
+- (a') at t = 3 AGREES in 0 to 3 % of the cells under every gate-noise or damping case (0 of 30 in four of five): it
+  is not a ruler for t = 3. Its use is at t = 4, to leave out the qubits outside the window that fail badly there (the
+  11-25 and 11-26 records: 101 to 104); there it is MIXED.
+- (de) is EXPECTED TO AGREE at every t, so a (de) DIFFERS on the device reads against the dry runs: the device holds a
+  fault none of the illustrative noises holds (11-26: A1 t = 3 and A2 t = 3 would have read so).
+
+score5 writes, per judged cell, the class and table D's reading beside the word.
+
+## Beside, never judged
+
+- **The readout at the head and the tail**: per qubit, e_q at the head, at the tail, tail minus head with its shot SE
+  (a change during the job, on the user's own qubits, about a minute apart on 11-25's timing), and at the tail the
+  s01 / c01 pair minus the s00 / c00 pair (the neighbours' states).
+- **(e)**, the readout ruler, its words and d per cell (table C's (e) rows, read beside).
+- **tau 0.2, 0.3, 0.4**: (a')'s and (b')'s words at each tau, with the qubits left out (judged at 0.3).
+- **(de) against (d)**, a reading row, not a prediction.
+- **`results/<night>/qubits.csv`**, one per night, one row per (arm, t, chain position), with the 11-26 columns
+  (device, calibration_time, copy_drow, arm, t, position, physical, in_window, mirror_z, m_q, r_q, e_q,
+  left_out_at_tau, MIRROR_LOW, R_LOW, R_HIGH) and three more:
+  - e_head, e_tail: the head and tail pairs' e_q (empty off the t = 4 cone)
+  - r_over_e: r_q / e_q where both are present and e_q > 0 (a qubit's shrink on the test against its readout's: near
+    1, the readout explains the qubit's shrink; well below 1, the gates do)
+  **R_LOW and R_HIGH are tested at t >= 3 only** (where the window has a pooled r; at t = 1 they read False), as the
+  11-26 tool does. Values to 3 decimals.
+- 11-25's beside values (order, growth, smallest difference, (b'), outlying positions, sentinel) as declared then.
+- **The two devices side by side** (after the sixth and seventh nights; read only, never judged): per cell, the raw M
+  and W ratios, each ruler's d, t width and word, (de) against (d), the direction, the one-factor word, the readout's
+  tail minus head, the qubits left out at tau; per device the mean over its two nights and the difference between the
+  nights against its shot-noise SE. The workplace VS's `tools/ruler_nights_side.py` (branch devices-side-2026-11-30)
+  writes it. Nights of another design (11-24, 11-25: no readout circuits; 11-26: 4 readout circuits) stand in their own
+  columns or are left out.
+
+## Job and seconds (2.6 s + 0.000269 s x circuits x shots; psf-os's model beside; 11-27 ran 175 circuits in 49 s)
+
+| plan | pairs (t = 1, 3 / t = 4) | mirrors | readout | circuits | shots | seconds (formula) | psf-os model | check |
+|---|---|---|---|---|---|---|---|---|
+| 11-26 as declared | 7 / 9 | 9 + 18 | 4 | 173 | 1000 | 49.1 | 55.9 | check4 ALL PASS |
+| **readout at the head and the tail** (declared) | 7 / 9 | 9 + 18 | 6 | **175** | 1000 | **49.7** | **56.5** | check5 ALL PASS |
+
+Built for this draft on the 11-27 ibm_kingston record (`results/ohm-ruler5-night-2026-11-27/fetch_in/ibm_kingston/dev`) with the sealed 9-pair answers of 11-25:
+175 circuits, the readout pubs at 0, 1 and 171 to 174; check5 ALL PASS (rule 6 below).
+
+## Device and placement (no quality number)
+
+**ibm_kingston, fixed.** The chain by `gpu/hub_build.py`'s rule on ibm_kingston; no error number is read; the calibration time is
+written into qubits.csv as a time only. On 11-27 the rule put the chain on copy drow 0; the copy is recorded and decides nothing (no prediction reads it). OR5-2's field in score5 reads NOT READ on kingston and is beside. psf-os is not changed. If ibm_kingston does not build, no run.
+
+## Answers (sealed), pre-run check
+
+- The 11-25 sealed answers (9 pairs, sha256 e581df9d4fbb99ca219f3beb1e3efbf6b2d34be0477d32fc7bf51071207497ac): the same
+  circuits, nothing new is sealed. The readout circuits' answers are their strings.
+- `check5 OUT ANS`: check3, then every readout circuit noise-free equal to its string within 1e-9. ALL PASS or no run.
+
+## Verdicts (`score5 OUT ANS --tau 0.3`)
+
+Per cell, over its K pairs:
+- raw M, W as 11-24 (READS at a ratio of 0.5 or below);
+- rulers (a), (b), (c), (d) as 11-25 (scores3.json); (de), (a') (scores5.json): AGREES / DIFFERS / NOT READ (t quantile;
+  2 SE beside), each with its class and table D's reading; (e) beside;
+- one factor on the window (t >= 3), as 11-24;
+- the direction with rho_a' (t >= 3);
+- OR7-1;
+- beside, as listed above, and qubits.csv.
+
+## Reading tables (fixed before the data; every combination on one row; each row reads on its own conditions)
+
+Tables A and B as 11-25 (rulers (a) to (d), and the direction with ruler (a) for the beside row). Table B's rows are
+read with (a') in the place of (a) for the judged direction:
+
+| direction | ruler (a') | reading |
+|---|---|---|
+| WINDOW SHRINKS LESS | DIFFERS | the window keeps more of its odd part than the kept qubits' total: that total overstates the window's shrink |
+| WINDOW SHRINKS LESS | AGREES | the window keeps more than the kept qubits' total, within what ruler (a')'s word can see |
+| WINDOW SHRINKS MORE | DIFFERS | the window loses more of its odd part than the kept qubits' total: that total understates the window's shrink |
+| WINDOW SHRINKS MORE | AGREES | the window loses more than the kept qubits' total, within what ruler (a')'s word can see |
+| NOT SEEN | DIFFERS | no lean between the window and the kept qubits' total is seen, yet that total does not carry the window's shrink: read with the one-factor word |
+| NOT SEEN | AGREES | the window and the kept qubits' total shrink alike |
+
+Table C, the readout rulers and (a') (per cell; each ruler on its own rows; the (e) rows are read beside):
+
+| ruler | word | reading |
+|---|---|---|
+| (e) | AGREES | the readout's shrink on the window carries the window's shrink |
+| (e) | DIFFERS | the readout's shrink on the window does not carry the window's shrink |
+| (e) | NOT READ | no scatter (rule 5) |
+| (de) | AGREES | the string mirrors with the readout's half put back carry the window's shrink |
+| (de) | DIFFERS | the string mirrors with the readout's half put back do not carry the window's shrink |
+| (de) | NOT READ | no scatter (rule 5), or a mirror or readout value not positive |
+| (a') | AGREES | the circuit's total over the kept qubits carries the window's shrink |
+| (a') | DIFFERS | the circuit's total over the kept qubits does not carry the window's shrink |
+| (a') | NOT READ | fewer than half of the circuit's qubits kept, or no scatter (rule 5) |
+
+Reading row, beside (not a prediction), (de) against (d) per cell:
+
+| (de) against (d) | reading |
+|---|---|
+| SMALLER | |d| of (de) below |d| of (d): the readout would explain part of (d)'s gap |
+| NOT SMALLER | |d| of (de) not below |d| of (d): the readout does not explain (d)'s gap |
+
+Read together (beside, never a word): (e) AGREES with (de) DIFFERS points to a shrink in the readout alone; (de)
+AGREES with (e) DIFFERS points to a shrink in the gates that the string mirrors carry; both DIFFER, to neither.
+
+Table D, a judged ruler's word against the dry runs' expectation (per cell; the class from the table above):
+
+| class | word | reading |
+|---|---|---|
+| EXPECTED TO AGREE | AGREES | as the dry runs expect |
+| EXPECTED TO AGREE | DIFFERS | against the dry runs: the device holds a fault that none of the dry runs' illustrative noises holds |
+| EXPECTED TO DIFFER | AGREES | against the dry runs: the gates shrank the signal less than the dry runs' gate noise, or not at all |
+| EXPECTED TO DIFFER | DIFFERS | as the dry runs expect under gate noise or damping |
+| MIXED | AGREES | within what the dry runs allow |
+| MIXED | DIFFERS | within what the dry runs allow |
+
+## Predictions
+
+- **OR7-1: the raw W READS at t = 3 in every arm** (A0, A1, A2). Held if the raw W's word is READS in all three cells.
+  Grounds: OR5-1 on ibm_kingston (11-27: 0.033, 0.067, 0.118), and the same prediction on the three fez nights (OR-1,
+  OR3-1, OR4-1: largest 0.313, 11-26 A2).
+- No other prediction.
+
+## Dry runs
+
+None new: the job, the tool and the arguments are the fifth night's, whose dry runs (`notes/ohm_ruler5_2026-11-27/`,
+`notes/ohm_ruler4_2026-11-26/`) and expected-word table carry over unchanged. Rule 6 is run on this draft (below).
+
+## Device procedure (home)
+
+As 11-27: GitHub first (VPN ON), push the declaration. Then the device (VPN OFF), from a fresh notebook clone at the
+declaring commit, with psf-os 0.3.3 (e652257) on PYTHONPATH and the sealed answers (9 pairs) outside the repository:
+```
+python gpu/daily_fetch.py OUT/fetch_in
+DEV=ibm_kingston
+python gpu/ohm_ruler_night5.py build5 OUT/fetch_in/$DEV/dev OUT/or7 ANSWERS_SEALED OUT/or7_answers --pairs-t 1:7 3:7 4:9
+python gpu/ohm_ruler_night5.py check5 OUT/or7 OUT/or7_answers                  # ALL PASS, or no run
+python -m psf_os submit --job OUT/or7/job ; python -m psf_os collect --job OUT/or7/job --wait-min 20
+python gpu/ohm_ruler_night5.py score5 OUT/or7 OUT/or7_answers --tau 0.3
+```
+`score5` writes scores3.json first, then scores5.json and qubits.csv; copy qubits.csv to `results/<night>/qubits.csv`.
+If ibm_kingston does not build, or check5 is not ALL PASS, no run (no other device). Rule 6: before the push, this block was
+run word for word on a try-build (`tools/procedure_dry.py`, the 11-27 ibm_kingston record, the sealed 9-pair answers):
+`notes/ohm_ruler67_2026-11-30/procedure_dry_night7_workplace.txt`. A run script in the 11-27 form:
+`notes/ohm_ruler67_2026-11-30/run_ohm_ruler7_night_DRAFT.sh`.
+
+## Two nights, then stop
+
+The sixth (ibm_fez) and seventh (ibm_kingston) nights are the last Ohm ruler nights, whatever they show (the owner,
+2026-11-29). No eighth night is drafted from their records; the side-by-side table and paper 12 read them.
+
+## Limits
+
+- One device night per declaration; two nights per device at most in this design, so the side-by-side table is
+  read beside, never as a test.
+- The head and tail pairs are a minute apart at most (11-25's two blocks); a slower drift is not in them.
+- e_q is a mean over the job: a readout that changes during the job enters (de) at its mean.
+- The expected words come from illustrative noises; a device fault outside them (a coherent rotation, a leak, a
+  crosstalk that the dry runs do not hold) is what table D's "against the dry runs" rows point to, without naming it.
+- (a') keeps the window always; at t = 3 it DIFFERS under any gate shrink (dry runs), so its t = 3 words are expected.
+- Not error correction, not post-selection: every shot counts; the rulers are declared before the data.
