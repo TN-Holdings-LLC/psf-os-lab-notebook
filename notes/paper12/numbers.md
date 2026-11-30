@@ -47,5 +47,8 @@ The twirl dry runs are in `notes/twirl_dry_2026-11-27/` (committed by home).
 | or5-sent | sentinel ON USER QUBITS, overlap 8 (11-27) | 3.8 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | **ON USER QUBITS** (overlap 8 of the user circuits' 22 qubits |
 | pred5 | 75 declared, 54 held, 20 failed, 1 not read (to 11-27) | 5 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | 75 declared; 54 held, 20 failed, 1 not read |
 | cost5 | 175 circuits, 49 s charged (11-27) | 2 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | \| job \| `or5/job/` \| dc4m0jds2omc738fkhf0 \| 175 \| 1000 \| 56.5 \| **49** \| |
+| dir3 | 11-25, with rho_a: WINDOW SHRINKS LESS at t = 4 in every arm | 3.5 | HEAD | results/ohm-ruler3-night-2026-11-25/README.md | \| A0 t = 4 \| +0.059 (0.043) \| WINDOW SHRINKS LESS \| DIFFERS \| |
+| dir4 | 11-26, judged with rho_a': MORE at t = 3 in every arm; NOT SEEN at A1, A2 t = 4 while rho_a read LESS | 3.5 | HEAD | results/ohm-ruler4-night-2026-11-26/README.md | \| A1 t = 4 \| −0.042 (0.051) \| NOT SEEN \| WINDOW SHRINKS LESS (+0.039) \| |
+| dir5 | 11-27: MORE at t = 3 in every arm, NOT SEEN at t = 4 | 3.5 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | \| A0 t = 3 \| −0.013 (0.007) \| WINDOW SHRINKS MORE \| WINDOW SHRINKS MORE \| |
 | n6 | `[NIGHT 6]`: OR6-1, OR6-2, raw W, rulers' words, the device side by side | 3.1-3.6 | - | results/ohm-ruler6-night-YYYY-MM-DD/ | - |
 | n7 | `[NIGHT 7]`: OR7-1, raw W, rulers' words, the device side by side | 3.1-3.6 | - | results/ohm-ruler7-night-YYYY-MM-DD/ | - |
