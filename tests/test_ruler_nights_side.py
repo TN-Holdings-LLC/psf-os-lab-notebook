@@ -1,0 +1,93 @@
+"""Tests for tools/ruler_nights_side.py (workplace VS, 2026-11-30; author The Architect): the table is built from the
+2026-11-26 (fez) and 2026-11-27 (kingston) records, every value written equals the record's value at 3 decimals, and
+the night-to-night difference is computed for two nights of one design. No device."""
+import csv
+import json
+import os
+import shutil
+import subprocess
+import sys
+
+import pytest
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import ruler_nights_side as RNS  # noqa: E402
+
+N4 = os.path.join(ROOT, "results", "ohm-ruler4-night-2026-11-26")
+N5 = os.path.join(ROOT, "results", "ohm-ruler5-night-2026-11-27")
+need = pytest.mark.skipif(not (os.path.exists(os.path.join(N4, "or4", "scores3.json")) and
+                               os.path.exists(os.path.join(N5, "or5", "scores5.json"))),
+                          reason="the 11-26 / 11-27 records are not here")
+r3 = lambda x: f"{x:.3f}"
+
+
+@need
+def test_table_from_the_two_nights_equals_the_records(tmp_path):
+    out = tmp_path / "side"
+    res = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "ruler_nights_side.py"), N4, N5,
+                          "--out", str(out)], capture_output=True, text=True)
+    assert res.returncode == 0, res.stderr
+    cells = list(csv.DictReader(open(out / "cells.csv", encoding="utf-8")))
+    rulers = list(csv.DictReader(open(out / "rulers.csv", encoding="utf-8")))
+    readout = list(csv.DictReader(open(out / "readout.csv", encoding="utf-8")))
+    assert {(c["night"], c["device"], c["design"]) for c in cells} == {
+        ("ohm-ruler4-night-2026-11-26", "ibm_fez", "173"), ("ohm-ruler5-night-2026-11-27", "ibm_kingston", "175")}
+    for night, sub, later in ((N4, "or4", "scores4"), (N5, "or5", "scores5")):
+        name = os.path.basename(night)
+        s3 = json.load(open(os.path.join(night, sub, "scores3.json")))
+        sl = json.load(open(os.path.join(night, sub, later + ".json")))
+        mine = {c["cell"]: c for c in cells if c["night"] == name}
+        assert set(mine) == set(s3["cells"])
+        for key, c in s3["cells"].items():
+            row = mine[key]
+            assert (row["M_ratio"], row["W_ratio"], row["M"], row["W"]) == (r3(c["M_ratio"]), r3(c["W_ratio"]), c["M"], c["W"])
+            assert row["uniform"] == (s3["uniform"].get(key) or {}).get("word", "")
+            assert row["direction_rho_a"] == (s3["direction"].get(key) or {}).get("word", "")
+            assert row["de_vs_d"] == sl["cells"][key].get("de_vs_d", "")
+            for rn, v in c["rulers"].items():
+                got = [r for r in rulers if (r["night"], r["cell"], r["ruler"], r["source"]) == (name, key, rn, "scores3")]
+                assert len(got) == 1 and got[0]["d"] == r3(v["d"]) and got[0]["word_t"] == v["words"]["t"]
+            for rn in ("e", "de", "a_prime"):
+                if rn in sl["cells"][key]:
+                    v = sl["cells"][key][rn]
+                    got = [r for r in rulers if (r["night"], r["cell"], r["ruler"], r["source"]) == (name, key, rn, later)]
+                    assert len(got) == 1 and got[0]["d"] == r3(v["d"]) and got[0]["word_2se"] == v["words"]["2se"]
+    # the readout: the fifth night's head and tail, the fourth night's pair difference
+    s5 = json.load(open(os.path.join(N5, "or5", "scores5.json")))
+    for q, v in s5["readout_beside"].items():
+        row = [r for r in readout if r["night"] == os.path.basename(N5) and r["physical"] == q]
+        assert len(row) == 1 and row[0]["tail_minus_head"] == r3(v["tail_minus_head"])
+    assert all(r["pair_difference"] for r in readout if r["night"] == os.path.basename(N4))
+    # tau: the qubits written as left out equal qubits.csv
+    for night in (N4, N5):
+        left = sorted(int(r["physical"]) for r in csv.DictReader(open(os.path.join(night, "qubits.csv"), encoding="utf-8"))
+                      if r["left_out_at_tau"] == "True")
+        mine = sorted(int(q) for c in cells if c["night"] == os.path.basename(night) for q in c["left_out_at_tau"].split())
+        assert mine == left
+
+
+@need
+def test_two_nights_of_one_design_give_a_difference(tmp_path):
+    a, b = tmp_path / "night-a", tmp_path / "night-b"
+    for d in (a, b):
+        shutil.copytree(os.path.join(N5, "or5"), d / "or5", ignore=shutil.ignore_patterns("runs", "unsent_*"))
+        shutil.copy(os.path.join(N5, "qubits.csv"), d / "qubits.csv")
+    p = b / "or5" / "scores3.json"
+    s3 = json.load(open(p))
+    r = s3["cells"]["A0_t3_L"]["rulers"]["d"]
+    r["d"] += 3 * r["se"] * 2 ** 0.5                    # three shot errors apart (a made-up shift)
+    json.dump(s3, open(p, "w"))
+    groups = RNS.summary([RNS.read_night(str(a)), RNS.read_night(str(b))])
+    assert len(groups) == 1 and len(groups[0]["nights"]) == 2
+    row = [x for x in groups[0]["rows"] if (x["cell"], x["ruler"], x["source"]) == ("A0_t3_L", "d", "scores3")][0]
+    assert abs(row["z"] - 3.0) < 1e-9
+    same = [x for x in groups[0]["rows"] if (x["cell"], x["ruler"]) == ("A0_t1_L", "b")][0]
+    assert same["z"] == 0
+
+
+def test_a_night_without_scores3_is_not_read(tmp_path):
+    (tmp_path / "old" / "or").mkdir(parents=True)
+    (tmp_path / "old" / "or" / "scores.json").write_text("{}")
+    assert "not_read" in RNS.read_night(str(tmp_path / "old"))
