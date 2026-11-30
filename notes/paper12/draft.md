@@ -103,7 +103,12 @@ same gates, beside `[NIGHT 6]` `[NIGHT 7]`.
 
 ### 3.5 The direction
 
-`[to be written from table 2; the words per night are in outline.md 3.5]`
+The direction compares the window's own factor r with the total of the kept qubits. Measured against the circuit's
+total (rho_a), the window seemed to shrink less than the total at t = 4 in every arm on 11-25. With the badly failing
+outside qubits left out of the total (rho_a', judged from 11-26), the window shrank more than the total at t = 3 in every
+arm on 11-26 and on 11-27, and no lean was seen at t = 4 where rho_a had read LESS on 11-26 (A1, A2) and in every arm on
+11-27. Guess (not measured): the lean at t = 4 with rho_a came from the few outside qubits that pulled the total down (on fez,
+101 to 104); the lean at t = 3 is the window's own. `[NIGHT 6]` `[NIGHT 7]`
 
 ### 3.6 A record of single qubits
 
@@ -127,8 +132,22 @@ README before it was final. On 11-27 the sentinel touched the user's qubits for 
 
 ## 4. Discussion
 
-`[to be written: what an in-job ruler can and cannot be; the mirrors' blind spot; maps against in-job records; toward
-an operating layer (notes/psfos_direction_2026-11-27/)]`
+**What an in-job ruler is.** A ruler here reads; it does not correct. Its word says whether dividing by it would have
+reached the exact value within the night's own scatter, and the reading tables fixed before the data say what each word
+means. A word set against the dry runs' expectation adds one more reading: a (de) that differs where the dry runs expect
+it to agree points to a fault none of the illustrative noises holds, without naming it.
+
+**What a mirror cannot see.** Every mirror ruler shares one blind spot: an error that cancels in U U^dagger never reaches
+it. The dry runs with a fixed ZZ rotation did not reproduce the device's lean at t = 3 (section 3.4), so that error is not
+its explanation here; the lean stays unexplained, and the blind spot stays a limit of the rulers.
+
+**Maps and in-job records.** IBM's calibration describes a device's level and changes from day to day; the rulers'
+per-qubit record describes the qubits a job actually met, in the same job. They answer different questions, and the
+comparison (synthesis paper, analysis C) shows where they part: qubits our mirrors find again and again that the map
+does not mark.
+
+**Toward an operating layer.** The rulers need only the compiled circuit, its inverse and a few readout circuits, so they
+can travel with any circuit an operating layer places (`notes/psfos_direction_2026-11-27/`, a proposal; nothing built).
 
 ## 5. Limits
 
