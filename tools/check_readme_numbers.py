@@ -19,6 +19,17 @@ What is checked, per night folder holding a README.md and at least one job recor
      key (the field whose name begins like a word of the sentence, e.g. "difference" for "differ", when the key holds
      records) gives the largest |value| and the signed range, compared at the README's precision. A range sentence
      naming no record is listed apart as unchecked (not a mismatch).
+  6. ranges without a named record (2026-12-01, workplace VS; home instruction 3): the sentence's own words point to
+     the record's column, and the range is computed again from it (resolve_range):
+       quantity: "t width(s)" -> the rulers' t_se; "raw W ... exact" -> scores3's W_excess; "r / e" -> qubits.csv's
+         r_over_e (rows with both); otherwise the rulers' d. The nearest such word in the claim's clause (cut at ";",
+         ", but", ", and") decides; a clause with rulers but no such word reads d; an empty clause looks back over
+         the sentence;
+       rulers: "for (de) and (a')" after the numbers, else the rulers named in the clause; "every ruler" and "the
+         rulers of 11-25" are (a), (b), (b'), (c), (d) of scores3; (e), (de), (a') come from scores4 / scores5;
+       cycles: "t = 3", "t = 3 and 4", "t >= 3", "at 3 and 4 cycles", looked for in the clause, then the sentence,
+         then the unit; arms: "A1 and A2" in the clause, else every arm.
+     A sentence whose column cannot be fixed this way stays unchecked, as before.
 
   python tools/check_readme_numbers.py [RESULTS_DIR | NIGHT_DIR | NIGHT_NAME ...] [--json OUT.json] [--night NAME ...]
 
@@ -221,37 +232,41 @@ def check_night(night):
             v = round(fnum(m.group(1)), 4)
             if v not in vals and -v not in vals and not any(abs(v - x) <= 0.00011 for x in vals):
                 notfound.append(dict(line=i + 1, value=m.group(1), text=ln.strip()[:160]))
-    # 5. ranges against the record they name
-    unchecked = []
+    # 5. ranges against the record they name; 6. ranges whose words point to the record's column
+    unchecked, resolved = [], []
     for ln, unit in units(lines):
-        for kind, claim, text in range_claims(unit):
+        prev = None
+        for kind, claim, cs, ce in range_claims_at(unit):
+            text = unit[max(0, cs - 60):ce + 20]
             src = re.search(r"`([^`]+\.json)`\s*([A-Za-z_][\w.]*)?", unit)
-            if not src or not src.group(2):
-                unchecked.append(dict(line=ln, what=kind, readme=claim, text=unit[:160]))
-                continue
-            path = os.path.join(night, src.group(1))
-            if not os.path.exists(path):
-                unchecked.append(dict(line=ln, what=kind, readme=claim, text=f"record {src.group(1)} not found"))
-                continue
-            vals = values_under(json.load(open(path)), src.group(2), unit)
-            if not vals:
-                unchecked.append(dict(line=ln, what=kind, readme=claim, text=f"no number under {src.group(2)}"))
-                continue
-            dec = lambda x: len(x.split(".")[1]) if "." in x else 0
-            if kind == "largest":
-                rec = max(abs(v) for v in vals)
-                if abs(round(rec, dec(claim)) - abs(fnum(claim))) > 0.5 * 10 ** -dec(claim) + 1e-12:
-                    found.append(dict(line=ln, what=f"largest ({src.group(1)} {src.group(2)})", readme=claim,
-                                      record=round(rec, 6), text=text))
+            label, vals, why = None, None, None
+            if src and src.group(2):
+                path = os.path.join(night, src.group(1))
+                if not os.path.exists(path):
+                    why = f"record {src.group(1)} not found"
+                else:
+                    vals = values_under(json.load(open(path)), src.group(2), unit)
+                    label = f"{src.group(1)} {src.group(2)}"
+                    if not vals:
+                        why = f"no number under {src.group(2)}"
             else:
-                a, b = claim
-                lo, hi = min(vals), max(vals)
-                alo, ahi = min(abs(v) for v in vals), max(abs(v) for v in vals)
-                ok = lambda x, y: abs(round(y, dec(x)) - fnum(x)) <= 0.5 * 10 ** -dec(x) + 1e-12
-                if not ((ok(a, lo) and ok(b, hi)) or (ok(a, alo) and ok(b, ahi))):
-                    found.append(dict(line=ln, what=f"range ({src.group(1)} {src.group(2)})", readme=f"{a} to {b}",
-                                      record=[round(lo, 6), round(hi, 6)], text=text))
-    return dict(jobs=len(jobs), mismatches=found, not_found=notfound, delays_us=dl, ranges_unchecked=unchecked)
+                r = resolve_range(night, unit, cs, ce, prev)
+                if r:
+                    label, vals = r[0], r[1]
+                    prev = (r[3], r[2])
+                else:
+                    why = unit[:160]
+            if why:
+                unchecked.append(dict(line=ln, what=kind, readme=claim, text=why))
+                continue
+            good, rec = _range_ok(kind, claim, vals)
+            resolved.append(dict(line=ln, what=kind, readme=claim, record=rec, source=label))
+            if not good:
+                found.append(dict(line=ln, what=f"{'largest' if kind == 'largest' else 'range'} ({label})",
+                                  readme=claim if kind == "largest" else f"{claim[0]} to {claim[1]}", record=rec,
+                                  text=text))
+    return dict(jobs=len(jobs), mismatches=found, not_found=notfound, delays_us=dl, ranges_unchecked=unchecked,
+                ranges_checked=resolved)
 
 
 def units(lines):
@@ -276,17 +291,157 @@ def units(lines):
 RANGE_NUM = r"([+\-−]?\d+\.\d+|[+\-−]?\d+)"
 
 
-def range_claims(unit):
-    """[(kind, claim, text)]: ("largest", "0.020", ...) for "at most 0.020" / "最大 0.020"; ("range", ("0.14",
-    "0.47"), ...) for "0.14 to 0.47" (also "range 0.14 to 0.47")."""
+def range_claims_at(unit):
+    """[(kind, claim, start, end)]: ("largest", "0.020", ...) for "at most 0.020" / "最大 0.020"; ("range", ("0.14",
+    "0.47"), ...) for "0.14 to 0.47" (also "range 0.14 to 0.47"); start / end: the claim's place in the unit."""
     out = []
     for m in re.finditer(r"(?:at most|最大(?:で|は)?)\s*" + RANGE_NUM, unit):
-        out.append(("largest", m.group(1).replace("−", "-"), unit[max(0, m.start() - 60):m.end() + 20]))
+        out.append(("largest", m.group(1).replace("−", "-"), m.start(), m.end()))
     for m in re.finditer(RANGE_NUM + r"\s+to\s+" + RANGE_NUM + r"(?![\d.])", unit):
         a, b = m.group(1).replace("−", "-"), m.group(2).replace("−", "-")
         if "." in a or "." in b:                       # "t = 1 to 3" (counts, cycles) are not values
-            out.append(("range", (a, b), unit[max(0, m.start() - 60):m.end() + 20]))
+            out.append(("range", (a, b), m.start(), m.end()))
+    return sorted(out, key=lambda c: c[2])
+
+
+def range_claims(unit):
+    """[(kind, claim, text)] as range_claims_at, with the text around each claim."""
+    return [(k, c, unit[max(0, a - 60):b + 20]) for k, c, a, b in range_claims_at(unit)]
+
+
+RULER_TOKEN = re.compile(r"\((a|b|c|d|d1|e|de)(['′]?)\)")
+RULERS_1125 = ("a", "b", "b_out", "c", "d")        # "every ruler" / "the rulers of 11-25"
+LATER_RULERS = ("e", "de", "a_prime")
+
+
+def _ruler_names(text):
+    out = []
+    for m in RULER_TOKEN.finditer(text):
+        name = {"a'": "a_prime", "b'": "b_out"}.get(m.group(1) + ("'" if m.group(2) else ""), m.group(1))
+        if name not in out:
+            out.append(name)
+    if re.search(r"every ruler|rulers of 11-25", text):
+        out += [r for r in RULERS_1125 if r not in out]
     return out
+
+
+def _cycles(text):
+    m = re.search(r"t\s*(?:>=|≥)\s*(\d)", text)
+    if m:
+        return {t for t in (1, 2, 3, 4, 5, 6) if t >= int(m.group(1))}
+    m = re.search(r"t\s*=\s*(\d)\s+and\s+(\d)\b", text) or re.search(r"\bat\s+(\d)\s+and\s+(\d)\s+cycles", text)
+    if m:
+        return {int(m.group(1)), int(m.group(2))}
+    ts = {int(x) for x in re.findall(r"\bt\s*=\s*(\d)\b", text)}
+    return ts if len(ts) == 1 else None
+
+
+def _quantity(left, right, sentence_left, prev=None):
+    """The column the claim's words point to: 't_se', 'W_excess', 'r_over_e' or 'd' (None: undecided)."""
+    keys = [(r"t widths?|\bwidths?\b", "t_se"), (r"\bexact\b", "W_excess"), (r"\br\s*/\s*e\b", "r_over_e"),
+            (r"\bd\b", "d")]
+    def nearest(lt, rt, need_w):
+        best = None
+        for pat, q in keys:
+            if q == "W_excess" and not need_w:
+                continue
+            for m in re.finditer(pat, lt):
+                dist = len(lt) - m.end()
+                best = min(best, (dist, q)) if best else (dist, q)
+            m = re.search(pat, rt)
+            if m:
+                best = min(best, (m.start(), q)) if best else (m.start(), q)
+        return best[1] if best else None
+    strip = lambda x: RULER_TOKEN.sub(" ", x)
+    raw_w = bool(re.search(r"raw W", sentence_left + right))
+    q = nearest(strip(left), strip(right), raw_w)
+    if q:
+        return q
+    if prev:                       # "0.05 to 0.10 for (de) and 0.05 to 0.06 for (a')": the earlier claim's column
+        return prev
+    if _ruler_names(left) or re.search(r"positive|negative", left):
+        return "d"
+    return nearest(strip(sentence_left), "", raw_w) or None
+
+
+def _close_paren(text, before):
+    """Where the parenthesis left open at the end of `before` closes in `text` (None when none is open)."""
+    depth = 0
+    for ch in before:
+        depth += (ch == "(") - (ch == ")")
+    if depth <= 0:
+        return None
+    for i, ch in enumerate(text):
+        depth += (ch == "(") - (ch == ")")
+        if depth == 0:
+            return i
+    return None
+
+
+def resolve_range(night, unit, start, end, prev=None):
+    """(label, values, quantity, sentence start) for a range claim at unit[start:end] whose column the words fix,
+    else None. prev: (sentence start, quantity) of the unit's previous resolved claim."""
+    sent_start = max([0] + [m.end() for m in re.finditer(r"\.\s+(?=[A-Za-z(])", unit[:start])])
+    sentence_left = unit[sent_start:start]
+    cut = max([0] + [m.end() for m in re.finditer(r";|, but\b|, and\b", sentence_left)])
+    left = sentence_left[cut:]
+    stop = re.search(r";|\.\s+(?=[A-Za-z(])|, and\b|, but\b", unit[end:])
+    right = unit[end:end + (stop.start() if stop else len(unit) - end)]
+    close = _close_paren(unit[end:], unit[:start])
+    if close is not None:
+        right = right[:close]                      # a claim in parentheses: its words end at the parenthesis
+    if re.search(r"<Z>|⟨Z⟩|differs? from|differ(?:s|ed)? by|difference", left + right):
+        return None                                # a per-qubit <Z> or a difference of two rulers: no column here
+    q = _quantity(left, right, sentence_left, prev[1] if prev and prev[0] == sent_start else None)
+    t = _cycles(left + right) or _cycles(sentence_left) or _cycles(unit)
+    arms = set(re.findall(r"\bA(\d)\b", left + right))
+    if not q or not t:
+        return None
+    sd = sorted(os.path.dirname(p) for p in glob.glob(os.path.join(night, "*", "scores3.json")))
+    if q == "r_over_e":
+        path = os.path.join(night, "qubits.csv")
+        if not os.path.exists(path):
+            return None
+        import csv
+        vals = [float(r["r_over_e"]) for r in csv.DictReader(open(path, encoding="utf-8"))
+                if r.get("r_over_e") not in (None, "") and int(r["t"]) in t
+                and (not arms or r["arm"][1:] in arms)]
+        return ("qubits.csv r_over_e", vals, q, sent_start) if vals else None
+    if not sd:
+        return None
+    s3 = json.load(open(os.path.join(sd[0], "scores3.json")))
+    later = sorted(glob.glob(os.path.join(sd[0], "scores[45].json")))
+    sl = json.load(open(later[-1])) if later else {}
+    cells = [k for k in s3["cells"] if (m := re.match(r"A(\d+)_t(\d+)_", k)) and int(m.group(2)) in t
+             and (not arms or m.group(1) in arms)]
+    if q == "W_excess":
+        vals = [s3["cells"][k]["W_excess"] for k in cells if s3["cells"][k].get("W_excess") is not None]
+        return ("scores3 W_excess", vals, q, sent_start) if vals else None
+    # "for (de) and 0.02 to 0.04 for (a')": this claim's rulers end at the next value (a decimal, not "11-25")
+    tail = re.split(r"[+\-−]?\d+\.\d", right)[0] if re.match(r"\s*\)?\s*for\b", right) else ""
+    rulers = _ruler_names(tail) or _ruler_names(left)
+    if not rulers:
+        return None
+    vals = []
+    for k in cells:
+        for r in rulers:
+            v = (sl.get("cells", {}).get(k, {}) if r in LATER_RULERS else s3["cells"][k]["rulers"]).get(r)
+            if isinstance(v, dict) and v.get(q) is not None:
+                vals.append(v[q])
+    label = f"{q} of {', '.join(rulers)} at t {sorted(t)}" + (f", arms {sorted(arms)}" if arms else "")
+    return (label, vals, q, sent_start) if vals else None
+
+
+def _range_ok(kind, claim, vals):
+    dec = lambda x: len(x.split(".")[1]) if "." in x else 0
+    if kind == "largest":
+        rec = max(abs(v) for v in vals)
+        return abs(round(rec, dec(claim)) - abs(fnum(claim))) <= 0.5 * 10 ** -dec(claim) + 1e-12, round(rec, 6)
+    a, b = claim
+    lo, hi = min(vals), max(vals)
+    alo, ahi = min(abs(v) for v in vals), max(abs(v) for v in vals)
+    ok = lambda x, y: abs(round(y, dec(x)) - fnum(x)) <= 0.5 * 10 ** -dec(x) + 1e-12
+    return (ok(a, lo) and ok(b, hi)) or (ok(a, alo) and ok(b, ahi)), [round(lo, 6), round(hi, 6)]
 
 
 def values_under(doc, key, sentence):
@@ -374,13 +529,16 @@ def main():
             print(f"MISMATCH {os.path.basename(n)}/README.md:{x['line']}: {x['what']}: README {x['readme']}, record "
                   f"{x['record']}" + (f"  | {x['text'][:120]}" if "text" in x else ""))
     nu = sum(len(r.get("ranges_unchecked", [])) for r in res.values())
+    nc = sum(len(r.get("ranges_checked", [])) for r in res.values())
     for n, r in res.items():
         for x in r["not_found"]:
             print(f"not found {n}/README.md:{x['line']}: {x['value']}  | {x['text'][:120]}")
     print(f"{checked} nights checked (README and a job record); {nm} mismatches; {nn} values not found in the "
-          f"night's score files; {nu} range sentences naming no record (unchecked)")
+          f"night's score files; {nc} range sentences checked against the record; {nu} range sentences unchecked "
+          "(no record named and no column fixed by their words)")
     if a.json:
-        json.dump(res, open(a.json, "w"), indent=1, ensure_ascii=False)
+        with open(a.json, "w", encoding="utf-8") as f:     # utf-8: "−" in the text cannot be written in cp932
+            json.dump(res, f, indent=1, ensure_ascii=False)
     if checked == 0:
         print(f"check_readme_numbers: no night checked (no README.md with a job record among {len(nights)} "
               "folder(s))", file=sys.stderr)
