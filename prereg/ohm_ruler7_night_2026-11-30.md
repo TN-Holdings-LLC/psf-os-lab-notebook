@@ -1,6 +1,10 @@
-# Ohm with rulers inside the circuit, the seventh night, YYYY-MM-DD (Heron) — DRAFT, not declared
+# Ohm with rulers inside the circuit, the seventh night, 2026-11-30 (Heron)
 
-Draft by the workplace (2026-11-30) for home to declare; the date is filled in on the day it runs. The owner's decision
+Drafted by the workplace (2026-11-30; nights67b 2d3364c3) and declared by home on 2026-11-30, with the date filled in
+and rule 6 run again at home (below); no other word changed except this paragraph's note on the order. **The seventh
+night runs before the sixth**: on 2026-11-30 the owner found 64 jobs pending on ibm_fez and few on ibm_kingston, and
+chose kingston tonight. Nothing in either night's reading depends on the order; the sixth (ibm_fez) is declared on the
+day it runs. The owner's decision
 of 2026-11-29: **two more device nights, then stop** — the sixth fixed on ibm_fez, the seventh fixed on ibm_kingston,
 both with the fifth night's design (`prereg/ohm_ruler5_night_2026-11-27.md`, 75787d8c) unchanged; whatever they show,
 the Ohm ruler nights end with the seventh. This is the **seventh** night, on **ibm_kingston**. Tool `gpu/ohm_ruler_night5.py`
@@ -233,7 +237,8 @@ python gpu/ohm_ruler_night5.py score5 OUT/or7 OUT/or7_answers --tau 0.3
 `score5` writes scores3.json first, then scores5.json and qubits.csv; copy qubits.csv to `results/<night>/qubits.csv`.
 If ibm_kingston does not build, or check5 is not ALL PASS, no run (no other device). Rule 6: before the push, this block was
 run word for word on a try-build (`tools/procedure_dry.py`, the 11-27 ibm_kingston record, the sealed 9-pair answers):
-`notes/ohm_ruler67_2026-11-30/procedure_dry_night7_workplace.txt`. The run script is home's 11-27 form (it checks out the
+`notes/ohm_ruler67_2026-11-30/procedure_dry_night7_workplace.txt`; again at home on the declared text:
+`notes/ohm_ruler67_2026-11-30/procedure_dry_night7_home.txt`. The run script is home's 11-27 form (it checks out the
 declaring commit and checks psf-os e652257) with the device fixed and "no run if it does not build" added, made by home
 on the day; the workplace's `notes/ohm_ruler67_2026-11-30/run_ohm_ruler7_night_DRAFT.sh` is kept for reference only.
 
