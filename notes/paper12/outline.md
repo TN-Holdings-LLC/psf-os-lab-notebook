@@ -3,8 +3,8 @@
 Author TN Holdings (only). It follows paper 11 (doi:10.5281/zenodo.24496368) and covers the Ohm window night
 (2026-11-23, ibm_kingston) and the Ohm ruler nights: 11-24 to 11-26 on ibm_fez, 11-27 on ibm_kingston (the fifth,
 `results/ohm-ruler5-night-2026-11-27`), and the last two, the sixth on ibm_fez and the seventh on ibm_kingston, both
-with the fifth night's design (`[NIGHT 6]` and `[NIGHT 7]` mark every place they enter; the nights stop there, the
-owner's decision of 2026-11-29). Every result was declared in git before its device record
+with the fifth night's design (`[NIGHT 6]` marks every place the sixth enters; the seventh ran first, on 11-30, and is
+filled in, 2026-12-01; the nights stop there, the owner's decision of 2026-11-29). Every result was declared in git before its device record
 was fetched; every shot counted; no mitigation, no post-selection. Calibration numbers enter no verdict, placement or
 correction: the comparison with IBM's calibration is beside, made after a memo fixed before any number was read.
 
@@ -65,33 +65,38 @@ correction: the comparison with IBM's calibration is beside, made after a memo f
 3.1 The raw window (vanity and essence side by side). Window READS in 24 of 24 cells on 11-23 (kingston); raw W READS
 in 18 of 18 cells on 11-24 and 11-25, 17 of 18 on 11-26 (A2 t = 4: 0.526, DOES NOT READ, the first cell of the four
 nights). But the raw W stays above the exact value by +0.14 to +0.47 at t = 3, 4 (11-24), +0.15 to +0.34 (11-25), +0.18
-to +0.37 (11-26), +0.13 to +0.22 (11-27, kingston: all 18 cells READ). `[NIGHT 6]` `[NIGHT 7]` (src: results/*/README.md
+to +0.37 (11-26), +0.13 to +0.22 (11-27, kingston: all 18 cells READ), +0.13 to +0.24 (11-30, kingston: all 18 cells READ; OR7-1 held,
+0.033 / 0.072 / 0.146). `[NIGHT 6]` (src: results/*/README.md
 raw tables)
 
 3.2 Which ruler carries the shrink (table 1). (a): 0 of 6 cells at t >= 3 on 11-24, 2 of 6 on 11-25; (b): 3 of 6
 on 11-24 and 11-25; (c) 5 of 6 and (d) 5 of 6 on 11-25; (de) 4 of 6 and (a') 2 of 6 on 11-26; (de) 5 of 6 and (a') 3
 of 6 on 11-27 (kingston; no qubit left out at tau 0.3, so (a') was (a)); (e) 0 of 6 on both (beside, as the dry runs
-foresaw). `[NIGHT 6]` `[NIGHT 7]` (src: results/ohm-ruler-night-2026-11-24/README.md, ohm-ruler3-night-2026-11-25,
+foresaw); 11-30 (kingston, the same qubits): (de) 5 of 6 (DIFFERS at A2 t = 3), (a') 3 of 6 (t = 4), (e) 0 of 6, no
+qubit left out; the two kingston nights side by side, not compared. `[NIGHT 6]` (src: results/ohm-ruler-night-2026-11-24/README.md, ohm-ruler3-night-2026-11-25,
 ohm-ruler4-night-2026-11-26 rulers tables)
 
 3.3 The readout's half (figure 2). A mirror carries the readout once and the test carries it once, so sqrt(mirror)
 takes out half of it; (de) puts it back. On 11-26 (de)'s |d| < (d)'s in 6 of 6 cells at t >= 3 (8 of 9 with
 t = 1; A0 t = 1 NOT SMALLER); on 11-27 in 4 of 6 at t >= 3 (NOT SMALLER at A1 t = 4 and A2 t = 4, where (d)'s d is
 0.000 to three decimals). The readout pair at the head and the tail of the job (11-27): tail minus head within 2 SE on
-all 22 cone qubits. Dry runs: one-sided readout 0.02, (d) 43 of 96 AGREES, (de) 93. `[NIGHT 6]` `[NIGHT 7]` (src: results/ohm-ruler4-night-2026-11-26/score.txt; notes/ohm_ruler4_2026-11-26/ tables)
+all 22 cone qubits. Dry runs: one-sided readout 0.02, (d) 43 of 96 AGREES, (de) 93. 11-30: (de)'s |d| < (d)'s in 4 of 6 at t >= 3; tail
+minus head within 2 SE on all 22. `[NIGHT 6]` (src: results/ohm-ruler4-night-2026-11-26/score.txt; notes/ohm_ruler4_2026-11-26/ tables)
 
 3.4 What the rulers leave at t = 3 (figure 3). Per night and arm, by the records: on 11-24 (fez) (b) positive in every
 arm, (a) negative in every arm; on 11-25 (fez) (c) and (d) positive in every arm, (a) negative in A0 and (b) in A1; on
 11-26 (fez) every ruler positive in every arm (+0.021 to +0.110); on 11-27 (kingston) (a), (c), (d), (a'), (e) positive
 in every arm, (de) +0.023 / -0.004 / +0.003 and (b) +0.042 / -0.032 / +0.006. Whether the lean belongs to the device is
-read from the sixth and seventh nights, two per device in one design, beside `[NIGHT 6]` `[NIGHT 7]`. The twirl dry runs: a fixed ZZ over-rotation after every
+read from two nights per device in one design, beside: kingston 11-27 and 11-30 ((de) +0.006 / -0.004 / +0.022 and (b)
++0.052 / -0.036 / +0.017 on 11-30; (a), (c), (d), (a'), (e) positive in every arm), fez 11-26 and `[NIGHT 6]`. The twirl dry runs: a fixed ZZ over-rotation after every
 CZ leaves (d), (de) negative (theta 0.05: -0.008; 0.10: -0.034); mirror-only twirl does not move them to 0; twirling
 every circuit does, but breaks (e). So a fixed-direction gate error does not explain the residual (in this model).
 Guess (not measured): a shrink that grows with the light cone's own waits or spectators, absent from the mirrors. (src: score.txt of 11-25, 11-26, 11-27; notes/twirl_dry_2026-11-27/)
 
 3.5 The direction (table 2). With rho_a, WINDOW SHRINKS LESS at t = 4 in all three arms on 11-25; with rho_a' (the
 outside low qubits left out) NOT SEEN on 11-25 (after the record, home VS) and judged on 11-26 (MORE at t = 3, NOT
-SEEN at A1, A2 t = 4); 11-27 (kingston): MORE at t = 3 in every arm, NOT SEEN at t = 4. `[NIGHT 6]` `[NIGHT 7]` (src: results/ohm-ruler3-night-2026-11-25/README.md; ohm-ruler4 score.txt)
+SEEN at A1, A2 t = 4); 11-27 (kingston): MORE at t = 3 in every arm, NOT SEEN at t = 4; 11-30 (kingston): MORE at t = 3 in every arm, NOT SEEN
+at t = 4. `[NIGHT 6]` (src: results/ohm-ruler3-night-2026-11-25/README.md; ohm-ruler4 score.txt)
 
 3.6 The qubit record predicts (figure 4). OR4-2 held: physical 104 and 102 below tau on the t = 4 mirror in all
 three arms, the third night running. 104's mirror 0.05 (A0, t = 4) while its own r on the test was 0.846 and e 0.989:
@@ -124,12 +129,12 @@ analysis E; cited, not repeated). Independent re-count every night: words differ
 
 ## 5. Limits
 
-- Two devices for the ruler nights (fez three nights and `[NIGHT 6]`, kingston one and `[NIGHT 7]`), one circuit family; 7
+- Two devices for the ruler nights (fez three nights and `[NIGHT 6]`, kingston two: 11-27 and 11-30), one circuit family; 7
   to 9 pairs per cell.
 - The rulers' worth is read night by night; the dry runs' noises are illustrative.
 - Errors that cancel in U U^dagger are invisible to every mirror ruler; the residual at t = 3 is unexplained.
 - The calibration comparison is beside: counted after the records, with a memo fixed first; it decides nothing.
-- Predictions in the series: 75 declared to 11-27, 54 held, 20 failed, 1 not read (OR5-2) `[NIGHT 6]` `[NIGHT 7]`; the
+- Predictions in the series: 76 declared to 11-30, 55 held, 20 failed, 1 not read (OR5-2) `[NIGHT 6]`; the
   ledger over the whole series is the synthesis paper's analysis A (cited, not repeated).
 - One placement per device (fez copy drow 4; kingston copy drow 0); the device change of 11-27 came from the declared
   pick rule, not by design; the sixth and seventh nights fix the device.
