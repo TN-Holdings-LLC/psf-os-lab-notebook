@@ -1,6 +1,8 @@
 # Ohm with rulers inside the circuit, the sixth night, YYYY-MM-DD (Heron) — DRAFT, not declared
 
-Draft by the workplace (2026-11-30) for home to declare; the date is filled in on the day it runs. The owner's decision
+Draft by the workplace (2026-11-30; three additions 2026-12-01) for home to declare; the date is filled in on the day
+it runs. **The seventh night (2026-11-30, ibm_kingston) ran first**; neither night's reading depends on the order. The
+owner's decision
 of 2026-11-29: **two more device nights, then stop** — the sixth fixed on ibm_fez, the seventh fixed on ibm_kingston,
 both with the fifth night's design (`prereg/ohm_ruler5_night_2026-11-27.md`, 75787d8c) unchanged; whatever they show,
 the Ohm ruler nights end with the seventh. This is the **sixth** night, on **ibm_fez**. Tool `gpu/ohm_ruler_night5.py`
@@ -16,6 +18,11 @@ not said to differ is the fifth night's declaration word for word.
 - **Beside**: after both nights have run, one table sets ibm_fez and ibm_kingston side by side, two nights each with
   the same gates (fez: 11-26, 173 circuits, and the sixth night, 175; kingston: 11-27 and the seventh night, both 175),
   cell by cell, under the pairing rule below; never judged.
+- **Beside, pooled over two nights** (added 2026-12-01): per cell and ruler, the mean of the two nights' d with its
+  error and their ratio, for fez 11-26 with this night (declared here, before this night's data); the kingston pair
+  in the same table, marked as chosen after the data (below).
+- **The pick rule is recorded, not used**: one line before `DEV=ibm_fez` writes what the declared pick rule would have
+  chosen; it decides nothing (below).
 - Nothing else: the circuits, the rulers, the words, the expected-word table and reading table D, the sealed answers,
   the tool and its arguments are the fifth night's.
 
@@ -126,6 +133,18 @@ score5 writes, per judged cell, the class and table D's reading beside the word.
     circuits, s00 / c00 at the head and the tail); the kingston pair carries no mark;
   - per cell: each ruler's d, t width and word; per device: the mean over its two nights and the difference between the
     nights against its shot-noise SE. The workplace VS's `tools/ruler_nights_side.py` writes it.
+- **Pooled over two nights** (added 2026-12-01, before this night's data; never judged):
+  - for fez, 11-26 with the sixth night: per cell (A0 to A2, t = 1, 3, 4) and per ruler whose d both records hold
+    (rulers (a) to (d) of scores3.json; (de), (a') and (e) of scores4.json / scores5.json), the mean of the two nights'
+    d, `d_pooled` = (d1 + d2) / 2; its error, `d_pooled_se` = sqrt(se1^2 + se2^2) / 2, from each record's shot SE (se,
+    not the t width); and `d_pooled_over_se` = d_pooled / d_pooled_se (empty when the error is 0);
+  - no word is given: no AGREES, DIFFERS or any other judgement is made from these columns;
+  - the rulers made from the readout circuits ((e), (de)) carry the mark "readout circuits differ", as in the pairing
+    rule above (11-26: 4 readout circuits; the sixth night: 6);
+  - the same columns for kingston, 11-27 with the seventh night (2026-11-30), are set in the same table and marked
+    **"beside, chosen after the data"**: the seventh night's record was seen before this reading was written down;
+  - the formula above is the declaration; the side tool (`tools/ruler_nights_side.py`, columns of the same names)
+    is the means; if the tool cannot write them, they are computed from the two records' scores files by this formula.
 
 ## Job and seconds (2.6 s + 0.000269 s x circuits x shots; psf-os's model beside; 11-27 ran 175 circuits in 49 s)
 
@@ -233,6 +252,7 @@ As 11-27: GitHub first (VPN ON), push the declaration. Then the device (VPN OFF)
 declaring commit, with psf-os 0.3.3 (e652257) on PYTHONPATH and the sealed answers (9 pairs) outside the repository:
 ```
 python gpu/daily_fetch.py OUT/fetch_in
+python gpu/ohm_ruler_night.py pick OUT/fetch_in/queue.json > OUT/pick_rule.txt   # recorded only; DEV is fixed below
 DEV=ibm_fez
 python gpu/ohm_ruler_night5.py build5 OUT/fetch_in/$DEV/dev OUT/or6 ANSWERS_SEALED OUT/or6_answers --pairs-t 1:7 3:7 4:9
 python gpu/ohm_ruler_night5.py check5 OUT/or6 OUT/or6_answers                  # ALL PASS, or no run
@@ -240,9 +260,12 @@ python -m psf_os submit --job OUT/or6/job ; python -m psf_os collect --job OUT/o
 python gpu/ohm_ruler_night5.py score5 OUT/or6 OUT/or6_answers --tau 0.3
 ```
 `score5` writes scores3.json first, then scores5.json and qubits.csv; copy qubits.csv to `results/<night>/qubits.csv`.
-If ibm_fez does not build, or check5 is not ALL PASS, no run (no other device). Rule 6: before the push, this block was
+The `pick` line (added 2026-12-01) only records in `pick_rule.txt` what the declared pick rule of the fifth night
+would have chosen from tonight's queue; it is used neither in any verdict nor in choosing the device, which is fixed by
+the next line. If ibm_fez does not build, or check5 is not ALL PASS, no run (no other device). Rule 6: before the push, this block was
 run word for word on a try-build (`tools/procedure_dry.py`, the 11-26 ibm_fez record, the sealed 9-pair answers):
-`notes/ohm_ruler67_2026-11-30/procedure_dry_night6_workplace.txt`. The run script is home's 11-27 form (it checks out the
+`notes/ohm_ruler67_2026-11-30/procedure_dry_night6_workplace.txt`; again on 2026-12-01 with the `pick` line added
+(PASS 4, FAIL 0, SKIPPED 3): `notes/ohm_ruler67_2026-11-30/procedure_dry_night6_workplace_2026-12-01.txt`. The run script is home's 11-27 form (it checks out the
 declaring commit and checks psf-os e652257) with the device fixed and "no run if it does not build" added, made by home
 on the day; the workplace's `notes/ohm_ruler67_2026-11-30/run_ohm_ruler6_night_DRAFT.sh` is kept for reference only.
 
