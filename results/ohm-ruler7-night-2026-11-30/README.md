@@ -86,6 +86,11 @@ Beside, never judged:
   A1 t = 4, A2 t = 4), (a) in three (t = 4), (b) and (b') in two (A0 t = 4, A2 t = 3), (c) in two (A1 t = 4, A2 t = 4).
   At t = 3, d is positive for (a), (c), (d), (a') and (e) in every arm (+0.011 to +0.154); (de) is +0.006 / −0.004 /
   +0.022 and (b) +0.052 / −0.036 / +0.017 (A0 / A1 / A2).
+- t = 1, every ruler (added 2026-11-30 after the home VS's note): in A0 all AGREE; in A1 and A2, (c), (d) and (d1)
+  DIFFER (d +0.009 to +0.011, widths 0.009 to 0.010) and (e) DIFFERS (+0.012, widths 0.011 and 0.009), while (b) and
+  (de) AGREE. The declaration's expected-word table holds (d) and (e) at t = 1 as EXPECTED TO AGREE, so in table D's
+  words these four read "against the dry runs"; they are not judged rulers here (table D reads (de) and (a') only). On
+  11-27 every ruler agreed at t = 1.
 - tau 0.2 / 0.3 / 0.4: (a')'s and (b')'s words are the same at the three values in every cell. The qubits left out:
   none at 0.2 and 0.3; position 18 at 0.4 in A1 t = 4.
 - qubits.csv (beside): MIRROR LOW on no row. R LOW on 9 rows (A0 t = 3: 23, 27; A0 t = 4: 33; A1 t = 3: 19;
