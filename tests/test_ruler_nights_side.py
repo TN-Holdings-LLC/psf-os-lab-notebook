@@ -87,6 +87,39 @@ def test_two_nights_of_one_design_give_a_difference(tmp_path):
     assert same["z"] == 0
 
 
+@need
+def test_173_and_175_pair_and_the_readout_columns_are_marked(tmp_path):
+    """Home's rule of 2026-11-30b: the fourth night's 173 and the fifth night's 175 circuits share the 169 common
+    circuits and pair; the rulers made from the readout circuits are marked readout_differs; the third night (169, no
+    readout circuits) stays apart. The copy of 11-27 is relabelled ibm_fez so that the two share a device."""
+    n4, n5 = tmp_path / "night-173", tmp_path / "night-175"
+    shutil.copytree(os.path.join(N4, "or4"), n4 / "or4", ignore=shutil.ignore_patterns("runs", "unsent_*"))
+    shutil.copy(os.path.join(N4, "qubits.csv"), n4 / "qubits.csv")
+    shutil.copytree(os.path.join(N5, "or5"), n5 / "or5", ignore=shutil.ignore_patterns("runs", "unsent_*"))
+    shutil.copy(os.path.join(N5, "qubits.csv"), n5 / "qubits.csv")
+    for f in ("scores3.json", "scores5.json"):
+        p = n5 / "or5" / f
+        d = json.load(open(p))
+        d["device"] = "ibm_fez"
+        json.dump(d, open(p, "w"))
+    nights = [RNS.read_night(str(n4)), RNS.read_night(str(n5))]
+    n3 = os.path.join(ROOT, "results", "ohm-ruler3-night-2026-11-25")
+    if os.path.exists(os.path.join(n3, "or3", "scores3.json")):
+        nights.append(RNS.read_night(n3))
+    groups = RNS.summary(nights)
+    paired = [g for g in groups if len(g["nights"]) == 2]
+    assert len(paired) == 1 and sorted(paired[0]["designs"]) == [173, 175] and paired[0]["readout_differs"]
+    rows = paired[0]["rows"]
+    assert all(r["readout_differs"] for r in rows if r["ruler"] in ("e", "de"))
+    assert not any(r["readout_differs"] for r in rows if r["ruler"] not in ("e", "de"))
+    assert any(r["ruler"] == "a_prime" and r["nights"] == 2 for r in rows)          # (a') pairs as it is
+    if len(nights) == 3:
+        alone = [g for g in groups if "ohm-ruler3-night-2026-11-25" in g["nights"]]
+        assert len(alone) == 1 and alone[0]["nights"] == ["ohm-ruler3-night-2026-11-25"]
+    md = RNS.summary_md(groups, [])
+    assert "readout_differs" in md and "(readout_differs)" in md
+
+
 def test_a_night_without_scores3_is_not_read(tmp_path):
     (tmp_path / "old" / "or").mkdir(parents=True)
     (tmp_path / "old" / "or" / "scores.json").write_text("{}")
