@@ -8,9 +8,13 @@ Per night (results/<night>, its scores folder being the one that holds scores3.j
                scores3.json and, where the night has them, (e), (de), (a') of scores4.json / scores5.json
   readout.csv  one row per (night, physical qubit): the readout's head and tail and their difference with its SE
                (nights with readout_beside: the fifth night on); the s00/s01 pair difference (the fourth night)
-  summary.md   per pairing group (below): the nights' cell values side by side, and per (cell, ruler) the mean of d
-               over the nights and the largest difference between two nights over its shot error
-               sqrt(se1^2 + se2^2)
+  summary.md   per pairing group (below): the nights' cell values side by side, and per (cell, ruler) the pooled d
+               (d_pooled = sum d / n, d_pooled_se = sqrt(sum se^2) / n, d_pooled_over_se), the night difference over
+               the shot error and analysis D's chi2 p (2026-12-01); at the group's end, with two nights or more,
+               analysis D's two numbers: how many (cell, ruler) have p < 0.05 and the median night difference over
+               the shot error, once over every row and once without the readout_differs rows (home decides which)
+  pooled.csv   one row per (group, cell, ruler, source): nights, d_pooled, d_pooled_se, d_pooled_over_se,
+               readout_differs (the column names of workplace Claude's sixth-night draft)
 
 Pairing (home's rule of 2026-11-30b): nights on one device whose circuits other than the readout circuits (names
 without "_readout") are the same set are paired: the fourth night (173 = 169 + 4 readout) and the fifth (175 = 169 + 6
@@ -39,6 +43,8 @@ CELL_COLS = ["night", "device", "design", "group", "cell", "arm", "t", "K", "M_r
              "direction_rho_a", "direction_rho_a_prime", "de_vs_d", "left_out_at_tau"]
 RULER_COLS = ["night", "device", "design", "group", "cell", "arm", "t", "ruler", "source", "d", "t_se", "se", "word_t",
               "word_2se"]
+POOLED_COLS = ["group", "cell", "ruler", "source", "nights", "d_pooled", "d_pooled_se", "d_pooled_over_se",
+               "readout_differs"]
 READ_COLS = ["night", "device", "design", "group", "physical", "e_head", "e_tail", "tail_minus_head", "tail_minus_head_se",
              "tail_minus_head_over_se", "pair_difference"]
 
@@ -139,6 +145,71 @@ def label_groups(nights):
     return dict(sorted(groups.items(), key=lambda kv: (kv[0][0], kv[0][2], kv[0][1])))
 
 
+LEVEL = 0.05
+
+
+def chi2_sf(x, k):
+    """Upper tail of the chi-square distribution (regularised incomplete gamma), as in analysis D
+    (notes/synthesis_2026-11-28/spread_d.py)."""
+    a, x2 = k / 2.0, x / 2.0
+    if x2 <= 0:
+        return 1.0
+    if x2 < a + 1:
+        s = term = 1.0 / a
+        n = 0
+        while abs(term) > 1e-16 * abs(s):
+            n += 1
+            term *= x2 / (a + n)
+            s += term
+        return 1.0 - s * math.exp(-x2 + a * math.log(x2) - math.lgamma(a))
+    b, c, d = x2 + 1 - a, 1e300, 1 / (x2 + 1 - a)
+    h = d
+    for i in range(1, 500):
+        an = -i * (i - a)
+        b += 2
+        d = an * d + b
+        d = 1 / d if d != 0 else 1e300
+        c = b + an / c
+        h *= d * c
+    return math.exp(-x2 + a * math.log(x2) - math.lgamma(a)) * h
+
+
+def spread(rows):
+    """For one (cell, ruler) over the group's nights: the pooled d (d_pooled = sum d / n, d_pooled_se =
+    sqrt(sum se^2) / n, d_pooled_over_se) and analysis D's counting: chi2 = sum (d - weighted mean)^2 / se^2 with
+    n - 1 degrees of freedom and its p (two nights: chi2 = (|d1 - d2| / sqrt(se1^2 + se2^2))^2), and ratio, the night
+    difference over the shot error (two nights: |d1 - d2| / sqrt(se1^2 + se2^2); more: sqrt(chi2 / (n - 1)))."""
+    rows = [r for r in rows if r["d"] is not None]
+    n = len(rows)
+    out = dict(d_pooled=None, d_pooled_se=None, d_pooled_over_se=None, chi2=None, df=None, p=None, ratio=None)
+    if not n:
+        return out
+    out["d_pooled"] = sum(r["d"] for r in rows) / n
+    ses = [r["se"] for r in rows]
+    if any(s is None for s in ses):
+        return out
+    out["d_pooled_se"] = math.sqrt(sum(s ** 2 for s in ses)) / n
+    out["d_pooled_over_se"] = out["d_pooled"] / out["d_pooled_se"] if out["d_pooled_se"] else None
+    if n < 2 or any(s <= 0 for s in ses):
+        return out
+    w = [1 / s ** 2 for s in ses]
+    mean = sum(wi * r["d"] for wi, r in zip(w, rows)) / sum(w)
+    chi2 = sum((r["d"] - mean) ** 2 / s ** 2 for r, s in zip(rows, ses))
+    out.update(chi2=chi2, df=n - 1, p=chi2_sf(chi2, n - 1), ratio=math.sqrt(chi2 / (n - 1)))
+    return out
+
+
+def counts_line(rows):
+    """Analysis D's two numbers over a group's rows: how many (cell, ruler) have p < 0.05, and the median ratio."""
+    have = [r for r in rows if r["p"] is not None]
+    if not have:
+        return None
+    ratios = sorted(r["ratio"] for r in have)
+    m = len(ratios)
+    med = ratios[m // 2] if m % 2 else (ratios[m // 2 - 1] + ratios[m // 2]) / 2
+    return dict(rows=m, beyond=sum(r["p"] < LEVEL for r in have), median_ratio=med)
+
+
 def summary(nights):
     """Per pairing group: per (cell, ruler, source) the mean d, the largest |d_i - d_j| / sqrt(se_i^2 + se_j^2) over
     pairs of nights, and readout_differs on the rulers made from the readout circuits when the group's nights sent
@@ -161,8 +232,10 @@ def summary(nights):
                 if a["se"] is not None and b["se"] is not None and (a["se"] or b["se"]):
                     v = abs(a["d"] - b["d"]) / math.sqrt(a["se"] ** 2 + b["se"] ** 2)
                     z = v if z is None else max(z, v)
-            rows.append(dict(cell=cell, ruler=ruler, source=src, nights=len(per), mean_d=sum(ds) / len(ds), z=z,
-                             readout_differs=differs and ruler in READOUT_RULERS))
+            row = dict(cell=cell, ruler=ruler, source=src, nights=len(per), mean_d=sum(ds) / len(ds), z=z,
+                       readout_differs=differs and ruler in READOUT_RULERS)
+            row.update(spread(per.values()))
+            rows.append(row)
         cells = {}
         for n in ns:
             for c in n["cells"]:
@@ -190,13 +263,23 @@ def summary_md(groups, not_read):
                 dvd = c["de_vs_d"] + (" (readout_differs)" if g["readout_differs"] and c["de_vs_d"] else "")
                 lines.append(f"| {cell} | {c['night']} | {_r3(c['M_ratio'])} | {_r3(c['W_ratio'])} | {c['uniform']} | "
                              f"{c['direction_rho_a']} | {c['direction_rho_a_prime']} | {dvd} | {c['left_out_at_tau']} |")
-        lines += ["", "| cell | ruler | source | nights | mean d | largest night difference / shot error | "
-                  "readout_differs |", "|---|---|---|---|---|---|---|"]
+        lines += ["", "| cell | ruler | source | nights | d_pooled | d_pooled_se | d_pooled_over_se | "
+                  "night difference / shot error | chi2 p | readout_differs |", "|---|---|---|---|---|---|---|---|---|---|"]
+        f2 = lambda x: "" if x is None else f"{x:.2f}"
         for r in g["rows"]:
-            z = "" if r["z"] is None else f"{r['z']:.2f}"
-            lines.append(f"| {r['cell']} | {r['ruler']} | {r['source']} | {r['nights']} | {_r3(r['mean_d'])} | {z} | "
+            lines.append(f"| {r['cell']} | {r['ruler']} | {r['source']} | {r['nights']} | {_r3(r['d_pooled'])} | "
+                         f"{_r3(r['d_pooled_se'])} | {f2(r['d_pooled_over_se'])} | {f2(r['ratio'])} | {_r3(r['p'])} | "
                          f"{'yes' if r['readout_differs'] else ''} |")
         lines.append("")
+        if len(g["nights"]) >= 2:
+            every, unmarked = counts_line(g["rows"]), counts_line([r for r in g["rows"] if not r["readout_differs"]])
+            lines += ["Analysis D's counting over this group (chi2 with nights - 1 degrees of freedom; no verdict):", ""]
+            for name, c in (("every row", every), ("rows without readout_differs", unmarked)):
+                if c:
+                    lines.append(f"- {name}: {c['beyond']} of {c['rows']} (cell, ruler) with the night difference "
+                                 f"beyond the shot error (p < {LEVEL}); median night difference / shot error "
+                                 f"{c['median_ratio']:.2f}.")
+            lines.append("")
     if not_read:
         lines += ["## Not read", ""] + [f"- {n['night']}: {n['not_read']}" for n in not_read] + [""]
     return "\n".join(lines) + "\n"
@@ -223,6 +306,9 @@ def main():
     write_csv(os.path.join(a.out, "rulers.csv"), RULER_COLS, [r for n in ok for r in n["rulers"]], {"d", "t_se", "se"})
     write_csv(os.path.join(a.out, "readout.csv"), READ_COLS, [r for n in ok for r in n["readout"]],
               {"e_head", "e_tail", "tail_minus_head", "tail_minus_head_se", "tail_minus_head_over_se", "pair_difference"})
+    write_csv(os.path.join(a.out, "pooled.csv"), POOLED_COLS,
+              [dict(r, group=g["group"]) for g in groups for r in g["rows"]],
+              {"d_pooled", "d_pooled_se", "d_pooled_over_se"})
     open(os.path.join(a.out, "summary.md"), "w", encoding="utf-8").write(
         summary_md(groups, [n for n in nights if "not_read" in n]))
     print(f"ruler_nights_side: {len(ok)} nights read, {len(nights) - len(ok)} not read; "
