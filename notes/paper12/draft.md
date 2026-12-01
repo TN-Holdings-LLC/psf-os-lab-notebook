@@ -174,7 +174,8 @@ can travel with any circuit an operating layer places (`notes/psfos_direction_20
 - Shot noise alone, beside: in 20 runs of the seventh night's job without noise (only the shot seed changed), the
   t-quantile word was DIFFERS in 5 to 7 % of the cells, and two runs read as two nights set on average 0.58 of the 9
   cells beyond the shot error, the rows coming in blocks because every ruler shares the raw W's shot noise. No run had
-  two t = 1 cells DIFFER, so the 11-30 t = 1 pattern is not what shot noise alone readily gives.
+  two t = 1 cells DIFFER, and 500 further runs of the t = 1 circuits alone put the spread of d at 1.05 times its SE, so
+  the 11-30 t = 1 pattern is not what shot noise alone readily gives.
 - The calibration comparison is beside: counted after the records, with its memo fixed first; it decides nothing.
 - Predictions: 76 declared to 11-30, 55 held, 20 failed, 1 not read `[NIGHT 6]`; the ledger over the whole
   series is the synthesis paper's analysis A.
