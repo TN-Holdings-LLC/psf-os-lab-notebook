@@ -1,0 +1,1910 @@
+{
+ "strings_draws_for_9": 31,
+ "strings_equal_answers": true,
+ "strings_equal_build": true,
+ "first7_equal_11_24": true,
+ "answers_sha256": "e581df9d4fbb99ca219f3beb1e3efbf6b2d34be0477d32fc7bf51071207497ac",
+ "qpy_sha256_matches_manifest": true,
+ "n_circuits": 175,
+ "shots": [
+  1000,
+  [
+   1000
+  ]
+ ],
+ "F_offset": 80,
+ "F_copy": {
+  "drow": 4,
+  "dcol": 0,
+  "passed_over": [
+   {
+    "drow": 0,
+    "dcol": 0,
+    "why": [
+     "qubit 32 suspect",
+     "qubit 33 suspect",
+     "coupler (32, 33) not working"
+    ]
+   },
+   {
+    "drow": 2,
+    "dcol": 0,
+    "why": [
+     "qubit 72 failed"
+    ]
+   }
+  ]
+ },
+ "F_is_device_path": true,
+ "pubs": {
+  "users": true,
+  "readout": true,
+  "readout_form": "head_tail",
+  "readout_pub_index": {
+   "a_readout_c00_head": 0,
+   "a_readout_s00_head": 1,
+   "z_readout_c00_tail": 171,
+   "z_readout_c01_tail": 172,
+   "z_readout_s00_tail": 173,
+   "z_readout_s01_tail": 174
+  },
+  "n_pubs": 175,
+  "zero_mirrors": true,
+  "string_mirrors": true,
+  "floors": [],
+  "sentinel": 4,
+  "others": [
+   "a_readout_c00_head",
+   "a_readout_s00_head",
+   "z_readout_c00_tail",
+   "z_readout_c01_tail",
+   "z_readout_s00_tail",
+   "z_readout_s01_tail"
+  ]
+ },
+ "L_on_F_physical": true,
+ "noise_free_vs_answers_worst": 9.870954054136405e-11,
+ "answers_vs_by_label_worst": 0.0,
+ "structure": {
+  "after": 0,
+  "delays": 0,
+  "ops": [
+   "cz",
+   "rz",
+   "sx",
+   "x"
+  ]
+ },
+ "cz": {
+  "A0_t1": [
+   [
+    6,
+    4
+   ]
+  ],
+  "A0_t3": [
+   [
+    66,
+    12
+   ]
+  ],
+  "A0_t4": [
+   [
+    120,
+    16
+   ]
+  ],
+  "A1_t1": [
+   [
+    9,
+    6
+   ]
+  ],
+  "A1_t3": [
+   [
+    99,
+    18
+   ]
+  ],
+  "A1_t4": [
+   [
+    180,
+    24
+   ]
+  ],
+  "A2_t1": [
+   [
+    9,
+    6
+   ]
+  ],
+  "A2_t3": [
+   [
+    99,
+    18
+   ]
+  ],
+  "A2_t4": [
+   [
+    180,
+    24
+   ]
+  ]
+ },
+ "mirrors_noise_free_worst": 3.8413716652030416e-14,
+ "mirror_cz": {
+  "A0_t1": [
+   12,
+   12
+  ],
+  "A0_t3": [
+   132,
+   132
+  ],
+  "A0_t4": [
+   240,
+   240
+  ],
+  "A1_t1": [
+   18,
+   18
+  ],
+  "A1_t3": [
+   198,
+   198
+  ],
+  "A1_t4": [
+   360,
+   360
+  ],
+  "A2_t1": [
+   18,
+   18
+  ],
+  "A2_t3": [
+   198,
+   198
+  ],
+  "A2_t4": [
+   360,
+   360
+  ]
+ },
+ "readout_circuits": {
+  "a_readout_c00_head": {
+   "measured_is_cone": true,
+   "ops": [
+    "x"
+   ],
+   "after": 0,
+   "delays": 0,
+   "x_on": true,
+   "map_as_user_t4": true,
+   "barriers": 1,
+   "noise_free_worst": 0.0
+  },
+  "a_readout_s00_head": {
+   "measured_is_cone": true,
+   "ops": [
+    "x"
+   ],
+   "after": 0,
+   "delays": 0,
+   "x_on": true,
+   "map_as_user_t4": true,
+   "barriers": 1,
+   "noise_free_worst": 0.0
+  },
+  "z_readout_c00_tail": {
+   "measured_is_cone": true,
+   "ops": [
+    "x"
+   ],
+   "after": 0,
+   "delays": 0,
+   "x_on": true,
+   "map_as_user_t4": true,
+   "barriers": 1,
+   "noise_free_worst": 0.0
+  },
+  "z_readout_c01_tail": {
+   "measured_is_cone": true,
+   "ops": [
+    "x"
+   ],
+   "after": 0,
+   "delays": 0,
+   "x_on": true,
+   "map_as_user_t4": true,
+   "barriers": 1,
+   "noise_free_worst": 0.0
+  },
+  "z_readout_s00_tail": {
+   "measured_is_cone": true,
+   "ops": [
+    "x"
+   ],
+   "after": 0,
+   "delays": 0,
+   "x_on": true,
+   "map_as_user_t4": true,
+   "barriers": 1,
+   "noise_free_worst": 0.0
+  },
+  "z_readout_s01_tail": {
+   "measured_is_cone": true,
+   "ops": [
+    "x"
+   ],
+   "after": 0,
+   "delays": 0,
+   "x_on": true,
+   "map_as_user_t4": true,
+   "barriers": 1,
+   "noise_free_worst": 0.0
+  }
+ },
+ "readout_build": true,
+ "readout_beside": {
+  "12": {
+   "e_head": 0.962,
+   "e_tail": 0.97,
+   "tail_minus_head": 0.008000000000000007,
+   "tail_minus_head_se": 0.008171658338428011,
+   "e_s01c01_tail": 0.967,
+   "s01_minus_s00_tail": -0.0030000000000000027
+  },
+  "13": {
+   "e_head": 0.95,
+   "e_tail": 0.925,
+   "tail_minus_head": -0.02499999999999991,
+   "tail_minus_head_se": 0.010991041806853436,
+   "e_s01c01_tail": 0.933,
+   "s01_minus_s00_tail": 0.008000000000000007
+  },
+  "14": {
+   "e_head": 0.975,
+   "e_tail": 0.978,
+   "tail_minus_head": 0.0030000000000000027,
+   "tail_minus_head_se": 0.006811974750393605,
+   "e_s01c01_tail": 0.971,
+   "s01_minus_s00_tail": -0.007000000000000006
+  },
+  "15": {
+   "e_head": 0.988,
+   "e_tail": 0.99,
+   "tail_minus_head": 0.0020000000000000018,
+   "tail_minus_head_se": 0.004675467891024383,
+   "e_s01c01_tail": 0.99,
+   "s01_minus_s00_tail": 0.0
+  },
+  "16": {
+   "e_head": 0.945,
+   "e_tail": 0.944,
+   "tail_minus_head": -0.0010000000000000009,
+   "tail_minus_head_se": 0.010386962982508413,
+   "e_s01c01_tail": 0.955,
+   "s01_minus_s00_tail": 0.01100000000000001
+  },
+  "17": {
+   "e_head": 0.994,
+   "e_tail": 0.989,
+   "tail_minus_head": -0.0050000000000000044,
+   "tail_minus_head_se": 0.004110596063833078,
+   "e_s01c01_tail": 0.99,
+   "s01_minus_s00_tail": 0.0010000000000000009
+  },
+  "18": {
+   "e_head": 0.986,
+   "e_tail": 0.991,
+   "tail_minus_head": 0.0050000000000000044,
+   "tail_minus_head_se": 0.004780481147332352,
+   "e_s01c01_tail": 0.99,
+   "s01_minus_s00_tail": -0.0010000000000000009
+  },
+  "19": {
+   "e_head": 0.716,
+   "e_tail": 0.762,
+   "tail_minus_head": 0.04600000000000004,
+   "tail_minus_head_se": 0.021282622018914867,
+   "e_s01c01_tail": 0.736,
+   "s01_minus_s00_tail": -0.026000000000000023
+  },
+  "20": {
+   "e_head": 0.97,
+   "e_tail": 0.967,
+   "tail_minus_head": -0.0030000000000000027,
+   "tail_minus_head_se": 0.00786606636127614,
+   "e_s01c01_tail": 0.974,
+   "s01_minus_s00_tail": 0.007000000000000006
+  },
+  "21": {
+   "e_head": 0.987,
+   "e_tail": 0.984,
+   "tail_minus_head": -0.0030000000000000027,
+   "tail_minus_head_se": 0.005364046979660045,
+   "e_s01c01_tail": 0.984,
+   "s01_minus_s00_tail": 0.0
+  },
+  "22": {
+   "e_head": 0.987,
+   "e_tail": 0.988,
+   "tail_minus_head": 0.0010000000000000009,
+   "tail_minus_head_se": 0.004980060240599507,
+   "e_s01c01_tail": 0.992,
+   "s01_minus_s00_tail": 0.0040000000000000036
+  },
+  "23": {
+   "e_head": 0.986,
+   "e_tail": 0.987,
+   "tail_minus_head": 0.0010000000000000009,
+   "tail_minus_head_se": 0.005171170080358991,
+   "e_s01c01_tail": 0.979,
+   "s01_minus_s00_tail": -0.008000000000000007
+  },
+  "24": {
+   "e_head": 0.978,
+   "e_tail": 0.979,
+   "tail_minus_head": 0.0010000000000000009,
+   "tail_minus_head_se": 0.006511758595034065,
+   "e_s01c01_tail": 0.987,
+   "s01_minus_s00_tail": 0.008000000000000007
+  },
+  "25": {
+   "e_head": 0.981,
+   "e_tail": 0.974,
+   "tail_minus_head": -0.007000000000000006,
+   "tail_minus_head_se": 0.006649887217088726,
+   "e_s01c01_tail": 0.973,
+   "s01_minus_s00_tail": -0.0010000000000000009
+  },
+  "26": {
+   "e_head": 0.987,
+   "e_tail": 0.985,
+   "tail_minus_head": -0.0020000000000000018,
+   "tail_minus_head_se": 0.005270483848756208,
+   "e_s01c01_tail": 0.99,
+   "s01_minus_s00_tail": 0.0050000000000000044
+  },
+  "27": {
+   "e_head": 0.968,
+   "e_tail": 0.9650000000000001,
+   "tail_minus_head": -0.0029999999999998916,
+   "tail_minus_head_se": 0.008082511985762842,
+   "e_s01c01_tail": 0.967,
+   "s01_minus_s00_tail": 0.0019999999999998908
+  },
+  "28": {
+   "e_head": 0.985,
+   "e_tail": 0.985,
+   "tail_minus_head": 0.0,
+   "tail_minus_head_se": 0.005454356057317859,
+   "e_s01c01_tail": 0.983,
+   "s01_minus_s00_tail": -0.0020000000000000018
+  },
+  "29": {
+   "e_head": 0.98,
+   "e_tail": 0.968,
+   "tail_minus_head": -0.01200000000000001,
+   "tail_minus_head_se": 0.00713442359269479,
+   "e_s01c01_tail": 0.981,
+   "s01_minus_s00_tail": 0.013000000000000012
+  },
+  "30": {
+   "e_head": 0.8240000000000001,
+   "e_tail": 0.8160000000000001,
+   "tail_minus_head": -0.008000000000000007,
+   "tail_minus_head_se": 0.017851722605955987,
+   "e_s01c01_tail": 0.8280000000000001,
+   "s01_minus_s00_tail": 0.01200000000000001
+  },
+  "31": {
+   "e_head": 0.908,
+   "e_tail": 0.906,
+   "tail_minus_head": -0.0020000000000000018,
+   "tail_minus_head_se": 0.013313902508280582,
+   "e_s01c01_tail": 0.909,
+   "s01_minus_s00_tail": 0.0030000000000000027
+  },
+  "32": {
+   "e_head": 0.956,
+   "e_tail": 0.957,
+   "tail_minus_head": 0.0010000000000000009,
+   "tail_minus_head_se": 0.009224586711609365,
+   "e_s01c01_tail": 0.949,
+   "s01_minus_s00_tail": -0.008000000000000007
+  },
+  "33": {
+   "e_head": 0.99,
+   "e_tail": 0.983,
+   "tail_minus_head": -0.007000000000000006,
+   "tail_minus_head_se": 0.005175422688051673,
+   "e_s01c01_tail": 0.983,
+   "s01_minus_s00_tail": 0.0
+  }
+ },
+ "sentinel_overlap": {
+  "sentinel_qubits": 40,
+  "user_qubits": 22,
+  "overlap": []
+ },
+ "queue": {
+  "read": "2026-12-01T10:29:45.448088+00:00",
+  "pending": {
+   "ibm_marrakesh": 1,
+   "ibm_fez": 0,
+   "ibm_kingston": 0
+  },
+  "pick": "ibm_fez"
+ },
+ "charge_formula_s": 49.67,
+ "usage": [
+  48,
+  0.794012,
+  "dc7a41inj2vs73do4tl0"
+ ],
+ "direction": {
+  "A0_t3": {
+   "r_minus_rho_a": -0.02578653956518381,
+   "se": 0.011365288760934825,
+   "t_se": 0.027810861598007518,
+   "word": "NOT SEEN",
+   "ruler_a": "AGREES"
+  },
+  "A0_t4": {
+   "r_minus_rho_a": 0.05831830968290778,
+   "se": 0.02082782178650343,
+   "t_se": 0.04802895703967691,
+   "word": "WINDOW SHRINKS LESS",
+   "ruler_a": "DIFFERS"
+  },
+  "A1_t3": {
+   "r_minus_rho_a": -0.03185424593107168,
+   "se": 0.010856404678118603,
+   "t_se": 0.026565622247356223,
+   "word": "WINDOW SHRINKS MORE",
+   "ruler_a": "AGREES"
+  },
+  "A1_t4": {
+   "r_minus_rho_a": 0.05849888096113777,
+   "se": 0.013120942840251447,
+   "t_se": 0.030256894189619837,
+   "word": "WINDOW SHRINKS LESS",
+   "ruler_a": "DIFFERS"
+  },
+  "A2_t3": {
+   "r_minus_rho_a": -0.05087891849731761,
+   "se": 0.0189237384339844,
+   "t_se": 0.046306387947959826,
+   "word": "WINDOW SHRINKS MORE",
+   "ruler_a": "DIFFERS"
+  },
+  "A2_t4": {
+   "r_minus_rho_a": 0.0808105597934749,
+   "se": 0.014309329400149803,
+   "t_se": 0.032997313596745445,
+   "word": "WINDOW SHRINKS LESS",
+   "ruler_a": "DIFFERS"
+  }
+ },
+ "tableB": {
+  "A0_t3": "the window and the total shrink alike",
+  "A0_t4": "the total overstates the window's shrink",
+  "A1_t3": "the window loses more than the total, within ruler (a)'s word",
+  "A1_t4": "the total overstates the window's shrink",
+  "A2_t3": "the total understates the window's shrink",
+  "A2_t4": "the total overstates the window's shrink"
+ },
+ "order": {
+  "W_dev_t3": "yes",
+  "W_ex_t3": "yes",
+  "W_a_t3": "yes",
+  "W_b_t3": "yes",
+  "W_b_out_t3": "yes",
+  "W_c_t3": "yes",
+  "W_d_t3": "yes",
+  "W_dev_t4": "yes",
+  "W_ex_t4": "yes",
+  "W_a_t4": "yes",
+  "W_b_t4": "yes",
+  "W_b_out_t4": "yes",
+  "W_c_t4": "yes",
+  "W_d_t4": "yes"
+ },
+ "growth": {
+  "A0_W3/W1": {
+   "raw": 2.2737276478679505,
+   "exact": 1.74107142857143
+  },
+  "A0_W4/W1": {
+   "raw": 2.87874063885068,
+   "exact": 2.105902777846899
+  },
+  "A1_W3/W1": {
+   "raw": 2.231939163498099,
+   "exact": 1.4733537946428572
+  },
+  "A1_W4/W1": {
+   "raw": 2.727714406421631,
+   "exact": 1.5517663955688465
+  },
+  "A2_W3/W1": {
+   "raw": 1.9802382241472658,
+   "exact": 1.1148734351374596
+  },
+  "A2_W4/W1": {
+   "raw": 2.4575588040666547,
+   "exact": 1.2492566005471315
+  }
+ },
+ "vs_declared": {
+  "worst_abs_difference": 5.551115123125783e-17,
+  "words_equal": true,
+  "differences": []
+ },
+ "raw_t3_W": {
+  "A0": [
+   0.0598,
+   "READS"
+  ],
+  "A1": [
+   0.1281,
+   "READS"
+  ],
+  "A2": [
+   0.2547,
+   "READS"
+  ]
+ },
+ "predictions": {
+  "OR6-1": {
+   "kind": "raw_W_reads_t3",
+   "values": {
+    "A0": [
+     0.0598,
+     "READS"
+    ],
+    "A1": [
+     0.1281,
+     "READS"
+    ],
+    "A2": [
+     0.2547,
+     "READS"
+    ]
+   },
+   "word": "HELD"
+  },
+  "OR6-2": {
+   "kind": "fez_drow4_101-104_below_tau",
+   "mirror_z": {
+    "A0": {
+     "101": 0.034,
+     "102": 0.174,
+     "103": 0.166,
+     "104": -0.01
+    },
+    "A1": {
+     "101": 0.198,
+     "102": 0.072,
+     "103": 0.212,
+     "104": -0.08
+    },
+    "A2": {
+     "101": 0.218,
+     "102": -0.002,
+     "103": 0.158,
+     "104": -0.076
+    }
+   },
+   "word": "HELD"
+  }
+ },
+ "score_fields_not_this_nights_predictions": {
+  "or5_2": {
+   "word": "HELD",
+   "mirror_z": {
+    "A0": {
+     "101": 0.034,
+     "102": 0.174,
+     "103": 0.166,
+     "104": -0.01
+    },
+    "A1": {
+     "101": 0.198,
+     "102": 0.072,
+     "103": 0.212,
+     "104": -0.08
+    },
+    "A2": {
+     "101": 0.218,
+     "102": -0.002,
+     "103": 0.158,
+     "104": -0.076
+    }
+   }
+  }
+ },
+ "tau_beside": {
+  "A0_t3 0.2": [
+   "AGREES",
+   "AGREES",
+   []
+  ],
+  "A0_t3 0.3": [
+   "AGREES",
+   "AGREES",
+   []
+  ],
+  "A0_t3 0.4": [
+   "AGREES",
+   "AGREES",
+   []
+  ],
+  "A0_t4 0.2": [
+   "AGREES",
+   "AGREES",
+   [
+    28,
+    29,
+    30,
+    31
+   ]
+  ],
+  "A0_t4 0.3": [
+   "AGREES",
+   "AGREES",
+   [
+    28,
+    29,
+    30,
+    31
+   ]
+  ],
+  "A0_t4 0.4": [
+   "AGREES",
+   "AGREES",
+   [
+    28,
+    29,
+    30,
+    31
+   ]
+  ],
+  "A1_t3 0.2": [
+   "AGREES",
+   "AGREES",
+   []
+  ],
+  "A1_t3 0.3": [
+   "AGREES",
+   "AGREES",
+   []
+  ],
+  "A1_t3 0.4": [
+   "AGREES",
+   "AGREES",
+   []
+  ],
+  "A1_t4 0.2": [
+   "AGREES",
+   "AGREES",
+   [
+    28,
+    30,
+    31
+   ]
+  ],
+  "A1_t4 0.3": [
+   "AGREES",
+   "AGREES",
+   [
+    28,
+    29,
+    30,
+    31
+   ]
+  ],
+  "A1_t4 0.4": [
+   "AGREES",
+   "AGREES",
+   [
+    14,
+    19,
+    28,
+    29,
+    30,
+    31
+   ]
+  ],
+  "A2_t3 0.2": [
+   "DIFFERS",
+   "AGREES",
+   []
+  ],
+  "A2_t3 0.3": [
+   "DIFFERS",
+   "AGREES",
+   []
+  ],
+  "A2_t3 0.4": [
+   "DIFFERS",
+   "AGREES",
+   []
+  ],
+  "A2_t4 0.2": [
+   "AGREES",
+   "DIFFERS",
+   [
+    28,
+    29,
+    30
+   ]
+  ],
+  "A2_t4 0.3": [
+   "AGREES",
+   "AGREES",
+   [
+    28,
+    29,
+    30,
+    31
+   ]
+  ],
+  "A2_t4 0.4": [
+   "AGREES",
+   "AGREES",
+   [
+    28,
+    29,
+    30,
+    31
+   ]
+  ]
+ },
+ "qubits_csv_path": "results/ohm-ruler6-night-2026-12-01/qubits.csv",
+ "qubits_csv": {
+  "rows_declared": 126,
+  "rows_mine": 126,
+  "matched": 126,
+  "differences": [],
+  "calibration_time": [
+   "2026-12-01 10:55:54+01:00"
+  ],
+  "flags": {
+   "MIRROR_LOW": [
+    [
+     "A0",
+     4,
+     101
+    ],
+    [
+     "A0",
+     4,
+     102
+    ],
+    [
+     "A0",
+     4,
+     103
+    ],
+    [
+     "A0",
+     4,
+     104
+    ],
+    [
+     "A1",
+     4,
+     101
+    ],
+    [
+     "A1",
+     4,
+     102
+    ],
+    [
+     "A1",
+     4,
+     103
+    ],
+    [
+     "A1",
+     4,
+     104
+    ],
+    [
+     "A2",
+     4,
+     101
+    ],
+    [
+     "A2",
+     4,
+     102
+    ],
+    [
+     "A2",
+     4,
+     103
+    ],
+    [
+     "A2",
+     4,
+     104
+    ]
+   ],
+   "R_LOW": [
+    [
+     "A0",
+     3,
+     110
+    ],
+    [
+     "A0",
+     3,
+     111
+    ],
+    [
+     "A0",
+     3,
+     113
+    ],
+    [
+     "A0",
+     3,
+     114
+    ],
+    [
+     "A0",
+     3,
+     115
+    ],
+    [
+     "A0",
+     4,
+     99
+    ],
+    [
+     "A0",
+     4,
+     101
+    ],
+    [
+     "A0",
+     4,
+     102
+    ],
+    [
+     "A0",
+     4,
+     103
+    ],
+    [
+     "A0",
+     4,
+     107
+    ],
+    [
+     "A0",
+     4,
+     113
+    ],
+    [
+     "A0",
+     4,
+     114
+    ],
+    [
+     "A0",
+     4,
+     116
+    ],
+    [
+     "A1",
+     3,
+     113
+    ],
+    [
+     "A1",
+     3,
+     114
+    ],
+    [
+     "A1",
+     3,
+     115
+    ],
+    [
+     "A1",
+     4,
+     94
+    ],
+    [
+     "A1",
+     4,
+     99
+    ],
+    [
+     "A1",
+     4,
+     101
+    ],
+    [
+     "A1",
+     4,
+     102
+    ],
+    [
+     "A1",
+     4,
+     103
+    ],
+    [
+     "A1",
+     4,
+     104
+    ],
+    [
+     "A1",
+     4,
+     107
+    ],
+    [
+     "A1",
+     4,
+     113
+    ],
+    [
+     "A1",
+     4,
+     114
+    ],
+    [
+     "A2",
+     3,
+     111
+    ],
+    [
+     "A2",
+     3,
+     113
+    ],
+    [
+     "A2",
+     3,
+     114
+    ],
+    [
+     "A2",
+     3,
+     115
+    ],
+    [
+     "A2",
+     4,
+     101
+    ],
+    [
+     "A2",
+     4,
+     102
+    ],
+    [
+     "A2",
+     4,
+     103
+    ],
+    [
+     "A2",
+     4,
+     104
+    ],
+    [
+     "A2",
+     4,
+     105
+    ],
+    [
+     "A2",
+     4,
+     107
+    ],
+    [
+     "A2",
+     4,
+     112
+    ],
+    [
+     "A2",
+     4,
+     113
+    ],
+    [
+     "A2",
+     4,
+     114
+    ]
+   ],
+   "R_HIGH": [
+    [
+     "A0",
+     3,
+     95
+    ],
+    [
+     "A0",
+     3,
+     103
+    ],
+    [
+     "A0",
+     3,
+     104
+    ],
+    [
+     "A0",
+     3,
+     105
+    ],
+    [
+     "A0",
+     3,
+     106
+    ],
+    [
+     "A0",
+     3,
+     107
+    ],
+    [
+     "A0",
+     3,
+     108
+    ],
+    [
+     "A0",
+     4,
+     92
+    ],
+    [
+     "A0",
+     4,
+     93
+    ],
+    [
+     "A0",
+     4,
+     95
+    ],
+    [
+     "A0",
+     4,
+     104
+    ],
+    [
+     "A0",
+     4,
+     105
+    ],
+    [
+     "A0",
+     4,
+     106
+    ],
+    [
+     "A0",
+     4,
+     108
+    ],
+    [
+     "A0",
+     4,
+     109
+    ],
+    [
+     "A0",
+     4,
+     110
+    ],
+    [
+     "A0",
+     4,
+     121
+    ],
+    [
+     "A1",
+     3,
+     94
+    ],
+    [
+     "A1",
+     3,
+     95
+    ],
+    [
+     "A1",
+     3,
+     103
+    ],
+    [
+     "A1",
+     3,
+     104
+    ],
+    [
+     "A1",
+     3,
+     105
+    ],
+    [
+     "A1",
+     3,
+     106
+    ],
+    [
+     "A1",
+     3,
+     107
+    ],
+    [
+     "A1",
+     3,
+     108
+    ],
+    [
+     "A1",
+     4,
+     92
+    ],
+    [
+     "A1",
+     4,
+     93
+    ],
+    [
+     "A1",
+     4,
+     106
+    ],
+    [
+     "A1",
+     4,
+     108
+    ],
+    [
+     "A1",
+     4,
+     110
+    ],
+    [
+     "A1",
+     4,
+     121
+    ],
+    [
+     "A2",
+     3,
+     94
+    ],
+    [
+     "A2",
+     3,
+     95
+    ],
+    [
+     "A2",
+     3,
+     103
+    ],
+    [
+     "A2",
+     3,
+     104
+    ],
+    [
+     "A2",
+     3,
+     105
+    ],
+    [
+     "A2",
+     3,
+     106
+    ],
+    [
+     "A2",
+     3,
+     107
+    ],
+    [
+     "A2",
+     4,
+     92
+    ],
+    [
+     "A2",
+     4,
+     93
+    ],
+    [
+     "A2",
+     4,
+     95
+    ],
+    [
+     "A2",
+     4,
+     106
+    ],
+    [
+     "A2",
+     4,
+     108
+    ],
+    [
+     "A2",
+     4,
+     121
+    ]
+   ]
+  }
+ },
+ "vs_declared_night_scores": {
+  "file": "scores5.json",
+  "worst_abs_difference": 0.0,
+  "differences": []
+ },
+ "night4": {
+  "A0_t1": {
+   "e": {
+    "rho": 0.9684999999999999,
+    "d": 0.00647171620325987,
+    "se": 0.01801433366249778,
+    "t_se": 0.04408107447213207,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de": {
+    "rho_q": [
+     0.9252859017622607
+    ],
+    "d": 0.0017700206884104072,
+    "se": 0.01640429643912768,
+    "t_se": 0.04014131338654544,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "SMALLER",
+   "tau": {},
+   "r_pool_window": 0.8220000000000001
+  },
+  "A0_t3": {
+   "e": {
+    "rho": 0.9812999999999998,
+    "d": 0.13231013706307906,
+    "se": 0.036661504064229626,
+    "t_se": 0.08971070044516989,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de": {
+    "rho_q": [
+     0.8545460783363293,
+     0.8773115182191558,
+     0.9009578236521397,
+     0.8905874465766964,
+     0.9210643300008963
+    ],
+    "d": 0.011319084211488735,
+    "se": 0.023242367494793095,
+    "t_se": 0.056874073259758705,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "SMALLER",
+   "tau": {
+    "0.2": {
+     "a_prime": "AGREES",
+     "b_prime": "AGREES",
+     "left_out": []
+    },
+    "0.3": {
+     "a_prime": "AGREES",
+     "b_prime": "AGREES",
+     "left_out": []
+    },
+    "0.4": {
+     "a_prime": "AGREES",
+     "b_prime": "AGREES",
+     "left_out": []
+    }
+   },
+   "a_prime": {
+    "kept": 16,
+    "of": 16,
+    "left_out": [],
+    "rho_mean": 0.8960571428571429,
+    "d": 0.003330013122843169,
+    "se": 0.010001974162766542,
+    "t_se": 0.02447483077628973,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "direction": {
+     "r_minus_rho": -0.02578653956518381,
+     "se": 0.011365288760934865,
+     "t_se": 0.027810861598007615,
+     "word": "NOT SEEN"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "against the dry runs: the gates shrank the signal less than the dry runs' gate noise, or not at all"
+   },
+   "r_pool_window": 0.8742909044438674
+  },
+  "A0_t4": {
+   "e": {
+    "rho": 0.9814285714285713,
+    "d": 0.1962155557404426,
+    "se": 0.07492376362749059,
+    "t_se": 0.1727741989249933,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de": {
+    "rho_q": [
+     0.8477187033444525,
+     0.8699793100988092,
+     0.878763335602937,
+     0.8704205879918052,
+     0.8979331823693787,
+     0.8737433833798114,
+     0.8060856033945775
+    ],
+    "d": 0.010717820919731613,
+    "se": 0.03868447645485636,
+    "t_se": 0.08920640270489878,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "SMALLER",
+   "tau": {
+    "0.2": {
+     "a_prime": "AGREES",
+     "b_prime": "AGREES",
+     "left_out": [
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    "0.3": {
+     "a_prime": "AGREES",
+     "b_prime": "AGREES",
+     "left_out": [
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    "0.4": {
+     "a_prime": "AGREES",
+     "b_prime": "AGREES",
+     "left_out": [
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   },
+   "a_prime": {
+    "kept": 18,
+    "of": 22,
+    "left_out": [
+     28,
+     29,
+     30,
+     31
+    ],
+    "rho_mean": 0.8283875209353194,
+    "d": -0.03887279152140128,
+    "se": 0.019064639169867132,
+    "t_se": 0.04396305792571361,
+    "words": {
+     "t": "AGREES",
+     "2se": "DIFFERS"
+    },
+    "direction": {
+     "r_minus_rho": -0.009054396437596745,
+     "se": 0.011277227562040594,
+     "t_se": 0.02600528675806561,
+     "word": "NOT SEEN"
+    },
+    "expected": "MIXED",
+    "against_expectation": "within what the dry runs allow"
+   },
+   "r_pool_window": 0.8255098068163781
+  },
+  "A1_t1": {
+   "e": {
+    "rho": 0.9684999999999999,
+    "d": 0.009938048528652607,
+    "se": 0.014995837153552034,
+    "t_se": 0.036694813514741825,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de": {
+    "rho_q": [
+     0.9126390305043939
+    ],
+    "d": 0.003988319591656226,
+    "se": 0.012326080498560531,
+    "t_se": 0.03016191897997762,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "SMALLER",
+   "tau": {},
+   "r_pool_window": 0.8228000000000001
+  },
+  "A1_t3": {
+   "e": {
+    "rho": 0.9812999999999998,
+    "d": 0.19581842778598163,
+    "se": 0.03495620885401906,
+    "t_se": 0.08553784306578464,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de": {
+    "rho_q": [
+     0.8257263469213029,
+     0.8642968240136024,
+     0.8742568272538682,
+     0.8630223056213553,
+     0.892467926594564
+    ],
+    "d": 0.038090099503851386,
+    "se": 0.016826101949021687,
+    "t_se": 0.04117347146925607,
+    "words": {
+     "t": "AGREES",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "SMALLER",
+   "tau": {
+    "0.2": {
+     "a_prime": "AGREES",
+     "b_prime": "AGREES",
+     "left_out": []
+    },
+    "0.3": {
+     "a_prime": "AGREES",
+     "b_prime": "AGREES",
+     "left_out": []
+    },
+    "0.4": {
+     "a_prime": "AGREES",
+     "b_prime": "AGREES",
+     "left_out": []
+    }
+   },
+   "a_prime": {
+    "kept": 16,
+    "of": 16,
+    "left_out": [],
+    "rho_mean": 0.8697797619047619,
+    "d": 0.02560521684104817,
+    "se": 0.014855216305479606,
+    "t_se": 0.0363507142995086,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "direction": {
+     "r_minus_rho": -0.03185424593107168,
+     "se": 0.010856404678118613,
+     "t_se": 0.026565622247356247,
+     "word": "WINDOW SHRINKS MORE"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "against the dry runs: the gates shrank the signal less than the dry runs' gate noise, or not at all"
+   },
+   "r_pool_window": 0.8380983590109313
+  },
+  "A1_t4": {
+   "e": {
+    "rho": 0.9814285714285713,
+    "d": 0.30412535889527015,
+    "se": 0.07918852584450047,
+    "t_se": 0.18260874059741808,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de": {
+    "rho_q": [
+     0.7970796697946825,
+     0.8077134392840075,
+     0.8091430652239442,
+     0.827424316780695,
+     0.8411037391428003,
+     0.8122884339937385,
+     0.7437378570437301
+    ],
+    "d": 0.0009722594518572306,
+    "se": 0.03808180844089194,
+    "t_se": 0.08781665026469682,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "SMALLER",
+   "tau": {
+    "0.2": {
+     "a_prime": "AGREES",
+     "b_prime": "AGREES",
+     "left_out": [
+      28,
+      30,
+      31
+     ]
+    },
+    "0.3": {
+     "a_prime": "AGREES",
+     "b_prime": "AGREES",
+     "left_out": [
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    "0.4": {
+     "a_prime": "AGREES",
+     "b_prime": "AGREES",
+     "left_out": [
+      14,
+      19,
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   },
+   "a_prime": {
+    "kept": 18,
+    "of": 22,
+    "left_out": [
+     28,
+     29,
+     30,
+     31
+    ],
+    "rho_mean": 0.7933187593293625,
+    "d": 0.00463076184975623,
+    "se": 0.024394944614645597,
+    "t_se": 0.05625474228137275,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "direction": {
+     "r_minus_rho": -0.013972656146002417,
+     "se": 0.013652832244356544,
+     "t_se": 0.03148343115548619,
+     "word": "NOT SEEN"
+    },
+    "expected": "MIXED",
+    "against_expectation": "within what the dry runs allow"
+   },
+   "r_pool_window": 0.7899194475874374
+  },
+  "A2_t1": {
+   "e": {
+    "rho": 0.9684999999999999,
+    "d": 0.01082306954790179,
+    "se": 0.011033095010581653,
+    "t_se": 0.026997983490893305,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de": {
+    "rho_q": [
+     0.9083842799168202
+    ],
+    "d": 0.00444874810977665,
+    "se": 0.007913142294992992,
+    "t_se": 0.01936345919584785,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "SMALLER",
+   "tau": {},
+   "r_pool_window": 0.8508
+  },
+  "A2_t3": {
+   "e": {
+    "rho": 0.9812999999999998,
+    "d": 0.2197093828411754,
+    "se": 0.03700121365137791,
+    "t_se": 0.09054196980492174,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de": {
+    "rho_q": [
+     0.829821366319282,
+     0.8505039682447108,
+     0.8736918793258869,
+     0.8457023708137514,
+     0.8747496784795065
+    ],
+    "d": 0.03317022703209475,
+    "se": 0.020427242707915145,
+    "t_se": 0.04998546290626836,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "SMALLER",
+   "tau": {
+    "0.2": {
+     "a_prime": "DIFFERS",
+     "b_prime": "AGREES",
+     "left_out": []
+    },
+    "0.3": {
+     "a_prime": "DIFFERS",
+     "b_prime": "AGREES",
+     "left_out": []
+    },
+    "0.4": {
+     "a_prime": "DIFFERS",
+     "b_prime": "AGREES",
+     "left_out": []
+    }
+   },
+   "a_prime": {
+    "kept": 16,
+    "of": 16,
+    "left_out": [],
+    "rho_mean": 0.8794095238095238,
+    "d": 0.05655398303887428,
+    "se": 0.007184275937988291,
+    "t_se": 0.017579923220257348,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "direction": {
+     "r_minus_rho": -0.05087891849731764,
+     "se": 0.018923738433984413,
+     "t_se": 0.04630638794795986,
+     "word": "WINDOW SHRINKS MORE"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "r_pool_window": 0.8397267711876175
+  },
+  "A2_t4": {
+   "e": {
+    "rho": 0.9814285714285713,
+    "d": 0.30950373761996935,
+    "se": 0.0825898468952733,
+    "t_se": 0.19045218694050023,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de": {
+    "rho_q": [
+     0.7805040038334204,
+     0.8180186428193431,
+     0.8396874418496444,
+     0.8292107693463707,
+     0.8222794537138819,
+     0.8277846942291215,
+     0.7242596219588664
+    ],
+    "d": -0.011643264713935139,
+    "se": 0.019562657749869008,
+    "t_se": 0.04511148877119793,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "SMALLER",
+   "tau": {
+    "0.2": {
+     "a_prime": "AGREES",
+     "b_prime": "DIFFERS",
+     "left_out": [
+      28,
+      29,
+      30
+     ]
+    },
+    "0.3": {
+     "a_prime": "AGREES",
+     "b_prime": "AGREES",
+     "left_out": [
+      28,
+      29,
+      30,
+      31
+     ]
+    },
+    "0.4": {
+     "a_prime": "AGREES",
+     "b_prime": "AGREES",
+     "left_out": [
+      28,
+      29,
+      30,
+      31
+     ]
+    }
+   },
+   "a_prime": {
+    "kept": 18,
+    "of": 22,
+    "left_out": [
+     28,
+     29,
+     30,
+     31
+    ],
+    "rho_mean": 0.7967981445681246,
+    "d": -0.006033069060697832,
+    "se": 0.024257859239277858,
+    "t_se": 0.05593862340577474,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "direction": {
+     "r_minus_rho": 0.0026050078179429403,
+     "se": 0.009799968077321029,
+     "t_se": 0.022598726386302292,
+     "word": "NOT SEEN"
+    },
+    "expected": "MIXED",
+    "against_expectation": "within what the dry runs allow"
+   },
+   "r_pool_window": 0.8087052725768928
+  }
+ },
+ "night": "results/ohm-ruler6-night-2026-12-01",
+ "job": "or6"
+}
+A0_t1 M 0.013 W 0.012 Wdev 0.260 Wex 0.250 exc +0.010 (2SE 0.039)
+   b     rho 0.915 d +0.0006 tSE 0.0393 2SE 0.0321 {'t': 'AGREES', '2se': 'AGREES'}
+   b_out rho 0.915 d +0.0006 tSE 0.0393 2SE 0.0321 {'t': 'AGREES', '2se': 'AGREES'} left []
+   c     rho 0.946 d +0.0040 tSE 0.0420 2SE 0.0343 {'t': 'AGREES', '2se': 'AGREES'}
+   d     rho 0.940 d +0.0034 tSE 0.0415 2SE 0.0339 {'t': 'AGREES', '2se': 'AGREES'}
+A0_t3 M 0.061 W 0.060 Wdev 0.590 Wex 0.435 exc +0.155 (2SE 0.079)
+   a     rho nan d +0.0033 tSE 0.0245 2SE 0.0200 {'t': 'AGREES', '2se': 'AGREES'}
+   b     rho 0.897 d +0.0185 tSE 0.0608 2SE 0.0497 {'t': 'AGREES', '2se': 'AGREES'}
+   b_out rho 0.897 d +0.0185 tSE 0.0608 2SE 0.0497 {'t': 'AGREES', '2se': 'AGREES'} left []
+   c     rho 0.912 d +0.0393 tSE 0.0672 2SE 0.0549 {'t': 'AGREES', '2se': 'AGREES'}
+   d     rho 0.898 d +0.0186 tSE 0.0615 2SE 0.0502 {'t': 'AGREES', '2se': 'AGREES'}
+A0_t4 M 0.100 W 0.099 Wdev 0.747 Wex 0.526 exc +0.221 (2SE 0.161)
+   a     rho nan d -0.2166 tSE 0.0964 2SE 0.0836 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   b     rho 0.776 d -0.1562 tSE 0.0910 2SE 0.0789 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   b_out rho 0.846 d -0.0167 tSE 0.0827 2SE 0.0717 {'t': 'AGREES', '2se': 'AGREES'} left [28, 29, 30, 31]
+   c     rho 0.884 d +0.0501 tSE 0.1046 2SE 0.0907 {'t': 'AGREES', '2se': 'AGREES'}
+   d     rho 0.872 d +0.0291 tSE 0.0958 2SE 0.0831 {'t': 'AGREES', '2se': 'AGREES'}
+A1_t1 M 0.011 W 0.010 Wdev 0.263 Wex 0.250 exc +0.013 (2SE 0.033)
+   b     rho 0.907 d +0.0034 tSE 0.0296 2SE 0.0242 {'t': 'AGREES', '2se': 'AGREES'}
+   b_out rho 0.907 d +0.0034 tSE 0.0296 2SE 0.0242 {'t': 'AGREES', '2se': 'AGREES'} left []
+   c     rho 0.950 d +0.0080 tSE 0.0345 2SE 0.0282 {'t': 'AGREES', '2se': 'AGREES'}
+   d     rho 0.927 d +0.0056 tSE 0.0318 2SE 0.0260 {'t': 'AGREES', '2se': 'AGREES'}
+A1_t3 M 0.132 W 0.128 Wdev 0.587 Wex 0.368 exc +0.219 (2SE 0.076)
+   a     rho nan d +0.0256 tSE 0.0364 2SE 0.0297 {'t': 'AGREES', '2se': 'AGREES'}
+   b     rho 0.855 d +0.0158 tSE 0.0396 2SE 0.0324 {'t': 'AGREES', '2se': 'AGREES'}
+   b_out rho 0.855 d +0.0158 tSE 0.0396 2SE 0.0324 {'t': 'AGREES', '2se': 'AGREES'} left []
+   c     rho 0.889 d +0.0691 tSE 0.0533 2SE 0.0435 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   d     rho 0.872 d +0.0433 tSE 0.0452 2SE 0.0369 {'t': 'AGREES', '2se': 'DIFFERS'}
+A1_t4 M 0.222 W 0.214 Wdev 0.717 Wex 0.388 exc +0.329 (2SE 0.170)
+   a     rho nan d -0.2060 tSE 0.1109 2SE 0.0962 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   b     rho 0.715 d -0.2049 tSE 0.1629 2SE 0.1413 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   b_out rho 0.776 d -0.0572 tSE 0.1022 2SE 0.0887 {'t': 'AGREES', '2se': 'AGREES'} left [28, 29, 30, 31]
+   c     rho 0.840 d +0.0740 tSE 0.0938 2SE 0.0813 {'t': 'AGREES', '2se': 'AGREES'}
+   d     rho 0.814 d +0.0229 tSE 0.0879 2SE 0.0762 {'t': 'AGREES', '2se': 'AGREES'}
+A2_t1 M 0.006 W 0.006 Wdev 0.264 Wex 0.250 exc +0.014 (2SE 0.026)
+   b     rho 0.895 d +0.0029 tSE 0.0180 2SE 0.0147 {'t': 'AGREES', '2se': 'AGREES'}
+   b_out rho 0.895 d +0.0029 tSE 0.0180 2SE 0.0147 {'t': 'AGREES', '2se': 'AGREES'} left []
+   c     rho 0.937 d +0.0076 tSE 0.0229 2SE 0.0187 {'t': 'AGREES', '2se': 'AGREES'}
+   d     rho 0.923 d +0.0061 tSE 0.0211 2SE 0.0172 {'t': 'AGREES', '2se': 'AGREES'}
+A2_t3 M 0.241 W 0.255 Wdev 0.522 Wex 0.279 exc +0.244 (2SE 0.080)
+   a     rho nan d +0.0566 tSE 0.0176 2SE 0.0144 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   b     rho 0.866 d +0.0476 tSE 0.0520 2SE 0.0425 {'t': 'AGREES', '2se': 'DIFFERS'}
+   b_out rho 0.866 d +0.0476 tSE 0.0520 2SE 0.0425 {'t': 'AGREES', '2se': 'DIFFERS'} left []
+   c     rho 0.898 d +0.1010 tSE 0.0609 2SE 0.0498 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   d     rho 0.863 d +0.0435 tSE 0.0523 2SE 0.0427 {'t': 'AGREES', '2se': 'DIFFERS'}
+A2_t4 M 0.428 W 0.432 Wdev 0.648 Wex 0.312 exc +0.336 (2SE 0.180)
+   a     rho nan d -0.2477 tSE 0.1186 2SE 0.1028 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   b     rho 0.713 d -0.2310 tSE 0.1694 2SE 0.1469 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   b_out rho 0.777 d -0.0668 tSE 0.0742 2SE 0.0644 {'t': 'AGREES', '2se': 'DIFFERS'} left [28, 29, 30, 31]
+   c     rho 0.835 d +0.0590 tSE 0.0556 2SE 0.0483 {'t': 'DIFFERS', '2se': 'DIFFERS'}
+   d     rho 0.814 d +0.0155 tSE 0.0455 2SE 0.0395 {'t': 'AGREES', '2se': 'AGREES'}
+uniform A0_t3 NOT UNIFORM p 6.196e-13 outlying [21, 22, 24] r_pool 0.874
+uniform A0_t4 NOT UNIFORM p 5.592e-24 outlying [22, 23, 24, 25, 26] r_pool 0.826
+uniform A1_t3 NOT UNIFORM p 0.007997 outlying [24] r_pool 0.838
+uniform A1_t4 NOT UNIFORM p 5.042e-15 outlying [22, 24, 25, 26] r_pool 0.790
+uniform A2_t3 NOT UNIFORM p 0.01284 outlying [21] r_pool 0.840
+uniform A2_t4 NOT UNIFORM p 8.977e-09 outlying [20, 24, 25, 26] r_pool 0.809

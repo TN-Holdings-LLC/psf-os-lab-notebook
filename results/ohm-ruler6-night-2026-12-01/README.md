@@ -146,9 +146,10 @@ carry `readout_differs` on fez (4 readout circuits on 11-26, 6 tonight).
 - Essence: on ibm_fez the raw W is 0.16 to 0.34 above the exact value at 3 and 4 cycles. Putting the readout's half
   back ((de)) brought the window to the exact value within the t width in six of six cells at t >= 3, but the widths
   are wide tonight (0.04 to 0.09). Read with 11-26 (beside), (de) at t = 3 keeps about +0.04 in A1 and A2 (3.3 and 3.0
-  shot errors); on kingston the same pooled value is −0.004 and +0.013. The circuit's total (a') stays on the positive
-  side at t = 3 in every arm on both devices. Physical 101 to 104 sat low on the t = 4 mirror again, the fourth fez
-  night in a row. 48 s charged.
+  shot errors); on kingston the same pooled value (a pooling chosen after the data) is −0.004 and +0.013. The
+  circuit's total (a') stays on the positive side at t = 3 in every arm on both devices. On the t = 4 |0> mirror,
+  physical 102 and 104 sat below tau on the fourth fez night in a row, and all four of 101 to 104 on the third (on
+  11-24, 101 and 103 did not). 48 s charged.
 
 ## Limits
 
@@ -161,9 +162,19 @@ carry `readout_differs` on fez (4 readout circuits on 11-26, 6 tonight).
   in them.
 - The rulers' readings of the kind of shrink are readings of their directions; nothing here measures the noise.
 
-## Independent check
+## Independent check (home VS, 2026-12-01)
 
-Not yet done: the home VS, with `tools/ohm_ruler_verify.py` (to be added here when it reports).
+Re-counted with `tools/ohm_ruler_verify.py` on the home VS's machine (qiskit, Aer and numpy; not the notebook's scoring
+tools): every value and word of `or6/scores3.json` (largest difference 5.6e-17) and `or6/scores5.json` (difference 0)
+agrees, no word differs, and all 126 rows of `or6/qubits.csv`; OR6-1 and OR6-2 HELD (score5's OR5-2 field set apart as
+not this night's prediction); the sent circuits (175, the readout pubs at 0, 1 and 171 to 174), the device fixed on
+ibm_fez, the answers by label (byte for byte the 11-26 file) agree; reproduce SAME for nights 6 and 4; the four-night
+side-by-side table rebuilds byte for byte. The two range sentences that check_readme_numbers reads against the wrong
+column agree with `side_by_side/pooled.csv`. One sentence of the Essence was corrected after its note (on 11-24,
+101 and 103 were not below tau), and the kingston pooling there is marked as chosen after the data. As on 11-30,
+tonight's queue would have led the pick rule to the same device, so the record's files alone cannot tell the fixed
+device from a pick; the run script is kept at `notes/ohm_ruler67_2026-11-30/run_ohm_ruler6_night_2026-12-01.sh`.
+Report and output: `notes/verify_2026-12-01/`.
 
 ## Reproduce
 
