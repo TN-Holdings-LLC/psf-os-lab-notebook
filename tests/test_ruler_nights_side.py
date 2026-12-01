@@ -156,6 +156,7 @@ def test_kingston_two_nights_counts_and_pooled(tmp_path):
     assert c and c["rows"] > 0 and 0 <= c["beyond"] <= c["rows"] and c["median_ratio"] > 0
     md = (out / "summary.md").read_text(encoding="utf-8")
     assert "every row:" in md and "rows without readout_differs:" in md
+    assert RNS.NOISE_ONLY_NOTE in md                                     # home, 2026-12-01: the beside note
     pooled = list(csv.DictReader(open(out / "pooled.csv", encoding="utf-8")))
     assert list(pooled[0]) == ["group", "cell", "ruler", "source", "nights", "d_pooled", "d_pooled_se",
                                "d_pooled_over_se", "night_diff_over_se", "chi2_p", "counted", "readout_differs"]

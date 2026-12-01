@@ -155,6 +155,11 @@ def label_groups(nights):
 
 LEVEL = 0.05
 COUNTED_RULERS = ("a", "b", "c", "d", "d1", "e", "de", "a_prime")   # home, 2026-12-01: the original rulers only
+# home, 2026-12-01: a beside note under the counting, from notes/dry7_2026-12-01/ (not a threshold, not a test)
+NOISE_ONLY_NOTE = ("Guide for shot noise alone (beside; not a threshold and not a test; notes/dry7_2026-12-01/): two "
+                   "noise-free runs of the seventh night's job, read as two nights, set on average about 0.6 of the 9 "
+                   "cells beyond the shot error, none in about half the pairs; the rows come in blocks of 6 to 8, since "
+                   "every counted ruler of a cell shares the raw W's shot noise.")
 
 
 def chi2_sf(x, k):
@@ -300,6 +305,7 @@ def summary_md(groups, not_read):
                     lines.append(f"- {name}: {c['beyond']} of {c['rows']} (cell, ruler) with the night difference "
                                  f"beyond the shot error (p < {LEVEL}); median night difference / shot error "
                                  f"{c['median_ratio']:.2f}.")
+            lines += ["", NOISE_ONLY_NOTE]
             lines.append("")
     if not_read:
         lines += ["## Not read", ""] + [f"- {n['night']}: {n['not_read']}" for n in not_read] + [""]
