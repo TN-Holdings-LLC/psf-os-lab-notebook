@@ -22,10 +22,11 @@ the sixth night's beside note.
 
 - **t = 3 and t = 4: as shot noise gives.** DIFFERS by the t quantile in 5.0% of the cells (24 of 480 at each t,
   counted rulers); the spread of d over the runs is 0.75 to 1.25 times its mean SE.
-- **t = 1: more than shot noise gives.** DIFFERS by the t quantile in 10.0% (36 of 360), by 2 SE in 18.3%. In A1
-  and A2 the spread of d over the runs is 1.50 and 1.34 times the mean SE (A0: 0.77): there the SE is smaller than
-  the spread. With 20 runs the ratio itself is uncertain by about 16%.
-- The mean d is within 0.002 of zero in every cell: no bias, only a too small SE at t = 1 in A1 and A2.
+- **t = 1: more DIFFERS in these 20 runs.** DIFFERS by the t quantile in 10.0% (36 of 360), by 2 SE in 18.3%. In
+  A1 and A2 the spread of d over the runs is 1.50 and 1.34 times the mean SE (A0: 0.77). With 20 runs the ratio
+  itself is uncertain by about 16%, and the DIFFERS come in whole cells (only 3 cells a run at t = 1), so the 10% is
+  not 360 independent counts. See "Read again" below: 500 runs do not show a short SE.
+- The mean d is within 0.002 of zero in every cell: no bias.
 - Without noise every mirror reads 1 (rho = 1), so every ruler of a cell reads the same d and the same word; the
   DIFFERS come in whole cells. The reference's shot noise is not the cause: the mirrors carry none here, and it is in
   the SE already (m_se for (c), (d); extra_var for (e), (de)).
@@ -34,9 +35,12 @@ the sixth night's beside note.
   66, because a cell's rulers move together. This is the noise-only yardstick for two nights' tables.
 - The night itself (2026-11-30): t = 1, 8 of 18 counted rulers DIFFER; t = 3, 20 of 24; t = 4, 8 of 24.
 
-## A guess, not measured
+## Read again (added 2026-12-01, after workplace Claude's check)
 
-- Where the t = 1 SE may come short: the window's pair values are taken from the same circuit's shots and are
-  correlated, while the SE treats them as independent; at t = 1 the window barely shrinks and the correlation weighs
-  more. This has not been measured; a check would compare, on these runs, the SE with the spread of the pair values'
-  sum over runs.
+- Workplace Claude ran the t = 1 circuits alone 500 times (statevector, other seeds): the spread of d over its SE
+  was 1.05 (about +-0.03) in all three arms, and 62 of 1,500 cells (4.1%) DIFFERED. Its own 20 runs gave 0.88 and
+  1.08 in A1 and A2; with these 20 runs together (40), 1.20 and 1.21.
+- So a short SE at t = 1 is not seen with shot noise alone; the 1.50 and 1.34 here sit within what 20 runs can give.
+  The guess this README first made (correlated pair values making the SE short) is withdrawn: 500 runs do not need it.
+- What stays: shot noise alone gives about 5% DIFFERS per cell, in whole cells, and two runs side by side give about
+  11% of (cell, ruler) with p < 0.05 here (clumped by cell). The night's t = 1 (8 of 18) is read against that.
