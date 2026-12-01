@@ -14,6 +14,8 @@ paper 12 (the cut of 2026-11-29).
   go together: building the check circuits (mirrors, readout pairs, rulers) beside the user's own, and recounting
   from raw counts. It does not check a job after the fact: the check circuits have to be in the same job.
   Licence AGPL-3.0 with the CLA; its own repository, TN-Holdings-LLC/psf-verify (the owner, 2026-12-01).
+  The repository was created on 2026-12-01 as private, with the workplace's first build (42eacf0); it is made public
+  with psf-os 0.4.
 
 ## README: collaboration on other architectures (to be added in 0.4; the owner, 2026-11-30)
 
