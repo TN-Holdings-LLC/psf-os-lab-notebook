@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these records, please cite the synthesis paper below."
+title: psf-os-lab-notebook
+abstract: "Declared, raw device tests of psf-os on IBM Heron: declarations, raw counts, scores and sealed answers."
+type: dataset
+authors:
+  - name: "TN Holdings"
+license: Apache-2.0
+repository-code: "https://github.com/TN-Holdings-LLC/psf-os-lab-notebook"
+preferred-citation:
+  type: generic
+  title: "What a User-Side Layer Can Know Without the Calibration Map: Declared Tests on IBM Heron Devices, 2026"
+  authors:
+    - name: "TN Holdings"
+  year: 2026
+  doi: 10.5281/zenodo.24641066
+  publisher:
+    name: Zenodo
