@@ -6,7 +6,7 @@
 #
 #   -PsfOs    a psf-os checkout at e652257 (0.3.3), or an unpacked copy holding psf_os/; put first on PYTHONPATH
 #   -Venv     the venv to use (made when missing); default: .venv-vs beside the notebook folder ($PSScriptRoot\..\..)
-#   -Install  install the pinned packages into the venv (only when asked, or when the venv was just made)
+#   -Install  install the pinned packages ($Pins below) into the venv (only when asked, or when the venv was just made)
 #   -Job      a job folder (job/circuits.qpy, job/manifest.json): tools/heaviest_circuit_time.py is run on it last
 #
 # pip's certificate is passed for this call only (PIP_CONFIG_FILE=NUL and --use-feature=truststore, as on 2026-11-26);
@@ -23,7 +23,10 @@ param(
 $ErrorActionPreference = "Stop"
 $Notebook = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 if (-not $Venv) { $Venv = Join-Path (Split-Path $Notebook -Parent) ".venv-vs" }
-$Pins = @("qiskit==2.5.2", "qiskit-aer==0.17.2", "numpy==2.5.3", "pytest")
+# Pins: the versions of the fresh venv of 2026-12-01 (sono4's try; home decided on qiskit-aer 0.18). A dry run's raw
+# counts may change with the Aer version even for the same seed (a guess, not measured): write the Aer version in
+# every dry run's record.
+$Pins = @("qiskit==2.6.2", "qiskit-aer==0.18.4", "numpy==2.5.5", "pytest")
 $PsfOsCommit = "e652257"
 $PsfOsVersion = "0.3.3"
 
