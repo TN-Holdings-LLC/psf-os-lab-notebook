@@ -26,7 +26,10 @@ if (-not $Venv) { $Venv = Join-Path (Split-Path $Notebook -Parent) ".venv-vs" }
 # Pins: the versions of the fresh venv of 2026-12-01 (sono4's try; home decided on qiskit-aer 0.18). A dry run's raw
 # counts may change with the Aer version even for the same seed (a guess, not measured): write the Aer version in
 # every dry run's record.
-$Pins = @("qiskit==2.6.2", "qiskit-aer==0.18.4", "numpy==2.5.5", "pytest")
+# numpy follows the venv's Python (sono7): numpy 2.5 needs Python 3.12 or later. On the desk (Python 3.11) numpy is
+# 2.4.6; when the desk gives a number, its record writes the numpy version too.
+$Pins = @("qiskit==2.6.2", "qiskit-aer==0.18.4", "pytest")
+$NumpyFor = @{ "3.11" = "numpy==2.4.6" }               # 3.12 and later: numpy==2.5.5
 $PsfOsCommit = "e652257"
 $PsfOsVersion = "0.3.3"
 
@@ -39,6 +42,14 @@ if (-not (Test-Path $Py)) {
     $made = $true
 }
 if ($Install -or $made) {
+    $pyver = (& $Py -c "import sys; print('%d.%d' % sys.version_info[:2])").Trim()
+    $major, $minor = $pyver.Split(".") | ForEach-Object { [int]$_ }
+    if ($major -lt 3 -or ($major -eq 3 -and $minor -lt 11)) {
+        throw "vs_start: the venv's Python is $pyver; Python 3.11 or later is needed (nothing installed)"
+    }
+    $numpy = if ($NumpyFor.ContainsKey($pyver)) { $NumpyFor[$pyver] } else { "numpy==2.5.5" }
+    $Pins = $Pins + @($numpy)
+    Write-Host "vs_start: Python $pyver -> installing $($Pins -join ', ')"
     $old = $env:PIP_CONFIG_FILE
     $env:PIP_CONFIG_FILE = "NUL"                       # this call only: no pip.ini is read
     try {
