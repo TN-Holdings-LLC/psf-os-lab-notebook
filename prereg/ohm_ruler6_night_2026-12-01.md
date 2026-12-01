@@ -1,7 +1,7 @@
-# Ohm with rulers inside the circuit, the sixth night, YYYY-MM-DD (Heron) — DRAFT, not declared
+# Ohm with rulers inside the circuit, the sixth night, 2026-12-01 (Heron)
 
-Draft by the workplace (2026-11-30; three additions 2026-12-01) for home to declare; the date is filled in on the day
-it runs. **The seventh night (2026-11-30, ibm_kingston) ran first**; neither night's reading depends on the order. The
+Drafted by the workplace (2026-11-30; three additions 2026-12-01) and declared by home on 2026-12-01, with the date
+filled in and rule 6 run again at home (below); no other word changed except this sentence. **The seventh night (2026-11-30, ibm_kingston) ran first**; neither night's reading depends on the order. The
 owner's decision
 of 2026-11-29: **two more device nights, then stop** — the sixth fixed on ibm_fez, the seventh fixed on ibm_kingston,
 both with the fifth night's design (`prereg/ohm_ruler5_night_2026-11-27.md`, 75787d8c) unchanged; whatever they show,
@@ -275,7 +275,8 @@ would have chosen from tonight's queue; it is used neither in any verdict nor in
 the next line. If ibm_fez does not build, or check5 is not ALL PASS, no run (no other device). Rule 6: before the push, this block was
 run word for word on a try-build (`tools/procedure_dry.py`, the 11-26 ibm_fez record, the sealed 9-pair answers):
 `notes/ohm_ruler67_2026-11-30/procedure_dry_night6_workplace.txt`; again on 2026-12-01 with the `pick` line added
-(PASS 4, FAIL 0, SKIPPED 3): `notes/ohm_ruler67_2026-11-30/procedure_dry_night6_workplace_2026-12-01.txt`. The run script is home's 11-27 form (it checks out the
+(PASS 4, FAIL 0, SKIPPED 3): `notes/ohm_ruler67_2026-11-30/procedure_dry_night6_workplace_2026-12-01.txt`. Again at home on the declared text:
+`notes/ohm_ruler67_2026-11-30/procedure_dry_night6_home.txt`. The run script is home's 11-27 form (it checks out the
 declaring commit and checks psf-os e652257) with the device fixed and "no run if it does not build" added, made by home
 on the day; the workplace's `notes/ohm_ruler67_2026-11-30/run_ohm_ruler6_night_DRAFT.sh` is kept for reference only.
 
