@@ -17,7 +17,7 @@ beside the sixth night's draft.
 - The heaviest circuit, timed first: pub 96, 22 qubits after compaction, 2,951 operations, **1.7 s** for 1000 shots on
   the workplace's cloud workspace (2 CPUs); the job holds 69 circuits of 22 qubits, 51 of 16 and 51 of 4. One run
   (sample and score) took 54 to 82 s; the 20 runs, about 20 minutes.
-- `run20.sh` (the runs), `dry7_noise_free.py` (the counting, below), `dry7.json` (its output), `scores_dry7.tar.gz`
+- `run20.sh` (the runs), `dry7_noise_free.py` (the counting, below), `dry7.json` (its output, to 3 decimals), `resample_t1.py` (section 4), `scores_dry7.tar.gz`
   (each run's scores3.json, scores5.json, qubits.csv and score.txt). The raw counts travel in the take-home ZIP.
 
 ## What noise-free means for the rulers
@@ -65,6 +65,26 @@ cells DIFFER, and no t = 1 d reached +0.010 in 60 cells. The raw W's shot noise 
 on a device, the mirrors' and the readout's shot noise in m_se and extra_var), so the 11-30 pattern is not what shot
 noise alone readily gives; its cause is to be looked for elsewhere (guess, not measured: a device effect at t = 1 that
 the rulers do not carry). Nothing here judges the 11-30 words.
+
+## 4. t = 1 again, 500 shot seeds (added the same day)
+
+The workplace VS ran the same check on its own (20 noise-free runs of the circuits as sent, Aer MPS, other seeds;
+branch `noiseless-dry-2026-12-01`) and found at t = 1 the SD of d over the runs larger than the SE in A1 and A2 (1.50
+and 1.34; here 0.88 and 1.08), with DIFFERS in 10 % of the t = 1 cells. With 20 runs that ratio is known to about
++-0.16, so the two sets disagree by about their scatter. To settle it, `resample_t1.py` sampled only the t = 1 pubs
+(51 of them; ruler (d), no noise) again for 500 seeds, the other pubs keeping one run's counts:
+
+| cell | SD of d over 500 runs / mean SE | DIFFERS, t quantile |
+|---|---|---|
+| A0 t = 1 | 1.05 (+-0.03) | 17 of 500 (3.4 %) |
+| A1 t = 1 | 1.06 (+-0.03) | 20 of 500 (4.0 %) |
+| A2 t = 1 | 1.05 (+-0.03) | 25 of 500 (5.0 %) |
+
+- 62 of 1500 t = 1 cells DIFFER (4.1 %). The SD of d / se over the 1500 cells is 1.17, close to the 1.22 of a t
+  distribution with 6 degrees of freedom (K = 7 pairs), as it should be when se is estimated from 7 pairs.
+- So the t = 1 SE is not short from shot noise alone, to a few per cent; the VS's 1.50 and 1.34 lie within what 20 runs
+  give. The pooled 40 runs (the VS's and the workplace's) give 1.20 and 1.21 in A1 and A2. The 11-30 t = 1 pattern
+  (section 3) stays unexplained by shot noise.
 
 ## Limits
 
