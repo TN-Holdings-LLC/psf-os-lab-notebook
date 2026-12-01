@@ -12,7 +12,12 @@ Per night (results/<night>, its scores folder being the one that holds scores3.j
                (d_pooled = sum d / n, d_pooled_se = sqrt(sum se^2) / n, d_pooled_over_se), the night difference over
                the shot error and analysis D's chi2 p (2026-12-01); at the group's end, with two nights or more,
                analysis D's two numbers: how many (cell, ruler) have p < 0.05 and the median night difference over
-               the shot error, once over every row and once without the readout_differs rows (home decides which)
+               the shot error, once over every row and once without the readout_differs rows (home decides which).
+               Home's decisions of 2026-12-01: only the original rulers are counted (COUNTED_RULERS: (a) to (d),
+               (d1), (e), (de), (a')); the tau and outside versions (b_out, b_tau, c_tau, d_tau, d1_tau) stay in the
+               table (column counted = no), since on a night with no qubit left out they repeat the original's value.
+               With three nights or more the night difference over the shot error is analysis D's SD of the nights'
+               d (ddof 1) over the median of their se; with two nights it stays |d1 - d2| / sqrt(se1^2 + se2^2).
   pooled.csv   one row per (group, cell, ruler, source): nights, d_pooled, d_pooled_se, d_pooled_over_se,
                readout_differs (the column names of workplace Claude's sixth-night draft)
 
@@ -146,6 +151,7 @@ def label_groups(nights):
 
 
 LEVEL = 0.05
+COUNTED_RULERS = ("a", "b", "c", "d", "d1", "e", "de", "a_prime")   # home, 2026-12-01: the original rulers only
 
 
 def chi2_sf(x, k):
@@ -178,7 +184,8 @@ def spread(rows):
     """For one (cell, ruler) over the group's nights: the pooled d (d_pooled = sum d / n, d_pooled_se =
     sqrt(sum se^2) / n, d_pooled_over_se) and analysis D's counting: chi2 = sum (d - weighted mean)^2 / se^2 with
     n - 1 degrees of freedom and its p (two nights: chi2 = (|d1 - d2| / sqrt(se1^2 + se2^2))^2), and ratio, the night
-    difference over the shot error (two nights: |d1 - d2| / sqrt(se1^2 + se2^2); more: sqrt(chi2 / (n - 1)))."""
+    difference over the shot error (two nights: |d1 - d2| / sqrt(se1^2 + se2^2); three or more: analysis D's SD of
+    the d (ddof 1) over the median se, as spread_d.py, home's decision of 2026-12-01)."""
     rows = [r for r in rows if r["d"] is not None]
     n = len(rows)
     out = dict(d_pooled=None, d_pooled_se=None, d_pooled_over_se=None, chi2=None, df=None, p=None, ratio=None)
@@ -195,13 +202,22 @@ def spread(rows):
     w = [1 / s ** 2 for s in ses]
     mean = sum(wi * r["d"] for wi, r in zip(w, rows)) / sum(w)
     chi2 = sum((r["d"] - mean) ** 2 / s ** 2 for r, s in zip(rows, ses))
-    out.update(chi2=chi2, df=n - 1, p=chi2_sf(chi2, n - 1), ratio=math.sqrt(chi2 / (n - 1)))
+    if n == 2:
+        ratio = abs(rows[0]["d"] - rows[1]["d"]) / math.sqrt(ses[0] ** 2 + ses[1] ** 2)
+    else:
+        mu = sum(r["d"] for r in rows) / n
+        sd = math.sqrt(sum((r["d"] - mu) ** 2 for r in rows) / (n - 1))
+        ss = sorted(ses)
+        med = ss[n // 2] if n % 2 else (ss[n // 2 - 1] + ss[n // 2]) / 2
+        ratio = sd / med
+    out.update(chi2=chi2, df=n - 1, p=chi2_sf(chi2, n - 1), ratio=ratio)
     return out
 
 
 def counts_line(rows):
-    """Analysis D's two numbers over a group's rows: how many (cell, ruler) have p < 0.05, and the median ratio."""
-    have = [r for r in rows if r["p"] is not None]
+    """Analysis D's two numbers over a group's rows: how many (cell, ruler) have p < 0.05, and the median ratio.
+    Only the original rulers (COUNTED_RULERS) are counted."""
+    have = [r for r in rows if r["p"] is not None and r["ruler"] in COUNTED_RULERS]
     if not have:
         return None
     ratios = sorted(r["ratio"] for r in have)
@@ -264,16 +280,18 @@ def summary_md(groups, not_read):
                 lines.append(f"| {cell} | {c['night']} | {_r3(c['M_ratio'])} | {_r3(c['W_ratio'])} | {c['uniform']} | "
                              f"{c['direction_rho_a']} | {c['direction_rho_a_prime']} | {dvd} | {c['left_out_at_tau']} |")
         lines += ["", "| cell | ruler | source | nights | d_pooled | d_pooled_se | d_pooled_over_se | "
-                  "night difference / shot error | chi2 p | readout_differs |", "|---|---|---|---|---|---|---|---|---|---|"]
+                  "night difference / shot error | chi2 p | readout_differs | counted |",
+                  "|---|---|---|---|---|---|---|---|---|---|---|"]
         f2 = lambda x: "" if x is None else f"{x:.2f}"
         for r in g["rows"]:
             lines.append(f"| {r['cell']} | {r['ruler']} | {r['source']} | {r['nights']} | {_r3(r['d_pooled'])} | "
                          f"{_r3(r['d_pooled_se'])} | {f2(r['d_pooled_over_se'])} | {f2(r['ratio'])} | {_r3(r['p'])} | "
-                         f"{'yes' if r['readout_differs'] else ''} |")
+                         f"{'yes' if r['readout_differs'] else ''} | {'yes' if r['ruler'] in COUNTED_RULERS else 'no'} |")
         lines.append("")
         if len(g["nights"]) >= 2:
             every, unmarked = counts_line(g["rows"]), counts_line([r for r in g["rows"] if not r["readout_differs"]])
-            lines += ["Analysis D's counting over this group (chi2 with nights - 1 degrees of freedom; no verdict):", ""]
+            lines += ["Analysis D's counting over this group (chi2 with nights - 1 degrees of freedom; the original "
+                      "rulers only, counted = yes; no verdict):", ""]
             for name, c in (("every row", every), ("rows without readout_differs", unmarked)):
                 if c:
                     lines.append(f"- {name}: {c['beyond']} of {c['rows']} (cell, ruler) with the night difference "
