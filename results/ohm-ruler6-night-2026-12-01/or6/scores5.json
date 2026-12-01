@@ -1,0 +1,1025 @@
+{
+ "device": "ibm_fez",
+ "calibration_time": "2026-12-01 10:55:54+01:00",
+ "copy_drow": 4,
+ "tau": 0.3,
+ "cells": {
+  "A0_t1_L": {
+   "K": 7,
+   "e": {
+    "rho": 0.9684999999999999,
+    "d": 0.00647171620325987,
+    "se": 0.01801433366249778,
+    "t_se": 0.04408107447213207,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de": {
+    "rho_q": [
+     0.9252859017622607
+    ],
+    "d": 0.0017700206884104072,
+    "se": 0.01640429643912768,
+    "t_se": 0.04014131338654544,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "SMALLER"
+  },
+  "A0_t3_L": {
+   "K": 7,
+   "e": {
+    "rho": 0.9812999999999998,
+    "d": 0.13231013706307906,
+    "se": 0.036661504064229626,
+    "t_se": 0.08971070044516989,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de": {
+    "rho_q": [
+     0.8545460783363293,
+     0.8773115182191558,
+     0.9009578236521397,
+     0.8905874465766964,
+     0.9210643300008963
+    ],
+    "d": 0.011319084211488735,
+    "se": 0.023242367494793095,
+    "t_se": 0.056874073259758705,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "a_prime": {
+    "kept": 16,
+    "of": 16,
+    "left_out": [],
+    "rho_mean": 0.8960571428571429,
+    "d": 0.003330013122843169,
+    "se": 0.010001974162766542,
+    "t_se": 0.02447483077628973,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "direction": {
+     "r_minus_rho": -0.02578653956518381,
+     "se": 0.011365288760934865,
+     "t_se": 0.027810861598007615,
+     "word": "NOT SEEN"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "against the dry runs: the gates shrank the signal less than the dry runs' gate noise, or not at all"
+   },
+   "de_vs_d": "SMALLER"
+  },
+  "A0_t4_L": {
+   "K": 9,
+   "e": {
+    "rho": 0.9814285714285713,
+    "d": 0.1962155557404426,
+    "se": 0.07492376362749059,
+    "t_se": 0.1727741989249933,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de": {
+    "rho_q": [
+     0.8477187033444525,
+     0.8699793100988092,
+     0.878763335602937,
+     0.8704205879918052,
+     0.8979331823693787,
+     0.8737433833798114,
+     0.8060856033945775
+    ],
+    "d": 0.010717820919731613,
+    "se": 0.03868447645485636,
+    "t_se": 0.08920640270489878,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "a_prime": {
+    "kept": 18,
+    "of": 22,
+    "left_out": [
+     28,
+     29,
+     30,
+     31
+    ],
+    "rho_mean": 0.8283875209353194,
+    "d": -0.03887279152140128,
+    "se": 0.019064639169867132,
+    "t_se": 0.04396305792571361,
+    "words": {
+     "t": "AGREES",
+     "2se": "DIFFERS"
+    },
+    "direction": {
+     "r_minus_rho": -0.009054396437596745,
+     "se": 0.011277227562040594,
+     "t_se": 0.02600528675806561,
+     "word": "NOT SEEN"
+    },
+    "expected": "MIXED",
+    "against_expectation": "within what the dry runs allow"
+   },
+   "de_vs_d": "SMALLER"
+  },
+  "A1_t1_L": {
+   "K": 7,
+   "e": {
+    "rho": 0.9684999999999999,
+    "d": 0.009938048528652607,
+    "se": 0.014995837153552034,
+    "t_se": 0.036694813514741825,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de": {
+    "rho_q": [
+     0.9126390305043939
+    ],
+    "d": 0.003988319591656226,
+    "se": 0.012326080498560531,
+    "t_se": 0.03016191897997762,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "SMALLER"
+  },
+  "A1_t3_L": {
+   "K": 7,
+   "e": {
+    "rho": 0.9812999999999998,
+    "d": 0.19581842778598163,
+    "se": 0.03495620885401906,
+    "t_se": 0.08553784306578464,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de": {
+    "rho_q": [
+     0.8257263469213029,
+     0.8642968240136024,
+     0.8742568272538682,
+     0.8630223056213553,
+     0.892467926594564
+    ],
+    "d": 0.038090099503851386,
+    "se": 0.016826101949021687,
+    "t_se": 0.04117347146925607,
+    "words": {
+     "t": "AGREES",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "a_prime": {
+    "kept": 16,
+    "of": 16,
+    "left_out": [],
+    "rho_mean": 0.8697797619047619,
+    "d": 0.02560521684104817,
+    "se": 0.014855216305479606,
+    "t_se": 0.0363507142995086,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "direction": {
+     "r_minus_rho": -0.03185424593107168,
+     "se": 0.010856404678118613,
+     "t_se": 0.026565622247356247,
+     "word": "WINDOW SHRINKS MORE"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "against the dry runs: the gates shrank the signal less than the dry runs' gate noise, or not at all"
+   },
+   "de_vs_d": "SMALLER"
+  },
+  "A1_t4_L": {
+   "K": 9,
+   "e": {
+    "rho": 0.9814285714285713,
+    "d": 0.30412535889527015,
+    "se": 0.07918852584450047,
+    "t_se": 0.18260874059741808,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de": {
+    "rho_q": [
+     0.7970796697946825,
+     0.8077134392840075,
+     0.8091430652239442,
+     0.827424316780695,
+     0.8411037391428003,
+     0.8122884339937385,
+     0.7437378570437301
+    ],
+    "d": 0.0009722594518572306,
+    "se": 0.03808180844089194,
+    "t_se": 0.08781665026469682,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "a_prime": {
+    "kept": 18,
+    "of": 22,
+    "left_out": [
+     28,
+     29,
+     30,
+     31
+    ],
+    "rho_mean": 0.7933187593293625,
+    "d": 0.00463076184975623,
+    "se": 0.024394944614645597,
+    "t_se": 0.05625474228137275,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "direction": {
+     "r_minus_rho": -0.013972656146002417,
+     "se": 0.013652832244356544,
+     "t_se": 0.03148343115548619,
+     "word": "NOT SEEN"
+    },
+    "expected": "MIXED",
+    "against_expectation": "within what the dry runs allow"
+   },
+   "de_vs_d": "SMALLER"
+  },
+  "A2_t1_L": {
+   "K": 7,
+   "e": {
+    "rho": 0.9684999999999999,
+    "d": 0.01082306954790179,
+    "se": 0.011033095010581653,
+    "t_se": 0.026997983490893305,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de": {
+    "rho_q": [
+     0.9083842799168202
+    ],
+    "d": 0.00444874810977665,
+    "se": 0.007913142294992992,
+    "t_se": 0.01936345919584785,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "de_vs_d": "SMALLER"
+  },
+  "A2_t3_L": {
+   "K": 7,
+   "e": {
+    "rho": 0.9812999999999998,
+    "d": 0.2197093828411754,
+    "se": 0.03700121365137791,
+    "t_se": 0.09054196980492174,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de": {
+    "rho_q": [
+     0.829821366319282,
+     0.8505039682447108,
+     0.8736918793258869,
+     0.8457023708137514,
+     0.8747496784795065
+    ],
+    "d": 0.03317022703209475,
+    "se": 0.020427242707915145,
+    "t_se": 0.04998546290626836,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "a_prime": {
+    "kept": 16,
+    "of": 16,
+    "left_out": [],
+    "rho_mean": 0.8794095238095238,
+    "d": 0.05655398303887428,
+    "se": 0.007184275937988291,
+    "t_se": 0.017579923220257348,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "direction": {
+     "r_minus_rho": -0.05087891849731764,
+     "se": 0.018923738433984413,
+     "t_se": 0.04630638794795986,
+     "word": "WINDOW SHRINKS MORE"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de_vs_d": "SMALLER"
+  },
+  "A2_t4_L": {
+   "K": 9,
+   "e": {
+    "rho": 0.9814285714285713,
+    "d": 0.30950373761996935,
+    "se": 0.0825898468952733,
+    "t_se": 0.19045218694050023,
+    "words": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "expected": "EXPECTED TO DIFFER",
+    "against_expectation": "as the dry runs expect under gate noise or damping"
+   },
+   "de": {
+    "rho_q": [
+     0.7805040038334204,
+     0.8180186428193431,
+     0.8396874418496444,
+     0.8292107693463707,
+     0.8222794537138819,
+     0.8277846942291215,
+     0.7242596219588664
+    ],
+    "d": -0.011643264713935139,
+    "se": 0.019562657749869008,
+    "t_se": 0.04511148877119793,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "expected": "EXPECTED TO AGREE",
+    "against_expectation": "as the dry runs expect"
+   },
+   "a_prime": {
+    "kept": 18,
+    "of": 22,
+    "left_out": [
+     28,
+     29,
+     30,
+     31
+    ],
+    "rho_mean": 0.7967981445681246,
+    "d": -0.006033069060697832,
+    "se": 0.024257859239277858,
+    "t_se": 0.05593862340577474,
+    "words": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "direction": {
+     "r_minus_rho": 0.0026050078179429403,
+     "se": 0.009799968077321029,
+     "t_se": 0.022598726386302292,
+     "word": "NOT SEEN"
+    },
+    "expected": "MIXED",
+    "against_expectation": "within what the dry runs allow"
+   },
+   "de_vs_d": "SMALLER"
+  }
+ },
+ "direction": {
+  "A0_t3_L": {
+   "judged_a_prime": {
+    "r_minus_rho": -0.02578653956518381,
+    "se": 0.011365288760934865,
+    "t_se": 0.027810861598007615,
+    "word": "NOT SEEN"
+   },
+   "beside_a": {
+    "r_minus_rho": -0.02578653956518381,
+    "se": 0.011365288760934825,
+    "t_se": 0.027810861598007518,
+    "word": "NOT SEEN"
+   }
+  },
+  "A0_t4_L": {
+   "judged_a_prime": {
+    "r_minus_rho": -0.009054396437596745,
+    "se": 0.011277227562040594,
+    "t_se": 0.02600528675806561,
+    "word": "NOT SEEN"
+   },
+   "beside_a": {
+    "r_minus_rho": 0.05831830968290778,
+    "se": 0.02082782178650343,
+    "t_se": 0.04802895703967691,
+    "word": "WINDOW SHRINKS LESS"
+   }
+  },
+  "A1_t3_L": {
+   "judged_a_prime": {
+    "r_minus_rho": -0.03185424593107168,
+    "se": 0.010856404678118613,
+    "t_se": 0.026565622247356247,
+    "word": "WINDOW SHRINKS MORE"
+   },
+   "beside_a": {
+    "r_minus_rho": -0.03185424593107168,
+    "se": 0.010856404678118603,
+    "t_se": 0.026565622247356223,
+    "word": "WINDOW SHRINKS MORE"
+   }
+  },
+  "A1_t4_L": {
+   "judged_a_prime": {
+    "r_minus_rho": -0.013972656146002417,
+    "se": 0.013652832244356544,
+    "t_se": 0.03148343115548619,
+    "word": "NOT SEEN"
+   },
+   "beside_a": {
+    "r_minus_rho": 0.05849888096113777,
+    "se": 0.013120942840251447,
+    "t_se": 0.030256894189619837,
+    "word": "WINDOW SHRINKS LESS"
+   }
+  },
+  "A2_t3_L": {
+   "judged_a_prime": {
+    "r_minus_rho": -0.05087891849731764,
+    "se": 0.018923738433984413,
+    "t_se": 0.04630638794795986,
+    "word": "WINDOW SHRINKS MORE"
+   },
+   "beside_a": {
+    "r_minus_rho": -0.05087891849731761,
+    "se": 0.0189237384339844,
+    "t_se": 0.046306387947959826,
+    "word": "WINDOW SHRINKS MORE"
+   }
+  },
+  "A2_t4_L": {
+   "judged_a_prime": {
+    "r_minus_rho": 0.0026050078179429403,
+    "se": 0.009799968077321029,
+    "t_se": 0.022598726386302292,
+    "word": "NOT SEEN"
+   },
+   "beside_a": {
+    "r_minus_rho": 0.0808105597934749,
+    "se": 0.014309329400149803,
+    "t_se": 0.032997313596745445,
+    "word": "WINDOW SHRINKS LESS"
+   }
+  }
+ },
+ "tau_beside": {
+  "A0_t3_L": {
+   "0.2": {
+    "a_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "b_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "left_out": []
+   },
+   "0.3": {
+    "a_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "b_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "left_out": []
+   },
+   "0.4": {
+    "a_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "b_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "left_out": []
+   }
+  },
+  "A0_t4_L": {
+   "0.2": {
+    "a_prime": {
+     "t": "AGREES",
+     "2se": "DIFFERS"
+    },
+    "b_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "left_out": [
+     28,
+     29,
+     30,
+     31
+    ]
+   },
+   "0.3": {
+    "a_prime": {
+     "t": "AGREES",
+     "2se": "DIFFERS"
+    },
+    "b_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "left_out": [
+     28,
+     29,
+     30,
+     31
+    ]
+   },
+   "0.4": {
+    "a_prime": {
+     "t": "AGREES",
+     "2se": "DIFFERS"
+    },
+    "b_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "left_out": [
+     28,
+     29,
+     30,
+     31
+    ]
+   }
+  },
+  "A1_t3_L": {
+   "0.2": {
+    "a_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "b_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "left_out": []
+   },
+   "0.3": {
+    "a_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "b_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "left_out": []
+   },
+   "0.4": {
+    "a_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "b_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "left_out": []
+   }
+  },
+  "A1_t4_L": {
+   "0.2": {
+    "a_prime": {
+     "t": "AGREES",
+     "2se": "DIFFERS"
+    },
+    "b_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "left_out": [
+     28,
+     30,
+     31
+    ]
+   },
+   "0.3": {
+    "a_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "b_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "left_out": [
+     28,
+     29,
+     30,
+     31
+    ]
+   },
+   "0.4": {
+    "a_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "b_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "left_out": [
+     14,
+     19,
+     28,
+     29,
+     30,
+     31
+    ]
+   }
+  },
+  "A2_t3_L": {
+   "0.2": {
+    "a_prime": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "b_prime": {
+     "t": "AGREES",
+     "2se": "DIFFERS"
+    },
+    "left_out": []
+   },
+   "0.3": {
+    "a_prime": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "b_prime": {
+     "t": "AGREES",
+     "2se": "DIFFERS"
+    },
+    "left_out": []
+   },
+   "0.4": {
+    "a_prime": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "b_prime": {
+     "t": "AGREES",
+     "2se": "DIFFERS"
+    },
+    "left_out": []
+   }
+  },
+  "A2_t4_L": {
+   "0.2": {
+    "a_prime": {
+     "t": "AGREES",
+     "2se": "DIFFERS"
+    },
+    "b_prime": {
+     "t": "DIFFERS",
+     "2se": "DIFFERS"
+    },
+    "left_out": [
+     28,
+     29,
+     30
+    ]
+   },
+   "0.3": {
+    "a_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "b_prime": {
+     "t": "AGREES",
+     "2se": "DIFFERS"
+    },
+    "left_out": [
+     28,
+     29,
+     30,
+     31
+    ]
+   },
+   "0.4": {
+    "a_prime": {
+     "t": "AGREES",
+     "2se": "AGREES"
+    },
+    "b_prime": {
+     "t": "AGREES",
+     "2se": "DIFFERS"
+    },
+    "left_out": [
+     28,
+     29,
+     30,
+     31
+    ]
+   }
+  }
+ },
+ "readout_beside": {
+  "12": {
+   "e_head": 0.962,
+   "e_tail": 0.97,
+   "tail_minus_head": 0.008000000000000007,
+   "tail_minus_head_se": 0.008171658338428011,
+   "e_s01c01_tail": 0.967,
+   "s01_minus_s00_tail": -0.0030000000000000027
+  },
+  "13": {
+   "e_head": 0.95,
+   "e_tail": 0.925,
+   "tail_minus_head": -0.02499999999999991,
+   "tail_minus_head_se": 0.010991041806853436,
+   "e_s01c01_tail": 0.933,
+   "s01_minus_s00_tail": 0.008000000000000007
+  },
+  "14": {
+   "e_head": 0.975,
+   "e_tail": 0.978,
+   "tail_minus_head": 0.0030000000000000027,
+   "tail_minus_head_se": 0.006811974750393605,
+   "e_s01c01_tail": 0.971,
+   "s01_minus_s00_tail": -0.007000000000000006
+  },
+  "15": {
+   "e_head": 0.988,
+   "e_tail": 0.99,
+   "tail_minus_head": 0.0020000000000000018,
+   "tail_minus_head_se": 0.004675467891024383,
+   "e_s01c01_tail": 0.99,
+   "s01_minus_s00_tail": 0.0
+  },
+  "16": {
+   "e_head": 0.945,
+   "e_tail": 0.944,
+   "tail_minus_head": -0.0010000000000000009,
+   "tail_minus_head_se": 0.010386962982508413,
+   "e_s01c01_tail": 0.955,
+   "s01_minus_s00_tail": 0.01100000000000001
+  },
+  "17": {
+   "e_head": 0.994,
+   "e_tail": 0.989,
+   "tail_minus_head": -0.0050000000000000044,
+   "tail_minus_head_se": 0.004110596063833078,
+   "e_s01c01_tail": 0.99,
+   "s01_minus_s00_tail": 0.0010000000000000009
+  },
+  "18": {
+   "e_head": 0.986,
+   "e_tail": 0.991,
+   "tail_minus_head": 0.0050000000000000044,
+   "tail_minus_head_se": 0.004780481147332352,
+   "e_s01c01_tail": 0.99,
+   "s01_minus_s00_tail": -0.0010000000000000009
+  },
+  "19": {
+   "e_head": 0.716,
+   "e_tail": 0.762,
+   "tail_minus_head": 0.04600000000000004,
+   "tail_minus_head_se": 0.021282622018914867,
+   "e_s01c01_tail": 0.736,
+   "s01_minus_s00_tail": -0.026000000000000023
+  },
+  "20": {
+   "e_head": 0.97,
+   "e_tail": 0.967,
+   "tail_minus_head": -0.0030000000000000027,
+   "tail_minus_head_se": 0.00786606636127614,
+   "e_s01c01_tail": 0.974,
+   "s01_minus_s00_tail": 0.007000000000000006
+  },
+  "21": {
+   "e_head": 0.987,
+   "e_tail": 0.984,
+   "tail_minus_head": -0.0030000000000000027,
+   "tail_minus_head_se": 0.005364046979660045,
+   "e_s01c01_tail": 0.984,
+   "s01_minus_s00_tail": 0.0
+  },
+  "22": {
+   "e_head": 0.987,
+   "e_tail": 0.988,
+   "tail_minus_head": 0.0010000000000000009,
+   "tail_minus_head_se": 0.004980060240599507,
+   "e_s01c01_tail": 0.992,
+   "s01_minus_s00_tail": 0.0040000000000000036
+  },
+  "23": {
+   "e_head": 0.986,
+   "e_tail": 0.987,
+   "tail_minus_head": 0.0010000000000000009,
+   "tail_minus_head_se": 0.005171170080358991,
+   "e_s01c01_tail": 0.979,
+   "s01_minus_s00_tail": -0.008000000000000007
+  },
+  "24": {
+   "e_head": 0.978,
+   "e_tail": 0.979,
+   "tail_minus_head": 0.0010000000000000009,
+   "tail_minus_head_se": 0.006511758595034065,
+   "e_s01c01_tail": 0.987,
+   "s01_minus_s00_tail": 0.008000000000000007
+  },
+  "25": {
+   "e_head": 0.981,
+   "e_tail": 0.974,
+   "tail_minus_head": -0.007000000000000006,
+   "tail_minus_head_se": 0.006649887217088726,
+   "e_s01c01_tail": 0.973,
+   "s01_minus_s00_tail": -0.0010000000000000009
+  },
+  "26": {
+   "e_head": 0.987,
+   "e_tail": 0.985,
+   "tail_minus_head": -0.0020000000000000018,
+   "tail_minus_head_se": 0.005270483848756208,
+   "e_s01c01_tail": 0.99,
+   "s01_minus_s00_tail": 0.0050000000000000044
+  },
+  "27": {
+   "e_head": 0.968,
+   "e_tail": 0.9650000000000001,
+   "tail_minus_head": -0.0029999999999998916,
+   "tail_minus_head_se": 0.008082511985762842,
+   "e_s01c01_tail": 0.967,
+   "s01_minus_s00_tail": 0.0019999999999998908
+  },
+  "28": {
+   "e_head": 0.985,
+   "e_tail": 0.985,
+   "tail_minus_head": 0.0,
+   "tail_minus_head_se": 0.005454356057317859,
+   "e_s01c01_tail": 0.983,
+   "s01_minus_s00_tail": -0.0020000000000000018
+  },
+  "29": {
+   "e_head": 0.98,
+   "e_tail": 0.968,
+   "tail_minus_head": -0.01200000000000001,
+   "tail_minus_head_se": 0.00713442359269479,
+   "e_s01c01_tail": 0.981,
+   "s01_minus_s00_tail": 0.013000000000000012
+  },
+  "30": {
+   "e_head": 0.8240000000000001,
+   "e_tail": 0.8160000000000001,
+   "tail_minus_head": -0.008000000000000007,
+   "tail_minus_head_se": 0.017851722605955987,
+   "e_s01c01_tail": 0.8280000000000001,
+   "s01_minus_s00_tail": 0.01200000000000001
+  },
+  "31": {
+   "e_head": 0.908,
+   "e_tail": 0.906,
+   "tail_minus_head": -0.0020000000000000018,
+   "tail_minus_head_se": 0.013313902508280582,
+   "e_s01c01_tail": 0.909,
+   "s01_minus_s00_tail": 0.0030000000000000027
+  },
+  "32": {
+   "e_head": 0.956,
+   "e_tail": 0.957,
+   "tail_minus_head": 0.0010000000000000009,
+   "tail_minus_head_se": 0.009224586711609365,
+   "e_s01c01_tail": 0.949,
+   "s01_minus_s00_tail": -0.008000000000000007
+  },
+  "33": {
+   "e_head": 0.99,
+   "e_tail": 0.983,
+   "tail_minus_head": -0.007000000000000006,
+   "tail_minus_head_se": 0.005175422688051673,
+   "e_s01c01_tail": 0.983,
+   "s01_minus_s00_tail": 0.0
+  }
+ },
+ "tables": {
+  "A0_t3_L": {
+   "e": "the readout's shrink on the window does not carry the window's shrink",
+   "de": "the string mirrors with the readout's half put back carry the window's shrink",
+   "a_prime": "the circuit's total over the kept qubits carries the window's shrink"
+  },
+  "A0_t4_L": {
+   "e": "the readout's shrink on the window does not carry the window's shrink",
+   "de": "the string mirrors with the readout's half put back carry the window's shrink",
+   "a_prime": "the circuit's total over the kept qubits carries the window's shrink"
+  },
+  "A1_t3_L": {
+   "e": "the readout's shrink on the window does not carry the window's shrink",
+   "de": "the string mirrors with the readout's half put back carry the window's shrink",
+   "a_prime": "the circuit's total over the kept qubits carries the window's shrink"
+  },
+  "A1_t4_L": {
+   "e": "the readout's shrink on the window does not carry the window's shrink",
+   "de": "the string mirrors with the readout's half put back carry the window's shrink",
+   "a_prime": "the circuit's total over the kept qubits carries the window's shrink"
+  },
+  "A2_t3_L": {
+   "e": "the readout's shrink on the window does not carry the window's shrink",
+   "de": "the string mirrors with the readout's half put back carry the window's shrink",
+   "a_prime": "the circuit's total over the kept qubits does not carry the window's shrink"
+  },
+  "A2_t4_L": {
+   "e": "the readout's shrink on the window does not carry the window's shrink",
+   "de": "the string mirrors with the readout's half put back carry the window's shrink",
+   "a_prime": "the circuit's total over the kept qubits carries the window's shrink"
+  }
+ },
+ "or5_2": {
+  "word": "HELD",
+  "mirror_z": {
+   "A0": {
+    "101": 0.034,
+    "102": 0.174,
+    "103": 0.166,
+    "104": -0.01
+   },
+   "A1": {
+    "101": 0.198,
+    "102": 0.072,
+    "103": 0.212,
+    "104": -0.08
+   },
+   "A2": {
+    "101": 0.218,
+    "102": -0.002,
+    "103": 0.158,
+    "104": -0.076
+   }
+  }
+ }
+}

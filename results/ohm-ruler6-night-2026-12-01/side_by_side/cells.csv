@@ -1,0 +1,37 @@
+night,device,design,group,cell,arm,t,K,M_ratio,M,W_ratio,W,uniform,direction_rho_a,direction_rho_a_prime,de_vs_d,left_out_at_tau
+ohm-ruler4-night-2026-11-26,ibm_fez,173,ibm_fez:169+readout:39e5ab57,A0_t1_L,A0,1,7,0.014,READS,0.008,READS,,,,NOT SMALLER,
+ohm-ruler4-night-2026-11-26,ibm_fez,173,ibm_fez:169+readout:39e5ab57,A0_t3_L,A0,3,7,0.074,READS,0.071,READS,NOT UNIFORM,WINDOW SHRINKS MORE,WINDOW SHRINKS MORE,SMALLER,
+ohm-ruler4-night-2026-11-26,ibm_fez,173,ibm_fez:169+readout:39e5ab57,A0_t4_L,A0,4,9,0.120,READS,0.118,READS,NOT UNIFORM,NOT SEEN,WINDOW SHRINKS MORE,SMALLER,101 102 103 104
+ohm-ruler4-night-2026-11-26,ibm_fez,173,ibm_fez:169+readout:39e5ab57,A1_t1_L,A1,1,7,0.015,READS,0.010,READS,,,,SMALLER,
+ohm-ruler4-night-2026-11-26,ibm_fez,173,ibm_fez:169+readout:39e5ab57,A1_t3_L,A1,3,7,0.167,READS,0.158,READS,NOT UNIFORM,WINDOW SHRINKS MORE,WINDOW SHRINKS MORE,SMALLER,
+ohm-ruler4-night-2026-11-26,ibm_fez,173,ibm_fez:169+readout:39e5ab57,A1_t4_L,A1,4,9,0.260,READS,0.250,READS,NOT UNIFORM,WINDOW SHRINKS LESS,NOT SEEN,SMALLER,101 102 103 104
+ohm-ruler4-night-2026-11-26,ibm_fez,173,ibm_fez:169+readout:39e5ab57,A2_t1_L,A2,1,7,0.013,READS,0.008,READS,,,,SMALLER,
+ohm-ruler4-night-2026-11-26,ibm_fez,173,ibm_fez:169+readout:39e5ab57,A2_t3_L,A2,3,7,0.297,READS,0.313,READS,NOT UNIFORM,WINDOW SHRINKS MORE,WINDOW SHRINKS MORE,SMALLER,
+ohm-ruler4-night-2026-11-26,ibm_fez,173,ibm_fez:169+readout:39e5ab57,A2_t4_L,A2,4,9,0.529,DOES NOT READ,0.526,DOES NOT READ,NOT UNIFORM,WINDOW SHRINKS LESS,NOT SEEN,SMALLER,101 102 103 104
+ohm-ruler6-night-2026-12-01,ibm_fez,175,ibm_fez:169+readout:39e5ab57,A0_t1_L,A0,1,7,0.013,READS,0.012,READS,,,,SMALLER,
+ohm-ruler6-night-2026-12-01,ibm_fez,175,ibm_fez:169+readout:39e5ab57,A0_t3_L,A0,3,7,0.061,READS,0.060,READS,NOT UNIFORM,NOT SEEN,NOT SEEN,SMALLER,
+ohm-ruler6-night-2026-12-01,ibm_fez,175,ibm_fez:169+readout:39e5ab57,A0_t4_L,A0,4,9,0.100,READS,0.099,READS,NOT UNIFORM,WINDOW SHRINKS LESS,NOT SEEN,SMALLER,101 102 103 104
+ohm-ruler6-night-2026-12-01,ibm_fez,175,ibm_fez:169+readout:39e5ab57,A1_t1_L,A1,1,7,0.011,READS,0.010,READS,,,,SMALLER,
+ohm-ruler6-night-2026-12-01,ibm_fez,175,ibm_fez:169+readout:39e5ab57,A1_t3_L,A1,3,7,0.132,READS,0.128,READS,NOT UNIFORM,WINDOW SHRINKS MORE,WINDOW SHRINKS MORE,SMALLER,
+ohm-ruler6-night-2026-12-01,ibm_fez,175,ibm_fez:169+readout:39e5ab57,A1_t4_L,A1,4,9,0.222,READS,0.214,READS,NOT UNIFORM,WINDOW SHRINKS LESS,NOT SEEN,SMALLER,101 102 103 104
+ohm-ruler6-night-2026-12-01,ibm_fez,175,ibm_fez:169+readout:39e5ab57,A2_t1_L,A2,1,7,0.006,READS,0.006,READS,,,,SMALLER,
+ohm-ruler6-night-2026-12-01,ibm_fez,175,ibm_fez:169+readout:39e5ab57,A2_t3_L,A2,3,7,0.241,READS,0.255,READS,NOT UNIFORM,WINDOW SHRINKS MORE,WINDOW SHRINKS MORE,SMALLER,
+ohm-ruler6-night-2026-12-01,ibm_fez,175,ibm_fez:169+readout:39e5ab57,A2_t4_L,A2,4,9,0.428,READS,0.432,READS,NOT UNIFORM,WINDOW SHRINKS LESS,NOT SEEN,SMALLER,101 102 103 104
+ohm-ruler5-night-2026-11-27,ibm_kingston,175,ibm_kingston:169+readout:39e5ab57,A0_t1_L,A0,1,7,0.002,READS,0.002,READS,,,,SMALLER,
+ohm-ruler5-night-2026-11-27,ibm_kingston,175,ibm_kingston:169+readout:39e5ab57,A0_t3_L,A0,3,7,0.033,READS,0.033,READS,UNIFORM,WINDOW SHRINKS MORE,WINDOW SHRINKS MORE,SMALLER,
+ohm-ruler5-night-2026-11-27,ibm_kingston,175,ibm_kingston:169+readout:39e5ab57,A0_t4_L,A0,4,9,0.037,READS,0.037,READS,UNIFORM,NOT SEEN,NOT SEEN,SMALLER,
+ohm-ruler5-night-2026-11-27,ibm_kingston,175,ibm_kingston:169+readout:39e5ab57,A1_t1_L,A1,1,7,0.003,READS,0.001,READS,,,,NOT SMALLER,
+ohm-ruler5-night-2026-11-27,ibm_kingston,175,ibm_kingston:169+readout:39e5ab57,A1_t3_L,A1,3,7,0.068,READS,0.067,READS,NOT UNIFORM,WINDOW SHRINKS MORE,WINDOW SHRINKS MORE,SMALLER,
+ohm-ruler5-night-2026-11-27,ibm_kingston,175,ibm_kingston:169+readout:39e5ab57,A1_t4_L,A1,4,9,0.087,READS,0.085,READS,NOT UNIFORM,NOT SEEN,NOT SEEN,NOT SMALLER,
+ohm-ruler5-night-2026-11-27,ibm_kingston,175,ibm_kingston:169+readout:39e5ab57,A2_t1_L,A2,1,7,0.002,READS,0.002,READS,,,,SMALLER,
+ohm-ruler5-night-2026-11-27,ibm_kingston,175,ibm_kingston:169+readout:39e5ab57,A2_t3_L,A2,3,7,0.109,READS,0.118,READS,NOT UNIFORM,WINDOW SHRINKS MORE,WINDOW SHRINKS MORE,SMALLER,
+ohm-ruler5-night-2026-11-27,ibm_kingston,175,ibm_kingston:169+readout:39e5ab57,A2_t4_L,A2,4,9,0.193,READS,0.191,READS,NOT UNIFORM,NOT SEEN,NOT SEEN,NOT SMALLER,
+ohm-ruler7-night-2026-11-30,ibm_kingston,175,ibm_kingston:169+readout:39e5ab57,A0_t1_L,A0,1,7,0.001,READS,0.001,READS,,,,NOT SMALLER,
+ohm-ruler7-night-2026-11-30,ibm_kingston,175,ibm_kingston:169+readout:39e5ab57,A0_t3_L,A0,3,7,0.034,READS,0.033,READS,NOT UNIFORM,WINDOW SHRINKS MORE,WINDOW SHRINKS MORE,SMALLER,
+ohm-ruler7-night-2026-11-30,ibm_kingston,175,ibm_kingston:169+readout:39e5ab57,A0_t4_L,A0,4,9,0.044,READS,0.043,READS,UNIFORM,NOT SEEN,NOT SEEN,SMALLER,
+ohm-ruler7-night-2026-11-30,ibm_kingston,175,ibm_kingston:169+readout:39e5ab57,A1_t1_L,A1,1,7,0.004,READS,0.002,READS,,,,SMALLER,
+ohm-ruler7-night-2026-11-30,ibm_kingston,175,ibm_kingston:169+readout:39e5ab57,A1_t3_L,A1,3,7,0.073,READS,0.072,READS,NOT UNIFORM,WINDOW SHRINKS MORE,WINDOW SHRINKS MORE,SMALLER,
+ohm-ruler7-night-2026-11-30,ibm_kingston,175,ibm_kingston:169+readout:39e5ab57,A1_t4_L,A1,4,9,0.113,READS,0.108,READS,NOT UNIFORM,NOT SEEN,NOT SEEN,NOT SMALLER,
+ohm-ruler7-night-2026-11-30,ibm_kingston,175,ibm_kingston:169+readout:39e5ab57,A2_t1_L,A2,1,7,0.002,READS,0.002,READS,,,,SMALLER,
+ohm-ruler7-night-2026-11-30,ibm_kingston,175,ibm_kingston:169+readout:39e5ab57,A2_t3_L,A2,3,7,0.137,READS,0.146,READS,UNIFORM,WINDOW SHRINKS MORE,WINDOW SHRINKS MORE,SMALLER,
+ohm-ruler7-night-2026-11-30,ibm_kingston,175,ibm_kingston:169+readout:39e5ab57,A2_t4_L,A2,4,9,0.214,READS,0.214,READS,UNIFORM,NOT SEEN,NOT SEEN,NOT SMALLER,

@@ -1,0 +1,16 @@
+A0_t1_L: K 7; (e) d +0.006 tSE 0.044 AGREES; (de) d +0.002 tSE 0.040 AGREES; (de) against (d): SMALLER
+A0_t3_L: K 7; (e) d +0.132 tSE 0.090 DIFFERS; (de) d +0.011 tSE 0.057 AGREES; (a_prime) d +0.003 tSE 0.024 AGREES; (de) against (d): SMALLER
+A0_t4_L: K 9; (e) d +0.196 tSE 0.173 DIFFERS; (de) d +0.011 tSE 0.089 AGREES; (a_prime) d -0.039 tSE 0.044 AGREES; (de) against (d): SMALLER
+A1_t1_L: K 7; (e) d +0.010 tSE 0.037 AGREES; (de) d +0.004 tSE 0.030 AGREES; (de) against (d): SMALLER
+A1_t3_L: K 7; (e) d +0.196 tSE 0.086 DIFFERS; (de) d +0.038 tSE 0.041 AGREES; (a_prime) d +0.026 tSE 0.036 AGREES; (de) against (d): SMALLER
+A1_t4_L: K 9; (e) d +0.304 tSE 0.183 DIFFERS; (de) d +0.001 tSE 0.088 AGREES; (a_prime) d +0.005 tSE 0.056 AGREES; (de) against (d): SMALLER
+A2_t1_L: K 7; (e) d +0.011 tSE 0.027 AGREES; (de) d +0.004 tSE 0.019 AGREES; (de) against (d): SMALLER
+A2_t3_L: K 7; (e) d +0.220 tSE 0.091 DIFFERS; (de) d +0.033 tSE 0.050 AGREES; (a_prime) d +0.057 tSE 0.018 DIFFERS; (de) against (d): SMALLER
+A2_t4_L: K 9; (e) d +0.310 tSE 0.190 DIFFERS; (de) d -0.012 tSE 0.045 AGREES; (a_prime) d -0.006 tSE 0.056 AGREES; (de) against (d): SMALLER
+direction A0_t3_L: with rho_a' NOT SEEN; with rho_a (beside) NOT SEEN
+direction A0_t4_L: with rho_a' NOT SEEN; with rho_a (beside) WINDOW SHRINKS LESS
+direction A1_t3_L: with rho_a' WINDOW SHRINKS MORE; with rho_a (beside) WINDOW SHRINKS MORE
+direction A1_t4_L: with rho_a' NOT SEEN; with rho_a (beside) WINDOW SHRINKS LESS
+direction A2_t3_L: with rho_a' WINDOW SHRINKS MORE; with rho_a (beside) WINDOW SHRINKS MORE
+direction A2_t4_L: with rho_a' NOT SEEN; with rho_a (beside) WINDOW SHRINKS LESS
+OR5-2: HELD
