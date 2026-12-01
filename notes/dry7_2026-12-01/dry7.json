@@ -253,7 +253,7 @@
    ],
    "rows": 66,
    "beyond": 0,
-   "median_ratio": 0.5635243836081132,
+   "median_ratio": 0.564,
    "cells_beyond": 0
   },
   {
@@ -263,7 +263,7 @@
    ],
    "rows": 66,
    "beyond": 14,
-   "median_ratio": 0.8884991817207584,
+   "median_ratio": 0.888,
    "cells_beyond": 2
   },
   {
@@ -273,7 +273,7 @@
    ],
    "rows": 66,
    "beyond": 0,
-   "median_ratio": 0.4195291895308952,
+   "median_ratio": 0.42,
    "cells_beyond": 0
   },
   {
@@ -283,7 +283,7 @@
    ],
    "rows": 66,
    "beyond": 0,
-   "median_ratio": 0.3368855468406339,
+   "median_ratio": 0.337,
    "cells_beyond": 0
   },
   {
@@ -293,7 +293,7 @@
    ],
    "rows": 66,
    "beyond": 8,
-   "median_ratio": 0.7773051281186244,
+   "median_ratio": 0.777,
    "cells_beyond": 1
   },
   {
@@ -303,7 +303,7 @@
    ],
    "rows": 66,
    "beyond": 0,
-   "median_ratio": 1.0719576133167346,
+   "median_ratio": 1.072,
    "cells_beyond": 0
   },
   {
@@ -313,7 +313,7 @@
    ],
    "rows": 66,
    "beyond": 8,
-   "median_ratio": 0.6738218417649116,
+   "median_ratio": 0.674,
    "cells_beyond": 1
   },
   {
@@ -323,7 +323,7 @@
    ],
    "rows": 66,
    "beyond": 0,
-   "median_ratio": 0.3591740075605274,
+   "median_ratio": 0.359,
    "cells_beyond": 0
   },
   {
@@ -333,7 +333,7 @@
    ],
    "rows": 66,
    "beyond": 6,
-   "median_ratio": 1.1178123544948142,
+   "median_ratio": 1.118,
    "cells_beyond": 1
   },
   {
@@ -343,14 +343,14 @@
    ],
    "rows": 66,
    "beyond": 0,
-   "median_ratio": 0.5784066587531056,
+   "median_ratio": 0.578,
    "cells_beyond": 0
   }
  ],
  "all_pairs": {
   "pairs": 190,
   "rows": 66,
-  "beyond_mean": 4.221052631578948,
+  "beyond_mean": 4.221,
   "beyond_min": 0,
   "beyond_max": 22,
   "beyond_hist": {
@@ -361,13 +361,13 @@
    "16": 5,
    "22": 3
   },
-  "cells_beyond_mean": 0.5789473684210527,
+  "cells_beyond_mean": 0.579,
   "cells_beyond_hist": {
    "0": 102,
    "1": 69,
    "2": 16,
    "3": 3
   },
-  "median_ratio_median": 0.6887049715786333
+  "median_ratio_median": 0.689
  }
 }
