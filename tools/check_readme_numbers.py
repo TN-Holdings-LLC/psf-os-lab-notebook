@@ -9,7 +9,7 @@ What is checked, per night folder holding a README.md and at least one job recor
   2. charge in the text: "N s charged" / "charged N s" and "X RU" against the night's jobs (one job, or their sum);
   3. delays: "N µs" on a line about a delay or an idle, against the per-circuit delay totals of the night's
      circuits (dt from the night's dt.txt or the device record; nights without delays are skipped);
-  4. P and differences: every 4-decimal value (0.1234, +0.0045, -0.6751) on a table row or a line with "2 SE" is
+  4. P and differences: every 4-decimal value (of the form 0.dddd, +0.dddd, -0.dddd) on a table row or a line with "2 SE" is
      looked for among the numbers of the night's score files (*.json and score*.txt outside the job folders),
      rounded to 4 places (and twice each number: a 2 SE from a stored SE); a value found nowhere is listed as "not found" (it may be quoted from another night: the
      line is shown so that a reader can tell).
