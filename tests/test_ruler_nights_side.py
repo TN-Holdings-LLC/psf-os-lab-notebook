@@ -176,3 +176,22 @@ def test_11_26_and_11_25_stay_apart():
     groups = RNS.summary([RNS.read_night(N4), RNS.read_night(N3)])
     assert sorted(len(g["nights"]) for g in groups) == [1, 1]
     assert all(RNS.counts_line(g["rows"]) is None for g in groups)        # one night: no counting
+
+
+def test_three_nights_ratio_is_sd_over_median_se():
+    """Home's decision of 2026-12-01: with three nights or more, analysis D's SD (ddof 1) over the median se."""
+    import statistics as st
+    rows = [dict(d=0.01, se=0.01), dict(d=0.03, se=0.02), dict(d=-0.02, se=0.015)]      # made-up values
+    s = RNS.spread(rows)
+    assert s["df"] == 2
+    assert abs(s["ratio"] - st.stdev([0.01, 0.03, -0.02]) / st.median([0.01, 0.02, 0.015])) < 1e-12
+
+
+def test_only_the_original_rulers_are_counted():
+    """Home's decision of 2026-12-01: the tau and outside versions are shown but not counted."""
+    base = dict(d_pooled=0.0, d_pooled_se=0.01, d_pooled_over_se=0.0, chi2=9.0, df=1, p=0.0027, ratio=3.0,
+                readout_differs=False)
+    rows = [dict(base, ruler=r) for r in ("b", "b_out", "b_tau", "c_tau", "d_tau", "d1_tau")]
+    c = RNS.counts_line(rows)
+    assert c["rows"] == 1 and c["beyond"] == 1
+    assert RNS.counts_line([dict(base, ruler="d_tau")]) is None
