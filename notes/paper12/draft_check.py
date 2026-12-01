@@ -1,4 +1,4 @@
-"""Check that every decimal number in notes/paper12/draft.md stands in notes/paper12/numbers.md, in a row whose
+r"""Check that every decimal number in notes/paper12/draft.md stands in notes/paper12/numbers.md, in a row whose
 "used in" column names the draft's section where the number is used (workplace Claude, 2026-11-30; sections
 2026-12-01, home's instruction C-2; author The Architect). Integers (counts, dates, qubit indices) are not checked.
 
@@ -9,6 +9,13 @@
   - Without --sections the old check (the number anywhere in numbers.md) is printed beside, for comparison.
 
   python notes/paper12/draft_check.py          (exit 1 if any decimal is missing; FAIL on 0 decimals found)
+  python notes/paper12/draft_check.py --file notes/paper12/paper12.tex
+                                               (2026-12-02: the LaTeX text; sections from \section / \subsection in
+                                               order; the abstract's numbers must stand in rows used in 3.1 to 3.4;
+                                               comments, \cite, \label, \input, \includegraphics, URLs, DOIs and
+                                               arXiv numbers are not numbers; the tables brought in by \input come from
+                                               the records through figs/make_figs.py, with their sources in
+                                               fig_data.csv, and are not read here)
 """
 import os
 import re
@@ -30,6 +37,33 @@ def draft_uses(text):
             continue
         if line.startswith("# "):
             continue
+        out += [(sec, x) for x in NUM.findall(line)]
+    return out
+
+
+def tex_uses(text):
+    """[(section, token)] for every decimal in a LaTeX text (see the module docstring)."""
+    text = re.sub(r"(?<!\\)%.*", "", text)   # a comment; an escaped \% is text
+    text = re.sub(r"\\(cite|label|ref|input|includegraphics)(\[[^]]*\])?\{[^}]*\}", "", text)
+    text = re.sub(r"doi:\S+|arXiv:\S+|https?://\S+|10\.5281/zenodo\.\d+", "", text)
+    text = REF.sub("", text)
+    if "\\begin{thebibliography}" in text:
+        text = text.split("\\begin{thebibliography}")[0]
+    out, sec, n, m = [], "0", 0, 0
+    abstract = re.search(r"\\begin\{abstract\}(.*?)\\end\{abstract\}", text, re.S)
+    if abstract:
+        out += [("abstract", x) for x in NUM.findall(abstract.group(1))]
+        text = text.replace(abstract.group(0), "")
+    text = text.split("\\begin{document}", 1)[-1]
+    for line in text.splitlines():
+        if re.match(r"\s*\\section\*", line):
+            sec = "post"
+        elif re.match(r"\s*\\section\{", line):
+            n, m = n + 1, 0
+            sec = str(n)
+        elif re.match(r"\s*\\subsection\{", line):
+            m += 1
+            sec = f"{n}.{m}"
         out += [(sec, x) for x in NUM.findall(line)]
     return out
 
@@ -59,11 +93,15 @@ def sections(used):
 
 
 def covers(secs, s):
+    if s == "abstract":                         # the abstract quotes only the numbers of 3.1 to 3.4
+        return bool(secs & {"3.1", "3.2", "3.3", "3.4", "3.1-3.4"})
     return s in secs or s.split(".")[0] in secs
 
 
 def main():
-    uses = draft_uses(open(os.path.join(HERE, "draft.md"), encoding="utf-8").read())
+    path = sys.argv[sys.argv.index("--file") + 1] if "--file" in sys.argv else os.path.join(HERE, "draft.md")
+    text = open(path, encoding="utf-8").read()
+    uses = tex_uses(text) if path.endswith(".tex") else draft_uses(text)
     rows = table_rows(open(os.path.join(HERE, "numbers.md"), encoding="utf-8").read())
     if not uses:
         sys.exit("FAIL: 0 decimals found in draft.md")
