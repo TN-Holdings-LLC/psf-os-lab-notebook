@@ -133,6 +133,11 @@ score5 writes, per judged cell, the class and table D's reading beside the word.
     circuits, s00 / c00 at the head and the tail); the kingston pair carries no mark;
   - per cell: each ruler's d, t width and word; per device: the mean over its two nights and the difference between the
     nights against its shot-noise SE. The workplace VS's `tools/ruler_nights_side.py` writes it.
+  - counting (added 2026-12-01, before this night's data): where nights are counted (how many (cell, ruler) have the
+    nights' difference beyond the shot error at p < 0.05, analysis D's chi2; the median difference over the shot
+    error), **only the eight basic rulers are counted: (a), (b), (c), (d), (d1), (e), (de), (a')**; the tau and
+    outside versions ((b'), and (b), (c), (d), (d1) at tau) are set in the table but not counted, since on a night with
+    no qubit left out they repeat the basic ruler's value. Never judged.
 - **Pooled over two nights** (added 2026-12-01, before this night's data; never judged):
   - for fez, 11-26 with the sixth night: per cell (A0 to A2, t = 1, 3, 4) and per ruler whose d both records hold
     (rulers (a) to (d) of scores3.json; (de), (a') and (e) of scores4.json / scores5.json), the mean of the two nights'
