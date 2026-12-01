@@ -13,7 +13,7 @@ hear what came out (below), whatever it is.
 ```
 git clone https://github.com/TN-Holdings-LLC/psf-os
 git clone https://github.com/TN-Holdings-LLC/psf-os-lab-notebook
-python -m venv venv
+python -m venv venv               # needed on Ubuntu 24.04 and similar: a system pip refuses to install
 source venv/bin/activate          # Windows: venv\Scripts\activate
 pip install "./psf-os[sim]"
 ```
@@ -31,7 +31,9 @@ It prints one line per result, `SAME` (every number equal to 1e-9), `DIFFERENT` 
 What we got on 2026-12-01, from a fresh virtual environment on a 2-CPU Linux machine (Python 3.13, qiskit 2.6.2,
 qiskit-aer 0.18.4, psf-os 0.3.3 at commit 3237fc3, this notebook at 65fc71ad): **99 of 99 reproduced**, in 8 minutes
 (another job ran on the machine at the same time). The install took 13 s there, with the packages already in pip's
-cache; a first install downloads qiskit and qiskit-aer and takes longer.
+cache. A second trial the same day, by someone following only these steps on an 8-CPU Linux machine (Ubuntu 24.04,
+Python 3.12, qiskit 2.6.2, qiskit-aer 0.18.4, no pip cache): install 19 s, `reproduce.py` 334 s, **99 of 99
+reproduced**; a 20 GB disk was enough.
 
 `python reproduce.py --psf-os ../psf-os NAME [NAME ...]` re-scores only the named results (the names are the first
 column of the output).
