@@ -171,6 +171,10 @@ can travel with any circuit an operating layer places (`notes/psfos_direction_20
 - At t = 1 on 11-30, in A1 and A2, (c) and (d) differed by +0.009 to +0.011 (widths 0.009 to 0.010) and (e) by
   +0.012 (widths 0.011 and 0.009) while (de) agreed, against the dry runs' expectation for (d) and (e) (on 11-27 every
   ruler agreed at t = 1); these are beside values, not judged words.
+- Shot noise alone, beside: in 20 runs of the seventh night's job without noise (only the shot seed changed), the
+  t-quantile word was DIFFERS in 5 to 7 % of the cells, and two runs read as two nights set on average 0.58 of the 9
+  cells beyond the shot error, the rows coming in blocks because every ruler shares the raw W's shot noise. No run had
+  two t = 1 cells DIFFER, so the 11-30 t = 1 pattern is not what shot noise alone readily gives.
 - The calibration comparison is beside: counted after the records, with its memo fixed first; it decides nothing.
 - Predictions: 76 declared to 11-30, 55 held, 20 failed, 1 not read `[NIGHT 6]`; the ledger over the whole
   series is the synthesis paper's analysis A.
