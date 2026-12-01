@@ -2,7 +2,7 @@
 
 One row per number. `source` is a file in the notebook at the stated ref (`HEAD` = this branch, based on home's main
 39cdcde6, which holds the calibration comparison too: run `numbers_check.py --calib-ref HEAD`). `literal` is a string that stands word for word in the source and carries the number;
-`numbers_check.py` checks every literal (exit 1 on any miss). Rows marked `[NIGHT 6]` are filled after that night; the seventh night's rows (or7-*, dir7, cost7, ver-7, pred7) were added 2026-12-01.
+`numbers_check.py` checks every literal (exit 1 on any miss). The seventh night's rows (or7-*, dir7, cost7, ver-7, pred7) and the sixth night's (or6-*, or61, or62, dir6, cost6, ver-6, pool-*, pred6) were added 2026-12-01.
 The twirl dry runs are in `notes/twirl_dry_2026-11-27/` (committed by home).
 
 | id | value | used in | ref | source | literal |
@@ -51,7 +51,29 @@ The twirl dry runs are in `notes/twirl_dry_2026-11-27/` (committed by home).
 | dir3 | 11-25, with rho_a: WINDOW SHRINKS LESS at t = 4 in every arm | 3.5 | HEAD | results/ohm-ruler3-night-2026-11-25/README.md | \| A0 t = 4 \| +0.059 (0.043) \| WINDOW SHRINKS LESS \| DIFFERS \| |
 | dir4 | 11-26, judged with rho_a': MORE at t = 3 in every arm; NOT SEEN at A1, A2 t = 4 while rho_a read LESS | 3.5 | HEAD | results/ohm-ruler4-night-2026-11-26/README.md | \| A1 t = 4 \| −0.042 (0.051) \| NOT SEEN \| WINDOW SHRINKS LESS (+0.039) \| |
 | dir5 | 11-27: MORE at t = 3 in every arm, NOT SEEN at t = 4 | 3.5 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | \| A0 t = 3 \| −0.013 (0.007) \| WINDOW SHRINKS MORE \| WINDOW SHRINKS MORE \| |
-| n6 | `[NIGHT 6]`: OR6-1, OR6-2, raw W, rulers' words, the device side by side | 3.1-3.6 | - | results/ohm-ruler6-night-YYYY-MM-DD/ | - |
+| cost6 | 175 circuits, 48 s charged (12-01) | 2 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | \| job \| `or6/job/` \| dc7a41inj2vs73do4tl0 \| 175 \| 1000 \| 56.5 \| **48** \| |
+| or6-place | 12-01 chain on fez copy drow 4, as 11-24 to 11-26 | 2 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | the chain on copy drow 4, as 11-24 to 11-26 |
+| ver-6 | largest difference 5.6e-17, no word differs (12-01, home VS) | 2, 3.8 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | (largest difference 5.6e-17) |
+| or61 | OR6-1 held, 0.060 / 0.128 / 0.255 | 3.1 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | **OR6-1 (the raw W READS at t = 3 in every arm): held** (0.060 / 0.128 / 0.255) |
+| or6-reads | all 18 raw cells READ (12-01) | 3.1 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | All 18 raw cells READ. |
+| or6-w | W excess +0.155 .. +0.336 at t >= 3, each beyond 2 SE (12-01) | 3.1 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | each beyond 2 SE (+0.155 to +0.336) |
+| or6-a2t4 | A2 t = 4 raw M 0.428, W 0.432, READS (12-01) | 3.1 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | \| A2 t = 4 \| 0.428 READS \| 0.432 READS \| |
+| or6-counts | (de) 6 of 6, (a') 5 of 6 at t >= 3 (12-01) | 3.2 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | - At t >= 3: (de) AGREES in all six cells (at A1 t = 3 by the t width; DIFFERS by 2 SE), (a') in five (DIFFERS at |
+| or6-counts2 | (a') DIFFERS at A2 t = 3, +0.057 against 0.018; (e) in none (12-01) | 3.2 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md |   A2 t = 3, d +0.057 against the width 0.018), (e) in none. |
+| or6-left | (a') leaves out 101 to 104 in every t = 4 cell; (a) DIFFERS there (12-01) | 3.2 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | (a') leaves out four qubits in every t = 4 cell at tau 0.3 |
+| or6-width | (de) t widths 0.041 .. 0.057 at t = 3, 0.045 .. 0.089 at t = 4 (12-01) | 3.2 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | 0.041 to 0.057 at t = 3. At t = 4, 0.045 to |
+| or7-width | (de) t widths on 11-30: 0.016 .. 0.025 and 0.031 .. 0.039 | 3.2 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | On kingston, 11-30: 0.016 to 0.025 and 0.031 to 0.039 |
+| or6-de-d | (de)'s \|d\| below (d)'s in all nine cells (12-01) | 3.3 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | (de)'s \|d\| is smaller than (d)'s in all nine cells. |
+| or6-th | tail minus head within 2 SE on 20 of 22; outside +0.046 (SE 0.021) and -0.025 (SE 0.011) (12-01) | 3.3 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | within 2 SE on 20 of 22; outside on two: position 19 (+0.046, SE 0.021) and position 13 (−0.025, SE 0.011); mean |
+| or6-t3 | 12-01 t = 3: d positive for every ruler and arm; (de) +0.011 / +0.038 / +0.033 | 3.4 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | (de) +0.011 / +0.038 / +0.033 |
+| pool-fez | pooled (de) at t = 3, fez 11-26 + 12-01: +0.017 / +0.038 / +0.041 (0.014, 0.011, 0.014) | 3.4 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md |   - fez: +0.017 (0.014) / +0.038 (0.011) / +0.041 (0.014); ratio 1.1 / 3.3 / 3.0. |
+| pool-kin | pooled (de) at t = 3, kingston 11-27 + 11-30 (after the data): +0.015 / -0.004 / +0.013 (0.005, 0.008, 0.006) | 3.4 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md |   - kingston: +0.015 (0.005) / −0.004 (0.008) / +0.013 (0.006); ratio 3.2 / −0.5 / 2.0. |
+| dir6 | 12-01: MORE at t = 3 in A1, A2; NOT SEEN in A0 and at t = 4 (rho_a'); rho_a LESS at t = 4 | 3.5 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | \| A1 t = 3 \| −0.032 (0.027) \| WINDOW SHRINKS MORE \| WINDOW SHRINKS MORE \| |
+| or62 | OR6-2 held, all twelve below tau, the largest 0.218 | 3.6 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | below 0.3; the largest 0.218). score5's OR5-2 field reads HELD |
+| or6-sent | sentinel DEAD, NOT ON USER QUBITS (12-01) | 3.8 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | sentinel: DEAD; NOT ON USER QUBITS (overlap 0), as 11-24 to 11-26. |
+| or6-t1 | t = 1: every ruler AGREES in all three arms (12-01) | 5 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | - t = 1, every ruler: all AGREE in all three arms |
+| or6-pick | 12-01: the pick rule's choice recorded only | 5 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | the declared pick rule's choice is recorded only |
+| pred6 | 78 declared, 57 held, 20 failed, 1 not read (to 12-01) | 5 | HEAD | results/ohm-ruler6-night-2026-12-01/README.md | 78 declared; 57 held, 20 failed, 1 not read |
 | or7-order | the seventh night ran before the sixth (fez 64 pending) | 1 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | **The seventh night ran before the sixth** |
 | or7-place | 11-30 chain on copy drow 0, the same physical qubits as 11-27 | 2 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | the chain on copy drow 0, the same |
 | cost7 | 175 circuits, 49 s charged (11-30) | 2 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | \| job \| `or7/job/` \| dc6l24ls2omc738i77bg \| 175 \| 1000 \| 56.5 \| **49** \| |
