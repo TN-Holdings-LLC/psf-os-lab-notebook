@@ -39,6 +39,7 @@ counts. It answers two questions per job: can this result be read, and how much 
 | `psf_verify.build.twin` | the Clifford twin (RZ rounded to multiples of pi/2) | psf-os `twin` |
 | `psf_verify.build.rulers` | string mirrors, \|0> mirrors, readout pairs at head and tail | notebook `gpu/ohm_ruler_night3.py`, `night5.py` (build parts) |
 | `psf_verify.assent` | the circuit as sent: waits, parked qubits, gate summary and hash | psf-os `compiled`, `gatehash` |
+| `psf_verify._sim` | the noiseless walk assent needs (added 2026-12-01h) | psf-os `footprint`, `feedforward` (parts) |
 | `psf_verify.recount` | counts to <Z> and shot SE; rulers (a)-(d), (d1), (e), (de), (a'); direction; uniformity | psf-os `user2d.card` (reading part), notebook `night*.py` (score parts) |
 | `psf_verify.words` | READS / AGREES / DIFFERS / NOT READ, t-quantile widths, the [OWNER] word rules in one place | notebook `word_ruler`, `word_uniform`, `word`; psf-os card words |
 | `psf_verify.seal` | sealed answers (hash, answers by label), declaration hash | notebook `cmd_answers`, sealed-answer files |
@@ -95,3 +96,27 @@ psf-verify 0.1.0 and psf-os 0.4.0 are released only when all of these hold:
 3. Move recount and words (conditions 5.2 to 5.4).
 4. psf-os 0.4 calls psf-verify; README sections (collaboration, CLA); Quick start for psf-verify (condition 5.5).
 5. Releases and Zenodo records for both.
+
+## 8. After the first build (workplace 2026-12-01h, psf-verify 9018581; decisions of home, 2026-12-01)
+
+The workplace moved the build parts and assent (no change in the computation; only imports). 146 recorded check
+circuits rebuilt gate-identical (rulers of 11-26, 11-27, 11-30; twin 11-13; daily 11-05 fez; os3d-gate 11-07), with
+no psf_os installed; the workplace VS's second hand: 9 of 9 identical to the last digit on Linux. Home re-ran the
+12 tests against the notebook at 6c04abe1: 12 passed.
+
+1. Mirrors are finished on a Target built from the circuit's own qubits and couplers (`target_of`). An optional
+   `target=` argument is added so that psf-os 0.4 can pass its own map-free Target.
+2. The finishing level stays an explicit argument (`zero_mirror(..., level=1|0)`); the manifest records it for every
+   mirror (`mirror_level`). Kind names would hide the one thing that differs.
+3. Rulers need more than the user's circuit (string X positions; string bits, physical qubits and classical bits in
+   order). `build.checks` takes them as an explicit ruler specification beside the compiled circuits; psf-os 0.4
+   fills it from its cells. Section 4 is to be rewritten with it in the next step.
+4. Condition 5.1 applies to records that keep the circuits that were sent. Excluded, with the reason in the README:
+   os2d-2026-11-04 (no circuit file in the record) and the three hexagonal mirrors of os3d-gate-2026-11-07 (built by
+   psf-os from a logical circuit the record does not hold).
+5. `_sim` is in the table above.
+6. "Gate-identical" means: same gate names, qubits, classical bits and order, with angles rounded to 10 decimals. The
+   last digit of an angle can differ between machines (Windows with numpy 2.4.6: up to 8.9e-16 on three string
+   mirrors; cause not measured). The README says so (done in 9018581).
+7. Names: `authors` in pyproject stays "TN Holdings" (as on Zenodo and CITATION.cff); the CLA names the legal party,
+   TN Holdings LLC. The difference is intended.
