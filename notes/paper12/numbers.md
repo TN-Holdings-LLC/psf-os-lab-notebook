@@ -28,11 +28,12 @@ The twirl dry runs are in `notes/twirl_dry_2026-11-27/` (committed by home).
 | cc-104 | fez 104 found 68 times, no IBM mark | 3.7 | calib | notes/calib_compare_2026-11-26/result_2026-11-27.md | fez mirror_low: **104 (68 times)** |
 | cc-age | marrakesh 17 of 67 jobs on a map over 24 h old | 3.7 | calib | notes/calib_compare_2026-11-26/result_2026-11-27.md | on marrakesh 17 of 67 jobs ran on a map more than 24 h old |
 | cc-day | readout error day-to-day 3.30 / 3.54 / 7.81 | 3.7 | calib | notes/calib_compare_2026-11-26/result_2026-11-27.md | 3.30 / 3.54 / 7.81 for readout_error |
-| ver-1 | largest difference 3.3e-16 (11-24) | 3.8 | HEAD | results/ohm-ruler-night-2026-11-24/README.md | difference 3.3e-16 |
-| ver-3 | largest difference 5.7e-14 (11-25) | 3.8 | HEAD | results/ohm-ruler3-night-2026-11-25/README.md | largest difference 5.7e-14 |
-| ver-4 | largest difference 1.1e-16 (11-26) | 3.8 | HEAD | results/ohm-ruler4-night-2026-11-26/README.md | 1.1e-16; no word differs |
+| ver-1 | largest difference 3.3e-16 (11-24) | 2, 3.8 | HEAD | results/ohm-ruler-night-2026-11-24/README.md | difference 3.3e-16 |
+| ver-3 | largest difference 5.7e-14 (11-25) | 2, 3.8 | HEAD | results/ohm-ruler3-night-2026-11-25/README.md | largest difference 5.7e-14 |
+| ver-4 | largest difference 1.1e-16 (11-26) | 2, 3.8 | HEAD | results/ohm-ruler4-night-2026-11-26/README.md | 1.1e-16; no word differs |
 | pred | 73 declared, 53 held, 20 failed (to 11-26; superseded by pred5) | 5 | HEAD | results/ohm-ruler4-night-2026-11-26/README.md | 73 declared; 53 held, 20 failed |
 | cost4 | 173 circuits, 48 s charged (11-26) | 2 | HEAD | results/ohm-ruler4-night-2026-11-26/README.md | \| job \| `or4/job/` \| dc40l0ls2omc738edlcg \| 173 \| 1000 \| 55.9 \| **48** \| |
+| tau | tau = 0.3 for (a') and (b') (declared 11-26) | 2 | HEAD | prereg/ohm_ruler4_night_2026-11-26.md | **tau = 0.3** |
 | twirl | fixed ZZ: (de) -0.008 / -0.034 at theta 0.05 / 0.10 (no twirl) | 3.4 | HEAD | notes/twirl_dry_2026-11-27/VSから職場へ_twirl空回し_2026-11-27.md | coh0.05 で −0.008、coh0.10 で −0.034 |
 | or5-reads | all 18 raw cells READ (11-27, kingston) | 3.1 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | All 18 raw cells READ (11-26 on ibm_fez: A2 t = 4 did not, 0.529 / 0.526). |
 | or51 | OR5-1 held, 0.033 / 0.067 / 0.118 | 3.1 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | **OR5-1 (the raw W READS at t = 3 in every arm): held** (0.033 / 0.067 / 0.118) |
