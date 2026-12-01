@@ -1,0 +1,481 @@
+figure,panel,series,x,y,err,source,field
+1,t=1,11-24,A0,0.005,0.027,results/ohm-ruler-night-2026-11-24/or/scores.json,"cells.A0_t1_L.W_excess, W_excess_2se"
+1,t=1,11-24,A1,0.008,0.028,results/ohm-ruler-night-2026-11-24/or/scores.json,"cells.A1_t1_L.W_excess, W_excess_2se"
+1,t=1,11-24,A2,0.005,0.026,results/ohm-ruler-night-2026-11-24/or/scores.json,"cells.A2_t1_L.W_excess, W_excess_2se"
+1,t=1,11-25,A0,-0.004,0.035,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,"cells.A0_t1_L.W_excess, 2 x W_excess_se"
+1,t=1,11-25,A1,0.010,0.029,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,"cells.A1_t1_L.W_excess, 2 x W_excess_se"
+1,t=1,11-25,A2,0.010,0.029,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,"cells.A2_t1_L.W_excess, 2 x W_excess_se"
+1,t=1,11-26,A0,0.008,0.032,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A0_t1_L.W_excess, 2 x W_excess_se"
+1,t=1,11-26,A1,0.023,0.031,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A1_t1_L.W_excess, 2 x W_excess_se"
+1,t=1,11-26,A2,0.016,0.029,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A2_t1_L.W_excess, 2 x W_excess_se"
+1,t=1,11-27,A0,0.012,0.011,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A0_t1_L.W_excess, 2 x W_excess_se"
+1,t=1,11-27,A1,0.007,0.012,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A1_t1_L.W_excess, 2 x W_excess_se"
+1,t=1,11-27,A2,0.012,0.011,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A2_t1_L.W_excess, 2 x W_excess_se"
+1,t=1,11-30,A0,0.006,0.011,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A0_t1_L.W_excess, 2 x W_excess_se"
+1,t=1,11-30,A1,0.015,0.012,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A1_t1_L.W_excess, 2 x W_excess_se"
+1,t=1,11-30,A2,0.016,0.010,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A2_t1_L.W_excess, 2 x W_excess_se"
+1,t=1,12-01,A0,0.010,0.039,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A0_t1_L.W_excess, 2 x W_excess_se"
+1,t=1,12-01,A1,0.013,0.033,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A1_t1_L.W_excess, 2 x W_excess_se"
+1,t=1,12-01,A2,0.014,0.026,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A2_t1_L.W_excess, 2 x W_excess_se"
+1,t=3,11-24,A0,0.142,0.072,results/ohm-ruler-night-2026-11-24/or/scores.json,"cells.A0_t3_L.W_excess, W_excess_2se"
+1,t=3,11-24,A1,0.218,0.059,results/ohm-ruler-night-2026-11-24/or/scores.json,"cells.A1_t3_L.W_excess, W_excess_2se"
+1,t=3,11-24,A2,0.247,0.081,results/ohm-ruler-night-2026-11-24/or/scores.json,"cells.A2_t3_L.W_excess, W_excess_2se"
+1,t=3,11-25,A0,0.153,0.080,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,"cells.A0_t3_L.W_excess, 2 x W_excess_se"
+1,t=3,11-25,A1,0.202,0.071,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,"cells.A1_t3_L.W_excess, 2 x W_excess_se"
+1,t=3,11-25,A2,0.236,0.083,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,"cells.A2_t3_L.W_excess, 2 x W_excess_se"
+1,t=3,11-26,A0,0.180,0.068,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A0_t3_L.W_excess, 2 x W_excess_se"
+1,t=3,11-26,A1,0.247,0.076,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A1_t3_L.W_excess, 2 x W_excess_se"
+1,t=3,11-26,A2,0.268,0.094,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A2_t3_L.W_excess, 2 x W_excess_se"
+1,t=3,11-27,A0,0.130,0.030,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A0_t3_L.W_excess, 2 x W_excess_se"
+1,t=3,11-27,A1,0.162,0.046,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A1_t3_L.W_excess, 2 x W_excess_se"
+1,t=3,11-27,A2,0.169,0.048,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A2_t3_L.W_excess, 2 x W_excess_se"
+1,t=3,11-30,A0,0.129,0.033,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A0_t3_L.W_excess, 2 x W_excess_se"
+1,t=3,11-30,A1,0.168,0.047,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A1_t3_L.W_excess, 2 x W_excess_se"
+1,t=3,11-30,A2,0.187,0.055,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A2_t3_L.W_excess, 2 x W_excess_se"
+1,t=3,12-01,A0,0.155,0.079,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A0_t3_L.W_excess, 2 x W_excess_se"
+1,t=3,12-01,A1,0.219,0.076,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A1_t3_L.W_excess, 2 x W_excess_se"
+1,t=3,12-01,A2,0.244,0.080,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A2_t3_L.W_excess, 2 x W_excess_se"
+1,t=4,11-24,A0,0.363,0.078,results/ohm-ruler-night-2026-11-24/or/scores.json,"cells.A0_t4_L.W_excess, W_excess_2se"
+1,t=4,11-24,A1,0.467,0.082,results/ohm-ruler-night-2026-11-24/or/scores.json,"cells.A1_t4_L.W_excess, W_excess_2se"
+1,t=4,11-24,A2,0.450,0.080,results/ohm-ruler-night-2026-11-24/or/scores.json,"cells.A2_t4_L.W_excess, W_excess_2se"
+1,t=4,11-25,A0,0.219,0.167,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,"cells.A0_t4_L.W_excess, 2 x W_excess_se"
+1,t=4,11-25,A1,0.336,0.164,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,"cells.A1_t4_L.W_excess, 2 x W_excess_se"
+1,t=4,11-25,A2,0.337,0.161,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,"cells.A2_t4_L.W_excess, 2 x W_excess_se"
+1,t=4,11-26,A0,0.244,0.175,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A0_t4_L.W_excess, 2 x W_excess_se"
+1,t=4,11-26,A1,0.365,0.175,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A1_t4_L.W_excess, 2 x W_excess_se"
+1,t=4,11-26,A2,0.372,0.197,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A2_t4_L.W_excess, 2 x W_excess_se"
+1,t=4,11-27,A0,0.147,0.089,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A0_t4_L.W_excess, 2 x W_excess_se"
+1,t=4,11-27,A1,0.218,0.098,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A1_t4_L.W_excess, 2 x W_excess_se"
+1,t=4,11-27,A2,0.224,0.119,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A2_t4_L.W_excess, 2 x W_excess_se"
+1,t=4,11-30,A0,0.166,0.091,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A0_t4_L.W_excess, 2 x W_excess_se"
+1,t=4,11-30,A1,0.236,0.119,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A1_t4_L.W_excess, 2 x W_excess_se"
+1,t=4,11-30,A2,0.233,0.130,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A2_t4_L.W_excess, 2 x W_excess_se"
+1,t=4,12-01,A0,0.221,0.161,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A0_t4_L.W_excess, 2 x W_excess_se"
+1,t=4,12-01,A1,0.329,0.170,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A1_t4_L.W_excess, 2 x W_excess_se"
+1,t=4,12-01,A2,0.336,0.180,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A2_t4_L.W_excess, 2 x W_excess_se"
+T1,(a),11-24,t>=3,0/6,,results/ohm-ruler-night-2026-11-24/or/scores.json,cells.<cell t>=3>.ruler_a
+T1,(a),11-25,t>=3,2/6,,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,cells.<cell t>=3>.rulers.a.words.t
+T1,(a),11-26,t>=3,1/6,,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,cells.<cell t>=3>.rulers.a.words.t
+T1,(a),11-27,t>=3,3/6,,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,cells.<cell t>=3>.rulers.a.words.t
+T1,(a),11-30,t>=3,3/6,,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,cells.<cell t>=3>.rulers.a.words.t
+T1,(a),12-01,t>=3,2/6,,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,cells.<cell t>=3>.rulers.a.words.t
+T1,(b),11-24,t>=3,3/6,,results/ohm-ruler-night-2026-11-24/or/scores.json,cells.<cell t>=3>.ruler_b
+T1,(b),11-25,t>=3,3/6,,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,cells.<cell t>=3>.rulers.b.words.t
+T1,(b),11-26,t>=3,1/6,,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,cells.<cell t>=3>.rulers.b.words.t
+T1,(b),11-27,t>=3,3/6,,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,cells.<cell t>=3>.rulers.b.words.t
+T1,(b),11-30,t>=3,2/6,,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,cells.<cell t>=3>.rulers.b.words.t
+T1,(b),12-01,t>=3,3/6,,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,cells.<cell t>=3>.rulers.b.words.t
+T1,(b'),11-24,t>=3,-,,,not run that night
+T1,(b'),11-25,t>=3,6/6,,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,cells.<cell t>=3>.rulers.b_out.words.t
+T1,(b'),11-26,t>=3,4/6,,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,cells.<cell t>=3>.rulers.b_out.words.t
+T1,(b'),11-27,t>=3,3/6,,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,cells.<cell t>=3>.rulers.b_out.words.t
+T1,(b'),11-30,t>=3,2/6,,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,cells.<cell t>=3>.rulers.b_out.words.t
+T1,(b'),12-01,t>=3,6/6,,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,cells.<cell t>=3>.rulers.b_out.words.t
+T1,(c),11-24,t>=3,-,,,not run that night
+T1,(c),11-25,t>=3,5/6,,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,cells.<cell t>=3>.rulers.c.words.t
+T1,(c),11-26,t>=3,1/6,,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,cells.<cell t>=3>.rulers.c.words.t
+T1,(c),11-27,t>=3,3/6,,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,cells.<cell t>=3>.rulers.c.words.t
+T1,(c),11-30,t>=3,2/6,,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,cells.<cell t>=3>.rulers.c.words.t
+T1,(c),12-01,t>=3,3/6,,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,cells.<cell t>=3>.rulers.c.words.t
+T1,(d),11-24,t>=3,-,,,not run that night
+T1,(d),11-25,t>=3,5/6,,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,cells.<cell t>=3>.rulers.d.words.t
+T1,(d),11-26,t>=3,4/6,,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,cells.<cell t>=3>.rulers.d.words.t
+T1,(d),11-27,t>=3,5/6,,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,cells.<cell t>=3>.rulers.d.words.t
+T1,(d),11-30,t>=3,3/6,,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,cells.<cell t>=3>.rulers.d.words.t
+T1,(d),12-01,t>=3,6/6,,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,cells.<cell t>=3>.rulers.d.words.t
+T1,(e),11-24,t>=3,-,,,not run that night
+T1,(e),11-25,t>=3,-,,,not run that night
+T1,(e),11-26,t>=3,0/6,,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,cells.<cell t>=3>.e.words.t
+T1,(e),11-27,t>=3,0/6,,results/ohm-ruler5-night-2026-11-27/or5/scores5.json,cells.<cell t>=3>.e.words.t
+T1,(e),11-30,t>=3,0/6,,results/ohm-ruler7-night-2026-11-30/or7/scores5.json,cells.<cell t>=3>.e.words.t
+T1,(e),12-01,t>=3,0/6,,results/ohm-ruler6-night-2026-12-01/or6/scores5.json,cells.<cell t>=3>.e.words.t
+T1,(de),11-24,t>=3,-,,,not run that night
+T1,(de),11-25,t>=3,-,,,not run that night
+T1,(de),11-26,t>=3,4/6,,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,cells.<cell t>=3>.de.words.t
+T1,(de),11-27,t>=3,5/6,,results/ohm-ruler5-night-2026-11-27/or5/scores5.json,cells.<cell t>=3>.de.words.t
+T1,(de),11-30,t>=3,5/6,,results/ohm-ruler7-night-2026-11-30/or7/scores5.json,cells.<cell t>=3>.de.words.t
+T1,(de),12-01,t>=3,6/6,,results/ohm-ruler6-night-2026-12-01/or6/scores5.json,cells.<cell t>=3>.de.words.t
+T1,(a'),11-24,t>=3,-,,,not run that night
+T1,(a'),11-25,t>=3,-,,,not run that night
+T1,(a'),11-26,t>=3,2/6,,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,cells.<cell t>=3>.a_prime.words.t
+T1,(a'),11-27,t>=3,3/6,,results/ohm-ruler5-night-2026-11-27/or5/scores5.json,cells.<cell t>=3>.a_prime.words.t
+T1,(a'),11-30,t>=3,3/6,,results/ohm-ruler7-night-2026-11-30/or7/scores5.json,cells.<cell t>=3>.a_prime.words.t
+T1,(a'),12-01,t>=3,5/6,,results/ohm-ruler6-night-2026-12-01/or6/scores5.json,cells.<cell t>=3>.a_prime.words.t
+2,11-26,(d),A0_t1_L,-0.001,0.030,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A0_t1_L.rulers.d.d, t_se"
+2,11-26,(d),A1_t1_L,0.014,0.023,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A1_t1_L.rulers.d.d, t_se"
+2,11-26,(d),A2_t1_L,0.008,0.024,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A2_t1_L.rulers.d.d, t_se"
+2,11-26,(d),A0_t3_L,0.040,0.048,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A0_t3_L.rulers.d.d, t_se"
+2,11-26,(d),A1_t3_L,0.053,0.044,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A1_t3_L.rulers.d.d, t_se"
+2,11-26,(d),A2_t3_L,0.065,0.052,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A2_t3_L.rulers.d.d, t_se"
+2,11-26,(d),A0_t4_L,0.036,0.102,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A0_t4_L.rulers.d.d, t_se"
+2,11-26,(d),A1_t4_L,0.062,0.090,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A1_t4_L.rulers.d.d, t_se"
+2,11-26,(d),A2_t4_L,0.050,0.057,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A2_t4_L.rulers.d.d, t_se"
+2,11-26,(de),A0_t1_L,-0.005,0.026,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,"cells.A0_t1_L.de.d, t_se"
+2,11-26,(de),A1_t1_L,0.010,0.018,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,"cells.A1_t1_L.de.d, t_se"
+2,11-26,(de),A2_t1_L,0.004,0.020,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,"cells.A2_t1_L.de.d, t_se"
+2,11-26,(de),A0_t3_L,0.022,0.042,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,"cells.A0_t3_L.de.d, t_se"
+2,11-26,(de),A1_t3_L,0.038,0.038,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,"cells.A1_t3_L.de.d, t_se"
+2,11-26,(de),A2_t3_L,0.048,0.045,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,"cells.A2_t3_L.de.d, t_se"
+2,11-26,(de),A0_t4_L,0.011,0.096,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,"cells.A0_t4_L.de.d, t_se"
+2,11-26,(de),A1_t4_L,0.031,0.092,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,"cells.A1_t4_L.de.d, t_se"
+2,11-26,(de),A2_t4_L,0.016,0.052,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,"cells.A2_t4_L.de.d, t_se"
+2,11-27,(d),A0_t1_L,0.008,0.010,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A0_t1_L.rulers.d.d, t_se"
+2,11-27,(d),A1_t1_L,0.001,0.007,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A1_t1_L.rulers.d.d, t_se"
+2,11-27,(d),A2_t1_L,0.005,0.008,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A2_t1_L.rulers.d.d, t_se"
+2,11-27,(d),A0_t3_L,0.039,0.015,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A0_t3_L.rulers.d.d, t_se"
+2,11-27,(d),A1_t3_L,0.015,0.028,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A1_t3_L.rulers.d.d, t_se"
+2,11-27,(d),A2_t3_L,0.019,0.023,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A2_t3_L.rulers.d.d, t_se"
+2,11-27,(d),A0_t4_L,0.013,0.034,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A0_t4_L.rulers.d.d, t_se"
+2,11-27,(d),A1_t4_L,-0.000,0.040,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A1_t4_L.rulers.d.d, t_se"
+2,11-27,(d),A2_t4_L,0.000,0.023,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A2_t4_L.rulers.d.d, t_se"
+2,11-27,(de),A0_t1_L,0.005,0.010,results/ohm-ruler5-night-2026-11-27/or5/scores5.json,"cells.A0_t1_L.de.d, t_se"
+2,11-27,(de),A1_t1_L,-0.001,0.007,results/ohm-ruler5-night-2026-11-27/or5/scores5.json,"cells.A1_t1_L.de.d, t_se"
+2,11-27,(de),A2_t1_L,0.003,0.010,results/ohm-ruler5-night-2026-11-27/or5/scores5.json,"cells.A2_t1_L.de.d, t_se"
+2,11-27,(de),A0_t3_L,0.023,0.015,results/ohm-ruler5-night-2026-11-27/or5/scores5.json,"cells.A0_t3_L.de.d, t_se"
+2,11-27,(de),A1_t3_L,-0.004,0.029,results/ohm-ruler5-night-2026-11-27/or5/scores5.json,"cells.A1_t3_L.de.d, t_se"
+2,11-27,(de),A2_t3_L,0.003,0.024,results/ohm-ruler5-night-2026-11-27/or5/scores5.json,"cells.A2_t3_L.de.d, t_se"
+2,11-27,(de),A0_t4_L,-0.005,0.033,results/ohm-ruler5-night-2026-11-27/or5/scores5.json,"cells.A0_t4_L.de.d, t_se"
+2,11-27,(de),A1_t4_L,-0.021,0.048,results/ohm-ruler5-night-2026-11-27/or5/scores5.json,"cells.A1_t4_L.de.d, t_se"
+2,11-27,(de),A2_t4_L,-0.013,0.031,results/ohm-ruler5-night-2026-11-27/or5/scores5.json,"cells.A2_t4_L.de.d, t_se"
+2,11-30,(d),A0_t1_L,0.001,0.010,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A0_t1_L.rulers.d.d, t_se"
+2,11-30,(d),A1_t1_L,0.010,0.009,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A1_t1_L.rulers.d.d, t_se"
+2,11-30,(d),A2_t1_L,0.009,0.009,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A2_t1_L.rulers.d.d, t_se"
+2,11-30,(d),A0_t3_L,0.026,0.015,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A0_t3_L.rulers.d.d, t_se"
+2,11-30,(d),A1_t3_L,0.011,0.025,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A1_t3_L.rulers.d.d, t_se"
+2,11-30,(d),A2_t3_L,0.037,0.022,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A2_t3_L.rulers.d.d, t_se"
+2,11-30,(d),A0_t4_L,0.039,0.037,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A0_t4_L.rulers.d.d, t_se"
+2,11-30,(d),A1_t4_L,0.004,0.030,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A1_t4_L.rulers.d.d, t_se"
+2,11-30,(d),A2_t4_L,-0.009,0.033,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A2_t4_L.rulers.d.d, t_se"
+2,11-30,(de),A0_t1_L,-0.001,0.011,results/ohm-ruler7-night-2026-11-30/or7/scores5.json,"cells.A0_t1_L.de.d, t_se"
+2,11-30,(de),A1_t1_L,0.008,0.009,results/ohm-ruler7-night-2026-11-30/or7/scores5.json,"cells.A1_t1_L.de.d, t_se"
+2,11-30,(de),A2_t1_L,0.007,0.011,results/ohm-ruler7-night-2026-11-30/or7/scores5.json,"cells.A2_t1_L.de.d, t_se"
+2,11-30,(de),A0_t3_L,0.006,0.016,results/ohm-ruler7-night-2026-11-30/or7/scores5.json,"cells.A0_t3_L.de.d, t_se"
+2,11-30,(de),A1_t3_L,-0.004,0.025,results/ohm-ruler7-night-2026-11-30/or7/scores5.json,"cells.A1_t3_L.de.d, t_se"
+2,11-30,(de),A2_t3_L,0.022,0.019,results/ohm-ruler7-night-2026-11-30/or7/scores5.json,"cells.A2_t3_L.de.d, t_se"
+2,11-30,(de),A0_t4_L,0.022,0.031,results/ohm-ruler7-night-2026-11-30/or7/scores5.json,"cells.A0_t4_L.de.d, t_se"
+2,11-30,(de),A1_t4_L,-0.017,0.032,results/ohm-ruler7-night-2026-11-30/or7/scores5.json,"cells.A1_t4_L.de.d, t_se"
+2,11-30,(de),A2_t4_L,-0.023,0.039,results/ohm-ruler7-night-2026-11-30/or7/scores5.json,"cells.A2_t4_L.de.d, t_se"
+2,12-01,(d),A0_t1_L,0.003,0.041,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A0_t1_L.rulers.d.d, t_se"
+2,12-01,(d),A1_t1_L,0.006,0.032,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A1_t1_L.rulers.d.d, t_se"
+2,12-01,(d),A2_t1_L,0.006,0.021,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A2_t1_L.rulers.d.d, t_se"
+2,12-01,(d),A0_t3_L,0.019,0.061,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A0_t3_L.rulers.d.d, t_se"
+2,12-01,(d),A1_t3_L,0.043,0.045,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A1_t3_L.rulers.d.d, t_se"
+2,12-01,(d),A2_t3_L,0.043,0.052,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A2_t3_L.rulers.d.d, t_se"
+2,12-01,(d),A0_t4_L,0.029,0.096,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A0_t4_L.rulers.d.d, t_se"
+2,12-01,(d),A1_t4_L,0.023,0.088,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A1_t4_L.rulers.d.d, t_se"
+2,12-01,(d),A2_t4_L,0.016,0.046,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A2_t4_L.rulers.d.d, t_se"
+2,12-01,(de),A0_t1_L,0.002,0.040,results/ohm-ruler6-night-2026-12-01/or6/scores5.json,"cells.A0_t1_L.de.d, t_se"
+2,12-01,(de),A1_t1_L,0.004,0.030,results/ohm-ruler6-night-2026-12-01/or6/scores5.json,"cells.A1_t1_L.de.d, t_se"
+2,12-01,(de),A2_t1_L,0.004,0.019,results/ohm-ruler6-night-2026-12-01/or6/scores5.json,"cells.A2_t1_L.de.d, t_se"
+2,12-01,(de),A0_t3_L,0.011,0.057,results/ohm-ruler6-night-2026-12-01/or6/scores5.json,"cells.A0_t3_L.de.d, t_se"
+2,12-01,(de),A1_t3_L,0.038,0.041,results/ohm-ruler6-night-2026-12-01/or6/scores5.json,"cells.A1_t3_L.de.d, t_se"
+2,12-01,(de),A2_t3_L,0.033,0.050,results/ohm-ruler6-night-2026-12-01/or6/scores5.json,"cells.A2_t3_L.de.d, t_se"
+2,12-01,(de),A0_t4_L,0.011,0.089,results/ohm-ruler6-night-2026-12-01/or6/scores5.json,"cells.A0_t4_L.de.d, t_se"
+2,12-01,(de),A1_t4_L,0.001,0.088,results/ohm-ruler6-night-2026-12-01/or6/scores5.json,"cells.A1_t4_L.de.d, t_se"
+2,12-01,(de),A2_t4_L,-0.012,0.045,results/ohm-ruler6-night-2026-12-01/or6/scores5.json,"cells.A2_t4_L.de.d, t_se"
+2,dry runs t=3,(d),none,96,,prereg/ohm_ruler5_night_2026-11-27.md,"expected-word table, (d) t = 3"
+2,dry runs t=3,(d),ro1,48,,prereg/ohm_ruler5_night_2026-11-27.md,"expected-word table, (d) t = 3"
+2,dry runs t=3,(d),ro2,8,,prereg/ohm_ruler5_night_2026-11-27.md,"expected-word table, (d) t = 3"
+2,dry runs t=3,(d),bo04,94,,prereg/ohm_ruler5_night_2026-11-27.md,"expected-word table, (d) t = 3"
+2,dry runs t=3,(de),none,96,,prereg/ohm_ruler5_night_2026-11-27.md,"expected-word table, (de) t = 3"
+2,dry runs t=3,(de),ro1,96,,prereg/ohm_ruler5_night_2026-11-27.md,"expected-word table, (de) t = 3"
+2,dry runs t=3,(de),ro2,96,,prereg/ohm_ruler5_night_2026-11-27.md,"expected-word table, (de) t = 3"
+2,dry runs t=3,(de),bo04,94,,prereg/ohm_ruler5_night_2026-11-27.md,"expected-word table, (de) t = 3"
+3,A0 t=3,11-25,(b),0.005,0.062,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,"cells.A0_t3_L b d, t_se"
+3,A0 t=3,11-25,(c),0.023,0.068,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,"cells.A0_t3_L c d, t_se"
+3,A0 t=3,11-25,(d),0.021,0.066,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,"cells.A0_t3_L d d, t_se"
+3,A0 t=3,11-26,(b),0.045,0.049,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A0_t3_L b d, t_se"
+3,A0 t=3,11-26,(c),0.054,0.052,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A0_t3_L c d, t_se"
+3,A0 t=3,11-26,(d),0.040,0.048,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A0_t3_L d d, t_se"
+3,A0 t=3,11-26,(de),0.022,0.042,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,"cells.A0_t3_L de d, t_se"
+3,A0 t=3,11-26,(a'),0.021,0.027,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,"cells.A0_t3_L a_prime d, t_se"
+3,A0 t=3,11-27,(b),0.042,0.014,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A0_t3_L b d, t_se"
+3,A0 t=3,11-27,(c),0.050,0.019,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A0_t3_L c d, t_se"
+3,A0 t=3,11-27,(d),0.039,0.015,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A0_t3_L d d, t_se"
+3,A0 t=3,11-27,(de),0.023,0.015,results/ohm-ruler5-night-2026-11-27/or5/scores5.json,"cells.A0_t3_L de d, t_se"
+3,A0 t=3,11-27,(a'),0.022,0.010,results/ohm-ruler5-night-2026-11-27/or5/scores5.json,"cells.A0_t3_L a_prime d, t_se"
+3,A0 t=3,11-30,(b),0.052,0.018,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A0_t3_L b d, t_se"
+3,A0 t=3,11-30,(c),0.058,0.022,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A0_t3_L c d, t_se"
+3,A0 t=3,11-30,(d),0.026,0.015,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A0_t3_L d d, t_se"
+3,A0 t=3,11-30,(de),0.006,0.016,results/ohm-ruler7-night-2026-11-30/or7/scores5.json,"cells.A0_t3_L de d, t_se"
+3,A0 t=3,11-30,(a'),0.016,0.012,results/ohm-ruler7-night-2026-11-30/or7/scores5.json,"cells.A0_t3_L a_prime d, t_se"
+3,A0 t=3,12-01,(b),0.018,0.061,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A0_t3_L b d, t_se"
+3,A0 t=3,12-01,(c),0.039,0.067,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A0_t3_L c d, t_se"
+3,A0 t=3,12-01,(d),0.019,0.061,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A0_t3_L d d, t_se"
+3,A0 t=3,12-01,(de),0.011,0.057,results/ohm-ruler6-night-2026-12-01/or6/scores5.json,"cells.A0_t3_L de d, t_se"
+3,A0 t=3,12-01,(a'),0.003,0.024,results/ohm-ruler6-night-2026-12-01/or6/scores5.json,"cells.A0_t3_L a_prime d, t_se"
+3,A1 t=3,11-25,(b),-0.015,0.051,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,"cells.A1_t3_L b d, t_se"
+3,A1 t=3,11-25,(c),0.043,0.057,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,"cells.A1_t3_L c d, t_se"
+3,A1 t=3,11-25,(d),0.027,0.052,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,"cells.A1_t3_L d d, t_se"
+3,A1 t=3,11-26,(b),0.050,0.044,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A1_t3_L b d, t_se"
+3,A1 t=3,11-26,(c),0.110,0.057,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A1_t3_L c d, t_se"
+3,A1 t=3,11-26,(d),0.053,0.044,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A1_t3_L d d, t_se"
+3,A1 t=3,11-26,(de),0.038,0.038,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,"cells.A1_t3_L de d, t_se"
+3,A1 t=3,11-26,(a'),0.043,0.036,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,"cells.A1_t3_L a_prime d, t_se"
+3,A1 t=3,11-27,(b),-0.032,0.033,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A1_t3_L b d, t_se"
+3,A1 t=3,11-27,(c),0.033,0.031,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A1_t3_L c d, t_se"
+3,A1 t=3,11-27,(d),0.015,0.028,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A1_t3_L d d, t_se"
+3,A1 t=3,11-27,(de),-0.004,0.029,results/ohm-ruler5-night-2026-11-27/or5/scores5.json,"cells.A1_t3_L de d, t_se"
+3,A1 t=3,11-27,(a'),0.034,0.026,results/ohm-ruler5-night-2026-11-27/or5/scores5.json,"cells.A1_t3_L a_prime d, t_se"
+3,A1 t=3,11-30,(b),-0.036,0.030,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A1_t3_L b d, t_se"
+3,A1 t=3,11-30,(c),0.037,0.028,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A1_t3_L c d, t_se"
+3,A1 t=3,11-30,(d),0.011,0.025,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A1_t3_L d d, t_se"
+3,A1 t=3,11-30,(de),-0.004,0.025,results/ohm-ruler7-night-2026-11-30/or7/scores5.json,"cells.A1_t3_L de d, t_se"
+3,A1 t=3,11-30,(a'),0.033,0.023,results/ohm-ruler7-night-2026-11-30/or7/scores5.json,"cells.A1_t3_L a_prime d, t_se"
+3,A1 t=3,12-01,(b),0.016,0.040,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A1_t3_L b d, t_se"
+3,A1 t=3,12-01,(c),0.069,0.053,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A1_t3_L c d, t_se"
+3,A1 t=3,12-01,(d),0.043,0.045,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A1_t3_L d d, t_se"
+3,A1 t=3,12-01,(de),0.038,0.041,results/ohm-ruler6-night-2026-12-01/or6/scores5.json,"cells.A1_t3_L de d, t_se"
+3,A1 t=3,12-01,(a'),0.026,0.036,results/ohm-ruler6-night-2026-12-01/or6/scores5.json,"cells.A1_t3_L a_prime d, t_se"
+3,A2 t=3,11-25,(b),0.040,0.047,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,"cells.A2_t3_L b d, t_se"
+3,A2 t=3,11-25,(c),0.076,0.056,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,"cells.A2_t3_L c d, t_se"
+3,A2 t=3,11-25,(d),0.049,0.049,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,"cells.A2_t3_L d d, t_se"
+3,A2 t=3,11-26,(b),0.061,0.052,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A2_t3_L b d, t_se"
+3,A2 t=3,11-26,(c),0.099,0.063,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A2_t3_L c d, t_se"
+3,A2 t=3,11-26,(d),0.065,0.052,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,"cells.A2_t3_L d d, t_se"
+3,A2 t=3,11-26,(de),0.048,0.045,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,"cells.A2_t3_L de d, t_se"
+3,A2 t=3,11-26,(a'),0.061,0.019,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,"cells.A2_t3_L a_prime d, t_se"
+3,A2 t=3,11-27,(b),0.006,0.024,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A2_t3_L b d, t_se"
+3,A2 t=3,11-27,(c),0.037,0.027,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A2_t3_L c d, t_se"
+3,A2 t=3,11-27,(d),0.019,0.023,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,"cells.A2_t3_L d d, t_se"
+3,A2 t=3,11-27,(de),0.003,0.024,results/ohm-ruler5-night-2026-11-27/or5/scores5.json,"cells.A2_t3_L de d, t_se"
+3,A2 t=3,11-27,(a'),0.037,0.016,results/ohm-ruler5-night-2026-11-27/or5/scores5.json,"cells.A2_t3_L a_prime d, t_se"
+3,A2 t=3,11-30,(b),0.017,0.021,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A2_t3_L b d, t_se"
+3,A2 t=3,11-30,(c),0.054,0.028,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A2_t3_L c d, t_se"
+3,A2 t=3,11-30,(d),0.037,0.022,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,"cells.A2_t3_L d d, t_se"
+3,A2 t=3,11-30,(de),0.022,0.019,results/ohm-ruler7-night-2026-11-30/or7/scores5.json,"cells.A2_t3_L de d, t_se"
+3,A2 t=3,11-30,(a'),0.040,0.017,results/ohm-ruler7-night-2026-11-30/or7/scores5.json,"cells.A2_t3_L a_prime d, t_se"
+3,A2 t=3,12-01,(b),0.048,0.052,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A2_t3_L b d, t_se"
+3,A2 t=3,12-01,(c),0.101,0.061,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A2_t3_L c d, t_se"
+3,A2 t=3,12-01,(d),0.043,0.052,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,"cells.A2_t3_L d d, t_se"
+3,A2 t=3,12-01,(de),0.033,0.050,results/ohm-ruler6-night-2026-12-01/or6/scores5.json,"cells.A2_t3_L de d, t_se"
+3,A2 t=3,12-01,(a'),0.057,0.018,results/ohm-ruler6-night-2026-12-01/or6/scores5.json,"cells.A2_t3_L a_prime d, t_se"
+3,twirl dry runs t=3,(d) twnone,0.0,0.002,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row nf_twnone t=3, d of (d)"
+3,twirl dry runs t=3,(d) twnone,0.05,-0.009,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row coh0.05_twnone t=3, d of (d)"
+3,twirl dry runs t=3,(d) twnone,0.1,-0.038,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row coh0.10_twnone t=3, d of (d)"
+3,twirl dry runs t=3,(de) twnone,0.0,0.002,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row nf_twnone t=3, d of (de)"
+3,twirl dry runs t=3,(de) twnone,0.05,-0.008,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row coh0.05_twnone t=3, d of (de)"
+3,twirl dry runs t=3,(de) twnone,0.1,-0.034,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row coh0.10_twnone t=3, d of (de)"
+3,twirl dry runs t=3,(d) twmirror,0.0,0.002,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row nf_twmirror t=3, d of (d)"
+3,twirl dry runs t=3,(d) twmirror,0.05,-0.009,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row coh0.05_twmirror t=3, d of (d)"
+3,twirl dry runs t=3,(d) twmirror,0.1,-0.040,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row coh0.10_twmirror t=3, d of (d)"
+3,twirl dry runs t=3,(de) twmirror,0.0,0.002,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row nf_twmirror t=3, d of (de)"
+3,twirl dry runs t=3,(de) twmirror,0.05,-0.009,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row coh0.05_twmirror t=3, d of (de)"
+3,twirl dry runs t=3,(de) twmirror,0.1,-0.039,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row coh0.10_twmirror t=3, d of (de)"
+3,twirl dry runs t=3,(d) twall,0.0,0.000,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row nf_twall t=3, d of (d)"
+3,twirl dry runs t=3,(d) twall,0.05,0.001,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row coh0.05_twall t=3, d of (d)"
+3,twirl dry runs t=3,(d) twall,0.1,0.005,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row coh0.10_twall t=3, d of (d)"
+3,twirl dry runs t=3,(de) twall,0.0,0.000,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row nf_twall t=3, d of (de)"
+3,twirl dry runs t=3,(de) twall,0.05,0.002,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row coh0.05_twall t=3, d of (de)"
+3,twirl dry runs t=3,(de) twall,0.1,0.006,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row coh0.10_twall t=3, d of (de)"
+3,twirl dry runs t=3,(e) twall,0.0,0.000,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row nf_twall t=3, d of (e)"
+3,twirl dry runs t=3,(e) twall,0.05,0.022,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row coh0.05_twall t=3, d of (e)"
+3,twirl dry runs t=3,(e) twall,0.1,0.083,,notes/twirl_dry_2026-11-27/table_nf_coh.md,"row coh0.10_twall t=3, d of (e)"
+4,fez,11-26,92,0.584,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,fez,11-26,93,0.438,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4
+4,fez,11-26,94,0.438,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4
+4,fez,11-26,95,0.578,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4
+4,fez,11-26,99,0.460,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,fez,11-26,101,0.140,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4; MIRROR_LOW; R_LOW
+4,fez,11-26,102,-0.010,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4; MIRROR_LOW; R_LOW
+4,fez,11-26,103,0.160,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4; MIRROR_LOW; R_LOW
+4,fez,11-26,104,-0.118,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4; MIRROR_LOW; R_LOW
+4,fez,11-26,105,0.550,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4
+4,fez,11-26,106,0.534,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4
+4,fez,11-26,107,0.740,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,fez,11-26,108,0.764,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4
+4,fez,11-26,109,0.718,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,fez,11-26,110,0.712,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4
+4,fez,11-26,111,0.692,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4
+4,fez,11-26,112,0.688,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,fez,11-26,113,0.438,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,fez,11-26,114,0.422,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,fez,11-26,115,0.462,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4
+4,fez,11-26,116,0.676,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4
+4,fez,11-26,121,0.722,,results/ohm-ruler4-night-2026-11-26/qubits.csv,min over arms of mirror_z at t=4
+4,fez,12-01,92,0.540,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4
+4,fez,12-01,93,0.604,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4
+4,fez,12-01,94,0.364,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,fez,12-01,95,0.484,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4
+4,fez,12-01,99,0.492,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,fez,12-01,101,0.034,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4; MIRROR_LOW; R_LOW
+4,fez,12-01,102,-0.002,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4; MIRROR_LOW; R_LOW
+4,fez,12-01,103,0.158,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4; MIRROR_LOW; R_LOW
+4,fez,12-01,104,-0.080,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4; MIRROR_LOW; R_LOW
+4,fez,12-01,105,0.580,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,fez,12-01,106,0.570,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4
+4,fez,12-01,107,0.730,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,fez,12-01,108,0.760,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4
+4,fez,12-01,109,0.708,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4
+4,fez,12-01,110,0.698,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4
+4,fez,12-01,111,0.652,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4
+4,fez,12-01,112,0.712,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,fez,12-01,113,0.396,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,fez,12-01,114,0.444,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,fez,12-01,115,0.436,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4
+4,fez,12-01,116,0.628,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,fez,12-01,121,0.706,,results/ohm-ruler6-night-2026-12-01/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-27,12,0.764,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-27,13,0.810,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-27,14,0.560,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-27,15,0.678,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-27,19,0.478,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-27,21,0.696,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-27,22,0.448,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-27,23,0.628,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-27,24,0.430,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-27,25,0.784,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-27,26,0.780,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-27,27,0.762,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-27,28,0.834,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-27,29,0.708,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,kingston,11-27,30,0.800,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-27,31,0.700,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,kingston,11-27,32,0.742,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,kingston,11-27,33,0.592,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,kingston,11-27,34,0.340,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,kingston,11-27,35,0.516,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-27,36,0.796,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-27,41,0.828,,results/ohm-ruler5-night-2026-11-27/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,12,0.794,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,13,0.846,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,14,0.544,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,15,0.678,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,19,0.480,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,21,0.638,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,22,0.428,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,23,0.650,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,24,0.502,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,25,0.768,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,kingston,11-30,26,0.754,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,27,0.782,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,28,0.792,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,29,0.728,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,30,0.770,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,31,0.702,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,32,0.750,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,33,0.610,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,kingston,11-30,34,0.332,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,35,0.540,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,36,0.750,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4
+4,kingston,11-30,41,0.770,,results/ohm-ruler7-night-2026-11-30/qubits.csv,min over arms of mirror_z at t=4; R_LOW
+4,physical 104,11-26,A0 t=3,0.864,,results/ohm-ruler4-night-2026-11-26/qubits.csv,"physical 104, A0, t=3, mirror_z"
+4,physical 104,11-26,A0 t=3,0.932,,results/ohm-ruler4-night-2026-11-26/qubits.csv,"physical 104, A0, t=3, r_q"
+4,physical 104,11-26,A0 t=3,0.989,,results/ohm-ruler4-night-2026-11-26/qubits.csv,"physical 104, A0, t=3, e_q"
+4,physical 104,11-26,A1 t=3,0.748,,results/ohm-ruler4-night-2026-11-26/qubits.csv,"physical 104, A1, t=3, mirror_z"
+4,physical 104,11-26,A1 t=3,0.914,,results/ohm-ruler4-night-2026-11-26/qubits.csv,"physical 104, A1, t=3, r_q"
+4,physical 104,11-26,A1 t=3,0.989,,results/ohm-ruler4-night-2026-11-26/qubits.csv,"physical 104, A1, t=3, e_q"
+4,physical 104,11-26,A2 t=3,0.724,,results/ohm-ruler4-night-2026-11-26/qubits.csv,"physical 104, A2, t=3, mirror_z"
+4,physical 104,11-26,A2 t=3,0.913,,results/ohm-ruler4-night-2026-11-26/qubits.csv,"physical 104, A2, t=3, r_q"
+4,physical 104,11-26,A2 t=3,0.989,,results/ohm-ruler4-night-2026-11-26/qubits.csv,"physical 104, A2, t=3, e_q"
+4,physical 104,11-26,A0 t=4,0.050,,results/ohm-ruler4-night-2026-11-26/qubits.csv,"physical 104, A0, t=4, mirror_z"
+4,physical 104,11-26,A0 t=4,0.846,,results/ohm-ruler4-night-2026-11-26/qubits.csv,"physical 104, A0, t=4, r_q"
+4,physical 104,11-26,A0 t=4,0.989,,results/ohm-ruler4-night-2026-11-26/qubits.csv,"physical 104, A0, t=4, e_q"
+4,physical 104,11-26,A1 t=4,-0.102,,results/ohm-ruler4-night-2026-11-26/qubits.csv,"physical 104, A1, t=4, mirror_z"
+4,physical 104,11-26,A1 t=4,0.757,,results/ohm-ruler4-night-2026-11-26/qubits.csv,"physical 104, A1, t=4, r_q"
+4,physical 104,11-26,A1 t=4,0.989,,results/ohm-ruler4-night-2026-11-26/qubits.csv,"physical 104, A1, t=4, e_q"
+4,physical 104,11-26,A2 t=4,-0.118,,results/ohm-ruler4-night-2026-11-26/qubits.csv,"physical 104, A2, t=4, mirror_z"
+4,physical 104,11-26,A2 t=4,0.669,,results/ohm-ruler4-night-2026-11-26/qubits.csv,"physical 104, A2, t=4, r_q"
+4,physical 104,11-26,A2 t=4,0.989,,results/ohm-ruler4-night-2026-11-26/qubits.csv,"physical 104, A2, t=4, e_q"
+4,physical 104,12-01,A0 t=3,0.824,,results/ohm-ruler6-night-2026-12-01/qubits.csv,"physical 104, A0, t=3, mirror_z"
+4,physical 104,12-01,A0 t=3,0.936,,results/ohm-ruler6-night-2026-12-01/qubits.csv,"physical 104, A0, t=3, r_q"
+4,physical 104,12-01,A0 t=3,0.985,,results/ohm-ruler6-night-2026-12-01/qubits.csv,"physical 104, A0, t=3, e_q"
+4,physical 104,12-01,A1 t=3,0.746,,results/ohm-ruler6-night-2026-12-01/qubits.csv,"physical 104, A1, t=3, mirror_z"
+4,physical 104,12-01,A1 t=3,0.909,,results/ohm-ruler6-night-2026-12-01/qubits.csv,"physical 104, A1, t=3, r_q"
+4,physical 104,12-01,A1 t=3,0.985,,results/ohm-ruler6-night-2026-12-01/qubits.csv,"physical 104, A1, t=3, e_q"
+4,physical 104,12-01,A2 t=3,0.772,,results/ohm-ruler6-night-2026-12-01/qubits.csv,"physical 104, A2, t=3, mirror_z"
+4,physical 104,12-01,A2 t=3,0.915,,results/ohm-ruler6-night-2026-12-01/qubits.csv,"physical 104, A2, t=3, r_q"
+4,physical 104,12-01,A2 t=3,0.985,,results/ohm-ruler6-night-2026-12-01/qubits.csv,"physical 104, A2, t=3, e_q"
+4,physical 104,12-01,A0 t=4,-0.010,,results/ohm-ruler6-night-2026-12-01/qubits.csv,"physical 104, A0, t=4, mirror_z"
+4,physical 104,12-01,A0 t=4,0.859,,results/ohm-ruler6-night-2026-12-01/qubits.csv,"physical 104, A0, t=4, r_q"
+4,physical 104,12-01,A0 t=4,0.985,,results/ohm-ruler6-night-2026-12-01/qubits.csv,"physical 104, A0, t=4, e_q"
+4,physical 104,12-01,A1 t=4,-0.080,,results/ohm-ruler6-night-2026-12-01/qubits.csv,"physical 104, A1, t=4, mirror_z"
+4,physical 104,12-01,A1 t=4,0.750,,results/ohm-ruler6-night-2026-12-01/qubits.csv,"physical 104, A1, t=4, r_q"
+4,physical 104,12-01,A1 t=4,0.985,,results/ohm-ruler6-night-2026-12-01/qubits.csv,"physical 104, A1, t=4, e_q"
+4,physical 104,12-01,A2 t=4,-0.076,,results/ohm-ruler6-night-2026-12-01/qubits.csv,"physical 104, A2, t=4, mirror_z"
+4,physical 104,12-01,A2 t=4,0.675,,results/ohm-ruler6-night-2026-12-01/qubits.csv,"physical 104, A2, t=4, r_q"
+4,physical 104,12-01,A2 t=4,0.985,,results/ohm-ruler6-night-2026-12-01/qubits.csv,"physical 104, A2, t=4, e_q"
+T2,A0_t3_L,11-25,rho_a / rho_a',NOT SEEN / None,,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,direction.A0_t3_L.word / direction.A0_t3_L.judged_a_prime.word
+T2,A0_t3_L,11-26,rho_a / rho_a',WINDOW SHRINKS MORE / WINDOW SHRINKS MORE,,results/ohm-ruler4-night-2026-11-26/or4/scores3.json and or4/scores4.json,direction.A0_t3_L.word / direction.A0_t3_L.judged_a_prime.word
+T2,A0_t3_L,11-27,rho_a / rho_a',WINDOW SHRINKS MORE / WINDOW SHRINKS MORE,,results/ohm-ruler5-night-2026-11-27/or5/scores3.json and or5/scores5.json,direction.A0_t3_L.word / direction.A0_t3_L.judged_a_prime.word
+T2,A0_t3_L,11-30,rho_a / rho_a',WINDOW SHRINKS MORE / WINDOW SHRINKS MORE,,results/ohm-ruler7-night-2026-11-30/or7/scores3.json and or7/scores5.json,direction.A0_t3_L.word / direction.A0_t3_L.judged_a_prime.word
+T2,A0_t3_L,12-01,rho_a / rho_a',NOT SEEN / NOT SEEN,,results/ohm-ruler6-night-2026-12-01/or6/scores3.json and or6/scores5.json,direction.A0_t3_L.word / direction.A0_t3_L.judged_a_prime.word
+T2,A1_t3_L,11-25,rho_a / rho_a',WINDOW SHRINKS MORE / None,,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,direction.A1_t3_L.word / direction.A1_t3_L.judged_a_prime.word
+T2,A1_t3_L,11-26,rho_a / rho_a',WINDOW SHRINKS MORE / WINDOW SHRINKS MORE,,results/ohm-ruler4-night-2026-11-26/or4/scores3.json and or4/scores4.json,direction.A1_t3_L.word / direction.A1_t3_L.judged_a_prime.word
+T2,A1_t3_L,11-27,rho_a / rho_a',WINDOW SHRINKS MORE / WINDOW SHRINKS MORE,,results/ohm-ruler5-night-2026-11-27/or5/scores3.json and or5/scores5.json,direction.A1_t3_L.word / direction.A1_t3_L.judged_a_prime.word
+T2,A1_t3_L,11-30,rho_a / rho_a',WINDOW SHRINKS MORE / WINDOW SHRINKS MORE,,results/ohm-ruler7-night-2026-11-30/or7/scores3.json and or7/scores5.json,direction.A1_t3_L.word / direction.A1_t3_L.judged_a_prime.word
+T2,A1_t3_L,12-01,rho_a / rho_a',WINDOW SHRINKS MORE / WINDOW SHRINKS MORE,,results/ohm-ruler6-night-2026-12-01/or6/scores3.json and or6/scores5.json,direction.A1_t3_L.word / direction.A1_t3_L.judged_a_prime.word
+T2,A2_t3_L,11-25,rho_a / rho_a',NOT SEEN / None,,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,direction.A2_t3_L.word / direction.A2_t3_L.judged_a_prime.word
+T2,A2_t3_L,11-26,rho_a / rho_a',WINDOW SHRINKS MORE / WINDOW SHRINKS MORE,,results/ohm-ruler4-night-2026-11-26/or4/scores3.json and or4/scores4.json,direction.A2_t3_L.word / direction.A2_t3_L.judged_a_prime.word
+T2,A2_t3_L,11-27,rho_a / rho_a',WINDOW SHRINKS MORE / WINDOW SHRINKS MORE,,results/ohm-ruler5-night-2026-11-27/or5/scores3.json and or5/scores5.json,direction.A2_t3_L.word / direction.A2_t3_L.judged_a_prime.word
+T2,A2_t3_L,11-30,rho_a / rho_a',WINDOW SHRINKS MORE / WINDOW SHRINKS MORE,,results/ohm-ruler7-night-2026-11-30/or7/scores3.json and or7/scores5.json,direction.A2_t3_L.word / direction.A2_t3_L.judged_a_prime.word
+T2,A2_t3_L,12-01,rho_a / rho_a',WINDOW SHRINKS MORE / WINDOW SHRINKS MORE,,results/ohm-ruler6-night-2026-12-01/or6/scores3.json and or6/scores5.json,direction.A2_t3_L.word / direction.A2_t3_L.judged_a_prime.word
+T2,A0_t4_L,11-25,rho_a / rho_a',WINDOW SHRINKS LESS / None,,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,direction.A0_t4_L.word / direction.A0_t4_L.judged_a_prime.word
+T2,A0_t4_L,11-26,rho_a / rho_a',NOT SEEN / WINDOW SHRINKS MORE,,results/ohm-ruler4-night-2026-11-26/or4/scores3.json and or4/scores4.json,direction.A0_t4_L.word / direction.A0_t4_L.judged_a_prime.word
+T2,A0_t4_L,11-27,rho_a / rho_a',NOT SEEN / NOT SEEN,,results/ohm-ruler5-night-2026-11-27/or5/scores3.json and or5/scores5.json,direction.A0_t4_L.word / direction.A0_t4_L.judged_a_prime.word
+T2,A0_t4_L,11-30,rho_a / rho_a',NOT SEEN / NOT SEEN,,results/ohm-ruler7-night-2026-11-30/or7/scores3.json and or7/scores5.json,direction.A0_t4_L.word / direction.A0_t4_L.judged_a_prime.word
+T2,A0_t4_L,12-01,rho_a / rho_a',WINDOW SHRINKS LESS / NOT SEEN,,results/ohm-ruler6-night-2026-12-01/or6/scores3.json and or6/scores5.json,direction.A0_t4_L.word / direction.A0_t4_L.judged_a_prime.word
+T2,A1_t4_L,11-25,rho_a / rho_a',WINDOW SHRINKS LESS / None,,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,direction.A1_t4_L.word / direction.A1_t4_L.judged_a_prime.word
+T2,A1_t4_L,11-26,rho_a / rho_a',WINDOW SHRINKS LESS / NOT SEEN,,results/ohm-ruler4-night-2026-11-26/or4/scores3.json and or4/scores4.json,direction.A1_t4_L.word / direction.A1_t4_L.judged_a_prime.word
+T2,A1_t4_L,11-27,rho_a / rho_a',NOT SEEN / NOT SEEN,,results/ohm-ruler5-night-2026-11-27/or5/scores3.json and or5/scores5.json,direction.A1_t4_L.word / direction.A1_t4_L.judged_a_prime.word
+T2,A1_t4_L,11-30,rho_a / rho_a',NOT SEEN / NOT SEEN,,results/ohm-ruler7-night-2026-11-30/or7/scores3.json and or7/scores5.json,direction.A1_t4_L.word / direction.A1_t4_L.judged_a_prime.word
+T2,A1_t4_L,12-01,rho_a / rho_a',WINDOW SHRINKS LESS / NOT SEEN,,results/ohm-ruler6-night-2026-12-01/or6/scores3.json and or6/scores5.json,direction.A1_t4_L.word / direction.A1_t4_L.judged_a_prime.word
+T2,A2_t4_L,11-25,rho_a / rho_a',WINDOW SHRINKS LESS / None,,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,direction.A2_t4_L.word / direction.A2_t4_L.judged_a_prime.word
+T2,A2_t4_L,11-26,rho_a / rho_a',WINDOW SHRINKS LESS / NOT SEEN,,results/ohm-ruler4-night-2026-11-26/or4/scores3.json and or4/scores4.json,direction.A2_t4_L.word / direction.A2_t4_L.judged_a_prime.word
+T2,A2_t4_L,11-27,rho_a / rho_a',NOT SEEN / NOT SEEN,,results/ohm-ruler5-night-2026-11-27/or5/scores3.json and or5/scores5.json,direction.A2_t4_L.word / direction.A2_t4_L.judged_a_prime.word
+T2,A2_t4_L,11-30,rho_a / rho_a',NOT SEEN / NOT SEEN,,results/ohm-ruler7-night-2026-11-30/or7/scores3.json and or7/scores5.json,direction.A2_t4_L.word / direction.A2_t4_L.judged_a_prime.word
+T2,A2_t4_L,12-01,rho_a / rho_a',WINDOW SHRINKS LESS / NOT SEEN,,results/ohm-ruler6-night-2026-12-01/or6/scores3.json and or6/scores5.json,direction.A2_t4_L.word / direction.A2_t4_L.judged_a_prime.word
+T3,mirror_low,readout_error,hit / chance,2.17,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,mirror_low,T1,hit / chance,1.62,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,mirror_low,T2,hit / chance,0.71,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,mirror_low,cz,hit / chance,2.29,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,mirror_low,any,hit / chance,1.35,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,mirror_low,any,IBM miss,291,,notes/calib_compare_2026-11-26/tables.md,"section 1, column IBM miss (any)"
+T3,r_low,readout_error,hit / chance,2.50,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,r_low,T1,hit / chance,0.00,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,r_low,T2,hit / chance,2.50,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,r_low,cz,hit / chance,1.46,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,r_low,any,hit / chance,1.13,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,r_low,any,IBM miss,7,,notes/calib_compare_2026-11-26/tables.md,"section 1, column IBM miss (any)"
+T3,scan_listed,readout_error,hit / chance,1.09,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,scan_listed,T1,hit / chance,1.02,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,scan_listed,T2,hit / chance,1.33,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,scan_listed,cz,hit / chance,1.73,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,scan_listed,any,hit / chance,1.27,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,scan_listed,any,IBM miss,225,,notes/calib_compare_2026-11-26/tables.md,"section 1, column IBM miss (any)"
+T3,sentinel_dead,readout_error,hit / chance,1.60,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,sentinel_dead,T1,hit / chance,0.66,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,sentinel_dead,T2,hit / chance,0.96,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,sentinel_dead,cz,hit / chance,1.29,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,sentinel_dead,any,hit / chance,1.18,,notes/calib_compare_2026-11-26/tables.md,"section 1, column hit / chance"
+T3,sentinel_dead,any,IBM miss,364,,notes/calib_compare_2026-11-26/tables.md,"section 1, column IBM miss (any)"
+T4,A0_t1_L,ibm_fez de,d_pooled (se); night diff / shot error,-0.002,0.010,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_fez:169+readout:39e5ab57 A0_t1_L de: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A0_t1_L,ibm_kingston de,d_pooled (se); night diff / shot error,0.002,0.003,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_kingston:169+readout:39e5ab57 A0_t1_L de: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A1_t1_L,ibm_fez de,d_pooled (se); night diff / shot error,0.007,0.007,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_fez:169+readout:39e5ab57 A1_t1_L de: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A1_t1_L,ibm_kingston de,d_pooled (se); night diff / shot error,0.003,0.002,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_kingston:169+readout:39e5ab57 A1_t1_L de: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A2_t1_L,ibm_fez de,d_pooled (se); night diff / shot error,0.004,0.006,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_fez:169+readout:39e5ab57 A2_t1_L de: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A2_t1_L,ibm_kingston de,d_pooled (se); night diff / shot error,0.005,0.003,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_kingston:169+readout:39e5ab57 A2_t1_L de: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A0_t3_L,ibm_fez de,d_pooled (se); night diff / shot error,0.017,0.014,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_fez:169+readout:39e5ab57 A0_t3_L de: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A0_t3_L,ibm_fez a_prime,d_pooled (se); night diff / shot error,0.012,0.007,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_fez:169+readout:39e5ab57 A0_t3_L a_prime: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A0_t3_L,ibm_kingston de,d_pooled (se); night diff / shot error,0.015,0.005,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_kingston:169+readout:39e5ab57 A0_t3_L de: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A0_t3_L,ibm_kingston a_prime,d_pooled (se); night diff / shot error,0.019,0.003,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_kingston:169+readout:39e5ab57 A0_t3_L a_prime: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A1_t3_L,ibm_fez de,d_pooled (se); night diff / shot error,0.038,0.011,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_fez:169+readout:39e5ab57 A1_t3_L de: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A1_t3_L,ibm_fez a_prime,d_pooled (se); night diff / shot error,0.034,0.010,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_fez:169+readout:39e5ab57 A1_t3_L a_prime: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A1_t3_L,ibm_kingston de,d_pooled (se); night diff / shot error,-0.004,0.008,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_kingston:169+readout:39e5ab57 A1_t3_L de: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A1_t3_L,ibm_kingston a_prime,d_pooled (se); night diff / shot error,0.034,0.007,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_kingston:169+readout:39e5ab57 A1_t3_L a_prime: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A2_t3_L,ibm_fez de,d_pooled (se); night diff / shot error,0.041,0.014,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_fez:169+readout:39e5ab57 A2_t3_L de: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A2_t3_L,ibm_fez a_prime,d_pooled (se); night diff / shot error,0.059,0.005,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_fez:169+readout:39e5ab57 A2_t3_L a_prime: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A2_t3_L,ibm_kingston de,d_pooled (se); night diff / shot error,0.013,0.006,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_kingston:169+readout:39e5ab57 A2_t3_L de: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A2_t3_L,ibm_kingston a_prime,d_pooled (se); night diff / shot error,0.038,0.005,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_kingston:169+readout:39e5ab57 A2_t3_L a_prime: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A0_t4_L,ibm_fez de,d_pooled (se); night diff / shot error,0.011,0.028,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_fez:169+readout:39e5ab57 A0_t4_L de: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A0_t4_L,ibm_fez a_prime,d_pooled (se); night diff / shot error,-0.015,0.015,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_fez:169+readout:39e5ab57 A0_t4_L a_prime: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A0_t4_L,ibm_kingston de,d_pooled (se); night diff / shot error,0.009,0.010,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_kingston:169+readout:39e5ab57 A0_t4_L de: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A0_t4_L,ibm_kingston a_prime,d_pooled (se); night diff / shot error,-0.015,0.008,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_kingston:169+readout:39e5ab57 A0_t4_L a_prime: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A1_t4_L,ibm_fez de,d_pooled (se); night diff / shot error,0.016,0.028,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_fez:169+readout:39e5ab57 A1_t4_L de: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A1_t4_L,ibm_fez a_prime,d_pooled (se); night diff / shot error,0.042,0.018,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_fez:169+readout:39e5ab57 A1_t4_L a_prime: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A1_t4_L,ibm_kingston de,d_pooled (se); night diff / shot error,-0.019,0.012,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_kingston:169+readout:39e5ab57 A1_t4_L de: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A1_t4_L,ibm_kingston a_prime,d_pooled (se); night diff / shot error,0.009,0.012,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_kingston:169+readout:39e5ab57 A1_t4_L a_prime: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A2_t4_L,ibm_fez de,d_pooled (se); night diff / shot error,0.002,0.015,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_fez:169+readout:39e5ab57 A2_t4_L de: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A2_t4_L,ibm_fez a_prime,d_pooled (se); night diff / shot error,0.022,0.016,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_fez:169+readout:39e5ab57 A2_t4_L a_prime: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A2_t4_L,ibm_kingston de,d_pooled (se); night diff / shot error,-0.018,0.011,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_kingston:169+readout:39e5ab57 A2_t4_L de: d_pooled, d_pooled_se, night_diff_over_se"
+T4,A2_t4_L,ibm_kingston a_prime,d_pooled (se); night diff / shot error,-0.005,0.011,results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv,"ibm_kingston:169+readout:39e5ab57 A2_t4_L a_prime: d_pooled, d_pooled_se, night_diff_over_se"
