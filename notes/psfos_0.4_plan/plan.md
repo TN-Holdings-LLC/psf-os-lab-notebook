@@ -9,6 +9,11 @@ paper 12 (the cut of 2026-11-29).
 - The checks (floors, mirrors, rulers, sentinel, sealed answers, declared tests, re-scoring) are built from the start
   as a part of their own inside psf-os (a library, not a second OS), usable on circuits compiled by anyone; the
   placement (heavy-hex formulas) and the gate translation stay apart from it.
+- Packaging (the owner, 2026-12-01): the checks ship as a package of their own, **psf-verify** (`pip install
+  psf-verify`, `import psf_verify`), not as a module inside psf-os; psf-os depends on it. It comes in two halves that
+  go together: building the check circuits (mirrors, readout pairs, rulers) beside the user's own, and recounting
+  from raw counts. It does not check a job after the fact: the check circuits have to be in the same job.
+  Its licence is to be decided with the CLA (it may be offered under other terms on its own).
 
 ## README: collaboration on other architectures (to be added in 0.4; the owner, 2026-11-30)
 

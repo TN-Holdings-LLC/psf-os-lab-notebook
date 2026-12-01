@@ -65,17 +65,11 @@ Numbers from this repository should be cited from these results, with their run.
 Every device test was declared (SHA-256 and CET time, in [`prereg/`](prereg/)) before its calibration was fetched.
 No mitigation, dynamical decoupling or twirling. Predictions that failed are reported as failed.
 
-**Reproduce without IBM:** install psf-os, then `python reproduce.py` re-scores the psf-os device results of
-2026-11-04 and later from their committed raw counts and compares with the committed scores:
-
-```
-git clone https://github.com/TN-Holdings-LLC/psf-os-lab-notebook && cd psf-os-lab-notebook
-pip install "git+https://github.com/TN-Holdings-LLC/psf-os@v0.1.1"   # psf-os 0.1.1, doi:10.5281/zenodo.24211405
-python reproduce.py
-```
-
-On 2026-11-14, from fresh clones of both repositories (psf-os 0.1.1, qiskit 2.5.2, Python 3.13): 34 of 34 the same,
-in about 6 minutes on one CPU. Versions behind each result: [`results/ENVIRONMENT.md`](results/ENVIRONMENT.md). The daily record: [`results/daily/RECORD.md`](results/daily/RECORD.md).
+**Reproduce without IBM:** `python reproduce.py --psf-os ../psf-os` re-scores every device result from its committed raw
+counts and compares with the committed scores; the steps and what to report back are in
+[`docs/REPRODUCE.md`](docs/REPRODUCE.md). On 2026-12-01, from fresh virtual environments (psf-os 0.3.3, qiskit 2.6.2):
+99 of 99 the same, twice (2 and 8 CPUs). Versions behind each result: [`results/ENVIRONMENT.md`](results/ENVIRONMENT.md).
+The daily record: [`results/daily/RECORD.md`](results/daily/RECORD.md).
 
 **Noise wall, stage 1 (2026-10-29), two devices.** The kicked-Ising ring (J = pi/4, h = 0.6; exact answer at any n)
 at n = 20 and 36, L = 24, 50, 100 steps (up to 3600 CZ per circuit). Probe: a weight-2 charge conserved by the circuit
