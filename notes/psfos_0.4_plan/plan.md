@@ -13,7 +13,7 @@ paper 12 (the cut of 2026-11-29).
   psf-verify`, `import psf_verify`), not as a module inside psf-os; psf-os depends on it. It comes in two halves that
   go together: building the check circuits (mirrors, readout pairs, rulers) beside the user's own, and recounting
   from raw counts. It does not check a job after the fact: the check circuits have to be in the same job.
-  Its licence is to be decided with the CLA (it may be offered under other terms on its own).
+  Licence AGPL-3.0 with the CLA; its own repository, TN-Holdings-LLC/psf-verify (the owner, 2026-12-01).
 
 ## README: collaboration on other architectures (to be added in 0.4; the owner, 2026-11-30)
 

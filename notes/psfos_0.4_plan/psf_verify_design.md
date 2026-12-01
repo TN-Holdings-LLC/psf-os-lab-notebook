@@ -2,7 +2,7 @@
 
 Design only: nothing is built, nothing is declared. Building starts after paper 12 (the cut of 2026-11-29). The
 owner's decisions behind it: the checks are a part of their own (2026-11-29/30), shipped as their own package,
-psf-verify (2026-12-01). Open points are marked **[OPEN]** and are the owner's to decide before building.
+psf-verify (2026-12-01). The licence and the repository were decided on 2026-12-01 (section 6).
 
 ## 1. What it is, and what it is not
 
@@ -77,11 +77,9 @@ psf-verify 0.1.0 and psf-os 0.4.0 are released only when all of these hold:
 
 ## 6. Open points
 
-1. **[OPEN] Licence.** AGPL-3.0 with the CLA (keeps the option of other terms; some companies avoid AGPL), or a
-   permissive licence such as Apache-2.0 (easier to adopt; harder to sell later). To be decided with the CLA;
-   a lawyer's reading is advisable (not legal advice).
-2. **[OPEN] Repository.** Its own GitHub repository (TN-Holdings-LLC/psf-verify), or a second package folder inside
-   psf-os. Its own repository keeps the licence and the README apart.
+1. **Licence: AGPL-3.0, with the CLA** (decided by the owner, 2026-12-01). The CLA keeps the option of other terms
+   later. The CLA text is still to be written; a lawyer's reading is advisable (not legal advice).
+2. **Repository: its own**, TN-Holdings-LLC/psf-verify (decided by the owner, 2026-12-01).
 3. Readout circuits under twirling (from 2026-12-01: decide in 0.4). Proposal: twirl the readout pairs with the
    same frames as the circuits they read, or record that they are not twirled; the choice goes in the manifest.
 4. The t = 1 DIFFERS of 2026-11-30 is not explained by shot noise (`notes/dry7_2026-12-01`, 500 runs: spread / SE
@@ -92,7 +90,7 @@ psf-verify 0.1.0 and psf-os 0.4.0 are released only when all of these hold:
 
 ## 7. Order of work (after paper 12)
 
-1. The owner decides 6.1 and 6.2.
+1. Create the repository (home, VPN ON) with the licence and the CLA.
 2. Move the build parts with their tests (condition 5.1).
 3. Move recount and words (conditions 5.2 to 5.4).
 4. psf-os 0.4 calls psf-verify; README sections (collaboration, CLA); Quick start for psf-verify (condition 5.5).
