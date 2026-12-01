@@ -19,7 +19,10 @@ Per night (results/<night>, its scores folder being the one that holds scores3.j
                With three nights or more the night difference over the shot error is analysis D's SD of the nights'
                d (ddof 1) over the median of their se; with two nights it stays |d1 - d2| / sqrt(se1^2 + se2^2).
   pooled.csv   one row per (group, cell, ruler, source): nights, d_pooled, d_pooled_se, d_pooled_over_se,
-               readout_differs (the column names of workplace Claude's sixth-night draft)
+               readout_differs (the column names of workplace Claude's sixth-night draft); from 2026-12-01 also
+               night_diff_over_se (the ratio below) and chi2_p (analysis D's p) at full precision, so that nobody
+               recomputes them from the 3-decimal d and se of rulers.csv (rounding can move a ratio across 1.96), and
+               counted (yes / no: one of COUNTED_RULERS)
 
 Pairing (home's rule of 2026-11-30b): nights on one device whose circuits other than the readout circuits (names
 without "_readout") are the same set are paired: the fourth night (173 = 169 + 4 readout) and the fifth (175 = 169 + 6
@@ -49,7 +52,7 @@ CELL_COLS = ["night", "device", "design", "group", "cell", "arm", "t", "K", "M_r
 RULER_COLS = ["night", "device", "design", "group", "cell", "arm", "t", "ruler", "source", "d", "t_se", "se", "word_t",
               "word_2se"]
 POOLED_COLS = ["group", "cell", "ruler", "source", "nights", "d_pooled", "d_pooled_se", "d_pooled_over_se",
-               "readout_differs"]
+               "night_diff_over_se", "chi2_p", "counted", "readout_differs"]
 READ_COLS = ["night", "device", "design", "group", "physical", "e_head", "e_tail", "tail_minus_head", "tail_minus_head_se",
              "tail_minus_head_over_se", "pair_difference"]
 
@@ -303,6 +306,11 @@ def summary_md(groups, not_read):
     return "\n".join(lines) + "\n"
 
 
+def _full(x):
+    """A ratio or p written unrounded (6 significant digits): they are compared with 1.96 / 0.05, not quoted."""
+    return "" if x is None else f"{x:.6g}"
+
+
 def write_csv(path, cols, rows, floats):
     with open(path, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols)
@@ -325,7 +333,8 @@ def main():
     write_csv(os.path.join(a.out, "readout.csv"), READ_COLS, [r for n in ok for r in n["readout"]],
               {"e_head", "e_tail", "tail_minus_head", "tail_minus_head_se", "tail_minus_head_over_se", "pair_difference"})
     write_csv(os.path.join(a.out, "pooled.csv"), POOLED_COLS,
-              [dict(r, group=g["group"]) for g in groups for r in g["rows"]],
+              [dict(r, group=g["group"], night_diff_over_se=_full(r["ratio"]), chi2_p=_full(r["p"]),
+                    counted="yes" if r["ruler"] in COUNTED_RULERS else "no") for g in groups for r in g["rows"]],
               {"d_pooled", "d_pooled_se", "d_pooled_over_se"})
     open(os.path.join(a.out, "summary.md"), "w", encoding="utf-8").write(
         summary_md(groups, [n for n in nights if "not_read" in n]))

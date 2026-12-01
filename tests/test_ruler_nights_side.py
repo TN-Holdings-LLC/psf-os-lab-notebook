@@ -158,7 +158,7 @@ def test_kingston_two_nights_counts_and_pooled(tmp_path):
     assert "every row:" in md and "rows without readout_differs:" in md
     pooled = list(csv.DictReader(open(out / "pooled.csv", encoding="utf-8")))
     assert list(pooled[0]) == ["group", "cell", "ruler", "source", "nights", "d_pooled", "d_pooled_se",
-                               "d_pooled_over_se", "readout_differs"]
+                               "d_pooled_over_se", "night_diff_over_se", "chi2_p", "counted", "readout_differs"]
     # (de) at A0 t = 3 by hand from the two records
     a = json.load(open(os.path.join(N5, "or5", "scores5.json")))["cells"]["A0_t3_L"]["de"]
     b = json.load(open(os.path.join(N7, "or7", "scores5.json")))["cells"]["A0_t3_L"]["de"]
@@ -195,3 +195,23 @@ def test_only_the_original_rulers_are_counted():
     c = RNS.counts_line(rows)
     assert c["rows"] == 1 and c["beyond"] == 1
     assert RNS.counts_line([dict(base, ruler="d_tau")]) is None
+
+
+@pytest.mark.skipif(not (os.path.exists(os.path.join(N5, "or5", "scores5.json")) and
+                         os.path.exists(os.path.join(N7, "or7", "scores5.json"))),
+                    reason="the 11-27 / 11-30 records are not here")
+def test_pooled_carries_the_unrounded_ratio_and_p(tmp_path):
+    """2026-12-01: the ratio and p in pooled.csv are the unrounded ones (A1 t = 1 (e): 1.90 unrounded, 2.00 from the
+    3-decimal d and se of rulers.csv)."""
+    import math as m
+    out = tmp_path / "side"
+    subprocess.run([sys.executable, os.path.join(ROOT, "tools", "ruler_nights_side.py"), N5, N7, "--out", str(out)],
+                   check=True, capture_output=True)
+    pooled = {(p["cell"], p["ruler"]): p for p in csv.DictReader(open(out / "pooled.csv", encoding="utf-8"))}
+    a = json.load(open(os.path.join(N5, "or5", "scores5.json")))["cells"]["A1_t1_L"]["e"]
+    b = json.load(open(os.path.join(N7, "or7", "scores5.json")))["cells"]["A1_t1_L"]["e"]
+    z = abs(a["d"] - b["d"]) / m.sqrt(a["se"] ** 2 + b["se"] ** 2)
+    row = pooled[("A1_t1_L", "e")]
+    assert abs(float(row["night_diff_over_se"]) - z) < 1e-5 and z < 1.96
+    assert abs(float(row["chi2_p"]) - m.erfc(z / m.sqrt(2))) < 1e-5
+    assert row["counted"] == "yes" and pooled[("A1_t1_L", "d_tau")]["counted"] == "no"
