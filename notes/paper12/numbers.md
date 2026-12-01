@@ -28,11 +28,12 @@ The twirl dry runs are in `notes/twirl_dry_2026-11-27/` (committed by home).
 | cc-104 | fez 104 found 68 times, no IBM mark | 3.7 | calib | notes/calib_compare_2026-11-26/result_2026-11-27.md | fez mirror_low: **104 (68 times)** |
 | cc-age | marrakesh 17 of 67 jobs on a map over 24 h old | 3.7 | calib | notes/calib_compare_2026-11-26/result_2026-11-27.md | on marrakesh 17 of 67 jobs ran on a map more than 24 h old |
 | cc-day | readout error day-to-day 3.30 / 3.54 / 7.81 | 3.7 | calib | notes/calib_compare_2026-11-26/result_2026-11-27.md | 3.30 / 3.54 / 7.81 for readout_error |
-| ver-1 | largest difference 3.3e-16 (11-24) | 3.8 | HEAD | results/ohm-ruler-night-2026-11-24/README.md | difference 3.3e-16 |
-| ver-3 | largest difference 5.7e-14 (11-25) | 3.8 | HEAD | results/ohm-ruler3-night-2026-11-25/README.md | largest difference 5.7e-14 |
-| ver-4 | largest difference 1.1e-16 (11-26) | 3.8 | HEAD | results/ohm-ruler4-night-2026-11-26/README.md | 1.1e-16; no word differs |
+| ver-1 | largest difference 3.3e-16 (11-24) | 2, 3.8 | HEAD | results/ohm-ruler-night-2026-11-24/README.md | difference 3.3e-16 |
+| ver-3 | largest difference 5.7e-14 (11-25) | 2, 3.8 | HEAD | results/ohm-ruler3-night-2026-11-25/README.md | largest difference 5.7e-14 |
+| ver-4 | largest difference 1.1e-16 (11-26) | 2, 3.8 | HEAD | results/ohm-ruler4-night-2026-11-26/README.md | 1.1e-16; no word differs |
 | pred | 73 declared, 53 held, 20 failed (to 11-26; superseded by pred5) | 5 | HEAD | results/ohm-ruler4-night-2026-11-26/README.md | 73 declared; 53 held, 20 failed |
 | cost4 | 173 circuits, 48 s charged (11-26) | 2 | HEAD | results/ohm-ruler4-night-2026-11-26/README.md | \| job \| `or4/job/` \| dc40l0ls2omc738edlcg \| 173 \| 1000 \| 55.9 \| **48** \| |
+| tau | tau = 0.3 for (a') and (b') (declared 11-26) | 2 | HEAD | prereg/ohm_ruler4_night_2026-11-26.md | **tau = 0.3** |
 | twirl | fixed ZZ: (de) -0.008 / -0.034 at theta 0.05 / 0.10 (no twirl) | 3.4 | HEAD | notes/twirl_dry_2026-11-27/VSから職場へ_twirl空回し_2026-11-27.md | coh0.05 で −0.008、coh0.10 で −0.034 |
 | or5-reads | all 18 raw cells READ (11-27, kingston) | 3.1 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | All 18 raw cells READ (11-26 on ibm_fez: A2 t = 4 did not, 0.529 / 0.526). |
 | or51 | OR5-1 held, 0.033 / 0.067 / 0.118 | 3.1 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | **OR5-1 (the raw W READS at t = 3 in every arm): held** (0.033 / 0.067 / 0.118) |
@@ -70,4 +71,6 @@ The twirl dry runs are in `notes/twirl_dry_2026-11-27/` (committed by home).
 | or7-sent | sentinel ON USER QUBITS, overlap 8, as on 11-27 (11-30) | 3.8 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | ON USER QUBITS (overlap 8 of the user circuits' 22 qubits: physical 21, 22, 23, 27, 28, 29, 36, 41), |
 | or7-t1 | t = 1, A1 and A2: (c), (d) DIFFER +0.009 .. +0.011 (widths 0.009 .. 0.010), (e) +0.012 (widths 0.011, 0.009); (de) agrees | 5 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | DIFFER (d +0.009 to +0.011, widths 0.009 to 0.010) and (e) DIFFERS (+0.012, widths 0.011 and 0.009), while (b) and |
 | or7-pick | under 11-30's queue the pick rule would also have chosen kingston | 5 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | the fifth night's pick rule would also have chosen kingston |
+| dry7 | 20 noise-free runs of the 11-30 job: DIFFERS 5 to 7 %; 0.58 of 9 cells beyond per pair; no run with two t = 1 cells DIFFERS | 5 | HEAD | notes/dry7_2026-12-01/README.md | mean 0.58; 0 in 102, 1 in 69, 2 in 16, 3 in 3 |
+| dry7-t1 | 500 noise-free runs of the t = 1 circuits: SD of d / SE 1.05 | 5 | HEAD | notes/dry7_2026-12-01/README.md | \| A0 t = 1 \| 1.05 (+-0.03) \| 17 of 500 (3.4 %) \| |
 | pred7 | 76 declared, 55 held, 20 failed, 1 not read (to 11-30) | 5 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | 76 declared; 55 held, 20 failed, 1 not read |
