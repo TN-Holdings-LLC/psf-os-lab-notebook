@@ -157,3 +157,15 @@ independent output on every value. 43 tests (home re-ran them against the notebo
    alone. The README says that a plain mean of Z can be small for patterns such as an alternating start, whatever the
    shrink.
 7. The example fixes Aer's seed, and the Quick start says that the last digits can differ between machines.
+
+## 11. Ready for release except condition 3 (workplace 2026-12-02c; psf-verify 861fc67, README f9f71d9)
+
+step4 (score4; edges and cells in the manifest; card takes a Plan, answers as a dict or an array, builds the twin's
+answers itself, gives the user's verdict only with answers), the public entries (`__all__`, docs/api.md with eight
+examples), version 0.1.0 (sdist and wheel, twine check passed), CHANGELOG, CITATION.cff, the CI workflow (runs when
+pushed) and the README's release-condition table. 69 tests (home re-ran them against the notebook: 69 passed).
+Conditions 1, 2, 4 (11-27, 11-30 and 12-01 agree with the home VS's independent checks) and 5 (from the wheel alone on
+Python 3.11 and 3.13) hold; 3 waits for psf-os 0.4. Decisions of home, 2026-12-02: the README's wording 2 until the CLA
+is in force (issues first, no pull request merged; f9f71d9); the Quick start as it is; "3 - Alpha"; the lower bounds numpy
+2.4 and qiskit 2.6 (the oldest tried); the synthesis paper's PDF metadata is filled only in a later version; records
+that wrote edges with logical numbers (daily 11-05) are compared after mapping, as now.
