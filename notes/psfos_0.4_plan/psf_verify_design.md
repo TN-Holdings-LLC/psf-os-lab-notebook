@@ -120,3 +120,17 @@ no psf_os installed; the workplace VS's second hand: 9 of 9 identical to the las
    mirrors; cause not measured). The README says so (done in 9018581).
 7. Names: `authors` in pyproject stays "TN Holdings" (as on Zenodo and CITATION.cff); the CLA names the legal party,
    TN Holdings LLC. The difference is intended.
+
+## 9. Step 3 (workplace 2026-12-02a, psf-verify 7a36ff4 and the workplace VS's foreign-circuit trial f3b4e08)
+
+`build.checks(compiled, kinds, rulers=RulerSpec, mirror_level, target)` with an explicit ruler specification and a
+manifest that records every mirror's finishing level; 27 tests pass with no psf_os installed (home re-ran them against
+the notebook: 27 passed). Section 4's rewrite proposed by the workplace is copied word for word to
+`psf_verify_design_step3.md` (from psf-verify `docs/design.md` at 7a36ff4). Decisions of home, 2026-12-02:
+
+1. Classical registers: check circuits built for a user's circuit take the user's register name; the circuits rebuilt
+   from the records keep the names they were sent with (gate-identity is not touched).
+2. Fractional gates (rzz, rx at arbitrary angles): not handled in psf-verify 0.1. `build.checks` stops with a plain
+   message (which gate, and that the circuit has to be compiled without fractional gates). Taken up after 0.4.
+3. A twin whose exact answers are all +1 (flat) says nothing about the transfer; the manifest marks it (`twin_flat`),
+   and the reading reports it beside.
