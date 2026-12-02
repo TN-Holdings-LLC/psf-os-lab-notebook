@@ -95,4 +95,11 @@ The twirl dry runs are in `notes/twirl_dry_2026-11-27/` (committed by home).
 | or7-pick | under 11-30's queue the pick rule would also have chosen kingston | 5 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | the fifth night's pick rule would also have chosen kingston |
 | dry7 | 20 noise-free runs of the 11-30 job: DIFFERS 5 to 7 %; 0.58 of 9 cells beyond per pair; no run with two t = 1 cells DIFFERS | 5 | HEAD | notes/dry7_2026-12-01/README.md | mean 0.58; 0 in 102, 1 in 69, 2 in 16, 3 in 3 |
 | dry7-t1 | 500 noise-free runs of the t = 1 circuits: SD of d / SE 1.05 | 5 | HEAD | notes/dry7_2026-12-01/README.md | \| A0 t = 1 \| 1.05 (+-0.03) \| 17 of 500 (3.4 %) \| |
+| ver-5 | largest difference 7.1e-15 (11-27) | 2, 3.8 | HEAD | results/ohm-ruler5-night-2026-11-27/README.md | largest difference 7.1e-15 and 3.5e-18; no word differs |
+| pool-z-fez-a0 | fez (de) A0 t = 3 pooled d over its error 1.145 | 3.4 | HEAD | results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv | A0_t3_L,de,scores4/5,2,0.017,0.014,1.145 |
+| pool-z-fez-a1 | fez (de) A1 t = 3 pooled d over its error 3.329 | 3.4 | HEAD | results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv | A1_t3_L,de,scores4/5,2,0.038,0.011,3.329 |
+| pool-z-fez-a2 | fez (de) A2 t = 3 pooled d over its error 2.959 | 3.4 | HEAD | results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv | A2_t3_L,de,scores4/5,2,0.041,0.014,2.959 |
+| pool-z-kin-a0 | kingston (de) A0 t = 3 pooled d over its error 3.204 | 3.4 | HEAD | results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv | A0_t3_L,de,scores4/5,2,0.015,0.005,3.204 |
+| pool-z-kin-a1 | kingston (de) A1 t = 3 pooled d over its error -0.547 | 3.4 | HEAD | results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv | A1_t3_L,de,scores4/5,2,-0.004,0.008,-0.547 |
+| pool-z-kin-a2 | kingston (de) A2 t = 3 pooled d over its error 1.995 | 3.4 | HEAD | results/ohm-ruler6-night-2026-12-01/side_by_side/pooled.csv | A2_t3_L,de,scores4/5,2,0.013,0.006,1.995 |
 | pred7 | 76 declared, 55 held, 20 failed, 1 not read (to 11-30) | 5 | HEAD | results/ohm-ruler7-night-2026-11-30/README.md | 76 declared; 55 held, 20 failed, 1 not read |
