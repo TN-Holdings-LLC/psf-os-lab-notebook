@@ -2,7 +2,7 @@
 
 Draft for home. **Not published**: the owner publishes on Zenodo after the reading and the number check.
 
-- Upload (one file): `TN-Holdings_Paper12_v1_Rulers-Inside-the-Circuit.pdf` (sha256 c75e4a9f...; 9 pages), built from
+- Upload (one file): `TN-Holdings_Paper12_v1_Rulers-Inside-the-Circuit.pdf` (sha256 eaf186cf...; 9 pages), built from
   `notes/paper12/paper12.tex`, which `notes/paper12/make_tex.py` builds from `notes/paper12/draft.md` (2026-12-02).
 - Title: Rulers Inside the Circuit: What Raw Quantum Dynamics Carries, and What It Leaves, on IBM Heron
 - Creator: TN Holdings (no personal name; no e-mail in the record).

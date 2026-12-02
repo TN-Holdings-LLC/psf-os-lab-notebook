@@ -31,6 +31,8 @@ doi:10.5281/zenodo.24641066, analyses A, E and C) and are cited here, not repeat
 
 ## 2. Method
 
+Dates are written month-day in 2026; 11-24 is 24 November 2026.
+
 **Circuits.** Arms A0, A1 and A2 differ in the window's exact transfer; depths t = 1, 3 and 4. Each test circuit
 prepares a string s by a bits-only rule (seed 20261124) and its complement c; their odd part O = (Z_s - Z_c)/2 holds the
 transfer, and W = -sum over the window of O / 2 plus a constant. Seven pairs at t = 1 and 3 and, from 11-25, nine at
