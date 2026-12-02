@@ -11,12 +11,16 @@ hear what came out (below), whatever it is.
   of an earlier commit, which `reproduce.py` takes from the git history):
 
 ```
-git clone https://github.com/TN-Holdings-LLC/psf-os
+git clone --branch v0.1.0 https://github.com/TN-Holdings-LLC/psf-verify
+git clone --branch v0.4.0 https://github.com/TN-Holdings-LLC/psf-os
 git clone https://github.com/TN-Holdings-LLC/psf-os-lab-notebook
 python -m venv venv               # needed on Ubuntu 24.04 and similar: a system pip refuses to install
 source venv/bin/activate          # Windows: venv\Scripts\activate
-pip install "./psf-os[sim]"
+pip install ./psf-verify "./psf-os[sim]"
 ```
+
+psf-os 0.4 depends on psf-verify 0.1, which is not on PyPI yet: it is installed from its clone first. With psf-os 0.3.3
+(tag `v0.3.3`), psf-verify is not needed.
 
 ## 2. Run
 
@@ -27,6 +31,9 @@ python reproduce.py --psf-os ../psf-os
 
 It prints one line per result, `SAME` (every number equal to 1e-9), `DIFFERENT` (with the first key that differs) or
 `FAILED`, and at the end `N of M reproduced`.
+
+With psf-os 0.4.0 and psf-verify 0.1.0 (2026-12-02, a 4-vCPU Linux machine, this notebook at 1b378fe6, with
+`--gate-hash`): **100 of 100 reproduced**, and the rebuilt gates the same in 4 of 4.
 
 What we got on 2026-12-01, from a fresh virtual environment on a 2-CPU Linux machine (Python 3.13, qiskit 2.6.2,
 qiskit-aer 0.18.4, psf-os 0.3.3 at commit 3237fc3, this notebook at 65fc71ad): **99 of 99 reproduced**, in 8 minutes
