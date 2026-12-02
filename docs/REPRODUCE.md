@@ -12,7 +12,7 @@ hear what came out (below), whatever it is.
 
 ```
 git clone --branch v0.1.0 https://github.com/TN-Holdings-LLC/psf-verify
-git clone https://github.com/TN-Holdings-LLC/psf-os
+git clone --branch v0.4.0 https://github.com/TN-Holdings-LLC/psf-os
 git clone https://github.com/TN-Holdings-LLC/psf-os-lab-notebook
 python -m venv venv               # needed on Ubuntu 24.04 and similar: a system pip refuses to install
 source venv/bin/activate          # Windows: venv\Scripts\activate
