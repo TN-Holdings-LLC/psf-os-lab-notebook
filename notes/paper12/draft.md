@@ -14,7 +14,7 @@ sits from the exact value is not visible in the result itself; error mitigation 
 and the provider's calibration map describes the device, not the job.
 
 This paper asks whether rulers made of the job's own circuits, declared before the data and run in the same job, can say
-how far a raw result can be trusted, without correcting it. The circuits are the 11-12 Ohm circuits of this series: a
+how far a raw result can be trusted, without correcting it. The circuits are the Ohm circuits of this series (12 November): a
 40-qubit chain, light-cone circuits for three arms and three depths, and a transfer W across a window whose exact value
 is known. On 11-23 (ibm_kingston) the window read in all 24 cells; on the nights that followed (11-24 to 11-26 on
 ibm_fez, 11-27 and 11-30 on ibm_kingston, and 12-01 on ibm_fez) a set of rulers was judged against the exact W,
@@ -203,4 +203,4 @@ can travel with any circuit an operating layer places (`notes/psfos_direction_20
 - The calibration comparison is beside: counted after the records, with its memo fixed first; it decides nothing.
 - Predictions: 78 declared to 12-01, 57 held, 20 failed, 1 not read; the ledger over the whole
   series is the synthesis paper's analysis A.
-- Not error correction and not post-selection: every shot counts, and no ruler corrects a result.
+- Not error correction and not post-selection: no shot is discarded, and no ruler corrects a result.

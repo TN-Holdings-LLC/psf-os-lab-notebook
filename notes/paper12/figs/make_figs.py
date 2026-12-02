@@ -17,6 +17,11 @@ import matplotlib.pyplot as plt  # noqa: E402
 
 matplotlib.rcParams["pdf.fonttype"] = 42      # TrueType in the PDF, not Type 3 (the workplace VS, 2026-12-02)
 matplotlib.rcParams["ps.fonttype"] = 42
+# Figures are drawn at the printed width (the text width, 6.5 in), so the sizes below are the printed sizes; no text
+# smaller than 6.5 pt (home's reading of 2026-12-02: the ticks and legends were too small to read in print).
+W_IN = 6.5
+matplotlib.rcParams.update({"font.size": 8, "axes.titlesize": 8, "axes.labelsize": 8, "xtick.labelsize": 7,
+                            "ytick.labelsize": 7, "legend.fontsize": 7})
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 OUT = os.path.join(ROOT, "notes", "paper12", "figs")
@@ -66,8 +71,9 @@ def s5(n):
 
 # --------------------------------------------------------------------------------------------- figure 1
 def fig1():
-    f, axs = plt.subplots(1, 3, figsize=(9, 3), sharey=False)
+    f, axs = plt.subplots(1, 3, figsize=(W_IN, 2.9), sharey=False)
     for ax, t in zip(axs, TS):
+        note_top = None
         for k, n in enumerate(NIGHTS):
             S = s3(n)["cells"]
             xs, ys, es = [], [], []
@@ -83,16 +89,20 @@ def fig1():
                 es.append(e)
                 rec("1", f"t={t}", n[0], arm, y, e, R + n[1] + "/" + n[3], f"cells.{cell(arm, t)}.W_excess, {fld}")
                 if c.get("W") == "DOES NOT READ":
-                    ax.annotate("does not read", (xs[-1], y), textcoords="offset points", xytext=(-30, 14), fontsize=6,
-                                arrowprops=dict(arrowstyle="-", lw=0.4))
+                    # directly above its own error bar, clear of the other nights' markers (home, 2026-12-02)
+                    ax.annotate("does not\nread", (xs[-1], y + e), textcoords="offset points", xytext=(0, 3),
+                                fontsize=7, ha="center", va="bottom")
+                    note_top = (y + e) * 1.22
             ax.errorbar(xs, ys, yerr=es, label=f"{n[0]} ({n[2]})", **style(n[0]), elinewidth=0.6, capsize=1.5)
         ax.axhline(0, color="black", lw=0.5)
+        if note_top is not None:
+            ax.set_ylim(top=note_top)
         ax.set_xticks(range(3), ARMS)
-        ax.set_title(f"t = {t}", fontsize=9)
+        ax.set_title(f"t = {t}")
     axs[0].set_ylabel("raw W minus exact W (2 SE)")
     h, lab = axs[0].get_legend_handles_labels()
-    f.legend(h, lab, fontsize=6, frameon=False, loc="lower center", ncol=6)
-    f.tight_layout(rect=(0, 0.08, 1, 1))
+    f.legend(h, lab, frameon=False, loc="lower center", ncol=3)
+    f.tight_layout(rect=(0, 0.14, 1, 1))
     f.savefig(os.path.join(OUT, "fig1_raw_window.pdf"))
     plt.close(f)
 
@@ -154,7 +164,10 @@ def dry_rows():
 
 def fig2():
     use = [n for n in NIGHTS if n[4]]
-    f, axs = plt.subplots(1, len(use) + 1, figsize=(11, 3), gridspec_kw=dict(width_ratios=[3] * len(use) + [2]))
+    f, grid = plt.subplots(2, 3, figsize=(W_IN, 4.8))
+    axs = list(grid.flat)
+    axs[len(use) + 1].axis("off")
+    axs = axs[:len(use) + 1]
     for ax, n in zip(axs, use):
         S, L = s3(n)["cells"], s5(n)["cells"]
         for j, (lab, key, mk, fill) in enumerate((("(d)", "d", "o", "white"), ("(de)", "de", "s", "black"))):
@@ -172,10 +185,15 @@ def fig2():
             ax.errorbar(xs, ys, yerr=es, marker=mk, mfc=fill, mec="black", color="black", ls="none", ms=4,
                         elinewidth=0.6, capsize=1.5, label=lab)
         ax.axhline(0, color="black", lw=0.5)
-        ax.set_xticks(range(9), [f"{a}\nt{t}" for t in TS for a in ARMS], fontsize=5)
-        ax.set_title(f"{n[0]} ({n[2]})", fontsize=8)
-    axs[0].set_ylabel("ruler W minus exact W (t width)")
-    axs[0].legend(fontsize=6, frameon=False)
+        ax.set_xticks(range(9), [a for t in TS for a in ARMS], fontsize=6.5)
+        for g, t in enumerate(TS):                 # the depth under each group of three arms
+            ax.text(3 * g + 1, -0.13, f"t = {t}", transform=ax.get_xaxis_transform(), ha="center", va="top", fontsize=7)
+            if g:
+                ax.axvline(3 * g - 0.5, color="grey", lw=0.4, ls=":")
+        ax.set_title(f"{n[0]} ({n[2]})")
+    axs[0].set_ylabel("ruler W minus exact W\n(t width)")
+    axs[3].set_ylabel("ruler W minus exact W\n(t width)")
+    axs[0].legend(frameon=False)
     D, src = dry_rows()
     ax = axs[-1]
     cases = ["none", "ro1", "ro2", "bo04"]
@@ -185,11 +203,11 @@ def fig2():
                hatch=hatch, label=lab)
         for c_, v in zip(cases, vals):
             rec("2", "dry runs t=3", lab, c_, v, None, src, f"expected-word table, ({key}) t = 3")
-    ax.set_xticks(range(4), cases, fontsize=6)
-    ax.set_ylabel("AGREES share (%)", fontsize=7)
-    ax.set_title("dry runs, t = 3", fontsize=8)
-    ax.set_ylim(0, 125)
-    ax.legend(fontsize=6, frameon=False, loc="upper center", ncol=2)
+    ax.set_xticks(range(4), cases)
+    ax.set_ylabel("AGREES share (%)")
+    ax.set_title("dry runs, t = 3")
+    ax.set_ylim(0, 100)                            # a share: the axis ends at 100 % (home, 2026-12-02)
+    ax.legend(frameon=False, loc="center left", bbox_to_anchor=(1.05, 0.5), title="dry runs", title_fontsize=7)
     f.tight_layout()
     f.savefig(os.path.join(OUT, "fig2_readout_half.pdf"))
     plt.close(f)
@@ -213,7 +231,8 @@ def twirl_rows():
 def fig3():
     use = [n for n in NIGHTS if n[0] != "11-24"]
     keys = [("(b)", "b"), ("(c)", "c"), ("(d)", "d"), ("(de)", "de"), ("(a')", "a_prime")]
-    f, axs = plt.subplots(1, 4, figsize=(11, 3), gridspec_kw=dict(width_ratios=[3, 3, 3, 2.4]))
+    f, grid = plt.subplots(2, 2, figsize=(W_IN, 5.0))
+    axs = list(grid.flat)
     for ax, arm in zip(axs, ARMS):
         c = cell(arm, 3)
         for k, n in enumerate(use):
@@ -230,9 +249,10 @@ def fig3():
                 rec("3", f"{arm} t=3", n[0], lab, r["d"], r["t_se"], src, f"cells.{c} {key} d, t_se")
             ax.errorbar(xs, ys, yerr=es, label=f"{n[0]} ({n[2]})", **style(n[0]), elinewidth=0.5, capsize=1.2)
         ax.axhline(0, color="black", lw=0.5)
-        ax.set_xticks(range(len(keys)), [k[0] for k in keys], fontsize=7)
-        ax.set_title(f"{arm}, t = 3", fontsize=8)
+        ax.set_xticks(range(len(keys)), [k[0] for k in keys])
+        ax.set_title(f"{arm}, t = 3")
     axs[0].set_ylabel("ruler W minus exact W (t width)")
+    axs[2].set_ylabel("ruler W minus exact W (t width)")
     h, lab = axs[0].get_legend_handles_labels()
     T = twirl_rows()
     ax = axs[3]
@@ -250,11 +270,11 @@ def fig3():
     for x, y in zip(th, ys):
         rec("3", "twirl dry runs t=3", "(e) twall", x, y, None, TWIRL, f"row {('nf' if x == 0 else f'coh{x:.2f}')}_twall t=3, d of (e)")
     ax.axhline(0, color="black", lw=0.5)
-    ax.set_xlabel("fixed ZZ angle after every CZ (rad)", fontsize=7)
-    ax.set_title("dry runs: twirl", fontsize=8)
-    ax.legend(fontsize=5, frameon=False, ncol=1, loc="upper left")
-    f.legend(h, lab, fontsize=6, frameon=False, loc="lower center", ncol=5)
-    f.tight_layout(rect=(0, 0.08, 1, 1))
+    ax.set_xlabel("fixed ZZ angle after every CZ (rad)")
+    ax.set_title("dry runs: twirl")
+    ax.legend(frameon=False, ncol=2, loc="upper left", fontsize=6.5, handlelength=2.6)
+    f.legend(h, lab, frameon=False, loc="lower center", ncol=5)
+    f.tight_layout(rect=(0, 0.06, 1, 1))
     f.savefig(os.path.join(OUT, "fig3_t3_lean.pdf"))
     plt.close(f)
 
@@ -268,7 +288,7 @@ def qubits(n):
 def fig4():
     groups = [("fez", [n for n in NIGHTS if n[2] == "fez" and qubits(n)]),
               ("kingston", [n for n in NIGHTS if n[2] == "kingston" and qubits(n)])]
-    f, axs = plt.subplots(1, 3, figsize=(11, 3.2), gridspec_kw=dict(width_ratios=[4, 4, 2.5]))
+    f, axs = plt.subplots(3, 1, figsize=(W_IN, 6.4), gridspec_kw=dict(height_ratios=[1, 1, 1.5]))
     for ax, (dev, ns) in zip(axs, groups):
         phys = sorted({int(r["physical"]) for n in ns for r in qubits(n) if r["t"] == "4"})
         for k, n in enumerate(ns):
@@ -281,17 +301,19 @@ def fig4():
                 low = any(r["MIRROR_LOW"] == "True" for r in rs)
                 rlow = any(r["R_LOW"] == "True" for r in rs)
                 g = min(max(lo, 0.0), 1.0)                   # grey level: the value clipped to [0, 1]
-                ax.scatter(phys.index(q), k, s=30, c=[[g, g, g]], marker="s", edgecolors="black", linewidths=0.3)
+                ax.scatter(phys.index(q), k, s=60, c=[[g, g, g]], marker="s", edgecolors="black", linewidths=0.3)
                 if low:
-                    ax.scatter(phys.index(q), k, s=18, marker="x", c="white" if g < 0.5 else "black", linewidths=0.8)
+                    ax.scatter(phys.index(q), k, s=30, marker="x", c="white" if g < 0.5 else "black", linewidths=0.9)
                 if rlow:
-                    ax.scatter(phys.index(q), k + 0.32, s=6, marker="v", c="black")
+                    ax.scatter(phys.index(q), k + 0.36, s=12, marker="v", c="black")
                 rec("4", dev, n[0], q, lo, None, R + n[1] + "/qubits.csv",
                     "min over arms of mirror_z at t=4" + ("; MIRROR_LOW" if low else "") + ("; R_LOW" if rlow else ""))
-        ax.set_yticks(range(len(ns)), [n[0] for n in ns], fontsize=7)
-        ax.set_xticks(range(len(phys)), phys, fontsize=4, rotation=90)
+        ax.set_yticks(range(len(ns)), [n[0] for n in ns])
+        ax.set_xticks(range(len(phys)), phys, rotation=90)
         ax.set_ylim(-0.6, len(ns) - 0.2)
-        ax.set_title(f"{dev}: |0> mirror at t = 4, lowest over arms (dark = low); x = MIRROR_LOW", fontsize=7)
+        ax.set_xlabel("physical qubit")
+        ax.set_title(f"{dev}: |0> mirror at t = 4, lowest over arms (dark = low); x = MIRROR_LOW, "
+                     "triangle = R_LOW")
     ax = axs[2]
     fez = [n for n in NIGHTS if n[2] == "fez" and qubits(n)]
     xs = 0
@@ -309,14 +331,14 @@ def fig4():
                                 label=key if xs == 0 else None)
                         rec("4", "physical 104", n[0], f"{arm} t={t}", float(r[key]), None, R + n[1] + "/qubits.csv",
                             f"physical 104, {arm}, t={t}, {key}")
-                labels.append(f"{n[0][3:]} {arm}\nt{t}")
+                labels.append(f"{n[0]}\n{arm} t{t}")
                 xs += 1
-    ax.set_xticks(range(len(labels)), labels, fontsize=4)
+    ax.set_xticks(range(len(labels)), labels, rotation=90)
     lo = min([0.0] + [float(r["y"]) for r in ROWS if r["figure"] == "4" and r["panel"] == "physical 104"])
     ax.set_ylim(lo - 0.05, 1.05)                  # the negative values of 104 are drawn (the workplace VS, 2026-12-02)
     ax.axhline(0, color="black", lw=0.4)
-    ax.set_title("physical 104 (fez)", fontsize=7)
-    ax.legend(fontsize=5, frameon=False, loc="center right")
+    ax.set_title("physical 104 (fez): mirror_z, r_q, e_q per night, arm and depth")
+    ax.legend(frameon=False, loc="center left", bbox_to_anchor=(0.0, 0.42), ncol=3)
     f.tight_layout()
     f.savefig(os.path.join(OUT, "fig4_qubit_record.pdf"))
     plt.close(f)
