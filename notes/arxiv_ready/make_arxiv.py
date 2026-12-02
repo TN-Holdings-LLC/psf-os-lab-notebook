@@ -5,7 +5,9 @@ Zenodo version's; what differs:
   - the author line is the one of the synthesis paper's arXiv version (the owner's decision); paper 12's PDF author
     field follows it;
   - paper 12's tables, read by \\input from figs/ in the Zenodo build, are written into main.tex (one source file).
-The tar files are made reproducibly (sorted names, mtime 0, owner 0), so their sha256 depends on the content only.
+The tar files are made reproducibly (sorted names, mtime 0, owner 0), so the tar's sha256 depends on the content
+only; the gzip around it can differ from machine to machine (the zlib build; the workplace VS, 2026-12-02), so
+SHA256SUMS lists both: the .tar.gz as made here and the .tar inside it.
 
   python notes/arxiv_ready/make_arxiv.py            (from the notebook root)
 """
@@ -84,8 +86,9 @@ def write(name, tex, extra):
         with gzip.GzipFile(fileobj=f, mode="wb", mtime=0, filename="") as g:
             g.write(buf.getvalue())
     h = hashlib.sha256(open(tgz, "rb").read()).hexdigest()
-    print(f"{os.path.basename(tgz)}  sha256 {h}  ({', '.join(sorted(files))})")
-    return h
+    ht = hashlib.sha256(buf.getvalue()).hexdigest()
+    print(f"{os.path.basename(tgz)}  sha256 {h}; the tar inside {ht}  ({', '.join(sorted(files))})")
+    return h, ht
 
 
 def main():
@@ -93,8 +96,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--synthesis-ref", default=SYN_REF)
     a = ap.parse_args()
-    sums = [f"{write('synthesis_v1', *synthesis(a.synthesis_ref))}  synthesis_v1_arxiv.tar.gz",
-            f"{write('paper12_v1', *paper12())}  paper12_v1_arxiv.tar.gz"]
+    sums = []
+    for name, made in (("synthesis_v1", synthesis(a.synthesis_ref)), ("paper12_v1", paper12())):
+        h, ht = write(name, *made)
+        sums += [f"{h}  {name}_arxiv.tar.gz", f"{ht}  {name}_arxiv.tar"]
     with open(os.path.join(OUT, "SHA256SUMS"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(sums) + "\n")
 
