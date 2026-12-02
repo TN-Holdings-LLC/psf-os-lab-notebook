@@ -218,7 +218,7 @@ psf-os-lab-notebook (\texttt{https://github.com/TN-Holdings-LLC/psf-os-lab-noteb
 series~\cite{proctor2022prl}; twirling as a noise tailoring is from~\cite{wallman2016}.
 """ + REFS + r"""\end{document}
 """
-    open(os.path.join(HERE, "paper12.tex"), "w", encoding="utf-8").write(tex)
+    open(os.path.join(HERE, "paper12.tex"), "w", encoding="utf-8", newline="\n").write(tex)
     print("paper12.tex written")
 
 

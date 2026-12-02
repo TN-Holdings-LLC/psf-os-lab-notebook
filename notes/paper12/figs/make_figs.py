@@ -145,7 +145,7 @@ def tab1():
 
 
 def write_tab(name, cols, head, lines):
-    with open(os.path.join(OUT, name), "w") as f:
+    with open(os.path.join(OUT, name), "w", newline="\n", encoding="utf-8") as f:     # LF on every machine
         f.write("\\begin{tabular}{" + cols + "}\n\\toprule\n" + head + "\n\\midrule\n" + "\n".join(lines) +
                 "\n\\bottomrule\n\\end{tabular}\n")
 
@@ -426,7 +426,8 @@ def main():
     tab4()
     p = os.path.join(ROOT, "notes", "paper12", "fig_data.csv")
     with open(p, "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=["figure", "panel", "series", "x", "y", "err", "source", "field"])
+        w = csv.DictWriter(f, fieldnames=["figure", "panel", "series", "x", "y", "err", "source", "field"],
+                           lineterminator="\n")                       # LF, as every committed text file
         w.writeheader()
         w.writerows(ROWS)
     print(f"{len(ROWS)} rows -> notes/paper12/fig_data.csv; figures and tables -> notes/paper12/figs/")
