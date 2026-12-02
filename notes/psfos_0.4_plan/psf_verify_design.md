@@ -190,3 +190,10 @@ every date unchanged; nothing was force-pushed. The hashes named in sections 8 t
 after 42eacf0 map as follows (old -> new): 7a36ff4 -> 05e462c, f2a614a -> 2201803, 579301b -> 6803ff8,
 16ab869 -> ca09939, f9f71d9 -> 0dbb4a3, 861fc67 -> 71f86cd, b4c9362 -> 696bada, 5a44635 -> 77f1566,
 4e5870e -> 471e79d (the release commit; the same tree and commit time, so the wheel built from 4e5870e is the same).
+
+## 14. Released (the owner, 2026-12-02 evening CET)
+
+psf-verify 0.1.0: GitHub release v0.1.0 at 471e79d (the repository made public; CI green, 1 min 35 s), Zenodo
+10.5281/zenodo.24746207. psf-os 0.4.0: GitHub release v0.4.0 at 62c5678, Zenodo 10.5281/zenodo.24746814 (a new
+version under 10.5281/zenodo.24211404). Paper 12: Zenodo 10.5281/zenodo.24746946 (all versions 24746945). The DOIs were
+written into CITATION.cff (psf-verify 339b063, psf-os 6f3f127) and the arXiv metadata the same evening.

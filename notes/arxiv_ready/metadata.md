@@ -30,8 +30,8 @@ of people asked to endorse are not written in this record.
 - **Abstract**: `paper12_v1_abstract.txt` (the Zenodo abstract with its TeX written out: `\_` as `_`, `$\geq$` as
   `>=`): 1 460 characters counted; limit 1 920.
 - **Comments**: 9 pages, 4 figures, 4 tables. Records, analyses and code:
-  https://github.com/TN-Holdings-LLC/psf-os-lab-notebook ; also on Zenodo, doi:[ZENODO DOI].
-  - `[ZENODO DOI]` is the only place the paper's own DOI goes: the owner fills it in after the Zenodo deposit. The
+  https://github.com/TN-Holdings-LLC/psf-os-lab-notebook ; also on Zenodo, doi:10.5281/zenodo.24746946.
+  - The paper's own DOI (filled in by home on 2026-12-02, after the Zenodo deposit): 10.5281/zenodo.24746946. The
     tex holds no DOI of the paper itself (as the synthesis paper's arXiv source).
 - **Primary category**: quant-ph. Cross-list to cs.ET: the owner decides.
 - **Licence**: CC BY 4.0, chosen by the owner on the form.

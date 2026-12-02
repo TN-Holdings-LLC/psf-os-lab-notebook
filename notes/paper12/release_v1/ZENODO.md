@@ -1,4 +1,4 @@
-# Paper 12, version 1: Zenodo input (workplace draft, 2026-12-02; not published)
+# Paper 12, version 1: Zenodo input (workplace draft, 2026-12-02; published by the owner on 2026-12-02, DOI 10.5281/zenodo.24746946, all versions 10.5281/zenodo.24746945)
 
 Draft for home. **Not published**: the owner publishes on Zenodo after the reading and the number check.
 
