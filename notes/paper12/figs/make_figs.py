@@ -15,6 +15,9 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
+matplotlib.rcParams["pdf.fonttype"] = 42      # TrueType in the PDF, not Type 3 (the workplace VS, 2026-12-02)
+matplotlib.rcParams["ps.fonttype"] = 42
+
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 OUT = os.path.join(ROOT, "notes", "paper12", "figs")
 R = "results/"
@@ -95,7 +98,7 @@ def fig1():
 
 
 # --------------------------------------------------------------------------------------------- table 1
-RULERS = [("(a)", "a"), ("(b)", "b"), ("(b')", "b_out"), ("(c)", "c"), ("(d)", "d"), ("(e)", "e"), ("(de)", "de"),
+RULERS = [("(a)", "a"), ("(b)", "b"), ("(b')", "b_out"), ("(c)", "c"), ("(d)", "d"), ("(d1)", "d1"), ("(e)", "e"), ("(de)", "de"),
           ("(a')", "a_prime")]
 
 
@@ -309,9 +312,11 @@ def fig4():
                 labels.append(f"{n[0][3:]} {arm}\nt{t}")
                 xs += 1
     ax.set_xticks(range(len(labels)), labels, fontsize=4)
-    ax.set_ylim(0, 1.05)
+    lo = min([0.0] + [float(r["y"]) for r in ROWS if r["figure"] == "4" and r["panel"] == "physical 104"])
+    ax.set_ylim(lo - 0.05, 1.05)                  # the negative values of 104 are drawn (the workplace VS, 2026-12-02)
+    ax.axhline(0, color="black", lw=0.4)
     ax.set_title("physical 104 (fez)", fontsize=7)
-    ax.legend(fontsize=5, frameon=False, loc="lower right")
+    ax.legend(fontsize=5, frameon=False, loc="center right")
     f.tight_layout()
     f.savefig(os.path.join(OUT, "fig4_qubit_record.pdf"))
     plt.close(f)

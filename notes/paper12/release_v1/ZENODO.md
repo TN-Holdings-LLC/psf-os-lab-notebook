@@ -2,7 +2,7 @@
 
 Draft for home. **Not published**: the owner publishes on Zenodo after the reading and the number check.
 
-- Upload (one file): `TN-Holdings_Paper12_v1_Rulers-Inside-the-Circuit.pdf` (sha256 77214eab...; 7 pages), built from
+- Upload (one file): `TN-Holdings_Paper12_v1_Rulers-Inside-the-Circuit.pdf` (sha256 a14ad567...; 7 pages), built from
   `notes/paper12/paper12.tex`, which `notes/paper12/make_tex.py` builds from `notes/paper12/draft.md` (2026-12-02).
 - Title: Rulers Inside the Circuit: What Raw Quantum Dynamics Carries, and What It Leaves, on IBM Heron
 - Creator: TN Holdings (no personal name; no e-mail in the record).
@@ -21,9 +21,15 @@ A raw, unmitigated result from a quantum device can be readable and still sit fa
 
 ## Checks done before upload (workplace, 2026-12-02)
 
-- 7 pages; latexmk: no overfull box, no undefined reference; T1 fonts (underscores are real characters in the text).
-- `draft_check.py --file notes/paper12/paper12.tex`: 96 ok, 0 missing (number and section; the abstract's numbers stand
-  in rows used in 3.1 to 3.4). `draft_check.py` (draft.md): 88 ok. `numbers_check.py --calib-ref HEAD`: 89 ok.
+- 7 pages; latexmk: no overfull box, no undefined reference; T1 fonts (underscores are real characters in the text);
+  no Type 3 font; title and author in the PDF's fields.
+- `draft_check.py --file notes/paper12/paper12.tex`: 103 ok, 0 missing (number and section; the abstract's numbers stand
+  in rows used in 3.1 to 3.4). `draft_check.py` (draft.md): 95 ok. `numbers_check.py --calib-ref HEAD`: 96 ok.
 - Figures and tables: `notes/paper12/figs/make_figs.py` from the records; every value in `notes/paper12/fig_data.csv`
   with its source file and field.
-- To do before upload: the workplace VS's number check of the text and of the PDF (2026-12-02), and home's reading.
+- The workplace VS's number check (2026-12-02): six points in the text and four in the PDF, all applied the same day
+  (11-27 in the list of re-counts; 11-26's range named by ruler; 11-24's (a) negative in every arm; 11-27's rho_a not
+  LESS; the sentinel's overlap not "the first time"; the second set of noise-free runs; the t = 3 pooled values over
+  their errors and fez's two readout layouts; (d) 6/6 on 12-01; table 1 with (d1); figure 4's negative values; the
+  tilde; TrueType fonts in the figures; title and author in the PDF's fields).
+- To do before upload: home's reading.

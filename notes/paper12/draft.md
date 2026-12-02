@@ -67,8 +67,8 @@ device. From them each judged ruler carried an expectation per depth (fifth nigh
 depth, (a') to differ at t = 3 under any gate noise.
 
 **Checks of the record.** Every night was scored again from its raw counts by an independent script; the largest
-difference was 3.3e-16 on 11-24, 5.7e-14 on 11-25, 1.1e-16 on 11-26, 3.6e-15 on 11-30 and 5.6e-17 on 12-01, with no
-word changed.
+difference was 3.3e-16 on 11-24, 5.7e-14 on 11-25, 1.1e-16 on 11-26, 7.1e-15 on 11-27, 3.6e-15 on 11-30 and 5.6e-17
+on 12-01, with no word changed.
 
 ## 3. Results
 
@@ -93,7 +93,8 @@ and (a') in three, with no qubit left out at tau 0.3, so that (a') was (a) that 
 qubits, (de) agreed in five of six (it differed at A2 t = 3, d +0.022 against the width 0.019) and (a') in three
 (the three at t = 4), with no qubit left out; the readout ruler (e) agreed in none. The two kingston nights are
 set side by side here, not compared. On 12-01, back on fez and its copy of 11-24 to 11-26, (de) agreed in all six
-cells at t >= 3 and (a') in five (it differed at A2 t = 3, d +0.057 against the width 0.018); (e) agreed in none.
+cells at t >= 3, as did the string mirror (d), and (a') in five (it differed at A2 t = 3, d +0.057 against the width
+0.018); (e) agreed in none.
 (a') left out physical 101 to 104 in every cell at t = 4, so that there (a') was not (a), which differed in all three.
 The widths of (de) were wide that night, 0.041 to 0.057 at t = 3 and 0.045 to 0.089 at t = 4, against 0.016 to 0.025
 and 0.031 to 0.039 on kingston on 11-30; six agreements within wide widths are not six agreements within narrow
@@ -111,7 +112,8 @@ SE 0.021, at one qubit, and -0.025, SE 0.011, at another).
 ### 3.4 What the rulers leave at t = 3
 
 At t = 3 the rulers' d leans positive, but not uniformly. On 11-26 it was positive for every ruler and arm (+0.021 to
-+0.110); on 11-24 ruler (a) and on 11-25 rulers (a) and (b) were negative in some arms. On 11-27 (de) was +0.023,
++0.110 for (a) to (d), (de) and (a'); higher for (d1) and for the readout ruler (e)); on 11-24 ruler (a) was negative
+in every arm, and on 11-25 rulers (a) and (b) in some arms. On 11-27 (de) was +0.023,
 -0.004 and +0.003 in the three arms, and (b) +0.042, -0.032 and +0.006; on 11-30, on the same qubits, (de) was +0.006,
 -0.004 and +0.022, (b) +0.052, -0.036 and +0.017, and (a), (c), (d), (a') and (e) were positive in every arm (+0.011
 to +0.154). A fixed ZZ rotation after every CZ, in the dry
@@ -121,16 +123,17 @@ do not hold. Whether the lean belongs to the device is read from the two nights 
 (kingston: 11-27 and 11-30, both above; fez: 11-26 and 12-01). On 12-01 d at t = 3 was positive for every ruler in
 every arm again, (de) +0.011, +0.038 and +0.033. Pooled over the two nights of each device (beside; for fez declared
 before 12-01's data, for kingston chosen after the data), (de) at t = 3 was +0.017, +0.038 and +0.041 on fez (shot
-errors 0.014, 0.011, 0.014) and +0.015, -0.004 and +0.013 on kingston (0.005, 0.008, 0.006). On fez the lean of
-(de) at t = 3 stays in two arms over two nights; on kingston it does not, in the same two arms.
+errors 0.014, 0.011, 0.014) and +0.015, -0.004 and +0.013 on kingston (0.005, 0.008, 0.006); over its shot error,
+1.145, 3.329 and 2.959 on fez and 3.204, -0.547 and 1.995 on kingston. The two fez nights sent different readout
+circuits (4 on 11-26, 6 on 12-01), so fez's pooled (de), which is made from them, joins two readout layouts. These
+pooled values are set side by side, not compared.
 
 ### 3.5 The direction
 
 The direction compares the window's own factor r with the total of the kept qubits. Measured against the circuit's
 total (rho_a), the window seemed to shrink less than the total at t = 4 in every arm on 11-25. With the badly failing
 outside qubits left out of the total (rho_a', judged from 11-26), the window shrank more than the total at t = 3 in every
-arm on 11-26 and on 11-27, and no lean was seen at t = 4 where rho_a had read LESS on 11-26 (A1, A2) and in every arm on
-11-27; on 11-30 they were MORE at t = 3 in every arm and NOT SEEN at t = 4, with rho_a' and rho_a alike. Guess (not
+arm on 11-26 and on 11-27, and no lean was seen at t = 4 where rho_a had read LESS on 11-26 (A1, A2); on 11-30 they were MORE at t = 3 in every arm and NOT SEEN at t = 4, with rho_a' and rho_a alike. Guess (not
 measured): the lean at t = 4 with rho_a came from the few outside qubits that pulled the total down (on fez, 101 to
 104); the lean at t = 3 is the window's own. On 12-01, with rho_a', the window shrank more than the total at t = 3
 in A1 and A2 (not seen in A0) and no lean was seen at t = 4; with rho_a, beside, it seemed to shrink less at t = 4 in
@@ -157,8 +160,8 @@ mirrors found 68 times. A calibration map describes the device's level; the in-j
 ### 3.8 The record's own checks
 
 The independent re-counts agreed with every night's score (section 2), and each check corrected sentences of the night's
-README before it was final. On 11-27 the sentinel touched the user's qubits for the first time (overlap 8), and on
-11-30 the same eight. On 12-01, on fez, it was DEAD and off the user's qubits, as on the earlier fez nights.
+README before it was final. On 11-27 the sentinel's ring overlapped the user's qubits (overlap 8), and on 11-30 the
+same eight. On 12-01, on fez, it was DEAD and off the user's qubits, as on the earlier fez nights.
 
 ## 4. Discussion
 
@@ -192,7 +195,8 @@ can travel with any circuit an operating layer places (`notes/psfos_direction_20
   ruler agreed at t = 1, and on 12-01, on fez, every ruler agreed at t = 1 again); these are beside values, not
   judged words.
 - Shot noise alone, beside: in 20 runs of the seventh night's job without noise (only the shot seed changed), the
-  t-quantile word was DIFFERS in 5 to 7 % of the cells, and two runs read as two nights set on average 0.58 of the 9
+  t-quantile word was DIFFERS in 5 to 7 % of the cells (a second set of 20 runs, by the workplace VS with other seeds,
+  gave 10 % at t = 1, within what 20 runs can give), and two runs read as two nights set on average 0.58 of the 9
   cells beyond the shot error, the rows coming in blocks because every ruler shares the raw W's shot noise. No run had
   two t = 1 cells DIFFER, and 500 further runs of the t = 1 circuits alone put the spread of d at 1.05 times its SE, so
   the 11-30 t = 1 pattern is not what shot noise alone readily gives.

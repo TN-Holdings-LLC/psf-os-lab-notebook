@@ -115,8 +115,11 @@ def inline(s):
         if a in s:
             codes.append(b)
             s = s.replace(a, f"\x00{len(codes) - 1}\x00")
-    s = s.replace("paper 9)", r"paper 9~\cite{p9})").replace("(TN Holdings,\ndoi:10.5281/zenodo.24641066,",
-                                                                  r"\cite{syn} (doi:10.5281/zenodo.24641066,")
+    for a, b in (("paper 9)", r"paper 9~\cite{p9})"),
+                 ("(TN Holdings,\ndoi:10.5281/zenodo.24641066,", r"\cite{syn} (doi:10.5281/zenodo.24641066,")):
+        if a in s:                         # kept aside too, so that the tilde is not escaped (the workplace VS)
+            codes.append(b)
+            s = s.replace(a, f"\x00{len(codes) - 1}\x00")
     s = esc(s)
     s = re.sub(r"\*\*([^*]+)\*\*", r"\\textbf{\1}", s)
     s = re.sub(r"\x00(\d+)\x00", lambda m: codes[int(m.group(1))], s)
@@ -193,6 +196,8 @@ def main():
 \setlength{\parindent}{0pt}
 \sloppy
 \newcommand{\ket}[1]{|#1\rangle}
+\hypersetup{pdftitle={Rulers Inside the Circuit: What Raw Quantum Dynamics Carries, and What It Leaves, on IBM Heron},
+  pdfauthor={TN Holdings}}
 
 \title{""" + TITLE + r"""}
 \author{TN Holdings\\ \small contact: \texttt{love.os.architect@proton.me}}

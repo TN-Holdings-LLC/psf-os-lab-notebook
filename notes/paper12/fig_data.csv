@@ -83,6 +83,12 @@ T1,(d),11-26,t>=3,4/6,,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,cell
 T1,(d),11-27,t>=3,5/6,,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,cells.<cell t>=3>.rulers.d.words.t
 T1,(d),11-30,t>=3,3/6,,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,cells.<cell t>=3>.rulers.d.words.t
 T1,(d),12-01,t>=3,6/6,,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,cells.<cell t>=3>.rulers.d.words.t
+T1,(d1),11-24,t>=3,-,,,not run that night
+T1,(d1),11-25,t>=3,4/6,,results/ohm-ruler3-night-2026-11-25/or3/scores3.json,cells.<cell t>=3>.rulers.d1.words.t
+T1,(d1),11-26,t>=3,1/6,,results/ohm-ruler4-night-2026-11-26/or4/scores3.json,cells.<cell t>=3>.rulers.d1.words.t
+T1,(d1),11-27,t>=3,5/6,,results/ohm-ruler5-night-2026-11-27/or5/scores3.json,cells.<cell t>=3>.rulers.d1.words.t
+T1,(d1),11-30,t>=3,2/6,,results/ohm-ruler7-night-2026-11-30/or7/scores3.json,cells.<cell t>=3>.rulers.d1.words.t
+T1,(d1),12-01,t>=3,3/6,,results/ohm-ruler6-night-2026-12-01/or6/scores3.json,cells.<cell t>=3>.rulers.d1.words.t
 T1,(e),11-24,t>=3,-,,,not run that night
 T1,(e),11-25,t>=3,-,,,not run that night
 T1,(e),11-26,t>=3,0/6,,results/ohm-ruler4-night-2026-11-26/or4/scores4.json,cells.<cell t>=3>.e.words.t
