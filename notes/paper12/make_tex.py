@@ -24,7 +24,7 @@ beside them: the raw W stayed above the exact value by +0.129 to +0.467 at t = 3
 all six cells its widths were about twice those of the kingston night before; and at t = 3 the rulers' d leaned
 positive, but not uniformly. Pooled over two nights per device (beside, for kingston chosen after the data), (de) at
 t = 3 was +0.017, +0.038 and +0.041 on fez and +0.015, -0.004 and +0.013 on kingston. A fixed two-qubit rotation in the
-dry runs moved the rulers the other way, so the lean is not explained. Every shot counts, no ruler corrects a result,
+dry runs moved the rulers the other way, so the lean is not explained. No shot is discarded, no ruler corrects a result,
 and every answer is computed exactly on a classical machine.
 """
 
@@ -38,12 +38,12 @@ FIGS = {  # after the subsection with this number: (kind, file, label, caption)
              r"were beside on each night is in that night's declaration (\texttt{prereg/}). Data: \texttt{fig\_data.csv}, T1.")],
     "3.3": [("figure", "figs/fig2_readout_half.pdf", "fig:half",
              r"The readout's half: d of the string mirrors (d, open circles) and of the readout-corrected ruler (de, filled "
-             r"squares) per cell with its t width, on the four nights with readout circuits; right, the dry runs' share of "
+             r"squares) per cell with its t width, on the four nights with readout circuits (each panel: the arms A0 to A2 at t = 1, 3 and 4); last panel, the dry runs' share of "
              r"cells where each agreed at t = 3 under no fault (none), a one-sided readout fault (ro1), a two-sided one (ro2) "
              r"and a fault outside the window (bo04), from the fifth night's declared table. Data: \texttt{fig\_data.csv}, figure 2.")],
     "3.4": [("figure", "figs/fig3_t3_lean.pdf", "fig:lean",
              r"What the rulers leave at t = 3: d with its t width for five rulers per arm and night (filled: ibm\_fez; open: "
-             r"ibm\_kingston); right, the twirl dry runs: d of (d) and (de) at t = 3 against a fixed ZZ angle after every CZ, "
+             r"ibm\_kingston), one panel per arm; lower right, the twirl dry runs: d of (d) and (de) at t = 3 against a fixed ZZ angle after every CZ, "
              r"with no twirl, a twirl of the mirrors only and a twirl of every circuit, and (e) with every circuit "
              r"twirled (\texttt{notes/twirl\_dry\_2026-11-27/}). Data: \texttt{fig\_data.csv}, figure 3."),
             ("table", "figs/tab4_two_devices.tex", "tab:devices",
@@ -58,7 +58,7 @@ FIGS = {  # after the subsection with this number: (kind, file, label, caption)
              r"night's scores; \texttt{fig\_data.csv}, T2.")],
     "3.6": [("figure", "figs/fig4_qubit_record.pdf", "fig:qubits",
              r"The per-qubit record at t = 4 on the nights with a \texttt{qubits.csv}: the $\ket{0}$ mirror per physical qubit, "
-             r"lowest over the three arms (dark: low), crosses for MIRROR\_LOW and small triangles for R\_LOW; right, "
+             r"lowest over the three arms (dark: low), crosses for MIRROR\_LOW and small triangles for R\_LOW (top: fez; middle: kingston); bottom, "
              r"physical 104 on fez, its mirror, its factor on the test (r\_q) and its readout (e\_q) per arm and depth. "
              r"Data: \texttt{fig\_data.csv}, figure 4.")],
     "3.7": [("table", "figs/tab3_calibration.tex", "tab:calib",
@@ -218,7 +218,7 @@ psf-os-lab-notebook (\texttt{https://github.com/TN-Holdings-LLC/psf-os-lab-noteb
 series~\cite{proctor2022prl}; twirling as a noise tailoring is from~\cite{wallman2016}.
 """ + REFS + r"""\end{document}
 """
-    open(os.path.join(HERE, "paper12.tex"), "w", encoding="utf-8").write(tex)
+    open(os.path.join(HERE, "paper12.tex"), "w", encoding="utf-8", newline="\n").write(tex)
     print("paper12.tex written")
 
 
