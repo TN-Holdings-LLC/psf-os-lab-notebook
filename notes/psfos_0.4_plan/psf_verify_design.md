@@ -134,3 +134,26 @@ the notebook: 27 passed). Section 4's rewrite proposed by the workplace is copie
    message (which gate, and that the circuit has to be compiled without fractional gates). Taken up after 0.4.
 3. A twin whose exact answers are all +1 (flat) says nothing about the transfer; the manifest marks it (`twin_flat`),
    and the reading reports it beside.
+
+## 10. Readback and the end-to-end example (workplace 2026-12-02b; psf-verify 579301b)
+
+step3b (register names, `UnsupportedGates` for fractional and other gates, `twin_flat`), the readback (recount, words,
+seal; seven [OWNER] marks moved with their rules) and the workplace VS's `examples/e2e_qiskit_fakefez.py`. Re-read from
+raw counts alone, psf-verify gives every number (1e-9) and word of scores3 / scores5 / qubits.csv of 11-25, 11-26,
+11-27, 11-30 and 12-01, the twin cards of 11-13 and the os2d scores of 11-04; for 12-01 it agrees with the home VS's
+independent output on every value. 43 tests (home re-ran them against the notebook: 43 passed). Decisions of home,
+2026-12-02:
+
+1. score4 (11-26's scores4.json and its qubits.csv) moves too, so that every ruler night with a readout pair is
+   covered.
+2. The manifest gains the couplers (`edges`, the user's CZ pairs) and the cell (arm, t, pair) of each check circuit;
+   card then lists flagged couplers, and score3 / score5 can be folded into card in a later step.
+3. The ring sentinel's verdict stays in psf-os (it is built on heavy-hex rings, section 2); card takes its value.
+4. 11-24's scoring (night.py `cmd_score` and its tables 1 and 2) does not move: one night, read by its own tool in the
+   notebook.
+5. card accepts answers as an array in classical-bit order, and computes the twin's exact answers itself when
+   `twin_answers` is not given (the twin is Clifford).
+6. The user's verdict (READS, r) is shown only when the user gives exact answers; without them, card shows the checks
+   alone. The README says that a plain mean of Z can be small for patterns such as an alternating start, whatever the
+   shrink.
+7. The example fixes Aer's seed, and the Quick start says that the last digits can differ between machines.
