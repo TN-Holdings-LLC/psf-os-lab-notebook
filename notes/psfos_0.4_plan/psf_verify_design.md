@@ -169,3 +169,14 @@ Python 3.11 and 3.13) hold; 3 waits for psf-os 0.4. Decisions of home, 2026-12-0
 is in force (issues first, no pull request merged; f9f71d9); the Quick start as it is; "3 - Alpha"; the lower bounds numpy
 2.4 and qiskit 2.6 (the oldest tried); the synthesis paper's PDF metadata is filled only in a later version; records
 that wrote edges with logical numbers (daily 11-05) are compared after mapping, as now.
+
+## 12. Condition 3 and the night of the releases (2026-12-02d)
+
+psf-os 0.4.0 (d9dd4e0): psf-os depends on psf-verify 0.1 and its check modules keep their names and call psf-verify
+inside (31 functions compared by syntax tree first: all the same). With psf-os 0.4.0 and psf-verify 0.1.0 installed as
+their Quick starts say, `reproduce.py --gate-hash` gave 100 of 100 SAME and the rebuilt gates the same in 4 of 4 (the
+workplace VS's POD); psf-os's tests 366 passed, 21 skipped (not slow), at the workplace and again at home. Adding the
+rulers to a user's job through psf-os's entrance moves to 0.4.1. psf-verify's Quick start installs from GitHub (not
+on PyPI yet); its README marks condition 3 as passed (5a44635), and its sdist and wheel are built at home from that
+commit. The owner releases psf-verify 0.1.0, psf-os 0.4.0 and paper 12 on the night of 2026-12-02, in that order;
+psf-verify is linked to Zenodo through GitHub.
