@@ -10,7 +10,9 @@
 #   -Job      a job folder (job/circuits.qpy, job/manifest.json): tools/heaviest_circuit_time.py is run on it last
 #
 # pip's certificate is passed for this call only (PIP_CONFIG_FILE=NUL and --use-feature=truststore, as on 2026-11-26);
-# no pip or system setting is written. No user name or path is written in this file. It never reaches a device.
+# truststore is also set as PIP_USE_FEATURE for the same call, so that the pip subprocess that fetches build dependencies
+# (a local package's setuptools) gets it too: the flag alone does not reach it (2026-12-02, home's decision 6).
+# No pip or system setting is written. No user name or path is written in this file. It never reaches a device.
 # ASCII only: Windows PowerShell 5.1 misreads non-ASCII text in a UTF-8 file without a BOM.
 
 param(
@@ -51,12 +53,15 @@ if ($Install -or $made) {
     $Pins = $Pins + @($numpy)
     Write-Host "vs_start: Python $pyver -> installing $($Pins -join ', ')"
     $old = $env:PIP_CONFIG_FILE
+    $oldFeature = $env:PIP_USE_FEATURE
     $env:PIP_CONFIG_FILE = "NUL"                       # this call only: no pip.ini is read
+    $env:PIP_USE_FEATURE = "truststore"                # this call only: reaches pip's build-isolation subprocess too
     try {
         & $Py -m pip install -q --use-feature=truststore @Pins
         if ($LASTEXITCODE -ne 0) { throw "pip install failed ($LASTEXITCODE)" }
     } finally {
         $env:PIP_CONFIG_FILE = $old
+        $env:PIP_USE_FEATURE = $oldFeature
     }
 }
 $env:VIRTUAL_ENV = $Venv
