@@ -125,7 +125,7 @@ home's (instruction 2026-12-03c). Each item, as above, is checked before it goes
 
 1. **The author's check before a commit.** A pre-commit hook that stops a commit whose author or committer is not The
    Architect, the same file in psf-os, psf-verify and the lab notebook. (On 2026-12-02 a rebase on the workplace
-   machine wrote that machine's git identity into one psf-verify commit; on 2026-12-03 a home commit carried Claude's
+   machine wrote that machine's git identity into one psf-verify commit; the same day a home psf-os commit carried Claude's
    name. Counting names before a take-home catches both, but only after the commit.) Check first: the hook refuses
    both cases and passes a normal commit, on Linux and on Windows' Git.
 2. **Runs that continue where they stopped.** One shared part for dry_dd.py and reproduce.py: each circuit's (or
