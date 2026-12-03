@@ -79,3 +79,18 @@ writes the two questions' words (`dq` in dd_side.json). Rule 6 on the draft agai
 (`procedure_dry_dd_workplace.txt`). `run_dd_night.sh` is the draft of home's run script (home's 11-27 form: the
 declaring commit and psf-os e652257 checked, the device fixed, the pick rule recorded only, the queue rule, no run if
 the build or a check fails).
+
+## The ring sentinel is built a little differently on each machine (seen again on 2026-12-03)
+
+The workplace VS rebuilt the 350 circuits with the draft's procedure (その17): 342 of 350 gate hashes equal the
+workplace's; the 8 that differ are the ring sentinel's 4 pubs and their DD copies (40 qubits). The shape is the same; on
+each of the 40 qubits, two RZ angles differ, by 0.127 rad in all. The same holds against the circuits sent on 12-01
+(there by 0.255 rad: on 12-01 the angle was pi/4, the workplace's rebuild gives 0.658), and the workplace's build is the
+same on every run (the hash seed changes nothing). Library versions are the same on the VS's POD and the workplace
+(Qiskit 2.6.2, numpy 2.5.3), so the machine is what is left (guess, not measured: a numerical step of the sentinel's
+compilation). Every rebuild of a record since the fifth night has shown its sentinel pubs differ in this way. It does
+not touch the DD night's reading: the sentinel is scored by psf-os as before, its DD copies equal their originals (no
+window), and check compares each DD copy with the original built that night on that machine.
+
+The run script's draft now prints its STOP line before stopping (under set -e and pipefail a bare failing pipeline
+ended the script first; found by the workplace VS).

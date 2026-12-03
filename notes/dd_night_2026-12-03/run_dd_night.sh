@@ -7,7 +7,9 @@
 # The lines from daily_fetch to score are the declaration's device procedure, word for word but for OUT and the answers
 # file (rule 6 checked them with tools/procedure_dry.py on the 12-01 ibm_fez record). ibm_fez is fixed; the pick rule
 # is recorded only; the queue rule stops the night at 3 or more pending jobs on ibm_fez; no run if ibm_fez does not
-# build or a check fails (no other device).
+# build or a check fails (no other device). Each stopping step is written as "if ! cmd | tee ...; then STOP" (or
+# "|| true" before a check of the last line): under set -e and pipefail a bare failing pipeline would end the script
+# before its STOP line (found by the workplace VS, 2026-12-03); home's 11-27 form has that pattern.
 set -euo pipefail
 DECL=${DECL:?set DECL to the declaring commit}
 P=${P:?set P to the project folder}          # where OUT and the sealed answers are
@@ -31,16 +33,16 @@ python gpu/daily_fetch.py "$OUT/fetch_in"
 python gpu/ohm_ruler_night.py pick "$OUT/fetch_in/queue.json" > "$OUT/pick_rule.txt" || echo "pick rule not recorded (error); it decides nothing" > "$OUT/pick_rule_error.txt"   # recorded only; DEV is fixed below
 DEV=ibm_fez   # fixed by the declaration
 echo "ibm_fez (fixed by the declaration; the queue rule below may stop the night)" > "$OUT/pick.txt"
-python gpu/ohm_ruler_dd.py queue "$OUT/fetch_in/queue.json" $DEV --max-pending 2 2>&1 | tee "$OUT/queue.txt"
-test "${PIPESTATUS[0]}" -eq 0 || { echo "STOP: 3 or more pending jobs on ibm_fez: no run tonight (as declared)"; exit 1; }
-python gpu/ohm_ruler_night5.py build5 "$OUT/fetch_in/$DEV/dev" "$OUT/base" "$ANS" "$OUT/base_answers" --pairs-t 1:7 3:7 4:9 2>&1 | tee "$OUT/build.txt"
-test "${PIPESTATUS[0]}" -eq 0 || { echo "STOP: ibm_fez does not build: no run, no other device (as declared)"; exit 1; }
+if ! python gpu/ohm_ruler_dd.py queue "$OUT/fetch_in/queue.json" $DEV --max-pending 2 2>&1 | tee "$OUT/queue.txt"; then
+  echo "STOP: 3 or more pending jobs on ibm_fez: no run tonight (as declared)"; exit 1; fi
+if ! python gpu/ohm_ruler_night5.py build5 "$OUT/fetch_in/$DEV/dev" "$OUT/base" "$ANS" "$OUT/base_answers" --pairs-t 1:7 3:7 4:9 2>&1 | tee "$OUT/build.txt"; then
+  echo "STOP: ibm_fez does not build: no run, no other device (as declared)"; exit 1; fi
 echo "$DEV" > "$OUT/device.txt"
-python gpu/ohm_ruler_night5.py check5 "$OUT/base" "$OUT/base_answers" 2>&1 | tee "$OUT/check.txt"
+python gpu/ohm_ruler_night5.py check5 "$OUT/base" "$OUT/base_answers" 2>&1 | tee "$OUT/check.txt" || true
 tail -n 1 "$OUT/check.txt" | grep -q "^ALL .*PASS$" || { echo "STOP: check5 did not pass (its last line): not run"; exit 1; }
-python gpu/ohm_ruler_dd.py build "$OUT/base" "$OUT/fetch_in/$DEV/dev" "$OUT/dd" --seq xx --min-window 0 2>&1 | tee "$OUT/build_dd.txt"
-test "${PIPESTATUS[0]}" -eq 0 || { echo "STOP: the DD build failed: not run"; exit 1; }
-python gpu/ohm_ruler_dd.py check "$OUT/dd" 2>&1 | tee "$OUT/check_dd.txt"
+if ! python gpu/ohm_ruler_dd.py build "$OUT/base" "$OUT/fetch_in/$DEV/dev" "$OUT/dd" --seq xx --min-window 0 2>&1 | tee "$OUT/build_dd.txt"; then
+  echo "STOP: the DD build failed: not run"; exit 1; fi
+python gpu/ohm_ruler_dd.py check "$OUT/dd" 2>&1 | tee "$OUT/check_dd.txt" || true
 tail -n 1 "$OUT/check_dd.txt" | grep -q "^dd check ALL PASS$" || { echo "STOP: the DD check did not pass: not run"; exit 1; }
 python -m psf_os submit --job "$OUT/dd/job"
 python -m psf_os collect --job "$OUT/dd/job" --wait-min 20
