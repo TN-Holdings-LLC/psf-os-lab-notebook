@@ -177,3 +177,40 @@ home's (instruction 2026-12-03c). Each item, as above, is checked before it goes
     cgroup limit rather than the machine's CPU count.
 14. **Per-night lock file and the CPU in versions.txt**: one file that pins every package version of a night's run,
     and the CPU model written beside the versions (the sentinel's angles depend on the machine).
+
+### D. The simulator (reference only)
+
+The workplace's and the workplace VS's lists of 2026-12-03, merged in home's form (instruction 2026-12-03d). A
+simulator decides nothing in a declaration: it is a dry run or a reference. Nothing here changes a declaration, a run
+script or a tool already used for a record.
+
+**D1. Lighter noise-free runs (little work, first).**
+- The probabilities are made once and each seed's shots are drawn from them (multinomial). Aer's `save_statevector`
+  or `save_probabilities` is used; `qiskit.quantum_info.Statevector` is not used in the notebook's tools (on
+  2026-12-03 it did not finish a 22-qubit comparison in 15 minutes; Aer did it in a few).
+- A DD copy, which check has found to act as its original, takes its original's counts in a noise-free run.
+- The circuits go to Aer in one run, with the thread count taken from the container's CPU limit (cgroup); counts only,
+  not `memory=True`.
+- Each seed writes its counts only, not a copy of the whole build (dry7 copied about 96 MB per seed).
+- Check first: the new runs' counts have the same distribution as the old runs' (within shot noise). They are not
+  equal digit for digit (Aer's seed and numpy's multinomial are different generators), so the reproduction of past
+  records keeps the old runs, and the new runs are used for future dry runs only.
+
+**D2. Counts made by calculation for circuits whose answer is fixed** (the |0> mirrors, the string mirrors, the
+readout circuits). Only after the check that the noise-free simulation also made (that a mirror really returns its
+start) has moved to a structural check (U U-dagger is the identity, on psf-verify's side): the check is moved, never
+dropped.
+
+**D3. Noisy runs on the qubits the circuit uses.** Reduced to at most 22 qubits, with the noise model's qubit numbers
+mapped to them; a density matrix at 12 qubits or fewer (exact expectations, no shot noise). The noise model is the one
+FakeFez carries, handed to Aer as it is; no model is built from the day's calibration error numbers (the rule). Check
+first: on one small circuit, the full-width matrix-product-state run and the reduced run give the same expectations.
+
+**D4. Clifford circuits by Aer's stabilizer method.** Without noise, as they are. With noise, careful: FakeFez's
+noise holds relaxation, which is not a Pauli channel, and Aer's stabilizer method cannot take it as it is; a Pauli
+approximation is a different model and is written as such where used.
+
+**D5. The full-width FakeFez reference for DD is not run** until B-11 (the waits written as delays in both arms) and
+D3 are done. Whether FakeFez is heavier than the device is seen by comparing one run with the device's records (the raw
+W and the like), never by reading calibration numbers. (On 2026-12-03 the reference at t = 3 gave raw W ratios of
+0.55 to 1.07 without DD, where the device's 12-01 night gave 0.060 to 0.255: heavier there, on that one comparison.)
