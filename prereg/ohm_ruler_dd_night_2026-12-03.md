@@ -1,9 +1,10 @@
-# Ohm rulers with and without dynamical decoupling, one night on ibm_fez (DRAFT, not declared)
+# Ohm rulers with and without dynamical decoupling, one night on ibm_fez, 2026-12-03 (Heron)
 
-**DRAFT, NOT DECLARED.** Drafted by the workplace on 2026-12-03 (home's instruction 2026-12-03b, the owner's
-decision), with the options the owner chose the same morning written in (home's instruction 2026-12-03c: the sequence
-X X in every window it fits, the pooled readings, at most 2 pending jobs on ibm_fez, ibm_fez fixed). Nothing here binds
-until home declares it. The date in the file name is the planned night.
+Drafted by the workplace on 2026-12-03 (home's instruction 2026-12-03b, the owner's decision), with the options the
+owner chose the same morning written in (home's instruction 2026-12-03c: the sequence X X in every window it fits,
+the pooled readings, at most 2 pending jobs on ibm_fez, ibm_fez fixed), and declared by home on 2026-12-03 with rule 6
+run again at home (below). No other word changed except this paragraph, the title and the two file names in the
+device procedure's last paragraph.
 
 The Ohm ruler nights ended with the seventh (the owner, 2026-11-29: "two more device nights, then stop"). This night
 is a new question opened by the owner on 2026-12-03, not an eighth night of that series: it runs the fifth night's job
@@ -175,10 +176,11 @@ python -m psf_os submit --job OUT/dd/job ; python -m psf_os collect --job OUT/dd
 python gpu/ohm_ruler_dd.py score OUT/dd OUT/base_answers --tau 0.3
 ```
 `score` writes `OUT/dd/arms/nodd/` and `OUT/dd/arms/dd/` (each with score5's scores3.json, scores5.json, qubits.csv
-and score.txt) and `OUT/dd/dd_side.json` and `dd_side.txt` (with DQ1's and DQ2's words). The home run script's draft:
-`notes/dd_night_2026-12-03/run_dd_night.sh`. The `pick` line records only. Rule 6: this block was run
+and score.txt) and `OUT/dd/dd_side.json` and `dd_side.txt` (with DQ1's and DQ2's words). The home run script:
+`notes/dd_night_2026-12-03/run_dd_night.sh` (its draft; the run copy with the declaring commit filled in goes into the record). The `pick` line records only. Rule 6: this block was run
 word for word on a try-build (`tools/procedure_dry.py`, the 12-01 ibm_fez record, the sealed 9-pair answers):
-`notes/dd_night_2026-12-03/procedure_dry_dd_workplace.txt`.
+`notes/dd_night_2026-12-03/procedure_dry_dd_workplace.txt`, and again at home on 2026-12-03:
+`notes/dd_night_2026-12-03/procedure_dry_dd_home.txt` (PASS 7, FAIL 0, SKIPPED 3).
 
 ## Limits
 

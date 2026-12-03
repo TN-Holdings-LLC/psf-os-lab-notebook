@@ -1,0 +1,11 @@
+SKIPPED     python gpu/daily_fetch.py OUT/fetch_in   (reads IBM: the recorded device folder is copied instead)
+PASS        python gpu/ohm_ruler_night.py pick OUT/fetch_in/queue.json > OUT/pick_rule.txt
+PASS        DEV=ibm_fez
+PASS        python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 2
+PASS        python gpu/ohm_ruler_night5.py build5 OUT/fetch_in/$DEV/dev OUT/base ANSWERS_SEALED OUT/base_answers --pairs-t 1:7 3:7 4:9
+PASS        python gpu/ohm_ruler_night5.py check5 OUT/base OUT/base_answers
+PASS        python gpu/ohm_ruler_dd.py build OUT/base OUT/fetch_in/$DEV/dev OUT/dd --seq xx --min-window 0
+PASS        python gpu/ohm_ruler_dd.py check OUT/dd
+SKIPPED     python -m psf_os submit --job OUT/dd/job ; python -m psf_os collect --job OUT/dd/job --wait-min 20   (reaches IBM: not run)
+SKIPPED     python gpu/ohm_ruler_dd.py score OUT/dd OUT/base_answers --tau 0.3   (needs the device's counts: not run)
+procedure_dry: 10 lines, PASS 7, FAIL 0, SKIPPED 3, NOT REACHED 0
