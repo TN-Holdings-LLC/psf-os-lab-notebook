@@ -18,7 +18,9 @@ circuits themselves.
           Splits the counts into the two arms (OUT_DD/arms/nodd, OUT_DD/arms/dd: build5's folder with that arm's
           circuits and counts), runs score5 on each, unchanged, and writes OUT_DD/dd_side.json and dd_side.txt: per
           cell and ruler the d of each arm and their difference with its shot-noise SE, and per qubit the mirror's
-          <Z> of each arm and their difference. Beside values only: no word, no verdict.
+          <Z> of each arm and their difference. Then the declaration's two beside questions with their words
+          (`dq` in dd_side.json; read_dq below): DQ1, the t = 3 lean, and DQ2, physical 101 to 104 on the t = 4
+          |0> mirror, each read by R2 (pooled over the three arms) and, beside, by R1 (per cell or per value).
 
 How the sequence is placed (the timing is read from the device record's instruction lengths, Device.timing, allowed
 since 2026-11-23; no error number is read):
@@ -444,6 +446,74 @@ def _rulers(s3, s5):
     return out
 
 
+DQ1_RULERS = ("d", "de", "raw_W_excess")
+DQ2 = dict(t=4, physical=(101, 102, 103, 104), tau=0.3)
+ARMS = ("A0", "A1", "A2")
+
+
+def _word_lean(m0, m1, se):
+    """DQ1's words: |d| with DD against |d| without, a difference beyond 2 SE."""
+    if se is None or se <= 0:
+        return "NOT READ"
+    if abs(m1 - m0) <= 2 * se:
+        return "NO CHANGE SEEN"
+    return "SMALLER WITH DD" if abs(m1) < abs(m0) else "LARGER WITH DD"
+
+
+def _word_raise(diff, se):
+    """DQ2's words: the DD value against the one without, a difference beyond 2 SE."""
+    if se is None or se <= 0:
+        return "NOT READ"
+    if diff > 2 * se:
+        return "RAISED BY DD"
+    if diff < -2 * se:
+        return "LOWERED BY DD"
+    return "NO CHANGE SEEN"
+
+
+def read_dq(rows, mirrors, or52):
+    """The declaration's beside questions from dd_side's rows (prereg/ohm_ruler_dd_night_2026-12-03.md).
+    DQ1 at t = 3, per ruler of DQ1_RULERS: R2 = the mean over the three arms of d with DD against the same mean without
+    (SE: the three SEs in quadrature, divided by 3); R1 beside = per arm. DQ2 on the t = 4 |0> mirror, physical 101 to
+    104: R2 = per qubit, the mean over the three arms (SE: the three SEs in quadrature, divided by 3); R1 beside = each
+    of the twelve values; beside, whether all twelve DD values are below tau 0.3. DQ2 is NOT READ when score5's OR5-2
+    field is NOT READ in either arm (another device or copy)."""
+    by = {(r["cell"], r["ruler"]): r for r in rows}
+    dq1 = {}
+    for ru in DQ1_RULERS:
+        cells = [f"{arm}_t3_L" for arm in ARMS]
+        got = [by.get((c, ru)) for c in cells]
+        if any(g is None for g in got):
+            dq1[ru] = dict(R2="NOT READ", why="a cell without this ruler")
+            continue
+        m0 = sum(g["d_nodd"] for g in got) / 3
+        m1 = sum(g["d_dd"] for g in got) / 3
+        se = math.sqrt(sum(g["se_diff"] ** 2 for g in got)) / 3
+        dq1[ru] = dict(mean_nodd=m0, mean_dd=m1, diff=m1 - m0, se=se, R2=_word_lean(m0, m1, se),
+                       R1={g["cell"]: _word_lean(g["d_nodd"], g["d_dd"], g["se_diff"]) for g in got})
+    if any(o.get("word") == "NOT READ" for o in or52.values()):
+        dq2 = dict(R2="NOT READ", why="OR5-2's field is NOT READ (another device or copy)")
+    else:
+        m = {(x["arm"], x["physical"]): x for x in mirrors if x["t"] == DQ2["t"]}
+        r2, r1 = {}, {}
+        for q in DQ2["physical"]:
+            got = [m.get((arm, q)) for arm in ARMS]
+            if any(g is None for g in got):
+                r2[str(q)] = dict(word="NOT READ", why="a qubit not on the t = 4 cone")
+                continue
+            d = sum(g["diff"] for g in got) / 3
+            se = math.sqrt(sum(g["se_diff"] ** 2 for g in got)) / 3
+            r2[str(q)] = dict(diff=d, se=se, word=_word_raise(d, se))
+            for g in got:
+                r1[f"{g['arm']} q{q}"] = _word_raise(g["diff"], g["se_diff"])
+        counts = {w: sum(1 for v in r1.values() if v == w) for w in ("RAISED BY DD", "LOWERED BY DD",
+                                                                     "NO CHANGE SEEN")}
+        dd_vals = [m[(arm, q)]["z_dd"] for arm in ARMS for q in DQ2["physical"] if (arm, q) in m]
+        dq2 = dict(R2=r2, R1=r1, R1_counts=counts,
+                   all_dd_below_tau=bool(len(dd_vals) == 12 and all(v < DQ2["tau"] for v in dd_vals)))
+    return dict(DQ1=dq1, DQ2=dq2)
+
+
 def cmd_score(a):
     arms = make_arms(a.out)
     env = dict(os.environ)
@@ -483,10 +553,13 @@ def cmd_score(a):
         se = math.sqrt(max(1 - z0 * z0, 0) / shots + max(1 - z1 * z1, 0) / shots)
         mirrors.append(dict(arm=cell_arm, t=t, physical=phys, position=int(v["nodd"]["position"]), z_nodd=z0, z_dd=z1,
                             diff=z1 - z0, se_diff=se, diff_over_se=(z1 - z0) / se if se > 0 else None))
-    json.dump(dict(note="beside values only: no word, no verdict; the difference is DD minus no DD, its SE the two "
-                        "arms' SEs in quadrature (the arms' shots are independent); mirror_z from qubits.csv (3 "
-                        "decimals) with the binomial SE of each arm",
-                   rulers=rows, raw=raw, mirrors=mirrors), open(os.path.join(a.out, "dd_side.json"), "w"), indent=1)
+    or52 = {arm: sc[arm][1].get("or5_2", {}) for arm in sc}
+    dq = read_dq(rows, mirrors, or52)
+    json.dump(dict(note="beside values: the difference is DD minus no DD, its SE the two arms' SEs in quadrature (the "
+                        "arms' shots are independent); mirror_z from qubits.csv (3 decimals) with the binomial SE of "
+                        "each arm; dq holds the declaration's beside questions with their words (never a verdict)",
+                   rulers=rows, raw=raw, mirrors=mirrors, dq=dq), open(os.path.join(a.out, "dd_side.json"), "w"),
+              indent=1)
     lines = ["DD minus no DD, beside values (no word, no verdict); SE = both arms' SEs in quadrature", "",
              "raw W per cell (ratio, word): no DD | DD"]
     for r in raw:
@@ -501,6 +574,23 @@ def cmd_score(a):
         if m["t"] == 4:
             lines.append(f"  {m['arm']} q{m['physical']:<4d} {m['z_nodd']:.3f} {m['z_dd']:.3f} "
                          f"{m['diff']:+.3f} ({m['se_diff']:.3f})")
+    lines += ["", "DQ1, the t = 3 lean (R2: the mean over A0, A1, A2; R1 per cell beside)"]
+    for ru, v in dq["DQ1"].items():
+        if "mean_nodd" in v:
+            lines.append(f"  {ru:13s} no DD {v['mean_nodd']:+.3f}, DD {v['mean_dd']:+.3f}, difference {v['diff']:+.3f} "
+                         f"(SE {v['se']:.3f}): {v['R2']}; R1 " + ", ".join(f"{c} {w}" for c, w in v["R1"].items()))
+        else:
+            lines.append(f"  {ru:13s} {v['R2']} ({v.get('why')})")
+    d2 = dq["DQ2"]
+    lines += ["", "DQ2, physical 101 to 104 on the t = 4 |0> mirror (R2: per qubit over the three arms; R1 beside)"]
+    if isinstance(d2["R2"], str):
+        lines.append(f"  {d2['R2']} ({d2.get('why')})")
+    else:
+        for q, v in d2["R2"].items():
+            lines.append(f"  q{q}: " + (f"difference {v['diff']:+.3f} (SE {v['se']:.3f}): {v['word']}" if "diff" in v
+                                        else f"{v['word']} ({v.get('why')})"))
+        lines.append(f"  R1 (twelve values): {d2['R1_counts']}; all twelve DD values below 0.3: "
+                     f"{d2['all_dd_below_tau']}")
     open(os.path.join(a.out, "dd_side.txt"), "w").write("\n".join(lines) + "\n")
     print("\n".join(lines))
 

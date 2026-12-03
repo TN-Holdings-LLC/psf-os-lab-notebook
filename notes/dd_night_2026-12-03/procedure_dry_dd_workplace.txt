@@ -1,8 +1,8 @@
-# tools/procedure_dry.py on prereg/ohm_ruler_dd_night_2026-12-03.md (DRAFT), the 12-01 ibm_fez record (results/ohm-ruler6-night-2026-12-01/fetch_in), the sealed 9-pair answers (e581df9d...); workplace, 2026-12-03, psf-os 0.3.3 (e652257), Qiskit 2.6.2; after the fix that leaves barrier-only qubits idle
+# tools/procedure_dry.py on prereg/ohm_ruler_dd_night_2026-12-03.md (DRAFT, with the owner's choices of 2026-12-03: X X in every window it fits, at most 2 pending jobs on ibm_fez), the 12-01 ibm_fez record (results/ohm-ruler6-night-2026-12-01/fetch_in), the sealed 9-pair answers (e581df9d...); workplace, 2026-12-03, psf-os 0.3.3 (e652257), Qiskit 2.6.2
 SKIPPED     python gpu/daily_fetch.py OUT/fetch_in   (reads IBM: the recorded device folder is copied instead)
 PASS        python gpu/ohm_ruler_night.py pick OUT/fetch_in/queue.json > OUT/pick_rule.txt
 PASS        DEV=ibm_fez
-PASS        python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 0
+PASS        python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 2
 PASS        python gpu/ohm_ruler_night5.py build5 OUT/fetch_in/$DEV/dev OUT/base ANSWERS_SEALED OUT/base_answers --pairs-t 1:7 3:7 4:9
 PASS        python gpu/ohm_ruler_night5.py check5 OUT/base OUT/base_answers
 PASS        python gpu/ohm_ruler_dd.py build OUT/base OUT/fetch_in/$DEV/dev OUT/dd --seq xx --min-window 0

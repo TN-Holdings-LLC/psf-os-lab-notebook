@@ -70,3 +70,12 @@ qubits touched agree, and the largest 1 - |<a|b>| is 8.5e-14; the tool's check F
 (an x turned into sx, a longer delay, a 1 dt delay); the heaviest circuit (22 qubits, 1000 shots) samples in 1.9 s;
 its own scheduler also finds no window in the sentinel, and 12 644 windows and 514 216 dt, record by record as the
 workplace's.
+
+## The owner's choices (2026-12-03, home's instruction c)
+
+X X in every window it fits (the build's `--seq xx --min-window 0`), DQ1 and DQ2 read by R2 (pooled over the three
+arms) with R1 beside, at most 2 pending jobs on ibm_fez, ibm_fez fixed. The draft now names only these; `score`
+writes the two questions' words (`dq` in dd_side.json). Rule 6 on the draft again: PASS 7, FAIL 0, SKIPPED 3
+(`procedure_dry_dd_workplace.txt`). `run_dd_night.sh` is the draft of home's run script (home's 11-27 form: the
+declaring commit and psf-os e652257 checked, the device fixed, the pick rule recorded only, the queue rule, no run if
+the build or a check fails).
