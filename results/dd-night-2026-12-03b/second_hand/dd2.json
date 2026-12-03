@@ -1,0 +1,148 @@
+{
+ "pubs": {
+  "total": 350,
+  "dd": 175,
+  "nodd": 175,
+  "every_dd_has_its_original": true,
+  "interleaved": true
+ },
+ "raw_W_t3": {
+  "nodd A0_t3": 0.07472083593309523,
+  "nodd A1_t3": 0.16711986676467414,
+  "nodd A2_t3": 0.30209231074697046,
+  "dd A0_t3": 0.0787504423980454,
+  "dd A1_t3": 0.14933561869919057,
+  "dd A2_t3": 0.31145653895885383
+ },
+ "mirror_t4": {
+  "nodd A0 q101": 0.018,
+  "nodd A0 q102": 0.144,
+  "nodd A0 q103": 0.108,
+  "nodd A0 q104": -0.044,
+  "nodd A1 q101": 0.206,
+  "nodd A1 q102": 0.124,
+  "nodd A1 q103": 0.146,
+  "nodd A1 q104": -0.092,
+  "nodd A2 q101": 0.29,
+  "nodd A2 q102": 0.03,
+  "nodd A2 q103": 0.212,
+  "nodd A2 q104": -0.144,
+  "dd A0 q101": 0.036,
+  "dd A0 q102": 0.164,
+  "dd A0 q103": 0.138,
+  "dd A0 q104": -0.082,
+  "dd A1 q101": 0.192,
+  "dd A1 q102": 0.14,
+  "dd A1 q103": 0.138,
+  "dd A1 q104": -0.042,
+  "dd A2 q101": 0.312,
+  "dd A2 q102": 0.018,
+  "dd A2 q103": 0.178,
+  "dd A2 q104": -0.056
+ },
+ "mirror_t4_max": {
+  "nodd": [
+   0.29,
+   "A2 q101"
+  ],
+  "dd": [
+   0.312,
+   "A2 q101"
+  ]
+ },
+ "mirror_t4_all_below_0.3": {
+  "nodd": true,
+  "dd": false
+ },
+ "DQ2_R2": {
+  "101": {
+   "diff": 0.008666666666666678,
+   "se": 0.025249061588722685,
+   "beyond_2se": false,
+   "word": "NO CHANGE SEEN"
+  },
+  "102": {
+   "diff": 0.00800000000000001,
+   "se": 0.025638876730465398,
+   "beyond_2se": false,
+   "word": "NO CHANGE SEEN"
+  },
+  "103": {
+   "diff": -0.00399999999999999,
+   "se": 0.025500117646787435,
+   "beyond_2se": false,
+   "word": "NO CHANGE SEEN"
+  },
+  "104": {
+   "diff": 0.033333333333333326,
+   "se": 0.025727719594934088,
+   "beyond_2se": false,
+   "word": "NO CHANGE SEEN"
+  }
+ },
+ "dd_copies": {
+  "p2d_A0_t4_L_s00": {
+   "same_qubits": true,
+   "same_multi_order": true,
+   "original_ops_in_order": true,
+   "inserted_x": 28,
+   "inserted_other": 0,
+   "delays": 42
+  },
+  "p2d_A2_t4_L_c05": {
+   "same_qubits": true,
+   "same_multi_order": true,
+   "original_ops_in_order": true,
+   "inserted_x": 32,
+   "inserted_other": 0,
+   "delays": 44
+  },
+  "p2d_A1_t4_L_s00_mirror": {
+   "same_qubits": true,
+   "same_multi_order": true,
+   "original_ops_in_order": true,
+   "inserted_x": 90,
+   "inserted_other": 0,
+   "delays": 121
+  },
+  "p2d_A1_t3_L_s03": {
+   "same_qubits": true,
+   "same_multi_order": true,
+   "original_ops_in_order": true,
+   "inserted_x": 20,
+   "inserted_other": 0,
+   "delays": 30
+  },
+  "p2d_A2_t3_L_c00_smirror": {
+   "same_qubits": true,
+   "same_multi_order": true,
+   "original_ops_in_order": true,
+   "inserted_x": 40,
+   "inserted_other": 0,
+   "delays": 60
+  }
+ },
+ "raw_W_vs_record_worst": 1.6653345369377348e-16,
+ "DQ2_record": {
+  "101": {
+   "diff": 0.008666666666666678,
+   "se": 0.025249061588722685,
+   "word": "NO CHANGE SEEN"
+  },
+  "102": {
+   "diff": 0.00800000000000001,
+   "se": 0.025638876730465398,
+   "word": "NO CHANGE SEEN"
+  },
+  "103": {
+   "diff": -0.00399999999999999,
+   "se": 0.025500117646787435,
+   "word": "NO CHANGE SEEN"
+  },
+  "104": {
+   "diff": 0.033333333333333326,
+   "se": 0.025727719594934088,
+   "word": "NO CHANGE SEEN"
+  }
+ }
+}

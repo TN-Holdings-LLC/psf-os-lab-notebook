@@ -51,8 +51,18 @@ from shot noise alone if the values were independent (guess, not measured: they 
 differences are positive. Of the 120 per-ruler differences in `dd_side.txt`, 1 is above 1.0 in |difference / SE|
 (A2_t4_L (a') -0.079 (0.067), -1.2). None of these was declared as a question; they are numbers for a later one.
 
+## Second hand (home VS, 2026-12-03)
+
+In `second_hand/` (report in Japanese, `report_ja.md`; script `dd_second_hand.py`; numbers `dd2.json`; the tool's
+rerun `dd_rescore_tool_output.txt`), on Python 3.12.13, qiskit 2.5.2, numpy 2.5.5, psf-os 0.3.3:
+1. `ohm_ruler_dd.py score` rerun on a copy without `dd/arms/` and `dd/dd_side.*`: dd_side.json and both arms'
+   scores5 and scores3 with no number different; dd_side.txt and both qubits.csv byte for byte the same.
+2. By hand from `dd/job/raw_counts.json` and `manifest.json` only: 175 + 175 by the `_dd` suffix; raw W at t = 3, the
+   twelve 101 to 104 values in both arms, and DQ2's R2 (largest q104 +0.033, 2 SE 0.051): all as recorded.
+3. Five sent DD copies (three at t = 4, two at t = 3) against their originals without the tool's check: the same
+   qubits, the original operations in the same order, only X pairs and delays added. Their placement in time (ALAP,
+   window lengths) was not checked.
+
 ## Still to do
 
-- The workplace VS's second hand: rescore both arms from `dd/job/raw_counts.json` alone, without this folder's
-  scores, and compare.
 - A reproduce entry for this record (reproduce.py does not yet know `ohm_ruler_dd.py score`).
