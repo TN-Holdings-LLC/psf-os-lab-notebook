@@ -25,7 +25,9 @@ since 2026-11-23; no error number is read):
   - every circuit is scheduled as late as possible (Qiskit ALAPScheduleAnalysis) with the record's lengths of x, sx,
     cz, measure and reset (rz 0, barrier 0);
   - on each qubit, an idle window is the time between two of its consecutive operations (a barrier counts as an
-    operation). The time before a qubit's first operation (the qubit is still |0>) and after its last are never filled;
+    operation and so bounds a window). The time before a qubit's first operation other than a barrier (the qubit is
+    still |0>) and after its last are never filled, and a qubit that the circuit only crosses with barriers gets
+    nothing;
   - a window of at least --min-window dt (and long enough for the sequence with every delay inside it at least the
     device's min_length) gets the sequence: xx = d X d' X d (spacing 1/4, 1/2, 1/4 of the free time); xy4 = d X d' Y d'
     X d' Y d (1/8, 1/4, 1/4, 1/4, 1/8), each Y written as rz(pi) then x (equal to Y up to a global phase; rz takes no
@@ -38,7 +40,9 @@ What check proves for every DD circuit against its original:
      (2 x 2 matrices; delays are the identity) - for every circuit, also those too wide for a state vector;
   3. the sequence fits the waits: scheduled as late as possible with the same lengths, the DD circuit is as long as the
      original and every multi-qubit operation, measurement and barrier starts at the same time in both;
-  4. every delay is on the device's time grid (psf_os.job.delay_grid_problems, as assemble checks).
+  4. every delay is on the device's time grid (psf_os.job.delay_grid_problems, as assemble checks);
+  5. the DD circuit acts on the same qubits as the original (barriers aside): no qubit the original leaves idle gets
+     a pulse or a delay.
 
   PYTHONPATH=<psf-os 0.3.3>:<TOQB> python gpu/ohm_ruler_dd.py build OUT/or8 OUT/fetch_in/ibm_fez/dev OUT/dd --seq xx
 """
@@ -146,7 +150,12 @@ def add_dd(qc, durations, seq, min_window, min_len, pulse):
     seq_len = len(SEQUENCES[seq]) * pulse
     for q, ops in per_q.items():
         ops = sorted(ops, key=lambda n: st[n])
-        for p, n in zip(ops, ops[1:]):
+        real = [k for k, n in enumerate(ops) if n.op.name != "barrier"]
+        if not real:
+            continue                                    # a qubit the circuit only crosses with barriers: left idle
+        for k, (p, n) in enumerate(zip(ops, ops[1:])):
+            if k + 1 <= real[0] or k >= real[-1]:
+                continue                                # before its first operation (still |0>) or after its last
             gap = st[n] - (st[p] + _dur(durations, p, dag))
             if gap <= 0:
                 continue
@@ -264,6 +273,11 @@ def check_pair(orig, dd, durations, timing):
     r["fits_waits"] = "PASS" if not why else f"FAIL {why}"
     grid = delay_grid_problems([dd], timing)
     r["grid"] = "PASS" if not grid else f"FAIL {grid[:3]}"
+
+    def active(c):
+        return {c.find_bit(q).index for i in c.data if i.operation.name != "barrier" for q in i.qubits}
+    extra = sorted(active(dd) - active(orig))
+    r["same_qubits"] = "PASS" if not extra else f"FAIL {extra[:10]}"
     r["ok"] = all(v == "PASS" for k, v in r.items())
     return r
 
@@ -361,7 +375,7 @@ def cmd_check(a):
         res[name] = dict(ok=all(r_["ok"] for r_ in rows), circuits=rows)
         ok &= res[name]["ok"]
     summary = {k: sum(1 for v in res.values() for r_ in v.get("circuits", []) if r_.get(k) == "PASS")
-               for k in ("gates", "unitary", "fits_waits", "grid")}
+               for k in ("gates", "unitary", "fits_waits", "grid", "same_qubits")}
     n = sum(len(v.get("circuits", [])) for v in res.values())
     json.dump(dict(ALL="PASS" if ok else "FAIL", circuits=n, passed=summary, records=res),
               open(os.path.join(a.out, "check_dd.json"), "w"), indent=1)

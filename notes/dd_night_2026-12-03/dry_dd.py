@@ -76,7 +76,12 @@ def main():
                and rows[k]["counts"] == rows[k - 1]["counts"])
     states = None
     if a.states and not a.fake_fez:
-        from qiskit.quantum_info import Statevector
+        svsim = AerSimulator(method="statevector")
+
+        def state(c):
+            c = c.copy()
+            c.save_statevector()
+            return np.asarray(svsim.run(c).result().get_statevector())
         worst, n = 0.0, 0
         for k in range(1, len(circs)):
             name = man["cells"][man["pubs"][k]["cell"]]["name"]
@@ -93,7 +98,7 @@ def main():
             x, y = prep(circs[k - 1]), prep(circs[k])
             if x.num_qubits != y.num_qubits or x.num_qubits > 24:
                 continue
-            f = abs(Statevector(x).inner(Statevector(y)))
+            f = abs(np.vdot(state(x), state(y)))
             worst = max(worst, 1 - f)
             n += 1
         states = dict(pairs=n, worst_one_minus_overlap=worst)

@@ -54,24 +54,29 @@ sent. Two things left open by the ruler nights may sit in those waits:
   measurements and barriers in the same global order, and between two of them the same one-qubit product up to a
   global phase; this covers the sentinel's wide circuits too); the sequence fits the waits (both scheduled as late as
   possible: equally long, every multi-qubit operation, measurement and barrier at the same time); every delay on the
-  device's time grid. ALL PASS or no run, as check5.
+  device's time grid; the DD copy acts on the same qubits as its original (barriers aside). ALL PASS or no run, as
+  check5.
 - The readout circuits and the ring sentinel have no idle window between operations, so their DD copies equal them
   (on the 12-01 fez record).
 
 ## ★ The DD options (counts from the 12-01 ibm_fez record; the night builds from its own record)
 
-Over the 175 circuits there are 15 200 idle windows between operations, 1.54 million dt in all (dt = 4 ns); most
-windows are 6 dt (an sx beside a cz), and they are too short for any sequence. The circuits are 421 to 1 867 dt long.
+Over the 175 circuits there are 12 644 idle windows between operations of the qubits the circuits use, 514 216 dt in
+all (dt = 4 ns); most windows are 6 dt (an sx beside a cz), and they are too short for any sequence. The circuits are
+421 to 1 867 dt long.
 
 | option | sequence | windows filled | which windows | idle time covered | DD pulses added (x) | on 101 to 104, t = 4 \|0> mirror |
 |---|---|---|---|---|---|---|
-| **A-xx** | X X (spacing 1/4, 1/2, 1/4) | 4 470 | every window the block fits (13 dt or more) | 96 % | 8 940 | in every arm, 4 to 10 pulses per qubit |
-| A-xy4 | X Y X Y (1/8, 1/4, 1/4, 1/4, 1/8) | 4 284 | every window the block fits (about 40 dt or more) | 96 % | 17 136 | in every arm, 8 per qubit |
-| B-xx | X X | 1 656 | windows of 415 dt or more (one measurement's length, 1.66 us) | 62 % | 3 312 | only 101 in A1 and A2 |
-| B-xy4 | X Y X Y | 1 656 | windows of 415 dt or more | 62 % | 6 624 | only 101 in A1 and A2 |
+| **A-xx** | X X (spacing 1/4, 1/2, 1/4) | 1 914 | every window the block fits (13 dt or more) | 87 % | 3 828 | in every arm, 4 to 10 pulses per qubit |
+| A-xy4 | X Y X Y (1/8, 1/4, 1/4, 1/4, 1/8) | 1 728 | every window the block fits (about 40 dt or more) | 87 % | 6 912 | in every arm, 8 per qubit |
+| B-xx | X X | 292 | windows of 415 dt or more (one measurement's length, 1.66 us) | 30 % | 584 | only 101 in A1 and A2 |
+| B-xy4 | X Y X Y | 292 | windows of 415 dt or more | 30 % | 1 168 | only 101 in A1 and A2 |
 
-- In every option, DD lands in 165 of the 175 circuits (A) or 78 (B); the string mirrors hold most of the idle time
-  (1.12 million dt), then the user circuits at t = 4 and t = 3.
+- DD lands in 165 of the 175 circuits (A) or 76 (B). The user circuits at t = 4 hold most of the idle time (258 thousand
+  dt), then those at t = 3 (107 thousand), the string mirrors (95 thousand) and the |0> mirrors (47 thousand); the t = 1
+  circuits hold little.
+- A qubit the circuit only crosses with barriers is left idle (no pulse, no delay): the DD copy acts on the same qubits
+  as its original (check 5 below).
 - **B leaves 101 to 104 almost untouched** on the t = 4 |0> mirror (only 101 in two arms): with B, question 2 cannot be
   read. A reaches all four qubits in all three arms.
 - XX refocuses a phase that builds up slowly during a wait (dephasing, a fixed ZZ from a neighbour) and is the shortest
@@ -93,7 +98,7 @@ judged against the same answers (DD is the identity, check above). `check5 OUT/b
 | **two arms, interleaved** | **350** | 1000 | **96.7** | **110.3** |
 
 Built for this draft on the 12-01 ibm_fez record with the sealed answers: 350 circuits in every option, check ALL PASS
-(175 of 175 pairs on each of the four checks).
+(175 of 175 pairs on each of the five checks).
 
 ## Device and queue (no quality number)
 
@@ -187,7 +192,7 @@ word for word on a try-build (`tools/procedure_dry.py`, the 12-01 ibm_fez record
 - The idle windows are computed from the record's instruction lengths and an as-late-as-possible schedule. The device
   runs the circuit as sent; how its own scheduler places the original operations around the DD blocks is not known
   from here (guess, not measured: within the waits, because every block is no longer than its window).
-- DD adds pulses (8 940 in option A-xx), each with its own small error; a LARGER WITH DD word can come from them.
+- DD adds pulses (3 828 in option A-xx), each with its own small error; a LARGER WITH DD word can come from them.
 - The readout circuits and the sentinel have no DD; a readout change between the arms comes from the job, not from DD.
 - Not error correction, not post-selection: every shot counts; DD is a change of the circuit as sent, declared before
   the data, the same for every circuit of its arm.
