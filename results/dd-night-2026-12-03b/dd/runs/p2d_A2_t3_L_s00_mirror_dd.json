@@ -1,0 +1,79 @@
+{
+ "kind": "psfos",
+ "psfos_role": "mirror",
+ "psfos_job": {
+  "kind": "user2d_mirror"
+ },
+ "arm": "patch:copy",
+ "version": "psf-os rule compiler (TOQB fold:rule at 8d44f05, map-free Target)",
+ "device": "ibm_fez",
+ "masked": [],
+ "labels": [
+  94,
+  95,
+  99,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115
+ ],
+ "mapping": {
+  "94": 94,
+  "95": 95,
+  "99": 99,
+  "103": 103,
+  "104": 104,
+  "105": 105,
+  "106": 106,
+  "107": 107,
+  "108": 108,
+  "109": 109,
+  "110": 110,
+  "111": 111,
+  "112": 112,
+  "113": 113,
+  "114": 114,
+  "115": 115
+ },
+ "points": [
+  {
+   "input": "m",
+   "setting": "z"
+  }
+ ],
+ "valid": true,
+ "shots": 1000,
+ "export": {
+  "qpy": "p2d_A2_t3_L_s00_mirror_dd.qpy",
+  "circuits": 1,
+  "sha256": "c3087bda399f4d72460e096d6b52d8bc9bd04d299775ef2e94d16f754262bd97"
+ },
+ "cz": 198,
+ "cz_expected": 198,
+ "tag": "A2_t3_L_s00_dd",
+ "dd": {
+  "of": "p2d_A2_t3_L_s00_mirror",
+  "seq": "xx",
+  "min_window_dt": 0,
+  "per_circuit": [
+   {
+    "windows": 193,
+    "filled": 20,
+    "filled_dt": 5190,
+    "idle_dt": 6228,
+    "short": 173,
+    "length_dt": 1465
+   }
+  ],
+  "tool": "gpu/ohm_ruler_dd.py"
+ }
+}

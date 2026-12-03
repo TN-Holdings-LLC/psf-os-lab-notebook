@@ -1,0 +1,6 @@
+dd check gates: 175 of 175 PASS
+dd check unitary: 175 of 175 PASS
+dd check fits_waits: 175 of 175 PASS
+dd check grid: 175 of 175 PASS
+dd check same_qubits: 175 of 175 PASS
+dd check ALL PASS

@@ -1,0 +1,58 @@
+# The DD night, 2026-12-03, ibm_fez: two arms (no DD, DD) in one job of 350 circuits
+
+Declaration: `prereg/ohm_ruler_dd_night_2026-12-03b.md` (declared in 2af40763; queue limit 3). The first declaration
+(f90cbed6, limit 2) stopped at its queue rule six minutes earlier (`results/dd-night-2026-12-03`). Run script:
+`run_dd_night_2026-12-03b.sh`; log: `run_log.txt`. Raw numbers are in `dd/dd_side.txt` and each arm's `score.txt`;
+this page only gathers them.
+
+- Fetch 2026-12-03 11:36 CET: pending ibm_marrakesh 0, **ibm_fez 0**, ibm_kingston 15 (`queue.txt`; at most 3: run).
+- build5: 175 circuits, check5 ALL PASS; answers by label sha256 7e232f4c..., byte for byte the sixth night's.
+- DD build (sequence X X, windows of 0 dt or more): DD in 165 of 175 circuits; 1 914 of 12 644 windows filled,
+  449 350 of 514 216 idle dt; the five DD checks 175 of 175 PASS.
+- Job dc8kdj6uqakc73dqi7e0, ibm_fez, submitted 11:39:03 CET, DONE 11:41:45 CET; 350 circuits x 1 000 shots;
+  SamplerV2's DD and twirling off (`dd/job/submission.json`). Charge by the formula 96.7 s (psf-os model 110.4 s).
+- The sent circuits are `dd/job/circuits.qpy` (unzipped); every other circuit file is gzipped. The unsent builds of
+  build5 (`base/unsent_*`) are not kept.
+
+## Predictions (the no-DD arm)
+
+| | prediction | numbers | word |
+|---|---|---|---|
+| ODD-1 | raw W READS at t = 3 in every arm | A0 0.075, A1 0.167, A2 0.302 (all READS) | **held** |
+| ODD-2 | 101 to 104 below tau = 0.3 on the t = 4 \|0> mirror, all arms, copy drow 4 | largest 0.290 (A2 q101); OR5-2 field HELD | **held** |
+
+Running count over the declared nights: 80 declared, 59 held, 20 failed, 1 not read (was 78 / 57 / 20 / 1).
+
+## Beside questions on DD (words by the declared reading; never a verdict)
+
+**DQ1, the t = 3 lean (R2, mean over A0, A1, A2):**
+
+| ruler | no DD | DD | difference (SE) | word |
+|---|---|---|---|---|
+| (d) | +0.062 | +0.062 | -0.000 (0.019) | NO CHANGE SEEN |
+| (de) | +0.044 | +0.041 | -0.003 (0.018) | NO CHANGE SEEN |
+| raw W excess | +0.233 | +0.230 | -0.002 (0.034) | NO CHANGE SEEN |
+
+R1 beside: NO CHANGE SEEN in all nine (3 cells x 3 rulers).
+
+**DQ2, physical 101 to 104 on the t = 4 |0> mirror (R2, per qubit over the three arms):** q101 +0.009 (0.025),
+q102 +0.008 (0.026), q103 -0.004 (0.026), q104 +0.033 (0.026): NO CHANGE SEEN for all four. R1 beside: 12 of 12
+NO CHANGE SEEN. Beside: all twelve DD values below 0.3: no (A2 q101 0.312 with DD, 0.290 without; the DD arm's OR5-2
+field reads NOT HELD; no prediction was made on the DD arm).
+
+By the declared reading rows: NO CHANGE SEEN in DQ1 points away from the waits inside the light cone (or to waits
+that DD does not reach) as part of the t = 3 lean; NO CHANGE SEEN in DQ2 points away from idle time as the cause of
+101 to 104's low values (toward their readout or their gates). One night, one device.
+
+**Beside, not read as words:** of the 66 t = 4 |0> mirror values (22 qubits x 3 arms), 9 move by more than 2 SE
+(binomial, in quadrature): 7 up with DD (A1 q92 +0.068, q94 +0.080, q95 +0.074; A2 q94 +0.104, q95 +0.110,
+q114 +0.156 (4.0 SE), q115 +0.078) and 2 down (A1 q108 -0.062; A2 q116 -0.118 (3.5 SE)); about 3 would be expected
+from shot noise alone if the values were independent (guess, not measured: they share their circuits). 39 of the 66
+differences are positive. Of the 120 per-ruler differences in `dd_side.txt`, 1 is above 1.0 in |difference / SE|
+(A2_t4_L (a') -0.079 (0.067), -1.2). None of these was declared as a question; they are numbers for a later one.
+
+## Still to do
+
+- The workplace VS's second hand: rescore both arms from `dd/job/raw_counts.json` alone, without this folder's
+  scores, and compare.
+- A reproduce entry for this record (reproduce.py does not yet know `ohm_ruler_dd.py score`).

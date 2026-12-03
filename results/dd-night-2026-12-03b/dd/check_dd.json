@@ -1,0 +1,2273 @@
+{
+ "ALL": "PASS",
+ "circuits": 175,
+ "passed": {
+  "gates": 175,
+  "unitary": 175,
+  "fits_waits": 175,
+  "grid": 175,
+  "same_qubits": 175
+ },
+ "records": {
+  "a_readout_c00_head": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "a_readout_s00_head": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "ksent_n40_D24-fold_rule": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    },
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    },
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    },
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t1_L_c00": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t1_L_c00_smirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t1_L_c01": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t1_L_c02": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t1_L_c03": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t1_L_c04": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t1_L_c05": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t1_L_c06": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t1_L_s00": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t1_L_s00_mirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t1_L_s00_smirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t1_L_s01": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t1_L_s02": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t1_L_s03": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t1_L_s04": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t1_L_s05": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t1_L_s06": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t3_L_c00": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t3_L_c00_smirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t3_L_c01": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t3_L_c02": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t3_L_c03": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t3_L_c04": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t3_L_c05": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t3_L_c06": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t3_L_s00": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t3_L_s00_mirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t3_L_s00_smirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t3_L_s01": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t3_L_s02": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t3_L_s03": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t3_L_s04": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t3_L_s05": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t3_L_s06": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_c00": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_c00_smirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_c01": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_c02": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_c03": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_c04": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_c05": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_c06": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_c07": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_c08": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_s00": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_s00_mirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_s00_smirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_s01": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_s02": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_s03": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_s04": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_s05": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_s06": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_s07": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A0_t4_L_s08": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t1_L_c00": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t1_L_c00_smirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t1_L_c01": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t1_L_c02": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t1_L_c03": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t1_L_c04": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t1_L_c05": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t1_L_c06": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t1_L_s00": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t1_L_s00_mirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t1_L_s00_smirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t1_L_s01": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t1_L_s02": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t1_L_s03": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t1_L_s04": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t1_L_s05": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t1_L_s06": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t3_L_c00": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t3_L_c00_smirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t3_L_c01": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t3_L_c02": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t3_L_c03": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t3_L_c04": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t3_L_c05": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t3_L_c06": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t3_L_s00": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t3_L_s00_mirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t3_L_s00_smirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t3_L_s01": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t3_L_s02": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t3_L_s03": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t3_L_s04": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t3_L_s05": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t3_L_s06": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_c00": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_c00_smirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_c01": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_c02": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_c03": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_c04": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_c05": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_c06": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_c07": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_c08": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_s00": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_s00_mirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_s00_smirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_s01": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_s02": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_s03": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_s04": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_s05": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_s06": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_s07": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A1_t4_L_s08": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t1_L_c00": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t1_L_c00_smirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t1_L_c01": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t1_L_c02": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t1_L_c03": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t1_L_c04": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t1_L_c05": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t1_L_c06": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t1_L_s00": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t1_L_s00_mirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t1_L_s00_smirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t1_L_s01": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t1_L_s02": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t1_L_s03": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t1_L_s04": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t1_L_s05": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t1_L_s06": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t3_L_c00": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t3_L_c00_smirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t3_L_c01": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t3_L_c02": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t3_L_c03": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t3_L_c04": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t3_L_c05": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t3_L_c06": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t3_L_s00": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t3_L_s00_mirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t3_L_s00_smirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t3_L_s01": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t3_L_s02": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t3_L_s03": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t3_L_s04": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t3_L_s05": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t3_L_s06": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_c00": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_c00_smirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_c01": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_c02": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_c03": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_c04": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_c05": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_c06": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_c07": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_c08": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_s00": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_s00_mirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_s00_smirror": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_s01": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_s02": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_s03": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_s04": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_s05": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_s06": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_s07": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "p2d_A2_t4_L_s08": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "z_readout_c00_tail": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "z_readout_c01_tail": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "z_readout_s00_tail": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  },
+  "z_readout_s01_tail": {
+   "ok": true,
+   "circuits": [
+    {
+     "gates": "PASS",
+     "unitary": "PASS",
+     "fits_waits": "PASS",
+     "grid": "PASS",
+     "same_qubits": "PASS",
+     "ok": true
+    }
+   ]
+  }
+ }
+}

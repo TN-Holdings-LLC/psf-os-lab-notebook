@@ -1,0 +1,73 @@
+{
+ "kind": "psfos",
+ "psfos_role": "user",
+ "psfos_job": {
+  "kind": "user2d"
+ },
+ "arm": "patch:copy",
+ "version": "psf-os rule compiler (TOQB fold:rule at 8d44f05, map-free Target)",
+ "device": "ibm_fez",
+ "masked": [],
+ "labels": [
+  111,
+  112,
+  113,
+  114
+ ],
+ "mapping": {
+  "111": 111,
+  "112": 112,
+  "113": 113,
+  "114": 114
+ },
+ "points": [
+  {
+   "input": "u",
+   "setting": "z"
+  }
+ ],
+ "valid": true,
+ "shots": 1000,
+ "export": {
+  "qpy": "p2d_A2_t1_L_c06_dd.qpy",
+  "circuits": 1,
+  "sha256": "fc9f272e01ee135a3e85886e59eb9309e2ae1a60765cdb22e255b75e622ca959"
+ },
+ "copy": {
+  "drow": 0,
+  "dcol": 0,
+  "passed_over": []
+ },
+ "edges": [
+  [
+   113,
+   114
+  ],
+  [
+   111,
+   112
+  ],
+  [
+   112,
+   113
+  ]
+ ],
+ "cz": 9,
+ "tag": "A2_t1_L_c06_dd",
+ "dd": {
+  "of": "p2d_A2_t1_L_c06",
+  "seq": "xx",
+  "min_window_dt": 0,
+  "per_circuit": [
+   {
+    "windows": 9,
+    "filled": 2,
+    "filled_dt": 174,
+    "idle_dt": 216,
+    "short": 7,
+    "length_dt": 595
+   }
+  ],
+  "tool": "gpu/ohm_ruler_dd.py"
+ }
+}

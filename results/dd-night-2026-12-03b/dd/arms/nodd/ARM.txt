@@ -1,0 +1,1 @@
+arm nodd of /mnt/c/Users/Administrator/Desktop/psf_zero_project/dd_night_2026-12-03b/dd/job: job/circuits.qpy and job/raw_counts.json are this arm's circuits as sent and their counts, in build5's pub order; runs/, build.json and job/manifest.json are build5's (the records give the labels and layout, which DD does not change).

@@ -1,0 +1,7 @@
+dd build: ibm_fez, sequence xx, windows of 0 dt or more; 350 circuits (175 per arm, every record followed by its DD copy); DD in 165 of 175 circuits; windows 12644, filled 1914 (449350 of 514216 idle dt), left 10730; charge 96.7 s (2.6 + 0.000269 x circuits x shots); psf-os model 110.4 s
+dd check gates: 175 of 175 PASS
+dd check unitary: 175 of 175 PASS
+dd check fits_waits: 175 of 175 PASS
+dd check grid: 175 of 175 PASS
+dd check same_qubits: 175 of 175 PASS
+dd check ALL PASS
