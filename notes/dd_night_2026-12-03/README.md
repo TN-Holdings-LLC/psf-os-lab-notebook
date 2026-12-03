@@ -1,0 +1,72 @@
+# The DD night's preparation (workplace Claude, 2026-12-03; author The Architect; not declared)
+
+Home's instruction 2026-12-03b: prepare a night that runs the fifth to seventh nights' Ohm ruler job with and without
+dynamical decoupling (DD) in one job on ibm_fez, as far as a declaration draft, the tools and their checks. Nothing
+here is declared; `prereg/ohm_ruler_dd_night_2026-12-03.md` is the draft, with the options for the owner and home to
+choose (★). Every number below was built on the 12-01 ibm_fez record
+(`results/ohm-ruler6-night-2026-12-01/fetch_in/ibm_fez/dev`) with the sealed 9-pair answers (e581df9d...), psf-os 0.3.3
+(e652257), Qiskit 2.6.2, Aer 0.18.4, on the workplace's cloud workspace (2 CPUs).
+
+## Files
+
+- `gpu/ohm_ruler_dd.py`: build, check, queue, score (its docstring says how DD is placed and what check proves).
+- `dry_dd.py`: dry runs of the two-arm job (noise-free with each DD copy sampled with its original's seed, and the
+  final states compared; or Aer with FakeFez's noise model).
+- `procedure_dry_dd_workplace.txt`: rule 6 on the draft (PASS 7, FAIL 0, SKIPPED 3).
+
+## The build (option A-xx: X X in every window it fits)
+
+- build5 rebuilt the sixth night's 175 circuits from the record: the 171 user and readout circuits equal the circuits
+  sent on 12-01 gate by gate; the four sentinel pubs differ, as in every rebuild of that record.
+- 350 circuits, every record followed by its DD copy. The formula 2.6 + 0.000269 x 350 x 1000 gives 96.7 s; psf-os's
+  model 110.4 s.
+- Idle windows between operations of the qubits the circuits use: 12 644, 514 216 dt in all; DD in 1 914 of them
+  (449 350 dt, 87 %), in 165 of the 175 circuits. The readout circuits and the ring sentinel have no window.
+- Check (`check_dd.json`): 175 of 175 pairs PASS on each of the five checks (gates; the same unitary; the sequence fits
+  the waits; the time grid; the same qubits).
+- The four options of the draft all build and check (175 of 175 on each check); their counts are in the draft's table.
+
+## A fault found and fixed the same morning
+
+The first build (7ff9d3bc) treated a qubit that the circuit only crosses with barriers as having idle windows between
+those barriers, and put DD on it: the string-mirror circuits got
+pulses on qubits they do not use (all 18 string mirrors, s00 and c00 of every arm and t). The sampling showed it: those DD copies needed more than 28 qubits after compaction,
+their originals did not. Fixed in 4c7abab0 (a qubit with no operation but barriers gets nothing; the windows before a
+qubit's first operation other than a barrier are never filled) with a fifth check, the same qubits; under that check
+the first build fails on exactly those 18 pairs. The first build's VS kit (その14) was replaced by その14b. The workplace VS's own checks (その14b) also found
+the 18 pairs; their state overlap stayed 1, so a state comparison alone does not see this fault.
+
+## Without noise, DD is the identity
+
+`dry_dd.py OUT --states` on the 350 circuits:
+- the final states before measurement (barriers, measurements and delays removed; Aer state vector), compared pair by
+  pair: 171 pairs (every pair but the sentinel's 4 pubs, too wide to simulate), largest 1 - |<a|b>| 8.4e-14;
+- each DD copy sampled with its original's seed: the same counts in 175 of 175 pairs (the sentinel's pubs not sampled,
+  as in every dry run);
+- `ohm_ruler_dd.py score` on those counts: scores3.json and scores5.json of the two arms byte for byte the same; every
+  ruler's difference (120 rows) and every mirror's (126 rows) exactly 0.
+
+## With FakeFez's noise model (reference only)
+
+`dry_dd.py OUT --fake-fez`: Aer's matrix product state with qiskit-ibm-runtime's FakeFez noise model on the full
+circuits. A local copy of a device's properties, not tonight's device; Aer adds no noise to idle time that is not
+written as a delay, so the no-DD arm's waits are noise-free in this simulator and the DD arm's waits carry the
+delays' relaxation and the pulses' gate errors. Its difference between the arms is therefore not an expectation for
+the device, in either direction. Not completed at the workplace: on the cloud workspace's 2 CPUs the full job did
+not finish in about 12 minutes of CPU time (the container restarted during it), and even one t = 3 |0> mirror with its
+noise model took more than 5 minutes. Handed to the workplace VS's POD (more CPUs), with a time limit.
+
+## psf-verify 0.1 and delays
+
+`psf_verify.build.checks` accepts a DD circuit (a t = 3 user circuit of option A-xx, 30 delays): the floor, the |0>
+mirror and the twin are built, and they carry the delays (the floor 30, the mirror 60, the twin 30). The scoring of
+the night itself is the notebook's (score5 per arm).
+
+## The workplace VS's second hand (その14b)
+
+With its own scripts, not the workplace's tool: the 350 circuits rebuilt from the record give the workplace's gate
+hashes for every circuit; on both its build and the workplace's, the order, the gates, the measured clbits and the
+qubits touched agree, and the largest 1 - |<a|b>| is 8.5e-14; the tool's check FAILs on each of three planted faults
+(an x turned into sx, a longer delay, a 1 dt delay); the heaviest circuit (22 qubits, 1000 shots) samples in 1.9 s;
+its own scheduler also finds no window in the sentinel, and 12 644 windows and 514 216 dt, record by record as the
+workplace's.
