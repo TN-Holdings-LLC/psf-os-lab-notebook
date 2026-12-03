@@ -94,3 +94,17 @@ window), and check compares each DD copy with the original built that night on t
 
 The run script's draft now prints its STOP line before stopping (under set -e and pipefail a bare failing pipeline
 ended the script first; found by the workplace VS).
+
+## FakeFez, t = 1 and t = 3 only (the workplace VS's POD, その18; reference only)
+
+`dry_dd.py --fake-fez --only t1,t3` on the 350 circuits, then `score`: 3 567 s on a POD with about 14 CPUs. The t = 4
+circuits (126 of them, over 180 s each) were not sampled; their rows and DQ2 are not read (their counts are all 0).
+
+- FakeFez's noise model is far heavier than ibm_fez's nights: the raw W at t = 3 does not read in any arm without DD
+  (ratios 0.55, 0.66, 1.07; the device's 12-01 night read 0.060, 0.128, 0.255).
+- DQ1 (R2): (d) +0.282 without DD, +0.299 with, difference +0.018 (SE 0.034); (de) +0.175 and +0.212, +0.038 (0.049);
+  the raw W excess +0.539 and +0.543, +0.004 (0.024): NO CHANGE SEEN for all three, and R1 the same in every arm.
+- The workplace VS recomputed DQ's 28 words by hand from these numbers and from a seeded noise-free run: all equal to
+  score's.
+- Aer adds no noise to waits not written as a delay, so the no-DD arm's waits are noise-free here: the simulator
+  cannot show what DD does on the device. These numbers are not an expectation for the night.
