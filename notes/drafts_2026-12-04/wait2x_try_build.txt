@@ -1,0 +1,32 @@
+# Try-build of draft 2 (workplace, 2026-12-04; Qiskit 2.6.2, psf-os 0.3.3 e652257)
+# BASE = results/dd-night-2026-12-03b/base with its QPY files unzipped, in a scratch folder; OUT likewise
+$ python gpu/wait2x.py build BASE results/dd-night-2026-12-03b/fetch_in/ibm_fez/dev OUT/l2
+wait2x build: ibm_fez; 350 circuits (175 per arm, every record followed by its copy); lengthened in 165 of 175; windows 12644, at least twice as long 12644, new windows 17761, gaps left (under min_length) 0; length 159437 dt -> 227309 dt summed over circuits; idle 514216 dt -> 1535074 dt (per circuit ratio {'min': 2.756, 'median': 2.861, 'max': 3.692}); formula 96.7 s, with the delays' term 97.3 s; psf-os model 110.7 s
+wait2x check 172 of 172 pairs PASS
+wait2x check ALL PASS
+{
+ "base": "BASE",
+ "device": "ibm_fez",
+ "circuits": 350,
+ "interleaved": true,
+ "totals": {
+  "windows": 12644,
+  "stretched": 12644,
+  "short_gaps": 0,
+  "new_windows": 17761,
+  "idle_dt": 514216,
+  "idle_dt_after": 1535074,
+  "length_dt": 159437,
+  "length_dt_after": 227309
+ },
+ "idle_ratio": {
+  "min": 2.756,
+  "median": 2.861,
+  "max": 3.692
+ },
+ "circuits_lengthened": 165,
+ "seconds_formula": 96.7,
+ "delay_seconds_per_shot": 0.000550056,
+ "seconds_formula_plus_delays": 97.3,
+ "qpu_seconds_model_psf_os": 110.7
+}
