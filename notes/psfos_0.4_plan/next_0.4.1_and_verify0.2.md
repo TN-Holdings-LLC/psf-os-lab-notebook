@@ -115,3 +115,65 @@ Two options, for home to choose:
   the same morning, with a check that a DD copy acts on the same qubits as its original. A tool that writes into
   circuits needs that check as a rule (an item for psf-verify's mirror and twin builders too: they act only on the
   user circuit's own qubits, which test_plan covers).
+
+## Added on 2026-12-03 (the workplace's and the workplace VS's lists of improvements, merged; home's order)
+
+Nothing here changes the DD night's declaration, its run script or its tools: the night runs as drafted. The order is
+home's (instruction 2026-12-03c). Each item, as above, is checked before it goes in.
+
+### A. First, in psf-os 0.4.1 (little work, much use)
+
+1. **The author's check before a commit.** A pre-commit hook that stops a commit whose author or committer is not The
+   Architect, the same file in psf-os, psf-verify and the lab notebook. (On 2026-12-02 a rebase on the workplace
+   machine wrote that machine's git identity into one psf-verify commit; on 2026-12-03 a home commit carried Claude's
+   name. Counting names before a take-home catches both, but only after the commit.) Check first: the hook refuses
+   both cases and passes a normal commit, on Linux and on Windows' Git.
+2. **Runs that continue where they stopped.** One shared part for dry_dd.py and reproduce.py: each circuit's (or
+   result's) output written as soon as it exists, existing outputs skipped on a rerun, progress printed every minute.
+   (The FakeFez run of 2026-12-03 was lost to a container restart; reproduce stopped twice on 2026-12-02.) Check first:
+   a run killed half-way and restarted gives the same files as one uninterrupted run.
+3. **The take-home script as one tool.** Prerequisites checked, then the names counted (as the workplace's pack script
+   now does), the folder rounded up, the leak check, SHA256SUMS. Check first: it reproduces a past take-home's
+   contents and refuses a planted foreign identity and a planted local path.
+4. **Checks that are checked: planted faults as fixed tests.** For every tool that writes into circuits, the faults
+   that its check must catch, kept as tests: an X turned into SX, a lengthened delay, a 1 dt delay, a pulse on a qubit
+   the circuit does not use. (On 2026-12-03 the first DD build's fault was invisible to a state comparison; only the
+   same-qubits check found it.) Check first: each planted fault makes check FAIL, and the clean build passes.
+5. **One shared check for every rewrite, in psf-verify.** The five checks of the DD tool (gates; the same unitary up to
+   one-qubit identities between the same events; the rewrite fits the waits; the time grid; the same qubits) as one
+   psf-verify function. Parking and DD go through it, and so does any later rewrite. Check first: it gives the DD
+   tool's results on the 350 circuits and catches the four planted faults of item 4.
+
+### B. In 0.4.1 or psf-verify 0.2, once home has fixed the design
+
+6. **The run script made from the declaration.** A tool beside procedure_dry.py that writes the run script from the
+   declaration's device procedure, with one way to stop (`if ! ...; then echo STOP; exit 1; fi`); rule 6 then also
+   checks that the script equals what the tool makes. (On 2026-12-03 the workplace VS found that, under set -e and
+   pipefail, a failing pipeline ended the script before its STOP line, a pattern also in home's 11-27 form.)
+7. **The ring sentinel kept as built.** The sentinel's circuits built once, saved as QPY and reused, and a test that
+   its gate hashes are equal across machines. (On 2026-12-03 its RZ angles differed between three machines with the
+   same library versions: pi/4 on 12-01's night, 0.658 at the workplace, another value on the VS's POD.)
+8. **A map of the waits in the manifest.** Per qubit, the idle windows (length and place) from the device record's
+   instruction lengths only; no error number is read. (The DD night's preparation found 514 thousand dt of waits in
+   175 circuits, mostly inside the light cone.)
+9. **DD as a setting of the entrance, and the queue rule in submit.** `dd: "xx"` in the manifest, off by default, the
+   sequence written into the circuits (SamplerV2's own DD stays off); submit refuses when the device shows more pending
+   jobs than a set number and writes that number into submission.json.
+10. **The reading table inside the declaration, read by the tools.** A small structured table (what is compared, by
+    which ruler, with what width) that score reads to write the words, so that the declaration and the tool cannot
+    disagree. (The DD tool's DQ words were written into the tool by hand from the draft.)
+11. **FakeFez dry runs with the waits written as delays in both arms.** Aer adds no noise to a wait that is not a
+    delay, so in the DD night's FakeFez reference the no-DD arm's waits were noise-free and the comparison could not
+    show what DD does. In the simulator's dry runs only, the no-DD arm is also scheduled as late as possible with its
+    waits written as delays; the circuits sent to the device do not change. Not needed before the DD night (the
+    reference decides nothing).
+
+### C. Later (guesses until measured)
+
+12. **A function hash beside the gate hash**: a hash of what a circuit does (for example its exact <Z> per qubit, or a
+    canonical form), so that two builds that differ only in an equivalent decomposition are seen as equal.
+13. **Faster simulation**: circuits reduced to the qubits they use with the noise model's qubit numbers mapped to
+    them (the t = 4 circuits took over 180 s each on full width), and Aer's thread count taken from the container's
+    cgroup limit rather than the machine's CPU count.
+14. **Per-night lock file and the CPU in versions.txt**: one file that pins every package version of a night's run,
+    and the CPU model written beside the versions (the sentinel's angles depend on the machine).
