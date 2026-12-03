@@ -51,6 +51,24 @@ from shot noise alone if the values were independent (guess, not measured: they 
 differences are positive. Of the 120 per-ruler differences in `dd_side.txt`, 1 is above 1.0 in |difference / SE|
 (A2_t4_L (a') -0.079 (0.067), -1.2). None of these was declared as a question; they are numbers for a later one.
 
+## Beside, after the data: the paired reading (home, 2026-12-03; never a word)
+
+`notes/dd_night_2026-12-03/paired_beside.py` (numbers in `paired_beside.json` beside it) differences each ruler's
+per-pair values between the arms, pair by pair (the arms run the same circuits interleaved in one job), with each
+arm's shot-noise term added in quadrature. score5 is rerun unchanged; the kept arrays give the recorded means to
+1e-12. The paired SE is 0.33 of the declared quadrature SE in the median (0.07 to 0.60 over 108 rows).
+
+| DQ1 at t = 3, pooled | difference | SE paired | SE quadrature (declared) |
+|---|---|---|---|
+| (d) | -0.0004 | 0.0084 | 0.0194 |
+| (de) | -0.0033 | 0.0082 | 0.0184 |
+| raw W excess | -0.0023 | 0.0055 | 0.0339 |
+
+With the paired SE, (de)'s lean of +0.044 changed by -0.003 +/- 0.016 (2 SE) with DD, and the raw W excess of
++0.233 by -0.002 +/- 0.011. Of the 108 rows, 2 are above 2 in |difference / paired SE|, and they are one value
+(A1_t4_L (d1) and (d1_tau), +0.052, paired SE 0.024). Chosen after the data, so a reading for the next declaration,
+not for this one.
+
 ## Second hand (home VS, 2026-12-03)
 
 In `second_hand/` (report in Japanese, `report_ja.md`; script `dd_second_hand.py`; numbers `dd2.json`; the tool's
