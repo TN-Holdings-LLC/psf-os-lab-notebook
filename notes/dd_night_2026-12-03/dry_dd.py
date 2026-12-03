@@ -10,7 +10,11 @@ not sampled), with two changes for the two arms:
               circuit (matrix product state; ILLUSTRATIVE: a local copy of a device's properties, not tonight's
               device; Aer adds no noise to idle time that is not written as a delay)
 
-  python notes/dd_night_2026-12-03/dry_dd.py OUT_DD [--seed 1] [--states] [--fake-fez]
+  --only t1,t3  sample only the records whose names hold one of these time steps (and the readout circuits); every
+              other circuit gets all-zero counts, as the sentinel, so that score runs, and only the rows of the sampled
+              time steps mean anything (for a run that cannot cover t = 4 in the time it has)
+
+  python notes/dd_night_2026-12-03/dry_dd.py OUT_DD [--seed 1] [--states] [--fake-fez] [--only t1,t3]
 """
 import argparse
 import json
@@ -35,6 +39,7 @@ def main():
     ap.add_argument("--seed", type=int, default=20261203)
     ap.add_argument("--states", action="store_true")
     ap.add_argument("--fake-fez", action="store_true")
+    ap.add_argument("--only", default="", help="comma-separated time steps to sample, e.g. t1,t3 (default: all)")
     a = ap.parse_args()
     from psf_os import feedforward as FF
     from qiskit.transpiler.passes import RemoveBarriers
@@ -57,7 +62,9 @@ def main():
         bk = base_k[(orig, pb["point"])]
         nb = c.num_clbits
         role = man["roles"].get(name)
-        if role == "sentinel":
+        only = [x for x in a.only.split(",") if x]
+        skip_t = only and role != "readout" and not any(f"_{x}_" in orig for x in only)
+        if role == "sentinel" or skip_t:
             rows.append(dict(pub=k, counts={"0" * nb: man["shots"]}))
             skipped.append(k)
             continue
@@ -102,7 +109,7 @@ def main():
             worst = max(worst, 1 - f)
             n += 1
         states = dict(pairs=n, worst_one_minus_overlap=worst)
-    tag = f"{'fakefez-mps' if a.fake_fez else 'noise-free'}-{a.seed}"
+    tag = f"{'fakefez-mps' if a.fake_fez else 'noise-free'}-{a.seed}" + (f"-only-{a.only}" if a.only else "")
     json.dump(dict(job_id=f"local-dry-dd-{tag}", submitted="dry", local=True, backend=man["fetch"]["backend"],
                    simulator=f"aer; {tag} (ILLUSTRATIVE)", sentinel_not_sampled=skipped),
               open(os.path.join(job, "submission.json"), "w"), indent=1)
