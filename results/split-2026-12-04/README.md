@@ -60,7 +60,18 @@ NO CHANGE SEEN on the mirror's 101 to 104 says that the mirror's low values do n
 
 One night, one device, four qubits.
 
+## Second hand (home VS, 2026-12-04)
+
+In `second_hand/` (report in Japanese `report_ja.md`, script `split_second_hand.py`, numbers `split2.json`, the tool's
+rerun `split_rescore_tool_output.txt`), on Python 3.12.13, qiskit 2.5.2, numpy 2.5.5, psf-os 0.3.3:
+1. By hand from `split/job/raw_counts.json`, the manifest and each run's `measured` only: 35 circuits of 4 000 shots;
+   SQ-A, SQ-B and SQ-A' values and words, and the beside values, all as recorded.
+2. `split1014.py score` on a copy without `score.json` and `score.txt`: both byte for byte the same.
+3. The sent circuits' CZ counted without the tool's check: the 15 B circuits as their k, the 6 B' circuits 16, the
+   other 14 none.
+Beside, from the second hand: 102's |0> change +0.019 is just inside its 2 SE (0.0193); the word is the same, with
+little room.
+
 ## Still to do
 
-- The home VS's second hand: rescore from `split/job/raw_counts.json` alone, without `score.json`.
 - The last check (beside).
