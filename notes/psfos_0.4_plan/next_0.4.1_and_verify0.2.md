@@ -271,3 +271,10 @@ Items (the numbers of the workplace's list):
 - **E-8 Fewer circuits by a declared priority instead of no run** (a reserve step: when the queue or time rule would
   stop a night, run a smaller job made of the circuits of the highest declared priority). It changes how declarations
   are written, so the owner decides first.
+
+**Decided by the owner, 2026-12-04, 07:13 CET (home's proposal):**
+- The review conditions stay proposals [OWNER] for now: their numbers and widths are set after E-7 has computed the
+  cost of routing from the existing records (no line drawn before the data).
+- E-8 is not taken up now (the queue rule stopped one night, and raising the limit settled it).
+- The seven-day expiry of dead paths is kept as it is; the health series is recorded only. It is one device (ibm_fez)
+  over nine days; the rule is looked at again if ibm_kingston shows the same shape.
