@@ -1,0 +1,24 @@
+SQ-A, waits (|1>: <Z> at 2 tau_M minus at tau = 0; |0> the same, which must stay within 2 SE)
+  q101: |1> +0.0000 (SE 0.0000); |0> +0.0000 (SE 0.0000): NO MOVE SEEN
+  q102: |1> +0.0000 (SE 0.0000); |0> +0.0000 (SE 0.0000): NO MOVE SEEN
+  q103: |1> +0.0000 (SE 0.0000); |0> +0.0000 (SE 0.0000): NO MOVE SEEN
+  q104: |1> +0.0000 (SE 0.0000); |0> +0.0000 (SE 0.0000): NO MOVE SEEN
+SQ-B, CZ at a fixed length (mean over the edge's two ends of <Z> at k = 0 minus at k = 16)
+  101-102: +0.0000 (SE 0.0000): NO FALL SEEN
+  102-103: +0.0000 (SE 0.0000): NO FALL SEEN
+  103-104: +0.0000 (SE 0.0000): NO FALL SEEN
+SQ-A', DD acts (<Z> with DD minus without; pooled SE = quadrature / 4)
+  q101: no DD +1.0000, DD +1.0000, difference +0.0000 (SE 0.0000): NO CHANGE SEEN
+  q102: no DD +1.0000, DD +1.0000, difference +0.0000 (SE 0.0000): NO CHANGE SEEN
+  q103: no DD +1.0000, DD +1.0000, difference +0.0000 (SE 0.0000): NO CHANGE SEEN
+  q104: no DD +1.0000, DD +1.0000, difference +0.0000 (SE 0.0000): NO CHANGE SEEN
+  pooled: +0.0000 (SE 0.0000): NO CHANGE SEEN
+reading table: SQ-A any MOVES False (any NOT READ False), SQ-B any FALLS False -> neither: crosstalk or leakage (look at B')
+beside (no word): B' neighbours |1> minus |0> at k = K_MAX, mean over the edge's ends; C readout
+  B' 101-102: +0.0000
+  B' 102-103: +0.0000
+  B' 103-104: +0.0000
+  C q101: P(0 | 0000) 1.0000, P(1 | 1111) 1.0000
+  C q102: P(0 | 0000) 1.0000, P(1 | 1111) 1.0000
+  C q103: P(0 | 0000) 1.0000, P(1 | 1111) 1.0000
+  C q104: P(0 | 0000) 1.0000, P(1 | 1111) 1.0000

@@ -1,0 +1,24 @@
+SQ-A, waits (|1>: <Z> at 2 tau_M minus at tau = 0; |0> the same, which must stay within 2 SE)
+  q101: |1> +0.0000 (SE 0.0000); |0> +0.0000 (SE 0.0000): NO MOVE SEEN
+  q102: |1> +0.6230 (SE 0.0146); |0> +0.0000 (SE 0.0000): MOVES WITH THE WAIT
+  q103: |1> +0.0000 (SE 0.0000); |0> +0.0000 (SE 0.0000): NO MOVE SEEN
+  q104: |1> +0.0000 (SE 0.0000); |0> +0.0000 (SE 0.0000): NO MOVE SEEN
+SQ-B, CZ at a fixed length (mean over the edge's two ends of <Z> at k = 0 minus at k = 16)
+  101-102: +0.4105 (SE 0.0090): FALLS WITH CZ
+  102-103: +0.0000 (SE 0.0000): NO FALL SEEN
+  103-104: +0.0000 (SE 0.0000): NO FALL SEEN
+SQ-A', DD acts (<Z> with DD minus without; pooled SE = quadrature / 4)
+  q101: no DD +0.5030, DD +1.0000, difference +0.4970 (SE 0.0137): RAISED BY DD
+  q102: no DD +0.4850, DD +1.0000, difference +0.5150 (SE 0.0138): RAISED BY DD
+  q103: no DD +0.4890, DD +1.0000, difference +0.5110 (SE 0.0138): RAISED BY DD
+  q104: no DD +0.5180, DD +1.0000, difference +0.4820 (SE 0.0135): RAISED BY DD
+  pooled: +0.5012 (SE 0.0069): RAISED BY DD
+reading table: SQ-A any MOVES True (any NOT READ False), SQ-B any FALLS True -> both; their shares from the slopes (beside)
+beside (no word): B' neighbours |1> minus |0> at k = K_MAX, mean over the edge's ends; C readout
+  B' 101-102: +0.0000
+  B' 102-103: +0.0000
+  B' 103-104: +0.0000
+  C q101: P(0 | 0000) 1.0000, P(1 | 1111) 1.0000
+  C q102: P(0 | 0000) 1.0000, P(1 | 1111) 1.0000
+  C q103: P(0 | 0000) 1.0000, P(1 | 1111) 1.0000
+  C q104: P(0 | 0000) 1.0000, P(1 | 1111) 1.0000

@@ -22,8 +22,8 @@ The circuits (tau_M = --tau-ref, the t = 4 |0> mirror's waiting length from `fac
       and measure; ideal |0>. Without DD the wait is one delay; with DD it is d X d' X d filling tau_M exactly
       (spacing 1/4, 1/2, 1/4 of the free time, as gpu/ohm_ruler_dd.py's block). 2 circuits.
   B   CZ alone, at a fixed length: on one edge (101-102, 102-103, 103-104), both ends in superposition (sx), k CZ
-      (barriers between them), sx-dagger, measure; ideal |00> for every even k. A delay of (8 - k) x the edge's CZ
-      length on both ends before the CZ keeps every B circuit of an edge as long as its k = 8 one: the wait is the
+      (barriers between them), sx-dagger, measure; ideal |00> for every even k. A delay of (K_MAX - k) x the edge's CZ
+      length on both ends before the CZ keeps every B circuit of an edge as long as its k = K_MAX one: the wait is the
       same, only the CZ count changes. 3 edges x 4 k = 12 circuits.
   B'  neighbours' state: B at k = 8 with every coupled neighbour of the edge's two ends (outside the edge) in |0> or
       |1> (x at the start; the neighbours are measured too). 3 edges x 2 = 6 circuits.
@@ -53,7 +53,7 @@ import ohm_ruler_dd as D  # noqa: E402  (read only: durations_of, alap_times, _d
 QUBITS = [101, 102, 103, 104]
 EDGES = [(101, 102), (102, 103), (103, 104)]
 GATES = {"cz", "rz", "sx", "x", "delay", "measure", "barrier"}
-K_MAX = 8
+K_MAX = 16  # the owner, 2026-12-04: k up to 16 (the mirrors hold 12 to 36 CZ per qubit)
 
 
 def sha256_file(p):
@@ -245,6 +245,119 @@ def check_one(name, kind, qc, ideal, cz_planned, dev, du, lengths):
     return r
 
 
+
+def _counts_by_name(out):
+    """{name: {bitstring: count}} from OUT/job/raw_counts.json, through the manifest's pubs and cells."""
+    import ast
+    job = os.path.join(out, "job")
+    man = json.load(open(os.path.join(job, "manifest.json")))
+    raw = json.load(open(os.path.join(job, "raw_counts.json")))
+    cell_name = {c["cell"]: c["name"] for c in man["cells"]}
+    res = {}
+    for row in raw["rows"]:
+        i = int(row["pub"])
+        c = row["counts"]
+        c = ast.literal_eval(c) if isinstance(c, str) else c
+        res[cell_name[man["pubs"][i]["cell"]]] = {k: int(v) for k, v in c.items()}
+    return res
+
+
+def _z(counts, measured, q):
+    """<Z> of physical qubit q (P0 - P1) and its binomial SE; clbit k holds measured[k], rightmost character = clbit 0."""
+    k = measured.index(q)
+    n = sum(counts.values())
+    n1 = sum(v for key, v in counts.items() if key[len(key) - 1 - k] == "1")
+    z = (n - 2 * n1) / n
+    return z, ((1 - z * z) / n) ** 0.5
+
+
+def _word(d, se, pos, neg, none):
+    if d > 2 * se:
+        return pos
+    if neg and d < -2 * se:
+        return neg
+    return none
+
+
+def cmd_score(a):
+    """The declaration's beside questions, read by its rules (2 SE, binomial SEs, written before the data)."""
+    cnt = _counts_by_name(a.out)
+    meas = {n: json.load(open(os.path.join(a.out, "runs", n + ".json")))["measured"] for n in cnt}
+    Z = lambda n, q: _z(cnt[n], meas[n], q)  # noqa: E731
+    ks = json.load(open(os.path.join(a.out, "job", "manifest.json")))["split1014"]["k"]
+    kmax = max(ks)
+    out, lines = {}, []
+    # SQ-A, waits: |1> at 2 tau_M minus at tau = 0; |0> must stay within 2 SE
+    lines.append("SQ-A, waits (|1>: <Z> at 2 tau_M minus at tau = 0; |0> the same, which must stay within 2 SE)")
+    out["SQ_A"] = {}
+    for q in QUBITS:
+        z10, s10 = Z("a_wait_s1_tau0", q)
+        z13, s13 = Z("a_wait_s1_tau3", q)
+        z00, s00 = Z("a_wait_s0_tau0", q)
+        z03, s03 = Z("a_wait_s0_tau3", q)
+        d1, e1 = z13 - z10, (s10 ** 2 + s13 ** 2) ** 0.5
+        d0, e0 = z03 - z00, (s00 ** 2 + s03 ** 2) ** 0.5
+        w = "NOT READ" if abs(d0) > 2 * e0 else _word(d1, e1, "MOVES WITH THE WAIT", None, "NO MOVE SEEN")
+        out["SQ_A"][str(q)] = dict(d1=d1, se1=e1, d0=d0, se0=e0, word=w,
+                                   z1=[Z(f"a_wait_s1_tau{i}", q)[0] for i in range(4)],
+                                   z0=[Z(f"a_wait_s0_tau{i}", q)[0] for i in range(4)])
+        lines.append(f"  q{q}: |1> {d1:+.4f} (SE {e1:.4f}); |0> {d0:+.4f} (SE {e0:.4f}): {w}")
+    # SQ-B, CZ at a fixed length: mean over the two ends of <Z> at k = 0 minus at k = kmax
+    lines.append(f"SQ-B, CZ at a fixed length (mean over the edge's two ends of <Z> at k = 0 minus at k = {kmax})")
+    out["SQ_B"] = {}
+    for x, y in EDGES:
+        ds, es = [], []
+        for q in (x, y):
+            za, sa = Z(f"b_cz_{x}_{y}_k0", q)
+            zb, sb = Z(f"b_cz_{x}_{y}_k{kmax}", q)
+            ds.append(za - zb)
+            es.append((sa ** 2 + sb ** 2) ** 0.5)
+        d, e = sum(ds) / 2, (es[0] ** 2 + es[1] ** 2) ** 0.5 / 2
+        w = _word(d, e, "FALLS WITH CZ", None, "NO FALL SEEN")
+        curve = {str(k): [Z(f"b_cz_{x}_{y}_k{k}", q)[0] for q in (x, y)] for k in ks}
+        out["SQ_B"][f"{x}-{y}"] = dict(d=d, se=e, word=w, z_by_k=curve)
+        lines.append(f"  {x}-{y}: {d:+.4f} (SE {e:.4f}): {w}")
+    # SQ-A', DD acts: with DD minus without, per qubit and pooled over the four (pair by pair, the same qubit)
+    lines.append("SQ-A', DD acts (<Z> with DD minus without; pooled SE = quadrature / 4)")
+    ds, es, out["SQ_A2"] = [], [], {}
+    for q in QUBITS:
+        zd, sd = Z("a2_plus_dd", q)
+        zn, sn = Z("a2_plus_nodd", q)
+        d, e = zd - zn, (sd ** 2 + sn ** 2) ** 0.5
+        ds.append(d)
+        es.append(e)
+        w = _word(d, e, "RAISED BY DD", "LOWERED BY DD", "NO CHANGE SEEN")
+        out["SQ_A2"][str(q)] = dict(dd=zd, nodd=zn, d=d, se=e, word=w)
+        lines.append(f"  q{q}: no DD {zn:+.4f}, DD {zd:+.4f}, difference {d:+.4f} (SE {e:.4f}): {w}")
+    d, e = sum(ds) / 4, sum(x * x for x in es) ** 0.5 / 4
+    w = _word(d, e, "RAISED BY DD", "LOWERED BY DD", "NO CHANGE SEEN")
+    out["SQ_A2"]["pooled"] = dict(d=d, se=e, word=w)
+    lines.append(f"  pooled: {d:+.4f} (SE {e:.4f}): {w}")
+    # the reading table (written before the data): any qubit MOVES x any edge FALLS
+    a_any = any(v["word"] == "MOVES WITH THE WAIT" for v in out["SQ_A"].values())
+    a_nr = any(v["word"] == "NOT READ" for v in out["SQ_A"].values())
+    b_any = any(v["word"] == "FALLS WITH CZ" for v in out["SQ_B"].values())
+    row = {(True, False): "cause 2, relaxation in the waits", (False, True): "cause 1 on the edge(s) that fall",
+           (True, True): "both; their shares from the slopes (beside)",
+           (False, False): "neither: crosstalk or leakage (look at B')"}[(a_any, b_any)]
+    out["table"] = dict(any_moves=a_any, any_not_read=a_nr, any_falls=b_any, points_to=row)
+    lines.append(f"reading table: SQ-A any MOVES {a_any} (any NOT READ {a_nr}), SQ-B any FALLS {b_any} -> {row}")
+    # beside, no word: B' (neighbours |1> minus |0>, mean over the edge's ends), C (readout)
+    out["beside"] = {"B2": {}, "C": {}}
+    lines.append("beside (no word): B' neighbours |1> minus |0> at k = K_MAX, mean over the edge's ends; C readout")
+    for x, y in EDGES:
+        d = sum(Z(f"b2_nb_{x}_{y}_s1", q)[0] - Z(f"b2_nb_{x}_{y}_s0", q)[0] for q in (x, y)) / 2
+        out["beside"]["B2"][f"{x}-{y}"] = d
+        lines.append(f"  B' {x}-{y}: {d:+.4f}")
+    for q in QUBITS:
+        p0 = (1 + Z("c_readout_0000", q)[0]) / 2
+        p1 = (1 - Z("c_readout_1111", q)[0]) / 2
+        out["beside"]["C"][str(q)] = dict(p0_given_0000=p0, p1_given_1111=p1)
+        lines.append(f"  C q{q}: P(0 | 0000) {p0:.4f}, P(1 | 1111) {p1:.4f}")
+    json.dump(out, open(os.path.join(a.out, "score.json"), "w"), indent=1)
+    open(os.path.join(a.out, "score.txt"), "w").write("\n".join(lines) + "\n")
+    print("\n".join(lines))
+
 def cmd_facts(a):
     from qiskit import qpy
     from psf_os import device as Dv
@@ -334,7 +447,7 @@ def cmd_check(a):
     du = D.durations_of(dev)
     runs = os.path.join(a.out, "runs")
     names = sorted(f[:-5] for f in os.listdir(runs) if f.endswith(".json"))
-    names.sort(key=lambda s: (not s.startswith("b_cz") or not s.endswith(f"_k{K_MAX}"), s))  # k = 8 first
+    names.sort(key=lambda s: (not s.startswith("b_cz") or not s.endswith(f"_k{K_MAX}"), s))  # k = K_MAX first
     lengths, res = {}, {}
     for name in names:
         r = json.load(open(os.path.join(runs, name + ".json")))
@@ -360,15 +473,17 @@ def main():
     b.add_argument("dev")
     b.add_argument("out")
     b.add_argument("--tau-ref", type=int, required=True)
-    b.add_argument("--k", default="0,2,4,8")
+    b.add_argument("--k", default="0,2,4,8,16")
     b.add_argument("--shots", type=int, default=4000)
     b.add_argument("--base")
     b.add_argument("--max-seconds", type=float, default=60)
     c = sub.add_parser("check")
     c.add_argument("out")
     c.add_argument("dev")
+    sc = sub.add_parser("score")
+    sc.add_argument("out")
     a = ap.parse_args()
-    return {"facts": cmd_facts, "build": cmd_build, "check": cmd_check}[a.cmd](a)
+    return {"facts": cmd_facts, "build": cmd_build, "check": cmd_check, "score": cmd_score}[a.cmd](a)
 
 
 if __name__ == "__main__":
