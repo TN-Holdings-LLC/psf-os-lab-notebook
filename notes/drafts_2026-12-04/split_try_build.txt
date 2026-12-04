@@ -1,0 +1,137 @@
+# Try-build of draft 1 (workplace, 2026-12-04; Qiskit 2.6.2, psf-os 0.3.3 e652257)
+# OUT is a scratch folder outside the repository
+$ python gpu/split1014.py facts results/dd-night-2026-12-03b/base results/dd-night-2026-12-03b/fetch_in/ibm_fez/dev
+{
+ "A0": {
+  "in_labels": true,
+  "total_dt": 1305,
+  "qubits": {
+   "101": {
+    "cz": 12,
+    "busy": 324,
+    "first": 6,
+    "measure": 890,
+    "span": 884,
+    "idle": 560
+   },
+   "102": {
+    "cz": 16,
+    "busy": 474,
+    "first": 0,
+    "measure": 890,
+    "span": 890,
+    "idle": 416
+   },
+   "103": {
+    "cz": 20,
+    "busy": 572,
+    "first": 6,
+    "measure": 890,
+    "span": 884,
+    "idle": 312
+   },
+   "104": {
+    "cz": 24,
+    "busy": 642,
+    "first": 0,
+    "measure": 890,
+    "span": 890,
+    "idle": 248
+   }
+  }
+ },
+ "A1": {
+  "in_labels": true,
+  "total_dt": 1861,
+  "qubits": {
+   "101": {
+    "cz": 18,
+    "busy": 450,
+    "first": 6,
+    "measure": 1446,
+    "span": 1440,
+    "idle": 990
+   },
+   "102": {
+    "cz": 24,
+    "busy": 690,
+    "first": 0,
+    "measure": 1446,
+    "span": 1446,
+    "idle": 756
+   },
+   "103": {
+    "cz": 30,
+    "busy": 822,
+    "first": 12,
+    "measure": 1446,
+    "span": 1434,
+    "idle": 612
+   },
+   "104": {
+    "cz": 36,
+    "busy": 942,
+    "first": 6,
+    "measure": 1446,
+    "span": 1440,
+    "idle": 498
+   }
+  }
+ },
+ "A2": {
+  "in_labels": true,
+  "total_dt": 1861,
+  "qubits": {
+   "101": {
+    "cz": 18,
+    "busy": 450,
+    "first": 6,
+    "measure": 1446,
+    "span": 1440,
+    "idle": 990
+   },
+   "102": {
+    "cz": 24,
+    "busy": 690,
+    "first": 0,
+    "measure": 1446,
+    "span": 1446,
+    "idle": 756
+   },
+   "103": {
+    "cz": 30,
+    "busy": 822,
+    "first": 12,
+    "measure": 1446,
+    "span": 1434,
+    "idle": 612
+   },
+   "104": {
+    "cz": 36,
+    "busy": 942,
+    "first": 6,
+    "measure": 1446,
+    "span": 1440,
+    "idle": 498
+   }
+  }
+ }
+}
+$ python gpu/split1014.py build results/dd-night-2026-12-03b/fetch_in/ibm_fez/dev OUT/split --tau-ref 1446 --base results/dd-night-2026-12-03b/base
+split1014 build: 32 circuits x 4000 shots; formula 37.0 s, with the delays' term 37.3 s (shots x 56.04 us); psf-os model 38.9 s
+split1014 check 32 of 32 PASS
+split1014 check ALL PASS
+$ python gpu/split1014.py check OUT/split results/dd-night-2026-12-03b/fetch_in/ibm_fez/dev
+split1014 check 32 of 32 PASS
+split1014 check ALL PASS
+estimate.json:
+{
+ "circuits": 32,
+ "shots": 4000,
+ "seconds_formula": 37.0,
+ "delay_seconds_per_shot": 5.604e-05,
+ "seconds_formula_plus_delays": 37.3,
+ "psf_os_model": 38.9
+}
+circuits:
+a2_plus_dd a2_plus_nodd a_wait_s0_tau0 a_wait_s0_tau1 a_wait_s0_tau2 a_wait_s0_tau3 a_wait_s1_tau0 a_wait_s1_tau1 a_wait_s1_tau2 a_wait_s1_tau3 b2_nb_101_102_s0 b2_nb_101_102_s1 b2_nb_102_103_s0 b2_nb_102_103_s1 b2_nb_103_104_s0 b2_nb_103_104_s1 b_cz_101_102_k0 b_cz_101_102_k2 b_cz_101_102_k4 b_cz_101_102_k8 b_cz_102_103_k0 b_cz_102_103_k2 b_cz_102_103_k4 b_cz_102_103_k8 b_cz_103_104_k0 b_cz_103_104_k2 b_cz_103_104_k4 b_cz_103_104_k8 c_readout_0000 c_readout_0101 c_readout_1010 c_readout_1111 
