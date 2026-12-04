@@ -72,6 +72,29 @@ rerun `split_rescore_tool_output.txt`), on Python 3.12.13, qiskit 2.5.2, numpy 2
 Beside, from the second hand: 102's |0> change +0.019 is just inside its 2 SE (0.0193); the word is the same, with
 little room.
 
+## The last check (beside, never a word; home, 2026-12-04)
+
+`notes/split_2026-12-04/last_check.py` → `last_check.txt`, `last_check.json`. A local model (guess, not measured, that
+it fits): for each qubit, the night's own CZ curve on each of its mirror edges raised to the mirror's CZ count on that
+edge (102-103 read off its curve), times exp(-idle / T1) with T1 from A (101: 122 µs, 102: 114 µs, 103: 51 µs,
+104: 102 µs), with C's readout applied. Compared with the DD night's no-DD mirror values:
+
+| qubit | the wait part | the CZ part (A1/A2) | model (A1/A2) | observed (A1, A2) |
+|---|---|---|---|---|
+| 101 | 0.968 | +0.833 | +0.775 | +0.206, +0.290 |
+| 102 | 0.974 | -0.255 | -0.109 | +0.124, +0.030 |
+| 103 | 0.953 | -0.033 | -0.018 | +0.146, +0.212 |
+| 104 | 0.981 | +0.978 | +0.947 | -0.092, -0.144 |
+
+- **The waits are small:** 2 to 5 % of the signal at the mirror's own idle lengths (A0 1 to 2 %).
+- **On 102 and 103, the 102-103 CZ alone takes the model to about 0**, the same low order as observed (observed a
+  little higher: on a mirror, part of an error that repeats in one direction can undo itself in U-dagger; guess).
+- **On 101 and 104 the local model does not give the low values** (0.78 and 0.95 against 0.0 to 0.3). Their own
+  edges are good on this night. A reading that would fit (guess, not measured): the error made on 102-103 spreads
+  through the mirror's later CZ on 101-102 and 103-104 to their ends; a local, per-edge model cannot carry that.
+- So the declared "both" is, by share, mostly the 102-103 CZ, with the waits a small part. One night, four qubits;
+  the spreading is not shown by this job.
+
 ## Still to do
 
-- The last check (beside).
+- Whether 102-103 stays like this on another night (one more small job, or the next nights' B-type check).
