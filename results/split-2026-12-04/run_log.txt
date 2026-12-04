@@ -1,0 +1,58 @@
+psf-os 0.3.3
+qiskit_runtime_service.__init__:WARNING:2026-12-04 12:11:14,837: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-04 12:11:14,837: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-04 12:11:15,908: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-04 12:11:16,577: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-04 12:11:20,718: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-04 12:11:20,718: Using instance: open-instance, plan: open
+/mnt/c/Users/Administrator/Desktop/psf_zero_project/split_2026-12-04/fetch_in/ibm_marrakesh/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-04 12:11:22,327: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-04 12:11:23,248: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-04 12:11:27,693: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-04 12:11:27,693: Using instance: open-instance, plan: open
+/mnt/c/Users/Administrator/Desktop/psf_zero_project/split_2026-12-04/fetch_in/ibm_fez/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-04 12:11:29,185: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-04 12:11:30,130: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-04 12:11:34,334: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-04 12:11:34,334: Using instance: open-instance, plan: open
+/mnt/c/Users/Administrator/Desktop/psf_zero_project/split_2026-12-04/fetch_in/ibm_kingston/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-04 12:11:35,960: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-04 12:11:36,929: Using instance: open-instance, plan: open
+queue {'ibm_marrakesh': 0, 'ibm_fez': 0, 'ibm_kingston': 0} -> chosen ['ibm_marrakesh', 'ibm_fez', 'ibm_kingston']
+fetched: ibm_marrakesh, ibm_fez, ibm_kingston
+queue: ibm_fez 0 pending (read 2026-12-04T11:11:17.279608+00:00); at most 3: run
+split1014 build: 35 circuits x 4000 shots; formula 40.3 s, with the delays' term 40.5 s (shots x 63.21 us); psf-os model 42.3 s
+split1014 check 35 of 35 PASS
+split1014 check ALL PASS
+split1014 check 35 of 35 PASS
+split1014 check ALL PASS
+qiskit_runtime_service.__init__:WARNING:2026-12-04 12:11:44,573: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-04 12:11:44,617: Using instance: open-instance, plan: open
+submitted job dc99vssaia7s73eph6tg (stay); results: psf-os collect --job /mnt/c/Users/Administrator/Desktop/psf_zero_project/split_2026-12-04/split/job
+qiskit_runtime_service.__init__:WARNING:2026-12-04 12:11:51,758: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+status DONE; raw_counts.json written
+SQ-A, waits (|1>: <Z> at 2 tau_M minus at tau = 0; |0> the same, which must stay within 2 SE)
+  q101: |1> +0.1705 (SE 0.0134); |0> +0.0030 (SE 0.0072): MOVES WITH THE WAIT
+  q102: |1> +0.1690 (SE 0.0167); |0> +0.0190 (SE 0.0097): MOVES WITH THE WAIT
+  q103: |1> +0.3970 (SE 0.0138); |0> +0.0005 (SE 0.0024): MOVES WITH THE WAIT
+  q104: |1> +0.2130 (SE 0.0106); |0> -0.0030 (SE 0.0035): MOVES WITH THE WAIT
+SQ-B, CZ at a fixed length (mean over the edge's two ends of <Z> at k = 0 minus at k = 16)
+  101-102: +0.0902 (SE 0.0087): FALLS WITH CZ
+  102-103: +1.1630 (SE 0.0117): FALLS WITH CZ
+  103-104: +0.0277 (SE 0.0060): FALLS WITH CZ
+SQ-A', DD acts (<Z> with DD minus without; pooled SE = quadrature / 4)
+  q101: no DD +0.8050, DD +0.8365, difference +0.0315 (SE 0.0128): RAISED BY DD
+  q102: no DD +0.8185, DD +0.8315, difference +0.0130 (SE 0.0126): NO CHANGE SEEN
+  q103: no DD +0.7915, DD +0.8885, difference +0.0970 (SE 0.0121): RAISED BY DD
+  q104: no DD +0.7530, DD +0.9120, difference +0.1590 (SE 0.0123): RAISED BY DD
+  pooled: +0.0751 (SE 0.0062): RAISED BY DD
+reading table: SQ-A any MOVES True (any NOT READ False), SQ-B any FALLS True -> both; their shares from the slopes (beside)
+beside (no word): B' neighbours |1> minus |0> at k = K_MAX, mean over the edge's ends; C readout
+  B' 101-102: -0.0080
+  B' 102-103: +0.0108
+  B' 103-104: -0.0095
+  C q101: P(0 | 0000) 0.9758, P(1 | 1111) 0.9358
+  C q102: P(0 | 0000) 0.9535, P(1 | 1111) 0.8610
+  C q103: P(0 | 0000) 0.9972, P(1 | 1111) 0.9845
+  C q104: P(0 | 0000) 0.9940, P(1 | 1111) 0.9905
+DONE: /mnt/c/Users/Administrator/Desktop/psf_zero_project/split_2026-12-04

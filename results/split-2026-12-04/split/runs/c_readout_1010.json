@@ -1,0 +1,28 @@
+{
+ "kind": "split1014",
+ "draft": "prereg/drafts-2026-12-04/split_101_104.md",
+ "psfos_role": "user",
+ "part": "C",
+ "device": "ibm_fez",
+ "measured": [
+  101,
+  102,
+  103,
+  104
+ ],
+ "ideal": {
+  "101": 1,
+  "102": 0,
+  "103": 1,
+  "104": 0
+ },
+ "cz_planned": 0,
+ "tau_ref_dt": 1446,
+ "valid": true,
+ "shots": 4000,
+ "export": {
+  "qpy": "c_readout_1010.qpy",
+  "circuits": 1,
+  "sha256": "a2f63cda1c21a16654d3bd4974c42607f856a9237c322e3dbf1c78c270b0d506"
+ }
+}

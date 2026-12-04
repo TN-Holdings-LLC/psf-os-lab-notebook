@@ -1,0 +1,66 @@
+# Where physical 101 to 104 on ibm_fez lose their signal, 2026-12-04: 35 circuits in one job
+
+Declaration: `prereg/split_101_104_2026-12-04.md` (declared in e26d7896). Run script: `run_split_2026-12-04.sh`;
+log: `run_log.txt`; words: `score.txt` (and `split/score.json`, the numbers behind them). This page gathers them.
+
+- Fetch 2026-12-04 12:11 CET: pending ibm_marrakesh 0, **ibm_fez 0**, ibm_kingston 0 (`queue.txt`; at most 3: run).
+- Build: 35 circuits, check 35 of 35 PASS. tau_M 1 446 dt (5.784 µs); k = 0, 2, 4, 8, 16.
+- Job dc99vssaia7s73eph6tg on ibm_fez, submitted 12:11:46 CET, finished 12:12:37 CET; 35 circuits x 4 000 shots;
+  SamplerV2's DD and twirling off (`split/job/submission.json`). Charged 39 s (formula 40.3 s, with the delays'
+  term 40.5 s; psf-os model 42.3 s).
+- No prediction was declared. The words below are the declared beside questions, read by the rules written before
+  the data (2 SE, binomial SEs).
+
+## SQ-A, waits (|1>: <Z> at 2 tau_M minus at tau = 0; the |0> preparation must stay within 2 SE)
+
+| qubit | \|1> at tau = 0, tau_M/2, tau_M, 2 tau_M | change (SE) | \|0> change (SE) | word |
+|---|---|---|---|---|
+| 101 | -0.882, -0.822, -0.792, -0.712 | +0.171 (0.013) | +0.003 (0.007) | MOVES WITH THE WAIT |
+| 102 | -0.747, -0.701, -0.639, -0.578 | +0.169 (0.017) | +0.019 (0.010) | MOVES WITH THE WAIT |
+| 103 | -0.962, -0.833, -0.721, -0.565 | +0.397 (0.014) | +0.001 (0.002) | MOVES WITH THE WAIT |
+| 104 | -0.982, -0.919, -0.857, -0.768 | +0.213 (0.011) | -0.003 (0.004) | MOVES WITH THE WAIT |
+
+## SQ-B, CZ at a fixed length (mean over the edge's two ends of <Z> at k = 0 minus at k = 16)
+
+| edge | <Z> of the two ends at k = 0, 2, 4, 8, 16 | change (SE) | word |
+|---|---|---|---|
+| 101-102 | (0.89, 0.86), (0.87, 0.87), (0.87, 0.86), (0.83, 0.85), (0.76, 0.82) | +0.090 (0.009) | FALLS WITH CZ |
+| 102-103 | (0.89, 0.92), (0.61, 0.68), (0.21, 0.47), (-0.08, 0.07), (-0.40, -0.13) | +1.163 (0.012) | FALLS WITH CZ |
+| 103-104 | (0.93, 0.95), (0.92, 0.96), (0.93, 0.95), (0.93, 0.95), (0.89, 0.94) | +0.028 (0.006) | FALLS WITH CZ |
+
+## SQ-A', DD acts (<Z> with DD minus without, the same qubit in both)
+
+| qubit | no DD | DD | difference (SE) | word |
+|---|---|---|---|---|
+| 101 | 0.805 | 0.837 | +0.032 (0.013) | RAISED BY DD |
+| 102 | 0.819 | 0.832 | +0.013 (0.013) | NO CHANGE SEEN |
+| 103 | 0.792 | 0.889 | +0.097 (0.012) | RAISED BY DD |
+| 104 | 0.753 | 0.912 | +0.159 (0.012) | RAISED BY DD |
+| pooled | | | +0.075 (0.006) | RAISED BY DD |
+
+## The reading table (written before the data)
+
+SQ-A: every qubit MOVES; SQ-B: every edge FALLS → **both; their shares from the slopes (beside)**.
+SQ-A' RAISED BY DD (pooled, and on 101, 103, 104): by the declaration, DD acts on these qubits, so the DD night's
+NO CHANGE SEEN on the mirror's 101 to 104 says that the mirror's low values do not come from what DD removes.
+
+## Beside (no word; numbers for later)
+
+- **102-103 stands apart.** Its two ends fall from about 0.9 at k = 0 to 0.65 at k = 2, 0.34 at k = 4, 0.00 at
+  k = 8 and -0.26 at k = 16 (means of the two ends): past zero, which a loss of signal alone does not do (a pure
+  decay tends to 0). Part of it looks like an error that adds up from CZ to CZ in one direction (guess, not measured).
+  101-102 falls by 0.09 and 103-104 by 0.03 over the same 16 CZ. 102-103 is also the one edge of the three whose CZ is
+  22 dt long in the record (17 dt on the other two).
+- B' (neighbours |1> minus |0> at k = 16, mean over the edge's ends): 101-102 -0.008, 102-103 +0.011,
+  103-104 -0.010: no large crosstalk from the neighbours' state.
+- C (readout): P(0 | 0000) 0.976, 0.954, 0.997, 0.994 and P(1 | 1111) 0.936, 0.861, 0.985, 0.991 for 101, 102,
+  103, 104.
+- The last check of the declaration (A's and B's slopes and C applied to the mirror's own waits and CZ counts) is not
+  done yet.
+
+One night, one device, four qubits.
+
+## Still to do
+
+- The home VS's second hand: rescore from `split/job/raw_counts.json` alone, without `score.json`.
+- The last check (beside).
