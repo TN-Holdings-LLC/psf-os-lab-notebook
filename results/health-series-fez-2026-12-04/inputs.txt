@@ -1,0 +1,5 @@
+ohm-ruler-night-2026-11-24	results/ohm-ruler-night-2026-11-24	2026-11-24	copy_drow 4	rebuilt from or by independent_recount
+ohm-ruler3-night-2026-11-25	results/ohm-ruler3-night-2026-11-25	2026-11-25	copy_drow 4	rebuilt from or3 by independent_recount
+ohm-ruler4-night-2026-11-26	results/ohm-ruler4-night-2026-11-26	2026-11-26	copy_drow 4	qubits.csv
+ohm-ruler6-night-2026-12-01	results/ohm-ruler6-night-2026-12-01	2026-12-01	copy_drow 4	qubits.csv
+dd-night-2026-12-03b (no-DD arm)	results/dd-night-2026-12-03b/dd/arms/nodd	2026-12-03	copy_drow 4	qubits.csv

@@ -214,3 +214,60 @@ approximation is a different model and is written as such where used.
 D3 are done. Whether FakeFez is heavier than the device is seen by comparing one run with the device's records (the raw
 W and the like), never by reading calibration numbers. (On 2026-12-03 the reference at t = 3 gave raw W ratios of
 0.55 to 1.07 without DD, where the device's 12-01 night gave 0.060 to 0.255: heavier there, on that one comparison.)
+
+### E. Hints from history (2026-12-04)
+
+Home's instruction 2026-12-04i; the owner's decision of 2026-12-04 14:53 (home's plan as written). The aim: an
+operating layer, compiler and checker that learn from their own records and keep reviewing their own rules under
+conditions fixed in advance. They never rewrite themselves: they measure; when a declared condition is met they say
+so; a person decides and declares again.
+
+Where the hints come from (one line each):
+
+- The Apollo Guidance Computer's Executive (1960s): a small scheduler with priorities; the 1202 alarms on Apollo 11's
+  landing were overload, met by dropping the low-priority jobs and restarting the important ones.
+- SAGE's marginal checking (1950s): voltages varied on purpose to find weakening vacuum tubes before they failed.
+- Hamming's codes (1950): error correction invented because relay machines were unreliable, not after they were not.
+- IBM System/360 (1964): an instruction set fixed as a contract, apart from how each machine implemented it.
+- Fortran (1957): accepted once its compiler was shown to produce code nearly as fast as code written by hand: the
+  cost of the layer was measured and shown.
+- SPEC (1988): benchmark results published under run rules and full disclosure.
+
+**The principle: a review condition for every rule made for today's weak machines.** Each of these rules gets a
+condition, measurable from the project's own records, under which it is to be looked at again. The conditions below
+are proposals [OWNER]: the owner decides them. When a condition is met, a tool reports it and nothing else; the rule
+changes only by a new declaration.
+
+| rule | proposed review condition [OWNER] |
+|---|---|
+| refuse what cannot be placed by formula | the cost of routing, read from records that already hold a Qiskit arm (TOQB d5a, d6 and the like; E-7), falls below a share fixed in advance (for example: the routed arm's kept signal within 2 SE of the formula arm's on the same night, at most of the sizes, on two devices) |
+| read no calibration map | declared runs that already gave an arm the day's map (TOQB d6's special condition at n = 20, where it came within error) show that arm within error of the map-free one on a share of sizes and nights fixed in advance; computed from those records only (no error number is read for the review; the rule stays until a declaration changes it) |
+| order fixed by formula | the formula's schedule and a searched one differ in the rulers by less than a fixed width on several nights |
+| a dead path expires after 7 days | E-1's series shows low runs that come back within 7 days on a fixed share, or none that do (on 2026-12-04: none came back over 9 days; see E-1) |
+
+Items (the numbers of the workplace's list):
+
+- **E-1 Health series** (started 2026-12-04): `tools/health_series.py`, `results/health-series-fez-2026-12-04`. Per
+  physical qubit and night, the t = 4 |0> mirror over the arms and the readout ruler e_q where measured; runs of low
+  nights; whether a low run came back, and within 7 days. On five ibm_fez nights (11-24 to 12-03, copy drow 4):
+  101, 102 and 104 low on all five, 103 on the last four, none came back; the other 18 never low; no qubit low on one
+  night only.
+- **E-2 The shape of the errors** (psf-verify 0.2 candidate): per night and qubit, a short summary of the cards'
+  shrink and rest (a bent pattern, not only a smaller one), and errors that sit on particular couplers: material for
+  whoever chooses an error-correcting code (guess, not measured, how useful).
+- **E-3 The contract "the circuit as sent", as a versioned specification**, with conformance tests: the gate set,
+  the time grid, no pass that cancels a mirror, refuse what cannot be placed. Run on the outputs of several compilers
+  (the three of psf-verify's `POC/examples/three_compilers.py`).
+- **E-4 The cost of checking, in every report** (started 2026-12-04, psf-verify `POC/run_poc.py`): the circuits the
+  checks add (and how many times the user's circuits they are), the shots, the seconds by 2.6 + 0.000269 x circuits x
+  shots, with and without the checks.
+- **E-5 Run rules and a disclosure template** (a document): declaration before the data, raw counts, the headline
+  beside the essential number, written so that others can use it.
+- **E-6 A stress sentinel** (after draft 1's night): draft 1's part B (CZ pairs on an edge at a fixed length) carried to
+  the whole chip, to find weakening couplers before they fail.
+- **E-7 No new night.** Comparing formula and search is settled and not tested again (the owner's decision). The
+  review condition for "refuse" is computed only from records that already hold a Qiskit arm (TOQB d5a, d6 and the
+  like): the cost of routing, never a verdict.
+- **E-8 Fewer circuits by a declared priority instead of no run** (a reserve step: when the queue or time rule would
+  stop a night, run a smaller job made of the circuits of the highest declared priority). It changes how declarations
+  are written, so the owner decides first.
