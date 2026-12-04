@@ -1,0 +1,1 @@
+health_series: 22 physical qubits at t = 4 over 5 nights; low on every night seen: [101, 102, 104]; low on one night only: []; never low: 18
