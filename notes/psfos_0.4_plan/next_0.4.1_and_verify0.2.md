@@ -265,6 +265,10 @@ Items (the numbers of the workplace's list):
   beside the essential number, written so that others can use it.
 - **E-6 A stress sentinel** (after draft 1's night): draft 1's part B (CZ pairs on an edge at a fixed length) carried to
   the whole chip, to find weakening couplers before they fail.
+  - 2026-12-07: drafted as `prereg/drafts-2026-12-07/edge_scan.md` with `gpu/edge_scan.py` (every working coupler,
+    5 circuits per k on the fez record). The path to use its table in psf-os (a bad edge avoided like a dead path of
+    the scan, listed with an expiry, read from the project's own circuits) is written here only; the boundary stays:
+    psf-verify does not place circuits, psf-os does.
 - **E-7 No new night.** Comparing formula and search is settled and not tested again (the owner's decision). The
   review condition for "refuse" is computed only from records that already hold a Qiskit arm (TOQB d5a, d6 and the
   like): the cost of routing, never a verdict.
