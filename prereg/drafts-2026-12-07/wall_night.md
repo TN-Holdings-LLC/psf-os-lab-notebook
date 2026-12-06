@@ -1,0 +1,52 @@
+# DRAFT (not declared): when resistance appears, a domain wall on a free and an interacting chain of ibm_fez (Heron)
+
+Workplace Claude, 2026-12-07; author The Architect. Home's handover of 2026-12-07, item 6-3, after the Ohm records
+(`results/ohm-2026-11-12`, the Ohm ruler nights). **Not declared**; [OWNER] marks the open choices. Tool: the new
+`gpu/wall_night.py` (with `gpu/hyp_common.py`). The record is physics only: "with this circuit, this number".
+
+## Circuits (8 on the defaults)
+
+- Chain: 12 consecutive working qubits (on the 2026-12-04 fez record: physical 0 to 11) [OWNER].
+- Start: the left half |0>, the right half |1> (a domain wall). Then t Trotter steps of a brickwork (even bonds, then
+  odd bonds), per bond exp(-i J dt (XX + YY) / 2) (XX chain, free) or with exp(-i Delta J dt ZZ / 2) added (XXZ chain,
+  interacting). Every qubit measured. M(t) = the number of 1s in the left half.
+- Steps [OWNER]: t = 1, 2, 3, 4; J dt = pi/4; Delta = 1; both chains: 8 circuits. CZ per circuit: 44 t (XX) and 66 t
+  (XXZ), up to 264 at t = 4 on 12 qubits (the Ohm night of 2026-11-12 did not read at 234 CZ on 40 qubits; this is
+  narrower, but the readable depth is not known yet).
+- The exact difference of M between the chains is 0 at t = 1 (the ZZ phases do not move the wall in the first step),
+  then +0.25, +0.42, +0.78 at t = 2, 3, 4.
+
+## Answers, check, seconds
+
+- Exact <Z> per qubit and M per circuit (state vector on the chain) in `answers.json` with sha256.
+- Check: the gate set, the planned CZ count, the time grid, only chain qubits and working couplers, the noise-free
+  circuit equal to the answers' <Z> (to 1e-9). 8 of 8 PASS. A CZ removed FAILs.
+- 8 circuits x 4 000 shots [OWNER]: 11.2 s by the formula (psf-os model 11.9 s).
+
+## Predictions
+
+None in this draft [OWNER: the Ohm records may ground one on readability at these depths].
+
+## The reading (fixed before the data; SE from the shot-by-shot spread of M, 2 SE)
+
+- **WQ-1** per step t: M(XX) - M(XXZ) on the device: **CHAINS DIFFER** beyond 2 SE (with its sign), **NO DIFFERENCE
+  SEEN** otherwise; the exact difference beside it.
+- Beside, no word: per circuit, whether the <Z> pattern reads against the exact one (mean square error at most half the
+  exact pattern's mean square, psf-verify's READS line), and M(t) of each chain, device and exact.
+- Score on made-up counts (exact <Z> x 0.9^steps, qubits independent) runs end to end; never a result.
+
+## Device procedure (draft; rule 6 not yet run)
+
+```
+python gpu/daily_fetch.py OUT/fetch_in
+DEV=ibm_fez
+python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
+python gpu/wall_night.py build OUT/fetch_in/$DEV/dev OUT/wall
+python gpu/wall_night.py check OUT/wall OUT/fetch_in/$DEV/dev
+python -m psf_os submit --job OUT/wall/job ; python -m psf_os collect --job OUT/wall/job --wait-min 20
+python gpu/wall_night.py score OUT/wall
+```
+
+## Limits
+
+Four steps cannot tell t from sqrt(t); the question is only where the chains begin to differ. One chain, one device.
