@@ -1,0 +1,41 @@
+# Try-builds of the edge scan (workplace, 2026-12-07; Qiskit 2.6.2, psf-os 0.3.3 e652257); OUT is a scratch folder
+$ python gpu/edge_scan.py facts results/split-2026-12-04/fetch_in/ibm_fez/dev
+{
+ "spacing_0": {
+  "circuits_per_k": 3,
+  "edges": 173,
+  "edges_per_circuit": [
+   64,
+   61,
+   48
+  ]
+ },
+ "spacing_1": {
+  "circuits_per_k": 5,
+  "edges": 173,
+  "edges_per_circuit": [
+   46,
+   42,
+   42,
+   29,
+   14
+  ]
+ },
+ "working_edges": 173,
+ "couplers": 176
+}
+$ python gpu/edge_scan.py build results/split-2026-12-04/fetch_in/ibm_fez/dev OUT/edges --k 0,16 --spacing 1 --shots 1000
+edge_scan build: 173 edges in 5 groups (spacing 1), k = [0, 16]: 10 circuits x 1000 shots; formula 5.3 s, with the delays' term 5.3 s; psf-os model 6.1 s
+edge_scan check: 10 of 10 PASS; every working edge once per k: True
+edge_scan check ALL PASS
+$ python gpu/edge_scan.py build results/split-2026-12-04/fetch_in/ibm_fez/dev OUT/edges4 --k 0,4,16 --spacing 1 --shots 4000
+edge_scan build: 173 edges in 5 groups (spacing 1), k = [0, 4, 16]: 15 circuits x 4000 shots; formula 18.7 s, with the delays' term 18.8 s; psf-os model 19.8 s
+edge_scan check: 15 of 15 PASS; every working edge once per k: True
+edge_scan check ALL PASS
+$ python gpu/edge_scan.py fake OUT/edges ; python gpu/edge_scan.py score OUT/edges   # made-up counts, a dry run of score only
+edge_scan fake: made-up counts written; the edge made to go negative is 0-1
+edge_scan score: 173 edges, k = 0 against k = 16; FALLS WITH CZ on 112; beside, NEGATIVE AT K on 1: ['0-1']
+edge, d (SE), word, mean <Z> at K (ranked by d)
+  0-1: +1.1430 (0.0237) FALLS WITH CZ, -0.2400 NEGATIVE AT K
+  127-137: +0.1110 (0.0160) FALLS WITH CZ, +0.8050
+  21-36: +0.1010 (0.0164) FALLS WITH CZ, +0.8030
