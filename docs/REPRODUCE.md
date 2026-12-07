@@ -45,6 +45,11 @@ reproduced**; a 20 GB disk was enough.
 `python reproduce.py --psf-os ../psf-os NAME [NAME ...]` re-scores only the named results (the names are the first
 column of the output).
 
+Added on 2026-12-07: `dd-night-2026-12-03b` (through `tools/rescore_dd_night.py`, which points a copy at its own
+`base/`) and `split-2026-12-04`; no earlier entry changed. With them, on the workplace's cloud workspace (Python 3.13,
+qiskit 2.6.2, qiskit-aer 0.18.4, psf-os 0.3.3, this notebook's branch finish-2026-12-07f): **102 of 102 reproduced**,
+in 9 minutes.
+
 ## 3. Tell us what came out
 
 Please open an issue with the **Reproduction report** template (`.github/ISSUE_TEMPLATE/reproduction.md`), or send the

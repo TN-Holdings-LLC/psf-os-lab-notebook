@@ -81,6 +81,25 @@ rerun `dd_rescore_tool_output.txt`), on Python 3.12.13, qiskit 2.5.2, numpy 2.5.
    qubits, the original operations in the same order, only X pairs and delays added. Their placement in time (ALAP,
    window lengths) was not checked.
 
+## Reproduce
+
+Added 2026-12-07 (home's instruction f); nothing above is changed.
+
+- **Re-score from the raw counts.** From the notebook's root, with psf-os 0.3.3 on the path:
+  `python reproduce.py dd-night-2026-12-03b`. It copies `dd/`, `base/` and `base_answers` to a temporary folder and
+  runs `tools/rescore_dd_night.py` on the copy, which points the copy's `dd/dd.json` at the copy's `base/` (the record
+  names the base folder by the absolute path it had on the night's machine), removes the copy's `dd/arms/` and
+  `dd/dd_side.*`, and runs the declared `gpu/ohm_ruler_dd.py score COPY/dd COPY/base_answers --tau 0.3` unchanged (the
+  run script's line). `reproduce.py` compares the new `dd/dd_side.json` with this one.
+- **Versions.** The night: `versions.txt` (Python 3.12.13, qiskit 2.5.2, qiskit-aer 0.17.2, numpy 2.5.3) and psf-os
+  0.3.3. The re-score of 2026-12-07 (workplace cloud workspace: Python 3.13.18, qiskit 2.6.2, qiskit-aer 0.18.4, numpy
+  2.5.3, psf-os 0.3.3): `reproduce.py` SAME; by hand, `dd/dd_side.json` and both arms' `scores5.json` and
+  `scores3.json` with no number different, `dd/dd_side.txt` and both arms' `qubits.csv` byte for byte the same.
+- **Second hand without the tool.** `second_hand/dd_second_hand.py NIGHT_DIR OUT.json` (home VS, 2026-12-03) reads
+  only `dd/job/` (raw counts, manifest, circuits), `base/build.json` and `base_answers`; its numbers are
+  `second_hand/dd2.json` and its report `second_hand/report_ja.md`.
+
 ## Still to do
 
-- A reproduce entry for this record (reproduce.py does not yet know `ohm_ruler_dd.py score`).
+- A reproduce entry for this record (reproduce.py does not yet know `ohm_ruler_dd.py score`). **Done
+  2026-12-07:** `dd-night-2026-12-03b` (see Reproduce).

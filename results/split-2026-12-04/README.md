@@ -95,6 +95,24 @@ edge (102-103 read off its curve), times exp(-idle / T1) with T1 from A (101: 12
 - So the declared "both" is, by share, mostly the 102-103 CZ, with the waits a small part. One night, four qubits;
   the spreading is not shown by this job.
 
+## Reproduce
+
+Added 2026-12-07 (home's instruction f); nothing above is changed.
+
+- **Re-score from the raw counts.** From the notebook's root, with psf-os 0.3.3 on the path:
+  `python reproduce.py split-2026-12-04`. It copies `split/` to a temporary folder, runs the declared
+  `gpu/split1014.py score` on the copy (the run script's line) and compares the new `split/score.json` with this one.
+  By hand: copy `split/`, delete the copy's `score.json` and `score.txt`, run `python gpu/split1014.py score COPY/split`,
+  compare.
+- **Versions.** The night: `versions.txt` (Python 3.12.13, qiskit 2.5.2, qiskit-aer 0.17.2, numpy 2.5.3) and psf-os
+  0.3.3. The re-score of 2026-12-07 (workplace cloud workspace: Python 3.13.18, qiskit 2.6.2, qiskit-aer 0.18.4, numpy
+  2.5.3, psf-os 0.3.3): `reproduce.py` SAME; by hand, `score.json` with no number different and `score.txt` byte for
+  byte the same. With 200 shots moved between two keys in every row of a copy's raw counts, the re-score differs (first
+  at `SQ_A/102/d1`), so the comparison does read the counts.
+- **Second hand without the tool.** `second_hand/split_second_hand.py NIGHT_DIR OUT.json` (home VS, 2026-12-04) reads
+  only `split/job/raw_counts.json`, `split/job/manifest.json` and the `measured` lists of `split/runs/`; its numbers
+  are `second_hand/split2.json` and its report `second_hand/report_ja.md`.
+
 ## Still to do
 
 - Whether 102-103 stays like this on another night (one more small job, or the next nights' B-type check).

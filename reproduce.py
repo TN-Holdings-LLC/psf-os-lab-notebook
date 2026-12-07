@@ -290,6 +290,13 @@ RESULTS = {
         ["gpu/ohm_ruler_night5.py", "score5", "{T}/or6", "{T}/answers/ohm_ruler6_answers_by_label.json",
          "--tau", "0.3"],
         "or6/scores5.json"),
+    # added 2026-12-07 at the workplace (home's instruction f): the 101-104 split night, scored by its declared tool
+    "split-2026-12-04": ("results/split-2026-12-04", ["split"], ["gpu/split1014.py", "score", "{T}/split"],
+                         "split/score.json"),
+    # the DD night: tools/rescore_dd_night.py points the copy's dd/dd.json at the copy's base/ (the record names it by
+    # the night machine's absolute path) and runs gpu/ohm_ruler_dd.py score unchanged
+    "dd-night-2026-12-03b": ("results/dd-night-2026-12-03b", ["dd", "base", "base_answers"],
+                             ["tools/rescore_dd_night.py", "{T}"], "dd/dd_side.json"),
 }
 
 

@@ -294,3 +294,20 @@ Items (the numbers of the workplace's list):
   the twin's `Clifford.from_circuit` builds about 2 350 nested circuits per call). The sample `report.json` is
   rebuilt with `run_poc.py` (with the cost row; a simulator's last digits change with the machine). No `--sim` timing
   on the pod: in a real loop the device runs the circuits, so the build time is the number that matters.
+
+### F. Qiskit versions (2026-12-07, home's instruction f; a proposal only)
+
+**As it is now.**
+- The device nights run on psf-os 0.3.3 with qiskit 2.5.2, fixed as written in each night's `versions.txt` (for
+  example `results/split-2026-12-04/versions.txt`: Python 3.12.13, qiskit 2.5.2, qiskit-aer 0.17.2).
+- The published psf-os 0.4 and psf-verify 0.1 (2026-12-02) need qiskit 2.6 or later (psf-verify's `pyproject.toml`:
+  `qiskit>=2.6`).
+- The workplace's try-builds of the drafts and its re-scores run on qiskit 2.6.2 with psf-os 0.3.3. The re-scores of
+  2026-12-07 there (the DD night and the split night, `reproduce.py`) gave the records' numbers.
+- QPY files written by qiskit 2.6.2 are format 18, which qiskit 2.5.2 cannot read (the workplace VS, return 26,
+  on the demon draft's circuits). A night's QPY written on 2.5.2 is read by 2.6.2; the other way round is not.
+
+**[OWNER] Proposal.** Move the environment to qiskit 2.6.x on the night the device tests move to psf-os 0.4. Before
+that night, re-score the same records with psf-os 0.4 (`reproduce.py --psf-os` at the 0.4 checkout, every entry, with
+`--gate-hash`) and check that the numbers are the same; the move waits if any entry differs. Until then the nights
+stay on psf-os 0.3.3 and qiskit 2.5.2, and a QPY meant for the night's machine is written on 2.5.2.
