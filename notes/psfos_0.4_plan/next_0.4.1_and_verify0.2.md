@@ -286,8 +286,9 @@ Items (the numbers of the workplace's list):
 **Decided by the owner, 2026-12-07 (01:26 CET; home's proposals on the workplace's 12-07a and 12-07b):**
 - The edge scan is declared with spacing 1, k = 0, 4, 16, 4 000 shots and one prediction (ES-1: 102-103 falls and is
   negative at k = 16): `prereg/edge_scan_2026-12-07.md`.
-- The three hypothesis drafts: the echo adds the steps pi/2 and pi; the demon waits for the order of its two classical
-  registers to be checked on the feed-forward night's raw counts before it is declared; the wall goes to depth 3 first.
+- The three hypothesis drafts: the echo adds the steps pi/2 and pi; the demon waits for the order of its bits to be checked
+  on the feed-forward night's raw counts before it is declared (done 2026-12-07: one classical register, as on the
+  feed-forward nights; the rightmost character is c[0]); the wall goes to depth 3 first.
 - psf-verify 0.2 candidate: **the check circuits as templates, only their angles rebound** (the workplace VS's
   iteration time, 2026-12-07: the checks' build is about 97 % of one iteration, 167 to 487 ms at 12 to 24 qubits;
   the twin's `Clifford.from_circuit` builds about 2 350 nested circuits per call). The sample `report.json` is
