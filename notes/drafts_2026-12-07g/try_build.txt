@@ -1,0 +1,135 @@
+# Try-builds and dry runs of score for the three question drafts (workplace, 2026-12-07 g)
+# qiskit 2.6.2, qiskit-aer 0.18.4, psf-os 0.3.3; device records: ibm_fez results/split-2026-12-04/fetch_in/ibm_fez/dev, ibm_kingston results/ohm-window-night-2026-11-23/fetch_in/ibm_kingston/dev
+# (the kingston records of 2026-11-16 to 11-21 carry no instruction lengths; arrow_night's length check FAILs on them, as it should)
+# Made-up counts are never a result.
+
+## return, ibm_fez
+return_night build: chain 0..11 (12 qubits), steps [1, 2, 4, 6, 8], 18 circuits x 4000 shots; formula 22.0 s, with the delays' term 22.0 s; psf-os model 23.1 s
+return_night check 18 of 18 PASS
+return_night check ALL PASS
+## size, ibm_fez
+size_night build: sizes [4, 8, 12, 16], arrangements A 0.. and B 140..; edges {'source': None}; 26 circuits x 4000 shots; formula 30.6 s, with the delays' term 30.6 s; psf-os model 32.0 s
+size_night check 26 of 26 PASS
+size_night check ALL PASS
+## arrow, ibm_fez
+arrow_night build: places A 0.. and B 144.. (12 qubits), steps [1, 2, 4]; middle states' largest probability difference 3.8e-17; 12 circuits x 4000 shots; formula 15.5 s, with the delays' term 15.5 s; psf-os model 16.4 s
+arrow_night check 12 of 12 PASS
+arrow_night check ALL PASS
+
+## return, dry run of score (made-up counts at the high retention; ret_alt01_s6 lifted by +0.05)
+return_night fake: made-up counts written (lifted: {'ret_alt01_s6': 0.05})
+return_night score: the return P against P_exact (2 SE), where P_exact >= 10 / 2^n
+  alt01 readout: P 1.0000 (0.0000)
+  alt01 s1: P 0.5108 (0.0079), exact 0.5510, model 0.4089-0.5073: BELOW THE EXACT
+  alt01 s2: P 0.1447 (0.0056), exact 0.1572, model 0.0866-0.1333: BELOW THE EXACT
+  alt01 s4: P 0.0360 (0.0029), exact 0.0516, model 0.0158-0.0372: BELOW THE EXACT
+  alt01 s6: P 0.0665 (0.0039), exact 0.0303, model 0.0053-0.0186: ABOVE THE EXACT
+  alt01 s8: P 0.0107 (0.0016), exact 0.0262, model 0.0026-0.0137: BELOW THE EXACT
+  alt10 readout: P 1.0000 (0.0000)
+  alt10 s1: P 0.5142 (0.0079), exact 0.5510, model 0.4089-0.5073: BELOW THE EXACT
+  alt10 s2: P 0.1353 (0.0054), exact 0.1572, model 0.0866-0.1333: BELOW THE EXACT
+  alt10 s4: P 0.0382 (0.0030), exact 0.0516, model 0.0158-0.0372: BELOW THE EXACT
+  alt10 s6: P 0.0187 (0.0021), exact 0.0303, model 0.0053-0.0186: BELOW THE EXACT
+  alt10 s8: P 0.0160 (0.0020), exact 0.0262, model 0.0026-0.0137: BELOW THE EXACT
+  zeros readout: P 1.0000 (0.0000)
+  zeros s1: P 0.5040 (0.0079), exact 0.5510, model 0.4089-0.5073: BELOW THE EXACT
+  zeros s2: P 0.1417 (0.0055), exact 0.1572, model 0.0866-0.1333: BELOW THE EXACT
+  zeros s4: P 0.0385 (0.0030), exact 0.0516, model 0.0158-0.0372: BELOW THE EXACT
+  zeros s6: P 0.0198 (0.0022), exact 0.0303, model 0.0053-0.0186: BELOW THE EXACT
+  zeros s8: P 0.0135 (0.0018), exact 0.0262, model 0.0026-0.0137: BELOW THE EXACT
+
+## size, dry run of score (made-up counts, no extra loss)
+size_night fake: made-up counts written (extra loss 0.0 per added qubit)
+size_night score: interior qubits' own return, against the smallest n (2 SE)
+  A n4: interior mean 0.9870 (0.0013), reference
+  A n8: interior mean 0.9847 (0.0008), Delta -0.0023 (0.0015): SAME PER QUBIT; beside C +0.0002
+  A n12: interior mean 0.9858 (0.0006), Delta -0.0012 (0.0014): SAME PER QUBIT; beside C +0.0009
+  A n16: interior mean 0.9858 (0.0005), Delta -0.0012 (0.0014): SAME PER QUBIT; beside C +0.0003
+  B n4: interior mean 0.9854 (0.0013), reference
+  B n8: interior mean 0.9854 (0.0008), Delta +0.0000 (0.0015): SAME PER QUBIT; beside C -0.0001
+  B n12: interior mean 0.9852 (0.0006), Delta -0.0002 (0.0015): SAME PER QUBIT; beside C -0.0025
+  B n16: interior mean 0.9851 (0.0005), Delta -0.0003 (0.0014): SAME PER QUBIT; beside C -0.0008
+  A n16 in blocks of 4: interior mean 0.9858 (0.0007), Delta -0.0012 (0.0014): SAME PER QUBIT; beside C +0.0021
+  B n16 in blocks of 4: interior mean 0.9849 (0.0007), Delta -0.0005 (0.0015): SAME PER QUBIT; beside C +0.0004
+
+## size, dry run of score (made-up counts, extra loss 0.004 per added qubit of the register)
+size_night fake: made-up counts written (extra loss 0.004 per added qubit)
+size_night score: interior qubits' own return, against the smallest n (2 SE)
+  A n4: interior mean 0.9870 (0.0013), reference
+  A n8: interior mean 0.9683 (0.0011), Delta -0.0187 (0.0017): MORE LOSS AT LARGER n; beside C -0.0022
+  A n12: interior mean 0.9539 (0.0010), Delta -0.0331 (0.0016): MORE LOSS AT LARGER n; beside C -0.0013
+  A n16: interior mean 0.9369 (0.0010), Delta -0.0501 (0.0016): MORE LOSS AT LARGER n; beside C -0.0008
+  B n4: interior mean 0.9854 (0.0013), reference
+  B n8: interior mean 0.9690 (0.0011), Delta -0.0164 (0.0017): MORE LOSS AT LARGER n; beside C +0.0034
+  B n12: interior mean 0.9539 (0.0010), Delta -0.0315 (0.0017): MORE LOSS AT LARGER n; beside C -0.0060
+  B n16: interior mean 0.9368 (0.0010), Delta -0.0486 (0.0017): MORE LOSS AT LARGER n; beside C -0.0010
+  A n16 in blocks of 4: interior mean 0.9369 (0.0014), Delta -0.0501 (0.0019): MORE LOSS AT LARGER n; beside C -0.0023
+  B n16 in blocks of 4: interior mean 0.9387 (0.0013), Delta -0.0467 (0.0019): MORE LOSS AT LARGER n; beside C -0.0014
+
+## arrow, dry run of score (made-up counts, no tilt)
+arrow_night fake: made-up counts written (tilt 0.0)
+arrow_night score: D = P_F(all 0) - P_B(all 0) (2 SE)
+  A s1: P_F 0.9220, P_B 0.9243, D -0.0022 (0.0060): SAME BOTH WAYS
+  A s2: P_F 0.8445, P_B 0.8602, D -0.0157 (0.0079): SAME BOTH WAYS
+  A s4: P_F 0.7272, P_B 0.7265, D +0.0007 (0.0100): SAME BOTH WAYS
+  B s1: P_F 0.9233, P_B 0.9193, D +0.0040 (0.0060): SAME BOTH WAYS
+  B s2: P_F 0.8433, P_B 0.8508, D -0.0075 (0.0080): SAME BOTH WAYS
+  B s4: P_F 0.7163, P_B 0.7163, D +0.0000 (0.0101): SAME BOTH WAYS
+  beside, s1: D has opposite signs at A and B
+  beside, s2: D has the same sign at A and B
+  beside, s4: D has opposite signs at A and B
+
+## arrow, dry run of score (made-up counts, every B mirror lowered by about 0.08)
+arrow_night fake: made-up counts written (tilt 0.08)
+arrow_night score: D = P_F(all 0) - P_B(all 0) (2 SE)
+  A s1: P_F 0.9220, P_B 0.8530, D +0.0690 (0.0070): FORWARD FIRST RETURNS MORE
+  A s2: P_F 0.8445, P_B 0.7903, D +0.0543 (0.0086): FORWARD FIRST RETURNS MORE
+  A s4: P_F 0.7272, P_B 0.6697, D +0.0575 (0.0102): FORWARD FIRST RETURNS MORE
+  B s1: P_F 0.9233, P_B 0.8535, D +0.0697 (0.0070): FORWARD FIRST RETURNS MORE
+  B s2: P_F 0.8433, P_B 0.7883, D +0.0550 (0.0086): FORWARD FIRST RETURNS MORE
+  B s4: P_F 0.7163, P_B 0.6577, D +0.0585 (0.0103): FORWARD FIRST RETURNS MORE
+  beside, s1: D has the same sign at A and B
+  beside, s2: D has the same sign at A and B
+  beside, s4: D has the same sign at A and B
+
+## return, ibm_kingston
+return_night build: chain 0..11 (12 qubits), steps [1, 2, 4, 6, 8], 18 circuits x 4000 shots; formula 22.0 s, with the delays' term 22.0 s; psf-os model 23.1 s
+return_night check 18 of 18 PASS
+return_night check ALL PASS
+
+## size, ibm_kingston
+size_night build: sizes [4, 8, 12, 16], arrangements A 0.. and B 80..; edges {'source': None}; 26 circuits x 4000 shots; formula 30.6 s, with the delays' term 30.6 s; psf-os model 32.0 s
+size_night check 26 of 26 PASS
+size_night check ALL PASS
+
+## arrow, ibm_kingston
+arrow_night build: places A 0.. and B 100.. (12 qubits), steps [1, 2, 4]; middle states' largest probability difference 3.8e-17; 12 circuits x 4000 shots; formula 15.5 s, with the delays' term 15.5 s; psf-os model 16.4 s
+arrow_night check 12 of 12 PASS
+arrow_night check ALL PASS
+
+## planted faults
+return_night.py ret_alt01_s2 drop_cz: FAIL as planted (FAIL ret_alt01_s2: cz_count FAIL 43 CZ, planned 44, as_answers FAIL 0.025944)
+return_night.py ret_alt01_s2 extra_x: FAIL as planted (FAIL ret_alt01_s2: as_answers FAIL 0.020764)
+return_night.py ret_zeros_s1 h_gate: FAIL as planted (FAIL ret_zeros_s1: gates FAIL ['h'], as_answers FAIL 0.327317)
+size_night.py size_A_n8_mirror drop_cz: FAIL as planted (FAIL size_A_n8_mirror: cz_count FAIL 55 CZ, planned 56, ideal FAIL P(ideal) 0.969154)
+size_night.py size_B_n12_mirror extra_x: FAIL as planted (FAIL size_B_n12_mirror: ideal FAIL P(ideal) 0.000000)
+size_night.py size_A_n4_mirror off_chain: FAIL as planted (FAIL size_A_n4_mirror: qubits FAIL [4], ideal FAIL an operation off the chain)
+arrow_night.py arrow_A_s2_B drop_cz: FAIL as planted (FAIL arrow_A_s2_B: cz_count FAIL 87 CZ, planned 88, ideal FAIL P(all 0) 0.969154, pair_gates FAIL {'rz': 684, 'sx': 368, 'cz': 88} against {'rz': 684,)
+arrow_night.py arrow_B_s1_F extra_x: FAIL as planted (FAIL arrow_B_s1_F: ideal FAIL P(all 0) 0.000000, pair_gates FAIL {'rz': 342, 'sx': 184, 'cz': 44, 'x': 1} against {'rz': 342, 'sx': 184, 'cz': 44}, pa)
+arrow_night.py arrow_A_s1_F two_x: FAIL as planted (FAIL arrow_A_s1_F: pair_gates FAIL {'x': 2, 'rz': 342, 'sx': 184, 'cz': 44} against {'rz': 342, 'sx': 184, 'cz': 44}, pair_length FAIL 1625 dt against)
+planted faults: all caught
+
+## the --edges input, on a made-up edge-scan score (edge_scan.py build --k 0,4,16 --spacing 1 --shots 4000, fake, score on the same fez record; made-up counts, never a result)
+edge_scan score: 173 edges, k = 0 against k = 16; FALLS WITH CZ on 144; beside, NEGATIVE AT K on 1: ['0-1']
+$ size_night.py build ... --edges score.json 
+STOP: no chain of 16 for arrangement B (B shares no qubit with A) after the dropped edges
+$ size_night.py build ... --edges score.json --sizes 4,8,12
+size_night build: sizes [4, 8, 12], arrangements A 3.. and B 84..; edges {'source': 'edges', 'drop_top': 0.25, 'dropped': 43}; 20 circuits x 4000 shots; formula 24.1 s, with the delays' term 24.1 s; psf-os model 25.3 s
+size_night check 20 of 20 PASS
+size_night check ALL PASS
+$ size_night.py build ... --edges score.json --drop-top 0.10
+STOP: no chain of 16 for arrangement B (B shares no qubit with A) after the dropped edges
+$ arrow_night.py build ... --edges score.json
+arrow_night build: places A 3.. and B 84.. (12 qubits), steps [1, 2, 4]; middle states' largest probability difference 3.8e-17; 12 circuits x 4000 shots; formula 15.5 s, with the delays' term 15.5 s; psf-os model 16.4 s
+arrow_night check 12 of 12 PASS
+arrow_night check ALL PASS

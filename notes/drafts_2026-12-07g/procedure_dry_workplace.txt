@@ -1,0 +1,27 @@
+== prereg/drafts-2026-12-07g/return_night.md (fetch-in results/split-2026-12-04/fetch_in; --answers /dev/null, no line reads it)
+SKIPPED     python gpu/daily_fetch.py OUT/fetch_in   (reads IBM: the recorded device folder is copied instead)
+PASS        DEV=ibm_fez
+PASS        python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
+PASS        python gpu/return_night.py build OUT/fetch_in/$DEV/dev OUT/ret
+PASS        python gpu/return_night.py check OUT/ret OUT/fetch_in/$DEV/dev
+SKIPPED     python -m psf_os submit --job OUT/ret/job ; python -m psf_os collect --job OUT/ret/job --wait-min 20   (reaches IBM: not run)
+SKIPPED     python gpu/return_night.py score OUT/ret   (needs the device's counts: not run)
+procedure_dry: 7 lines, PASS 4, FAIL 0, SKIPPED 3, NOT REACHED 0
+== prereg/drafts-2026-12-07g/size_night.md (fetch-in results/split-2026-12-04/fetch_in; --answers /dev/null, no line reads it)
+SKIPPED     python gpu/daily_fetch.py OUT/fetch_in   (reads IBM: the recorded device folder is copied instead)
+PASS        DEV=ibm_fez
+PASS        python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
+PASS        python gpu/size_night.py build OUT/fetch_in/$DEV/dev OUT/size
+PASS        python gpu/size_night.py check OUT/size OUT/fetch_in/$DEV/dev
+SKIPPED     python -m psf_os submit --job OUT/size/job ; python -m psf_os collect --job OUT/size/job --wait-min 20   (reaches IBM: not run)
+SKIPPED     python gpu/size_night.py score OUT/size   (needs the device's counts: not run)
+procedure_dry: 7 lines, PASS 4, FAIL 0, SKIPPED 3, NOT REACHED 0
+== prereg/drafts-2026-12-07g/arrow_night.md (fetch-in results/split-2026-12-04/fetch_in; --answers /dev/null, no line reads it)
+SKIPPED     python gpu/daily_fetch.py OUT/fetch_in   (reads IBM: the recorded device folder is copied instead)
+PASS        DEV=ibm_fez
+PASS        python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
+PASS        python gpu/arrow_night.py build OUT/fetch_in/$DEV/dev OUT/arrow
+PASS        python gpu/arrow_night.py check OUT/arrow OUT/fetch_in/$DEV/dev
+SKIPPED     python -m psf_os submit --job OUT/arrow/job ; python -m psf_os collect --job OUT/arrow/job --wait-min 20   (reaches IBM: not run)
+SKIPPED     python gpu/arrow_night.py score OUT/arrow   (needs the device's counts: not run)
+procedure_dry: 7 lines, PASS 4, FAIL 0, SKIPPED 3, NOT REACHED 0
