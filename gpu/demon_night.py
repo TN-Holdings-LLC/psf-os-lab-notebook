@@ -129,8 +129,14 @@ def cmd_check(a):
         res[f[:-5]] = c
     st = self_test(a.out)
     for k, v in st.items():
-        print(f"bit order, noise-free {k}: P(C=0) {v['p_c0']:.3f} (exact {v['exact_p_c0']:.3f}), P(B=1) {v['p_b1']:.3f} "
-              f"(exact {v['exact_p_b1']:.3f}): {'PASS' if v['ok'] else 'FAIL'}")
+        for path in ("aer", "join_data"):
+            w = v[path]
+            print(f"bit order, noise-free {k} ({path}): P(C=0) {w['p_c0']:.3f} (exact {v['exact_p_c0']:.3f}), "
+                  f"P(B=1) {w['p_b1']:.3f} (exact {v['exact_p_b1']:.3f}): {'PASS' if w['ok'] else 'FAIL'}")
+        b = v["backwards"]
+        need = "must not read as exact" if b["required_to_fail"] else "not decisive on this arm"
+        print(f"bit order, noise-free {k} (join_data read backwards, {need}): P(C=0) {b['p_c0']:.3f}, "
+              f"P(B=1) {b['p_b1']:.3f}: {'PASS' if b['ok'] else 'FAIL'}")
         res[k]["bit_order"] = "PASS" if v["ok"] else "FAIL"
         res[k]["ok"] = res[k]["ok"] and v["ok"]
     json.dump(dict(results=res, bit_order=st), open(os.path.join(a.out, "check.json"), "w"), indent=1)
@@ -156,11 +162,25 @@ def _split(counts):
     return out
 
 
+def _probs(g):
+    """P(C = 0) and P(B read 1) from _split's {(B's record, A, C): n}."""
+    n = sum(g.values())
+    return (sum(v for (b, aa, c), v in g.items() if c == 0) / n,
+            sum(v for (b, aa, c), v in g.items() if b == 1) / n)
+
+
 def self_test(out):
-    """The order of the bits, fixed: a parse of known keys, and noise-free Aer runs of the theta = pi/2 pair read
-    through _split against the exact values (within 0.03)."""
+    """The order of the bits, fixed: a parse of known keys, then noise-free runs of the theta = pi/2 pair read through
+    _split against the exact values (within 0.03), on two paths:
+    - "aer": AerSimulator(...).run(...).result().get_counts() (the local path; keys may carry spaces, _split drops them);
+    - "join_data": qiskit_aer.primitives.SamplerV2, result[0].join_data().get_counts() (the form psf-os's collect
+      writes from a device, home's instruction f of 2026-12-07).
+    On the join_data path the keys are also read backwards: on the feed-forward arm that must FAIL (C would follow B's
+    record, P(C = 0) about 0.5 against 1). The record-only arm cannot tell the order (its keys are "000" and "111"), so
+    its backward reading is recorded and not required to fail."""
     from qiskit import qpy
     from qiskit_aer import AerSimulator
+    from qiskit_aer.primitives import SamplerV2
     assert _split({"001": 5}) == {(1, 0, 0): 5}           # B read 1, A 0, C 0
     assert _split({"100": 2, "010": 3}) == {(0, 0, 1): 2, (0, 1, 0): 3}
     runs = os.path.join(out, "runs")
@@ -170,14 +190,22 @@ def self_test(out):
         if abs(r["theta_over_pi"] - 0.5) > 1e-9:
             continue
         qc = qpy.load(open(os.path.join(runs, r["export"]["qpy"]), "rb"))[0]
-        cnt = AerSimulator(method="matrix_product_state").run(qc, shots=4000, seed_simulator=20261207).result().get_counts()
-        g = _split(cnt)
-        n = sum(g.values())
-        pc0 = sum(v for (b, aa, c), v in g.items() if c == 0) / n
-        pb1 = sum(v for (b, aa, c), v in g.items() if b == 1) / n
         e = exact(r["theta_over_pi"], r["phi_over_pi"], r["ff"])
-        ok = abs(pc0 - e["p_c0"]) < 0.03 and abs(pb1 - e["p_b1"]) < 0.03
-        res[nm] = dict(p_c0=pc0, p_b1=pb1, exact_p_c0=e["p_c0"], exact_p_b1=e["p_b1"], ok=ok)
+        cnt_aer = AerSimulator(method="matrix_product_state").run(
+            qc, shots=4000, seed_simulator=20261207).result().get_counts()
+        job = SamplerV2(seed=20261207, options=dict(backend_options=dict(method="matrix_product_state")))
+        cnt_jd = job.run([qc], shots=4000).result()[0].join_data().get_counts()
+        row = dict(exact_p_c0=e["p_c0"], exact_p_b1=e["p_b1"], ff=r["ff"])
+        for path, cnt in (("aer", cnt_aer), ("join_data", cnt_jd)):
+            pc0, pb1 = _probs(_split(cnt))
+            row[path] = dict(p_c0=pc0, p_b1=pb1, ok=abs(pc0 - e["p_c0"]) < 0.03 and abs(pb1 - e["p_b1"]) < 0.03)
+        row["join_data_keys"] = dict(sorted(cnt_jd.items(), key=lambda kv: -kv[1])[:4])
+        pc0, pb1 = _probs(_split({k.replace(" ", "")[::-1]: v for k, v in cnt_jd.items()}))
+        bw_ok = abs(pc0 - e["p_c0"]) < 0.03 and abs(pb1 - e["p_b1"]) < 0.03
+        row["backwards"] = dict(p_c0=pc0, p_b1=pb1, reads_as_exact=bw_ok,
+                                required_to_fail=bool(r["ff"]), ok=(not bw_ok) if r["ff"] else True)
+        row["ok"] = row["aer"]["ok"] and row["join_data"]["ok"] and row["backwards"]["ok"]
+        res[nm] = row
     return res
 
 

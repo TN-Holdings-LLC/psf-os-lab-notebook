@@ -52,6 +52,13 @@ after reading them for this form. None in this draft.
   noise-free Aer runs of the theta = pi/2 pair read through the score's parser give the exact values (FF arm
   P(C = 0) 1.000, P(B = 1) 0.498; record-only arm 0.494 and 0.506; exact 1, 0.5 and 0.5, 0.5); a reversed reading
   would give the FF arm P(C = 0) near 0.5 and fail.
+- **The same check on the device's path (home's instruction f of 2026-12-07).** `check` also runs the theta = pi/2
+  pair through `qiskit_aer.primitives.SamplerV2` and reads `result[0].join_data().get_counts()`, the form psf-os's
+  collect writes, through the same parser: FF arm P(C = 0) 1.000, P(B = 1) 0.498 (keys "000" 2 008, "001" 1 992);
+  record-only arm 0.494 and 0.506 (keys "111" 2 024, "000" 1 976). Read backwards on that path, the FF arm gives
+  P(C = 0) 0.502 and `check` requires it to fail; the record-only arm cannot tell the order (its keys are "000" and
+  "111"), so its backward reading is recorded only. A parser made to read backwards fails `check` on the FF arm on
+  both paths. The workplace VS read the same rows from the same circuits by hand (return 26).
 
 ## Device procedure (draft; rule 6 not yet run)
 
