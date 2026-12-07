@@ -1,0 +1,8 @@
+edge_scan score: 173 edges, k = 0 against k = 16; FALLS WITH CZ on 144; beside, NEGATIVE AT K on 1: ['0-1']
+edge, d (SE), word, mean <Z> at K (ranked by d)
+  0-1: +1.1585 (0.0119) FALLS WITH CZ, -0.2602 NEGATIVE AT K
+  144-145: +0.0872 (0.0080) FALLS WITH CZ, +0.8177
+  61-76: +0.0870 (0.0080) FALLS WITH CZ, +0.8170
+  140-141: +0.0855 (0.0080) FALLS WITH CZ, +0.8195
+  128-129: +0.0847 (0.0080) FALLS WITH CZ, +0.8177
+  101-116: +0.0840 (0.0079) FALLS WITH CZ, +0.8227
