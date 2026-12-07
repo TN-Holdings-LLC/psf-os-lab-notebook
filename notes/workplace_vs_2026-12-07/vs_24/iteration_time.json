@@ -1,0 +1,94 @@
+{
+ "psf_compile": "2026-10-18.1",
+ "psf_verify": "0.1.0",
+ "qiskit": "2.5.2",
+ "python": "3.11.9",
+ "backend": "fake_fez",
+ "iters": 50,
+ "rows": [
+  {
+   "qubits": 12,
+   "layers": 16,
+   "template_build_ms": 269.58,
+   "bind_ms": {
+    "median": 4.653,
+    "p90": 7.222
+   },
+   "checks_ms": {
+    "median": 162.34,
+    "p90": 247.871
+   },
+   "iteration_ms": {
+    "median": 167.148,
+    "p90": 253.463
+   },
+   "checks_by_kind_ms": {
+    "floor": 14.614,
+    "mirror": 67.27,
+    "twin": 90.255
+   },
+   "bound_ops": {
+    "rz": 588,
+    "sx": 384,
+    "cz": 192,
+    "measure": 12
+   }
+  },
+  {
+   "qubits": 20,
+   "layers": 16,
+   "template_build_ms": 94.22,
+   "bind_ms": {
+    "median": 7.909,
+    "p90": 12.624
+   },
+   "checks_ms": {
+    "median": 304.949,
+    "p90": 382.405
+   },
+   "iteration_ms": {
+    "median": 312.624,
+    "p90": 395.655
+   },
+   "checks_by_kind_ms": {
+    "floor": 28.051,
+    "mirror": 141.042,
+    "twin": 182.321
+   },
+   "bound_ops": {
+    "rz": 980,
+    "sx": 640,
+    "cz": 320,
+    "measure": 20
+   }
+  },
+  {
+   "qubits": 24,
+   "layers": 16,
+   "template_build_ms": 229.16,
+   "bind_ms": {
+    "median": 9.432,
+    "p90": 20.916
+   },
+   "checks_ms": {
+    "median": 472.614,
+    "p90": 624.98
+   },
+   "iteration_ms": {
+    "median": 487.059,
+    "p90": 633.04
+   },
+   "checks_by_kind_ms": {
+    "floor": 33.633,
+    "mirror": 190.625,
+    "twin": 269.864
+   },
+   "bound_ops": {
+    "rz": 1176,
+    "sx": 768,
+    "cz": 384,
+    "measure": 24
+   }
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "psf_compile": "2026-10-18.1",
+ "qiskit": "2.5.2",
+ "python": "3.11.9",
+ "backend": "fake_marrakesh",
+ "reps": 3,
+ "line": "share_estimate >= 0.20 -> worth fixing (home's instruction 2026-12-04g, A)",
+ "rows": [
+  {
+   "name": "tfim_n12",
+   "qubits": 12,
+   "wall_s": 0.012,
+   "walls_s": [
+    0.012,
+    0.011,
+    0.012
+   ],
+   "profiled_compile_s": 0.037,
+   "graph_brickwork_cum_s": 0.0,
+   "graph_brickwork_share_profiled": 0.0,
+   "chain_commute_calls": 300,
+   "chain_commute_cum_s": 0.004,
+   "chain_support_calls": 1124,
+   "chain_support_calls_outside_commute": 524,
+   "share_profiled": 0.162,
+   "bare_us": {
+    "chain_commute": 3.373,
+    "chain_support": 0.898
+   },
+   "estimate_s": 0.002,
+   "share_estimate": 0.123,
+   "worth_fixing": false
+  },
+  {
+   "name": "tfim_n16",
+   "qubits": 16,
+   "wall_s": 0.017,
+   "walls_s": [
+    0.014,
+    0.017,
+    0.017
+   ],
+   "profiled_compile_s": 0.036,
+   "graph_brickwork_cum_s": 0.0,
+   "graph_brickwork_share_profiled": 0.0,
+   "chain_commute_calls": 412,
+   "chain_commute_cum_s": 0.005,
+   "chain_support_calls": 1532,
+   "chain_support_calls_outside_commute": 708,
+   "share_profiled": 0.207,
+   "bare_us": {
+    "chain_commute": 3.259,
+    "chain_support": 1.137
+   },
+   "estimate_s": 0.002,
+   "share_estimate": 0.124,
+   "worth_fixing": false
+  },
+  {
+   "name": "clf_n12_L16",
+   "qubits": 12,
+   "wall_s": 0.055,
+   "walls_s": [
+    0.052,
+    0.055,
+    0.062
+   ],
+   "profiled_compile_s": 0.242,
+   "graph_brickwork_cum_s": 0.035,
+   "graph_brickwork_share_profiled": 0.145,
+   "chain_commute_calls": 0,
+   "chain_commute_cum_s": 0.0,
+   "chain_support_calls": 3,
+   "chain_support_calls_outside_commute": 3,
+   "share_profiled": 0.0,
+   "bare_us": {
+    "chain_commute": 3.141,
+    "chain_support": 0.673
+   },
+   "estimate_s": 0.0,
+   "share_estimate": 0.0,
+   "worth_fixing": false
+  },
+  {
+   "name": "clf_n20_L16",
+   "qubits": 20,
+   "wall_s": 0.081,
+   "walls_s": [
+    0.081,
+    0.075,
+    0.092
+   ],
+   "profiled_compile_s": 0.254,
+   "graph_brickwork_cum_s": 0.066,
+   "graph_brickwork_share_profiled": 0.258,
+   "chain_commute_calls": 0,
+   "chain_commute_cum_s": 0.0,
+   "chain_support_calls": 3,
+   "chain_support_calls_outside_commute": 3,
+   "share_profiled": 0.0,
+   "bare_us": {
+    "chain_commute": 2.959,
+    "chain_support": 1.279
+   },
+   "estimate_s": 0.0,
+   "share_estimate": 0.0,
+   "worth_fixing": false
+  },
+  {
+   "name": "clf_n24_L16",
+   "qubits": 24,
+   "wall_s": 0.126,
+   "walls_s": [
+    0.261,
+    0.126,
+    0.122
+   ],
+   "profiled_compile_s": 0.318,
+   "graph_brickwork_cum_s": 0.07,
+   "graph_brickwork_share_profiled": 0.22,
+   "chain_commute_calls": 0,
+   "chain_commute_cum_s": 0.0,
+   "chain_support_calls": 3,
+   "chain_support_calls_outside_commute": 3,
+   "share_profiled": 0.0,
+   "bare_us": {
+    "chain_commute": 2.976,
+    "chain_support": 1.029
+   },
+   "estimate_s": 0.0,
+   "share_estimate": 0.0,
+   "worth_fixing": false
+  }
+ ],
+ "any_worth_fixing": false
+}

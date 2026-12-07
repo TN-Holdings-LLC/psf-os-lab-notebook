@@ -1,0 +1,21 @@
+night,arm,cell,pub,shots,z101,z102,z103,z104,z110
+ohm-ruler-night-2026-11-24,A0,39,42,1000,0.022,0.08,0.45,0.014,0.772
+ohm-ruler-night-2026-11-24,A1,84,87,1000,0.242,0.004,0.488,0.016,0.706
+ohm-ruler-night-2026-11-24,A2,129,132,1000,0.304,-0.044,0.512,-0.02,0.758
+ohm-ruler-night-2026-11-24,summary,,,,lowest 0.022 mean 0.189 below 2,lowest -0.044 mean 0.013 below 3,lowest 0.450 mean 0.483 below 0,lowest -0.020 mean 0.003 below 3,lowest 0.706 mean 0.745 below 0
+ohm-ruler3-night-2026-11-25,A0,46,49,1000,0.17,0.216,0.176,0.014,0.774
+ohm-ruler3-night-2026-11-25,A1,101,104,1000,0.234,0.106,0.162,-0.058,0.714
+ohm-ruler3-night-2026-11-25,A2,156,159,1000,0.246,-0.042,0.168,-0.046,0.696
+ohm-ruler3-night-2026-11-25,summary,,,,lowest 0.170 mean 0.217 below 3,lowest -0.042 mean 0.093 below 3,lowest 0.162 mean 0.169 below 3,lowest -0.058 mean -0.030 below 3,lowest 0.696 mean 0.728 below 0
+ohm-ruler4-night-2026-11-26,A0,46,49,1000,0.14,0.166,0.208,0.05,0.756
+ohm-ruler4-night-2026-11-26,A1,101,104,1000,0.152,0.12,0.16,-0.102,0.72
+ohm-ruler4-night-2026-11-26,A2,156,159,1000,0.29,-0.01,0.218,-0.118,0.712
+ohm-ruler4-night-2026-11-26,summary,,,,lowest 0.140 mean 0.194 below 3,lowest -0.010 mean 0.092 below 3,lowest 0.160 mean 0.195 below 3,lowest -0.118 mean -0.057 below 3,lowest 0.712 mean 0.729 below 0
+ohm-ruler6-night-2026-12-01,A0,48,51,1000,0.034,0.174,0.166,-0.01,0.82
+ohm-ruler6-night-2026-12-01,A1,103,106,1000,0.198,0.072,0.212,-0.08,0.698
+ohm-ruler6-night-2026-12-01,A2,158,161,1000,0.218,-0.002,0.158,-0.076,0.72
+ohm-ruler6-night-2026-12-01,summary,,,,lowest 0.034 mean 0.150 below 3,lowest -0.002 mean 0.081 below 3,lowest 0.158 mean 0.179 below 3,lowest -0.080 mean -0.055 below 3,lowest 0.698 mean 0.746 below 0
+dd-night-2026-12-03b,A0,96,102,1000,0.018,0.144,0.108,-0.044,0.78
+dd-night-2026-12-03b,A1,206,212,1000,0.206,0.124,0.146,-0.092,0.71
+dd-night-2026-12-03b,A2,316,322,1000,0.29,0.03,0.212,-0.144,0.672
+dd-night-2026-12-03b,summary,,,,lowest 0.018 mean 0.171 below 3,lowest 0.030 mean 0.099 below 3,lowest 0.108 mean 0.155 below 3,lowest -0.144 mean -0.093 below 3,lowest 0.672 mean 0.721 below 0
