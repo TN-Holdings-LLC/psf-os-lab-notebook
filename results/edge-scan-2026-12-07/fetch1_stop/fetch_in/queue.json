@@ -1,0 +1,13 @@
+{
+ "pending": {
+  "ibm_marrakesh": 0,
+  "ibm_fez": 5,
+  "ibm_kingston": 18
+ },
+ "read": "2026-12-07T10:17:46.703323+00:00",
+ "limit": 10,
+ "chosen": [
+  "ibm_marrakesh",
+  "ibm_fez"
+ ]
+}
