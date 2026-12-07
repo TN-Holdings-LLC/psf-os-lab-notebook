@@ -1,0 +1,3 @@
+**RECOUNT NOT POSSIBLE**
+The recount stopped on an unexpected error (ModuleNotFoundError).
+exit 2

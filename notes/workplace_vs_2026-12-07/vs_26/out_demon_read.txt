@@ -1,0 +1,35 @@
+job/circuits.qpy: 8 circuits; manifest keys ['written', 'device', 'fetch', 'cells', 'pubs', 'shots', 'circuits_sha256', 'qpy_sha256']
+
+== circuit-59  width 156  cregs [('c', 3)]  roles B=qNone A=qNone C=qNone
+   rz(q0) | sx(q0) | rz(q0) | rz(q1) | sx(q1) | rz(q1) | sx(q1) | rz(q1) | cz(q1,0) | rz(q0) | sx(q0) | rz(q0) | measure q0->c[0] | if c[0]==1: x(q1) |   else-block: none | rz(q2) | sx(q2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | cz(q1,2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | cz(q1,2) | rz(q2) | sx(q2) | rz(q2) | measure q1->c[1] | measure q2->c[2]
+
+== circuit-63  width 156  cregs [('c', 3)]  roles B=qNone A=qNone C=qNone
+   rz(q0) | sx(q0) | rz(q0) | rz(q1) | sx(q1) | rz(q1) | sx(q1) | rz(q1) | cz(q1,0) | rz(q0) | sx(q0) | rz(q0) | measure q0->c[0] | rz(q2) | sx(q2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | cz(q1,2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | cz(q1,2) | rz(q2) | sx(q2) | rz(q2) | measure q1->c[1] | measure q2->c[2]
+
+== circuit-47  width 156  cregs [('c', 3)]  roles B=qNone A=qNone C=qNone
+   rz(q0) | sx(q0) | rz(q0) | rz(q1) | sx(q1) | rz(q1) | sx(q1) | rz(q1) | cz(q1,0) | rz(q0) | sx(q0) | rz(q0) | measure q0->c[0] | if c[0]==1: x(q1) |   else-block: none | rz(q2) | sx(q2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | cz(q1,2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | cz(q1,2) | rz(q2) | sx(q2) | rz(q2) | measure q1->c[1] | measure q2->c[2]
+
+== circuit-51  width 156  cregs [('c', 3)]  roles B=qNone A=qNone C=qNone
+   rz(q0) | sx(q0) | rz(q0) | rz(q1) | sx(q1) | rz(q1) | sx(q1) | rz(q1) | cz(q1,0) | rz(q0) | sx(q0) | rz(q0) | measure q0->c[0] | rz(q2) | sx(q2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | cz(q1,2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | cz(q1,2) | rz(q2) | sx(q2) | rz(q2) | measure q1->c[1] | measure q2->c[2]
+
+== circuit-41  width 156  cregs [('c', 3)]  roles B=qNone A=qNone C=qNone
+   rz(q0) | sx(q0) | rz(q0) | rz(q1) | sx(q1) | rz(q1) | sx(q1) | rz(q1) | cz(q1,0) | rz(q0) | sx(q0) | rz(q0) | measure q0->c[0] | if c[0]==1: x(q1) |   else-block: none | rz(q2) | sx(q2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | cz(q1,2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | cz(q1,2) | rz(q2) | sx(q2) | rz(q2) | measure q1->c[1] | measure q2->c[2]
+
+== circuit-45  width 156  cregs [('c', 3)]  roles B=qNone A=qNone C=qNone
+   rz(q0) | sx(q0) | rz(q0) | rz(q1) | sx(q1) | rz(q1) | sx(q1) | rz(q1) | cz(q1,0) | rz(q0) | sx(q0) | rz(q0) | measure q0->c[0] | rz(q2) | sx(q2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | cz(q1,2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | cz(q1,2) | rz(q2) | sx(q2) | rz(q2) | measure q1->c[1] | measure q2->c[2]
+
+== circuit-53  width 156  cregs [('c', 3)]  roles B=qNone A=qNone C=qNone
+   rz(q0) | sx(q0) | rz(q0) | rz(q1) | sx(q1) | rz(q1) | sx(q1) | rz(q1) | cz(q1,0) | rz(q0) | sx(q0) | rz(q0) | measure q0->c[0] | if c[0]==1: x(q1) |   else-block: none | rz(q2) | sx(q2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | cz(q1,2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | cz(q1,2) | rz(q2) | sx(q2) | rz(q2) | measure q1->c[1] | measure q2->c[2]
+
+== circuit-57  width 156  cregs [('c', 3)]  roles B=qNone A=qNone C=qNone
+   rz(q0) | sx(q0) | rz(q0) | rz(q1) | sx(q1) | rz(q1) | sx(q1) | rz(q1) | cz(q1,0) | rz(q0) | sx(q0) | rz(q0) | measure q0->c[0] | rz(q2) | sx(q2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | cz(q1,2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | sx(q2) | rz(q2) | rz(q2) | sx(q2) | rz(q2) | cz(q1,2) | rz(q2) | sx(q2) | rz(q2) | measure q1->c[1] | measure q2->c[2]
+
+runs/*.qpy against job (same instructions?):
+   demon_th1o1_ff.qpy: theta/pi 1.0 phi/pi 1.0 ff True  equal to job circuit: ['circuit-59']
+   demon_th1o1_rec.qpy: theta/pi 1.0 phi/pi 1.0 ff False  equal to job circuit: ['circuit-63']
+   demon_th1o2_ff.qpy: theta/pi 0.5 phi/pi 1.0 ff True  equal to job circuit: ['circuit-47']
+   demon_th1o2_rec.qpy: theta/pi 0.5 phi/pi 1.0 ff False  equal to job circuit: ['circuit-51']
+   demon_th1o4_ff.qpy: theta/pi 0.25 phi/pi 1.0 ff True  equal to job circuit: ['circuit-41']
+   demon_th1o4_rec.qpy: theta/pi 0.25 phi/pi 1.0 ff False  equal to job circuit: ['circuit-45']
+   demon_th3o4_ff.qpy: theta/pi 0.75 phi/pi 1.0 ff True  equal to job circuit: ['circuit-53']
+   demon_th3o4_rec.qpy: theta/pi 0.75 phi/pi 1.0 ff False  equal to job circuit: ['circuit-57']
