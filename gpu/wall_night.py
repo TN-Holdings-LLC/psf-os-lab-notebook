@@ -11,6 +11,7 @@ the wall spreads in proportion to t (ballistic); with them, the spread can slow 
 of Ohm's law). At readable depths only the start may show; the question is at which depth the two chains differ.
 
   build   DEV OUT [--n 12] [--steps 1,2,3] [--jdt 1/4] [--delta 1] [--shots 4000] [--max-seconds S]
+          [--avoid AVOID_EDGES.json]
   check   OUT DEV
   score   OUT
   fake    OUT [--seed N]
@@ -80,7 +81,8 @@ def cmd_build(a):
     dev = S.load_dev(a.dev)
     if os.path.exists(a.out):
         raise SystemExit(f"STOP: {a.out} exists")
-    chain = H.chain_of(dev, a.n)
+    bad, av = H.avoid_list(a.avoid)
+    chain = H.chain_avoiding(dev, a.n, bad) if av else H.chain_of(dev, a.n)
     steps = [int(x) for x in a.steps.split(",")]
     jdt = float(Fraction(a.jdt)) * math.pi
     items, answers = [], {}
@@ -91,7 +93,8 @@ def cmd_build(a):
             answers[nm] = exact(chain, t, jdt, delta)
             items.append((nm, qc, dict(chain=chain, measured=chain, steps=t, chain_kind=name, jdt=jdt, delta=delta,
                                        cz_planned=H.count_ops_deep(qc).get("cz", 0))))
-    H.write_records(dev, a.out, items, "wall_night", "prereg/drafts-2026-12-07/wall_night.md", a.shots)
+    H.write_records(dev, a.out, items, "wall_night", "prereg/drafts-2026-12-07/wall_night.md", a.shots,
+                    extra_rec=dict(avoided_edges=av["avoided"] if av else [], avoid_source=av["source"] if av else None))
     json.dump(answers, open(os.path.join(a.out, "answers.json"), "w"), indent=1)
     open(os.path.join(a.out, "answers.sha256"), "w").write(
         hashlib.sha256(open(os.path.join(a.out, "answers.json"), "rb").read()).hexdigest() + "\n")
@@ -117,16 +120,25 @@ def cmd_check(a):
         r = json.load(open(os.path.join(runs, f)))
         qc = qpy.load(open(os.path.join(runs, r["export"]["qpy"]), "rb"))[0]
         c = H.common_checks(qc, dev, r["chain"], r["cz_planned"])
+        c["avoided"] = H.avoided_cz_check(qc, r.get("avoided_edges"))
         pos = {q: i for i, q in enumerate(r["chain"])}
         small = QuantumCircuit(len(pos))
+        off = False
         for x in qc.data:
             if x.operation.name in ("barrier", "measure", "delay"):
                 continue
-            small.append(x.operation, [pos[qc.find_bit(q).index] for q in x.qubits])
-        p = Statevector(small).probabilities()
-        z = [float(sum(pp * (1 - 2 * ((b >> i) & 1)) for b, pp in enumerate(p))) for i in range(len(pos))]
-        err = max(abs(u - v) for u, v in zip(z, answers[f[:-5]]["z"]))
-        c["as_answers"] = "PASS" if err < 1e-9 else f"FAIL max |dZ| {err:.2e}"
+            qs = [qc.find_bit(q).index for q in x.qubits]
+            if any(q not in pos for q in qs):
+                off = True  # reported as a FAIL, not raised (workplace 2026-12-08)
+                break
+            small.append(x.operation, [pos[q] for q in qs])
+        if off:
+            c["as_answers"] = "FAIL an operation off the chain"
+        else:
+            p = Statevector(small).probabilities()
+            z = [float(sum(pp * (1 - 2 * ((b >> i) & 1)) for b, pp in enumerate(p))) for i in range(len(pos))]
+            err = max(abs(u - v) for u, v in zip(z, answers[f[:-5]]["z"]))
+            c["as_answers"] = "PASS" if err < 1e-9 else f"FAIL max |dZ| {err:.2e}"
         c["ok"] = all(v == "PASS" for v in c.values())
         res[f[:-5]] = c
     json.dump(res, open(os.path.join(a.out, "check.json"), "w"), indent=1)
@@ -210,6 +222,7 @@ def main():
     b.add_argument("--delta", type=float, default=1.0)
     b.add_argument("--shots", type=int, default=4000)
     b.add_argument("--max-seconds", type=float, default=120)
+    b.add_argument("--avoid", default=None, help="tools/avoid_edges.py's list: no bond on an edge with reason a, b or c")
     c = sub.add_parser("check")
     c.add_argument("out")
     c.add_argument("dev")

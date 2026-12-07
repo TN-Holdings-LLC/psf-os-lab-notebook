@@ -17,7 +17,8 @@ which shots to drop): the post-processing ceiling is 1 - P(B = 1) sin^2(phi / 2)
 The bookkeeping, per theta: order gained by A (P(A = 0) after, against before), the record's entropy (binary entropy
 of P(B = 1)), and C's success.
 
-  build   DEV OUT [--thetas 1/4,1/2,3/4,1] [--phi 1] [--shots 4000] [--max-seconds S]   (angles in units of pi)
+  build   DEV OUT [--thetas 1/4,1/2,3/4,1] [--phi 1] [--shots 4000] [--max-seconds S]
+          [--avoid AVOID_EDGES.json]   (angles in units of pi)
   check   OUT DEV
   score   OUT
   fake    OUT [--seed N]
@@ -86,7 +87,8 @@ def cmd_build(a):
     dev = S.load_dev(a.dev)
     if os.path.exists(a.out):
         raise SystemExit(f"STOP: {a.out} exists")
-    chain = H.chain_of(dev, 3)
+    bad, av = H.avoid_list(a.avoid)
+    chain = H.chain_avoiding(dev, 3, bad) if av else H.chain_of(dev, 3)
     thetas = [float(Fraction(x)) for x in a.thetas.split(",")]
     phi = float(Fraction(a.phi))
     items, answers = [], {}
@@ -99,7 +101,8 @@ def cmd_build(a):
             items.append((nm, qc, dict(theta_over_pi=th, phi_over_pi=phi, ff=bool(ff), chain=chain,
                                        roles=dict(A=chain[1], B=chain[0], C=chain[2]), cz_planned=ops.get("cz", 0),
                                        clbits="one register c: c[0] = B mid-circuit, c[1] = A, c[2] = C")))
-    H.write_records(dev, a.out, items, "demon_night", "prereg/drafts-2026-12-07/demon_night.md", a.shots)
+    H.write_records(dev, a.out, items, "demon_night", "prereg/drafts-2026-12-07/demon_night.md", a.shots,
+                    extra_rec=dict(avoided_edges=av["avoided"] if av else [], avoid_source=av["source"] if av else None))
     json.dump(answers, open(os.path.join(a.out, "answers.json"), "w"), indent=1)
     open(os.path.join(a.out, "answers.sha256"), "w").write(
         hashlib.sha256(open(os.path.join(a.out, "answers.json"), "rb").read()).hexdigest() + "\n")
@@ -122,6 +125,7 @@ def cmd_check(a):
         r = json.load(open(os.path.join(runs, f)))
         qc = qpy.load(open(os.path.join(runs, r["export"]["qpy"]), "rb"))[0]
         c = H.common_checks(qc, dev, r["chain"], r["cz_planned"])
+        c["avoided"] = H.avoided_cz_check(qc, r.get("avoided_edges"))
         ops = H.count_ops_deep(qc)
         c["feed_forward"] = "PASS" if (ops.get("if_else", 0) == 1) == r["ff"] else f"FAIL if_else {ops.get('if_else', 0)}"
         c["cz_is_three"] = "PASS" if ops.get("cz", 0) == 3 else f"FAIL {ops.get('cz', 0)} CZ (CNOT 1 + controlled ry 2)"
@@ -274,6 +278,7 @@ def main():
     b.add_argument("--phi", default="1")
     b.add_argument("--shots", type=int, default=4000)
     b.add_argument("--max-seconds", type=float, default=120)
+    b.add_argument("--avoid", default=None, help="tools/avoid_edges.py's list: no bond on an edge with reason a, b or c")
     c = sub.add_parser("check")
     c.add_argument("out")
     c.add_argument("dev")

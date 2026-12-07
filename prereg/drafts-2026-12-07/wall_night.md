@@ -6,6 +6,13 @@ Workplace Claude, 2026-12-07; author The Architect. Home's handover of 2026-12-0
 
 ## Circuits (6 on the defaults)
 
+- **Placement re-chosen 2026-12-08** (home's instruction of 2026-12-08, item 2): `--avoid results/edge-scan-2026-12-07/avoid_edges.json`, the edges of the
+  2026-12-07 edge scan with reason (a) NEGATIVE AT K, (b) the top quarter by d or (c) touching a qubit whose <Z> at
+  k = 0 was below 0.5 (20, 49, 57, 82, 149). (c) is a rule added after the data were seen, for placement only, never a
+  word of this draft. chain_of's rule with no bond on a listed edge: on the 2026-12-07 fez record, physical 83 to 94.
+  Qubit 83 is the one whose own <Z> fell on 82-83 (0.71 to -0.32, home's note); 82-83 is avoided (c), and 83-84 read
+  NO FALL SEEN (d +0.017, SE 0.009). [OWNER: whether to start the chain at 84 instead.]
+
 - Chain: 12 consecutive working qubits (on the 2026-12-04 fez record: physical 0 to 11) [OWNER].
 - Start: the left half |0>, the right half |1> (a domain wall). Then t Trotter steps of a brickwork (even bonds, then
   odd bonds), per bond exp(-i J dt (XX + YY) / 2) (XX chain, free) or with exp(-i Delta J dt ZZ / 2) added (XXZ chain,
@@ -35,13 +42,13 @@ None in this draft [OWNER: the Ohm records may ground one on readability at thes
   exact pattern's mean square, psf-verify's READS line), and M(t) of each chain, device and exact.
 - Score on made-up counts (exact <Z> x 0.9^steps, qubits independent) runs end to end; never a result.
 
-## Device procedure (draft; rule 6 not yet run)
+## Device procedure (draft; rule 6 run 2026-12-08 on the 2026-12-07 fez record, `notes/drafts_2026-12-08/`)
 
 ```
 python gpu/daily_fetch.py OUT/fetch_in
 DEV=ibm_fez
 python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
-python gpu/wall_night.py build OUT/fetch_in/$DEV/dev OUT/wall
+python gpu/wall_night.py build OUT/fetch_in/$DEV/dev OUT/wall --avoid results/edge-scan-2026-12-07/avoid_edges.json
 python gpu/wall_night.py check OUT/wall OUT/fetch_in/$DEV/dev
 python -m psf_os submit --job OUT/wall/job ; python -m psf_os collect --job OUT/wall/job --wait-min 20
 python gpu/wall_night.py score OUT/wall

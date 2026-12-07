@@ -1,0 +1,27 @@
+== prereg/drafts-2026-12-07/wall_night.md (fetch-in results/edge-scan-2026-12-07/fetch_in; --answers /dev/null, no line reads it)
+SKIPPED     python gpu/daily_fetch.py OUT/fetch_in   (reads IBM: the recorded device folder is copied instead)
+PASS        DEV=ibm_fez
+PASS        python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
+PASS        python gpu/wall_night.py build OUT/fetch_in/$DEV/dev OUT/wall --avoid results/edge-scan-2026-12-07/avoid_edges.json
+PASS        python gpu/wall_night.py check OUT/wall OUT/fetch_in/$DEV/dev
+SKIPPED     python -m psf_os submit --job OUT/wall/job ; python -m psf_os collect --job OUT/wall/job --wait-min 20   (reaches IBM: not run)
+SKIPPED     python gpu/wall_night.py score OUT/wall   (needs the device's counts: not run)
+procedure_dry: 7 lines, PASS 4, FAIL 0, SKIPPED 3, NOT REACHED 0
+== prereg/drafts-2026-12-07/echo_night.md (fetch-in results/edge-scan-2026-12-07/fetch_in; --answers /dev/null, no line reads it)
+SKIPPED     python gpu/daily_fetch.py OUT/fetch_in   (reads IBM: the recorded device folder is copied instead)
+PASS        DEV=ibm_fez
+PASS        python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
+PASS        python gpu/echo_night.py build OUT/fetch_in/$DEV/dev OUT/echo --avoid results/edge-scan-2026-12-07/avoid_edges.json
+PASS        python gpu/echo_night.py check OUT/echo OUT/fetch_in/$DEV/dev
+SKIPPED     python -m psf_os submit --job OUT/echo/job ; python -m psf_os collect --job OUT/echo/job --wait-min 20   (reaches IBM: not run)
+SKIPPED     python gpu/echo_night.py score OUT/echo   (needs the device's counts: not run)
+procedure_dry: 7 lines, PASS 4, FAIL 0, SKIPPED 3, NOT REACHED 0
+== prereg/drafts-2026-12-07/demon_night.md (fetch-in results/edge-scan-2026-12-07/fetch_in; --answers /dev/null, no line reads it)
+SKIPPED     python gpu/daily_fetch.py OUT/fetch_in   (reads IBM: the recorded device folder is copied instead)
+PASS        DEV=ibm_fez
+PASS        python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
+PASS        python gpu/demon_night.py build OUT/fetch_in/$DEV/dev OUT/demon --avoid results/edge-scan-2026-12-07/avoid_edges.json
+PASS        python gpu/demon_night.py check OUT/demon OUT/fetch_in/$DEV/dev
+SKIPPED     python -m psf_os submit --job OUT/demon/job ; python -m psf_os collect --job OUT/demon/job --wait-min 20   (reaches IBM: not run)
+SKIPPED     python gpu/demon_night.py score OUT/demon   (needs the device's counts: not run)
+procedure_dry: 7 lines, PASS 4, FAIL 0, SKIPPED 3, NOT REACHED 0

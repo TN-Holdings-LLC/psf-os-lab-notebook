@@ -6,6 +6,13 @@ The record is physics only: "with this circuit, this number". No other reading i
 
 ## Circuits (50 on the defaults)
 
+- **Placement re-chosen 2026-12-08** (home's instruction of 2026-12-08, item 2): `--avoid results/edge-scan-2026-12-07/avoid_edges.json`, the edges of the
+  2026-12-07 edge scan with reason (a) NEGATIVE AT K, (b) the top quarter by d or (c) touching a qubit whose <Z> at
+  k = 0 was below 0.5 (20, 49, 57, 82, 149). (c) is a rule added after the data were seen, for placement only, never a
+  word of this draft. chain_of's rule with no bond on a listed edge: on the 2026-12-07 fez record, physical 83 to 94.
+  Qubit 83 is the one whose own <Z> fell on 82-83 (0.71 to -0.32, home's note); 82-83 is avoided (c), and 83-84 read
+  NO FALL SEEN (d +0.017, SE 0.009). [OWNER: whether to start the chain at 84 instead.]
+
 - Chain: the first run of 12 consecutive working qubits on working couplers in the night's record (on the 2026-12-04
   fez record: physical 0 to 11). [OWNER: the length; up to 20 keeps the answers exact by a state vector.]
 - U(t): t layers of rx(a_i) and rz(b_i) on every qubit (fixed angles, seed 20261207), CZ on the even bonds, CZ on the
@@ -41,13 +48,13 @@ None: no earlier record holds these circuits [OWNER: add one only with a record 
   (|i - j| <= 2 t) and outside it (where the exact change is 0).
 - Score on made-up counts (exact <Z> x 0.85^depth, qubits independent) runs end to end; made-up counts are never a result.
 
-## Device procedure (draft; rule 6 not yet run)
+## Device procedure (draft; rule 6 run 2026-12-08 on the 2026-12-07 fez record, `notes/drafts_2026-12-08/`)
 
 ```
 python gpu/daily_fetch.py OUT/fetch_in
 DEV=ibm_fez
 python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
-python gpu/echo_night.py build OUT/fetch_in/$DEV/dev OUT/echo
+python gpu/echo_night.py build OUT/fetch_in/$DEV/dev OUT/echo --avoid results/edge-scan-2026-12-07/avoid_edges.json
 python gpu/echo_night.py check OUT/echo OUT/fetch_in/$DEV/dev
 python -m psf_os submit --job OUT/echo/job ; python -m psf_os collect --job OUT/echo/job --wait-min 20
 python gpu/echo_night.py score OUT/echo
