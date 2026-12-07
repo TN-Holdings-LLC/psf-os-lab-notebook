@@ -223,3 +223,16 @@ __marimo__/
 results/daily-pool-2026-11-05/sealed/
 results/daily-pool-2026-11-05/answers.json
 results/daily-pool-2026-11-05/answers_*.json
+
+# LaTeX build intermediates (home's instruction f of 2026-12-07). PDFs are not ignored as a whole: the PDFs under
+# release_v1/ and figs/ are records. Only the PDF that a build of notes/paper12/ writes next to its .tex is ignored.
+*.aux
+*.fls
+*.fdb_latexmk
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.bbl
+*.blg
+notes/paper12/paper12.pdf
