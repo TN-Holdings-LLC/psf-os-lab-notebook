@@ -12,7 +12,8 @@ once) can be told from one that comes with the size of one connected system. Eac
 the bottom of the qubit numbers, A, and from the top, B, sharing no qubit with A), with the readout pair (|0...0> and |1...1> prepared and
 measured at once) of each chain in the same job. Edges an edge-scan score marks are avoided (--edges).
 
-  build   DEV OUT [--sizes 4,8,12,16] [--steps 2] [--edges SCORE.json] [--drop-top 0.25] [--shots 4000]
+  build   DEV OUT [--sizes 4,8,12,16] [--steps 2] [--edges SCORE.json | AVOID_EDGES.json] [--drop-top 0.25]
+          [--reasons a,b] [--shots 4000]
           [--max-seconds S]
   check   OUT DEV
   score   OUT
@@ -74,7 +75,7 @@ def cmd_build(a):
     dev = S.load_dev(a.dev)
     if os.path.exists(a.out):
         raise SystemExit(f"STOP: {a.out} exists")
-    bad, src = N.bad_edges_from(a.edges, a.drop_top)
+    bad, src = N.bad_edges_from(a.edges, a.drop_top, a.reasons)
     sizes = [int(x) for x in a.sizes.split(",")]
     items, chains = [], {}
     avoided = src.get("edges", [])
@@ -226,6 +227,8 @@ def main():
     b.add_argument("--steps", type=int, default=2)
     b.add_argument("--edges", default=None)
     b.add_argument("--drop-top", type=float, default=0.25)
+    b.add_argument("--reasons", default="a,b",
+                   help="with tools/avoid_edges.py's list: the reasons whose edges are avoided (a, b, c)")
     b.add_argument("--shots", type=int, default=4000)
     b.add_argument("--max-seconds", type=float, default=120)
     c = sub.add_parser("check")

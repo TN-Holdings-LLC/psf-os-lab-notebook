@@ -105,11 +105,20 @@ def same_probabilities(n, steps, J=J_DEFAULT, h=H_DEFAULT, start=0):
     return float(np.max(np.abs(probs(a) - probs(b))))
 
 
-def bad_edges_from(score_file, drop_top):
-    """Edges to avoid from an edge_scan score.json: NEGATIVE AT K, and the top share drop_top of the edges by d."""
+def bad_edges_from(score_file, drop_top, reasons="a,b"):
+    """Edges to avoid from an edge_scan score.json: NEGATIVE AT K, and the top share drop_top of the edges by d.
+    Also takes tools/avoid_edges.py's list (results/<scan>/avoid_edges.json; workplace 2026-12-08): then the edges
+    carrying one of the given reasons are avoided (default a and b, the three questions' rule; drop_top is not used,
+    the list's own rule b is recorded instead)."""
     if not score_file:
         return set(), dict(source=None)
     sc = json.load(open(score_file))
+    if "rows" not in sc and isinstance(sc.get("edges"), list):
+        want = set(reasons.split(","))
+        bad = {tuple(sorted(e["qubits"])) for e in sc["edges"] if want & set(e["reasons"])}
+        return bad, dict(source=os.path.relpath(os.path.abspath(score_file), ROOT), reasons=sorted(want),
+                         rule={k: v for k, v in sc["rule"].items() if k in want}, dropped=len(bad),
+                         edges=sorted([list(e) for e in bad]))
     rows = sorted(sc["rows"], key=lambda r: -r["d"])
     k = int(round(len(rows) * drop_top))
     bad = {tuple(sorted(int(x) for x in r["edge"].split("-"))) for r in rows[:k]}
