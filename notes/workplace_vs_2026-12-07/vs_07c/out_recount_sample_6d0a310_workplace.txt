@@ -1,0 +1,7 @@
+1. check_report.py: exit 0, RECOUNT MATCHES
+   ising12 floor_mean: hand 0.920, card 0.920, same
+   ising12 mirror_mean: hand 0.828, card 0.828, same
+2. hand <Z> of ising12: 12 qubits x (z, floor, mirror), shots 1000, differing 0
+3. one shot moved between two keys of the user circuit: exit 1, RECOUNT DIFFERS
+4. cost_of_checking in the report: {"user_circuits": 1, "circuits_with_checks": 4, "circuits_added": 3, "times_the_user_circuits": 4.0, "shots_per_circuit": 1000, "shots_added": 3000, "seconds_with_checks": 3.7, "seconds_without_checks": 2.9, "formula": "2.6 + 0.000269 x circuits x shots"}
+   by hand: {'with': 3.7, 'without': 2.9, 'added_circuits': 3, 'added_shots': 3000}
