@@ -1,0 +1,9 @@
+ff_ea1: register [['c', 3]], 8 keys, lengths [3], keys with a space 0
+   right end = c[0]: rule broken in 21 of 4000 shots
+   left end = c[0]: rule broken in 150 of 4000 shots
+ff_ea1_floor: register [['c', 3]], 6 keys, lengths [3], keys with a space 0
+   right end = c[0]: rule broken in 6 of 4000 shots
+   left end = c[0]: rule broken in 17 of 4000 shots
+ff_ea2: register [['c', 6]], 34 keys, lengths [6], keys with a space 0
+   right end = c[0]: rule broken in 10 of 4000 shots
+   left end = c[0]: rule broken in 1169 of 4000 shots

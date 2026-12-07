@@ -54,3 +54,22 @@ VS は家の指示から直に動き、職場の その25（新しい見本の�
   - 今の見本（2249c94）で、`check_report.py` は RECOUNT MATCHES でした。12 量子ビット × 3 種類の ⟨Z⟩ 36 個を手で出すと、すべてカードと同じでした。1 撃ち動かすと RECOUNT DIFFERS でした。
   - 職場クロードが同じ道具（`vs_recount_hand.py`）を新しい見本（6d0a310）で流すと、RECOUNT MATCHES、36 個同じ、1 撃ち動かすと DIFFERS、`cost_of_checking` は手計算（4 本 3.7 秒、1 本 2.9 秒）と同じでした（`out_recount_sample_6d0a310_workplace.txt`）。これは職場クロードの手で、VS の二人目の手はまだです（その26）。
   - 職場クロードが一度踏んだこと：psf-verify を import できない場所で流すと、`check_report.py` は終了コード 2（RECOUNT NOT POSSIBLE）になります。
+
+## その25・その26 の返し（`vs_25/`、`vs_26/`）
+
+SHA256SUMS は 12 ファイルとも合いました。名前・パスの検索は 0 件です。
+
+- **新しい見本（6d0a310）の数え直し（VS の二人目の手）**：
+  - `check_report.py` は RECOUNT MATCHES。⟨Z⟩ 36 個、床の平均 0.920、鏡の平均 0.828 が、すべてカードと同じでした。1 撃ち動かすと RECOUNT DIFFERS。
+  - `cost_of_checking` は手計算と同じでした（3.7 秒と 2.9 秒、足した回路 3 本、足した撃ち 3 000）。
+  - 6d0a310 の木と、入れてある 6796757 の両方で同じでした。前の見本から変わった欄は `cost_of_checking`・`seconds`・`written` だけです。
+  - psf-verify が import できないと exit 2（「unexpected error (ModuleNotFoundError)」）。VS の案：import の失敗だけは「psf-verify を入れてください」と出す（推測、測っていない）。
+- **11-17 の early の 3 本**：
+  - 届いた数え上げと測定の行き先は、VS の手元の記録の写しと同じでした。レジスタは 1 つ、空白なし。
+  - `ff_ea1` の規則（c[0] が 0 なら c[1] も 0）に反する撃ちは、右端を c[0] と読むと 4 000 のうち 21 / 6 / 10、左端と読むと 150 / 17 / 1 169。右端が c[0] です。
+- **悪魔の 8 回路（qpy から、`demon_night.py` のコードは使わずに）**：
+  - 8 本ともレジスタは 3 ビットの `c` の 1 つ。B（q0）→ c[0]、A（q1）→ c[1]、C（q2）→ c[2]。if_test は `_ff` の 4 本だけで、どれも `c[0] == 1`。
+  - θ = π/2 を雑音なしで `join_data().get_counts()` の道で流すと、`_ff` は `000` 2 008、`001` 1 992（C はいつも 0）、`_rec` は `111` と `000` だけ（C は半々）。`_split` の「C A B、右端が B」と合います。
+  - VS の気づき：job の qpy の回路名は `circuit-41` などで run の名前と違う。`self_test` は Aer の道だけなので、`join_data()` の道も 1 本あるとよい（推測）。qpy の形式 18 は qiskit 2.5.2 では読めない。
+  - 職場の注：下書きの試し組みは qiskit 2.6.2 で書いています（形式 18）。
+- **VS の研究ノート**：家のバンドルを順に積むと main は 165490ba（12-02）まで組めました。その先は土台 2fe16b2f が無く止まります。
