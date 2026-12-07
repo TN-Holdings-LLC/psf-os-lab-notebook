@@ -1,0 +1,8 @@
+# Home check of the 2026-12-07 g drafts (own code: home_statevector_check.py; tools at psf-os e652257, qiskit 2.5.2)
+s 1 sym maxdiff 0.0 bad maxdiff 0.0002286630151751949
+s 2 sym maxdiff 0.0 bad maxdiff 0.00025704195583240927
+s 4 sym maxdiff 0.0 bad maxdiff 0.0002510910166436675
+0101 [0.551, 0.157, 0.052, 0.03, 0.026]
+1010 [0.551, 0.157, 0.052, 0.03, 0.026]
+0000 [0.551, 0.157, 0.052, 0.03, 0.026]
+try-build on results/split-2026-12-04/fetch_in/ibm_fez/dev: return_night, size_night, arrow_night check ALL PASS
