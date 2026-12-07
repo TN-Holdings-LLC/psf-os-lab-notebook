@@ -47,21 +47,21 @@ def logical(dev, chain, theta, phi, ff):
     from qiskit import ClassicalRegister, QuantumCircuit
     B, A, C = chain                                       # A in the middle: coupled to both B and C
     qc = QuantumCircuit(dev.num_qubits)
-    rec = ClassicalRegister(1, "rec")
-    fin = ClassicalRegister(2, "fin")
-    qc.add_register(rec)
-    qc.add_register(fin)
+    # one classical register, as the feed-forward nights of 2026-11-16 and 11-17 (c[0] = B mid-circuit, c[1] = A,
+    # c[2] = C): psf-os collects join_data().get_counts(), so a key is "C A B" with no space (rightmost = c[0])
+    c = ClassicalRegister(3, "c")
+    qc.add_register(c)
     qc.rx(theta * math.pi, A)
     qc.cx(A, B)
-    qc.measure(B, rec[0])
+    qc.measure(B, c[0])
     if ff:
-        with qc.if_test((rec[0], 1)):
+        with qc.if_test((c[0], 1)):
             qc.x(A)
     qc.barrier(A, B, C)
     qc.cry(phi * math.pi, A, C)
     qc.barrier(A, B, C)
-    qc.measure(A, fin[0])
-    qc.measure(C, fin[1])
+    qc.measure(A, c[1])
+    qc.measure(C, c[2])
     return qc
 
 
@@ -98,7 +98,7 @@ def cmd_build(a):
             ops = H.count_ops_deep(qc)
             items.append((nm, qc, dict(theta_over_pi=th, phi_over_pi=phi, ff=bool(ff), chain=chain,
                                        roles=dict(A=chain[1], B=chain[0], C=chain[2]), cz_planned=ops.get("cz", 0),
-                                       clbits="rec[0] = B mid-circuit; fin[0] = A, fin[1] = C")))
+                                       clbits="one register c: c[0] = B mid-circuit, c[1] = A, c[2] = C")))
     H.write_records(dev, a.out, items, "demon_night", "prereg/drafts-2026-12-07/demon_night.md", a.shots)
     json.dump(answers, open(os.path.join(a.out, "answers.json"), "w"), indent=1)
     open(os.path.join(a.out, "answers.sha256"), "w").write(
@@ -127,7 +127,13 @@ def cmd_check(a):
         c["cz_is_three"] = "PASS" if ops.get("cz", 0) == 3 else f"FAIL {ops.get('cz', 0)} CZ (CNOT 1 + controlled ry 2)"
         c["ok"] = all(v == "PASS" for v in c.values())
         res[f[:-5]] = c
-    json.dump(res, open(os.path.join(a.out, "check.json"), "w"), indent=1)
+    st = self_test(a.out)
+    for k, v in st.items():
+        print(f"bit order, noise-free {k}: P(C=0) {v['p_c0']:.3f} (exact {v['exact_p_c0']:.3f}), P(B=1) {v['p_b1']:.3f} "
+              f"(exact {v['exact_p_b1']:.3f}): {'PASS' if v['ok'] else 'FAIL'}")
+        res[k]["bit_order"] = "PASS" if v["ok"] else "FAIL"
+        res[k]["ok"] = res[k]["ok"] and v["ok"]
+    json.dump(dict(results=res, bit_order=st), open(os.path.join(a.out, "check.json"), "w"), indent=1)
     fails = [k for k, v in res.items() if not v["ok"]]
     for k in fails:
         print(f"FAIL {k}: " + ", ".join(f"{x} {y}" for x, y in res[k].items() if y not in ("PASS", True, False)))
@@ -137,13 +143,42 @@ def cmd_check(a):
 
 
 def _split(counts):
-    """{(rec, a, c): n} from bit strings 'fin rec' as the sampler joins registers ('c a' then a space then 'rec')."""
+    """{(B's record, A, C): n} from keys "C A B" of the one register c (rightmost character = c[0] = B), the form of
+    the feed-forward nights' raw counts (results/ff-night-2026-11-17/*/job/raw_counts.json: one register "c", keys
+    such as "001", no space)."""
     out = {}
     for key, v in counts.items():
         k = key.replace(" ", "")
-        c, aa, rec = k[0], k[1], k[2]
-        out[(int(rec), int(aa), int(c))] = out.get((int(rec), int(aa), int(c)), 0) + v
+        if len(k) != 3 or set(k) - {"0", "1"}:
+            raise ValueError(f"a key that is not three bits: {key!r}")
+        rec, aa, c = int(k[2]), int(k[1]), int(k[0])
+        out[(rec, aa, c)] = out.get((rec, aa, c), 0) + v
     return out
+
+
+def self_test(out):
+    """The order of the bits, fixed: a parse of known keys, and noise-free Aer runs of the theta = pi/2 pair read
+    through _split against the exact values (within 0.03)."""
+    from qiskit import qpy
+    from qiskit_aer import AerSimulator
+    assert _split({"001": 5}) == {(1, 0, 0): 5}           # B read 1, A 0, C 0
+    assert _split({"100": 2, "010": 3}) == {(0, 0, 1): 2, (0, 1, 0): 3}
+    runs = os.path.join(out, "runs")
+    res = {}
+    for nm in sorted(f[:-5] for f in os.listdir(runs) if f.endswith(".json")):
+        r = json.load(open(os.path.join(runs, nm + ".json")))
+        if abs(r["theta_over_pi"] - 0.5) > 1e-9:
+            continue
+        qc = qpy.load(open(os.path.join(runs, r["export"]["qpy"]), "rb"))[0]
+        cnt = AerSimulator(method="matrix_product_state").run(qc, shots=4000, seed_simulator=20261207).result().get_counts()
+        g = _split(cnt)
+        n = sum(g.values())
+        pc0 = sum(v for (b, aa, c), v in g.items() if c == 0) / n
+        pb1 = sum(v for (b, aa, c), v in g.items() if b == 1) / n
+        e = exact(r["theta_over_pi"], r["phi_over_pi"], r["ff"])
+        ok = abs(pc0 - e["p_c0"]) < 0.03 and abs(pb1 - e["p_b1"]) < 0.03
+        res[nm] = dict(p_c0=pc0, p_b1=pb1, exact_p_c0=e["p_c0"], exact_p_b1=e["p_b1"], ok=ok)
+    return res
 
 
 def cmd_score(a):
@@ -192,7 +227,7 @@ def cmd_fake(a):
             c = int(aa == 1 and rng.random() < math.sin(r["phi_over_pi"] * math.pi / 2) ** 2)
             aa ^= int(rng.random() < 0.03)
             c ^= int(rng.random() < 0.05)
-            key = f"{c}{aa} {b}"
+            key = f"{c}{aa}{b}"                          # "C A B", one register
             counts[key] = counts.get(key, 0) + 1
         rows.append(dict(pub=i, counts=counts))
     json.dump(dict(fetched="FAKE (made-up counts for a dry run of score; never a result)", job_id="FAKE",

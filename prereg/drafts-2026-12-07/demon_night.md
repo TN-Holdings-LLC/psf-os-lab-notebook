@@ -24,7 +24,8 @@ two arms each: 8 circuits. A noise-free Aer run of theta = pi/2 gave P(C = 0) 1.
 
 - Exact values per circuit (P(B = 1), P(A = 0) before and after, P(C = 0), the ceiling) in `answers.json` with sha256.
 - Check: the gate set (if_else allowed), 3 CZ per circuit (1 for the CNOT, 2 for the controlled ry), the feed-forward
-  present in the FF arm only, the time grid, only the three qubits and working couplers. 8 of 8 PASS. The check caught
+  present in the FF arm only, the time grid, only the three qubits and working couplers, and the order of the bits
+  (below). 8 of 8 PASS. The check caught
   the first role order (A at the chain's end, not coupled to C) before it was fixed.
 - 8 circuits x 4 000 shots [OWNER]: 11.2 s by the formula (psf-os model 11.9 s), without the time of the mid-circuit
   measurement and the conditional, which the formula does not hold (guess, not measured: small next to 4 000 shots).
@@ -40,9 +41,17 @@ after reading them for this form. None in this draft.
   (P(B = 1) from that arm's own record): **BEYOND THE CEILING** above it by more than 2 SE, **NOT BEYOND** otherwise.
 - Beside, no word: A's order before (exact) and after (FF arm), the record's entropy h(P(B = 1)) in bits.
 - Score on made-up counts (the exact model with 5 % C flips and 3 % A flips) runs end to end; never a result.
-- To settle before a declaration: how psf-os's collected counts join the two registers (`rec` and `fin`). The score
-  reads them as Qiskit joins them ("C A" then a space then the record bit); check this against the feed-forward
-  nights' raw counts (`gpu/ff_night.py`) first.
+- **The order of the classical bits (checked 2026-12-07, the owner's condition before a declaration).** The
+  feed-forward nights' circuits (`results/feedforward-2026-11-16`, `results/ff-night-2026-11-17/*`,
+  `results/ff-night2-2026-11-17/*`) all use **one** classical register: no circuit there has two. psf-os's collect
+  writes `join_data().get_counts()`, and those records' keys have the register's length and no space (for example
+  `early`, pub 0: register `c` of 3 bits, mid-circuit measurements into c[0] and c[1], keys "000", "001", "111").
+  The draft now uses one register the same way (c[0] = B mid-circuit, c[1] = A, c[2] = C), so a key reads "C A B"
+  with the rightmost character c[0], the convention the feed-forward nights were scored with (`gpu/ff_night.py`
+  reads the leftmost character as the last clbit). `check` fixes the order: known keys parse as written, and
+  noise-free Aer runs of the theta = pi/2 pair read through the score's parser give the exact values (FF arm
+  P(C = 0) 1.000, P(B = 1) 0.498; record-only arm 0.494 and 0.506; exact 1, 0.5 and 0.5, 0.5); a reversed reading
+  would give the FF arm P(C = 0) near 0.5 and fail.
 
 ## Device procedure (draft; rule 6 not yet run)
 

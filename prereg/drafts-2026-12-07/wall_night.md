@@ -4,24 +4,24 @@ Workplace Claude, 2026-12-07; author The Architect. Home's handover of 2026-12-0
 (`results/ohm-2026-11-12`, the Ohm ruler nights). **Not declared**; [OWNER] marks the open choices. Tool: the new
 `gpu/wall_night.py` (with `gpu/hyp_common.py`). The record is physics only: "with this circuit, this number".
 
-## Circuits (8 on the defaults)
+## Circuits (6 on the defaults)
 
 - Chain: 12 consecutive working qubits (on the 2026-12-04 fez record: physical 0 to 11) [OWNER].
 - Start: the left half |0>, the right half |1> (a domain wall). Then t Trotter steps of a brickwork (even bonds, then
   odd bonds), per bond exp(-i J dt (XX + YY) / 2) (XX chain, free) or with exp(-i Delta J dt ZZ / 2) added (XXZ chain,
   interacting). Every qubit measured. M(t) = the number of 1s in the left half.
-- Steps [OWNER]: t = 1, 2, 3, 4; J dt = pi/4; Delta = 1; both chains: 8 circuits. CZ per circuit: 44 t (XX) and 66 t
-  (XXZ), up to 264 at t = 4 on 12 qubits (the Ohm night of 2026-11-12 did not read at 234 CZ on 40 qubits; this is
-  narrower, but the readable depth is not known yet).
+- Steps (the owner, 2026-12-07: depth 3 first): t = 1, 2, 3; J dt = pi/4 and Delta = 1 [OWNER]; both chains: 6
+  circuits. CZ per circuit: 44 t (XX) and 66 t (XXZ), up to 198 at t = 3 on 12 qubits (the Ohm night of 2026-11-12
+  did not read at 234 CZ on 40 qubits; this is narrower, but the readable depth is not known yet).
 - The exact difference of M between the chains is 0 at t = 1 (the ZZ phases do not move the wall in the first step),
-  then +0.25, +0.42, +0.78 at t = 2, 3, 4.
+  then +0.25 and +0.42 at t = 2 and 3.
 
 ## Answers, check, seconds
 
 - Exact <Z> per qubit and M per circuit (state vector on the chain) in `answers.json` with sha256.
 - Check: the gate set, the planned CZ count, the time grid, only chain qubits and working couplers, the noise-free
-  circuit equal to the answers' <Z> (to 1e-9). 8 of 8 PASS. A CZ removed FAILs.
-- 8 circuits x 4 000 shots [OWNER]: 11.2 s by the formula (psf-os model 11.9 s).
+  circuit equal to the answers' <Z> (to 1e-9). 6 of 6 PASS. A CZ removed FAILs.
+- 6 circuits x 4 000 shots [OWNER]: 9.1 s by the formula (psf-os model 9.7 s).
 
 ## Predictions
 
@@ -49,4 +49,4 @@ python gpu/wall_night.py score OUT/wall
 
 ## Limits
 
-Four steps cannot tell t from sqrt(t); the question is only where the chains begin to differ. One chain, one device.
+Three steps cannot tell t from sqrt(t); the question is only where the chains begin to differ. One chain, one device.
