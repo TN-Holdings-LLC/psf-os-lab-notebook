@@ -1,0 +1,4 @@
+cregs in order: [('m', 1), ('c', 2)]  m=1, c[1]c[0]=01
+join_data().get_counts(): {'011': 10}
+per register: m {'1': 10}  c {'01': 10}
+Aer get_counts(0): {'01 1': 10}  after replace(' ', ''): {'011': 10}

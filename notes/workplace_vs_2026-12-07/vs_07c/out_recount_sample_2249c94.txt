@@ -1,0 +1,6 @@
+1. check_report.py: exit 0, RECOUNT MATCHES
+   ising12 floor_mean: hand 0.920, card 0.920, same
+   ising12 mirror_mean: hand 0.828, card 0.828, same
+2. hand <Z> of ising12: 12 qubits x (z, floor, mirror), shots 1000, differing 0
+3. one shot moved between two keys of the user circuit: exit 1, RECOUNT DIFFERS
+4. cost_of_checking: not in the report
