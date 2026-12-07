@@ -12,7 +12,9 @@ sequence with negated angles (not Qiskit's inverse()).
 
 - **The middle states hold the same amount of |1>.** H is real and the Trotter step a palindrome, so U^T = U and
   U-dagger = conj(U): U|0...0> and U-dagger|0...0> give the same probability to every outcome. Checked on a state
-  vector at build (largest difference 3.8e-17 at s = 1, 2, 4). Relaxation acts on both middles alike.
+  vector at build (largest difference 3.8e-17 at s = 1, 2, 4). Relaxation acts on both middles alike. (From a
+  computational start the equality also held for other orders of rx, ry and rzz layers; a step with an rz layer and
+  unequal rx angles, rx(0.25) rzz(0.5) rz(0.4) rx(0.3), breaks it: 2.3e-4 to 2.6e-4. Checked on a state vector.)
 - **The two circuits are the same shape on the device.** check: the same CZ count, the same count of every other gate
   (rz, sx), and the same length in dt (`psf_os.compiled.schedule` on the record's instruction lengths). On the fez
   record: s = 1: 44 CZ, 342 rz, 184 sx, 1 619 dt in both; s = 2: 88, 684, 368, 1 875 dt in both.
