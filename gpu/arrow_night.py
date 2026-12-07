@@ -61,7 +61,7 @@ def cmd_build(a):
         raise SystemExit(f"STOP: U|0> and U-dagger|0> differ in their probabilities: {middle}")
     items, chains = [], {}
     for place, top in (("A", False), ("B", True)):
-        ch = N.chain_scan(dev, a.n, bad, from_top=top, avoid_qubits=set(chains.get("A", [])) if top else ())
+        ch = N.path_scan(dev, a.n, bad, from_top=top, avoid_qubits=set(chains.get("A", [])) if top else ())
         if ch is None:
             raise SystemExit(f"STOP: no chain of {a.n} for place {place} (B shares no qubit with A)")
         chains[place] = ch
@@ -69,13 +69,14 @@ def cmd_build(a):
             for first in ("F", "B"):
                 items.append((f"arrow_{place}_s{s}_{first}", H.to_device(pair(dev, ch, s, first)),
                               dict(place=place, steps=s, first=first, chain=ch, measured=ch,
+                                   avoided_edges=src.get("edges", []),
                                    cz_planned=2 * 2 * s * (a.n - 1))))
     H.write_records(dev, a.out, items, "arrow_night", DRAFT, a.shots)
     json.dump(dict(max_probability_difference_of_middle_states=middle),
               open(os.path.join(a.out, "middle.json"), "w"), indent=1)
     est = H.assemble(dev, a.out, a.shots, len(items),
                      dict(arrow_night=dict(steps=steps, chains=chains, edges=src)), a.max_seconds)
-    print(f"arrow_night build: places A {chains['A'][0]}.. and B {chains['B'][0]}.. ({a.n} qubits), steps {steps}; "
+    print(f"arrow_night build: places A {chains['A']} and B {chains['B']} ({a.n} qubits), steps {steps}; "
           f"middle states' largest probability difference {max(middle.values()):.1e}; {len(items)} circuits x "
           f"{a.shots} shots; formula {est['seconds_formula']} s, with the delays' term "
           f"{est['seconds_formula_plus_delays']} s; psf-os model {est['psf_os_model']} s")
@@ -93,6 +94,7 @@ def cmd_check(a):
         r = json.load(open(os.path.join(runs, f)))
         qc = qpy.load(open(os.path.join(runs, r["export"]["qpy"]), "rb"))[0]
         c = H.common_checks(qc, dev, r["chain"], r["cz_planned"])
+        c["avoided"] = N.avoided_check(qc, r.get("avoided_edges", []))
         small = N.on_chain(qc, r["chain"])
         if small is None:
             c["ideal"] = "FAIL an operation off the chain"

@@ -8,7 +8,7 @@ return. Starts: |0101...>, |1010...> (half the qubits in |1>, so relaxation towa
 count toward the start) and |00...0> (a copy whose return relaxation can raise). For each start a readout circuit
 (the start prepared and measured at once) sits in the same job.
 
-  build   DEV OUT [--n 12] [--steps 1,2,4,6,8] [--shots 4000] [--max-seconds S]
+  build   DEV OUT [--n 12] [--steps 1,2,4,6,8] [--edges SCORE.json] [--drop-top 0.25] [--shots 4000] [--max-seconds S]
   check   OUT DEV
   score   OUT
   fake    OUT [--seed N] [--lift NAME:X]   made-up counts (never a result); --lift adds X to one circuit's return
@@ -67,7 +67,10 @@ def cmd_build(a):
     dev = S.load_dev(a.dev)
     if os.path.exists(a.out):
         raise SystemExit(f"STOP: {a.out} exists")
-    chain = H.chain_of(dev, a.n)
+    bad, src = N.bad_edges_from(a.edges, a.drop_top)
+    chain = N.path_scan(dev, a.n, bad)
+    if chain is None:
+        raise SystemExit(f"STOP: no chain of {a.n} after the dropped edges")
     steps = [int(x) for x in a.steps.split(",")]
     items, answers = [], dict(one_over_2n=1 / 2 ** a.n, circuits={})
     for sname, bits in starts_of(a.n).items():
@@ -77,7 +80,8 @@ def cmd_build(a):
             pe = float(N.probs(N.on_chain(lq, chain))[int(bits, 2)])
             answers["circuits"][nm] = dict(p_exact=pe)
             items.append((nm, H.to_device(lq), dict(start=sname, start_bits=bits, steps=s, chain=chain,
-                                                    measured=chain, cz_planned=2 * s * (a.n - 1))))
+                                                    measured=chain, cz_planned=2 * s * (a.n - 1),
+                                                    avoided_edges=src.get("edges", []))))
     for s in steps:
         z = answers["circuits"][f"ret_zeros_s{s}"]["p_exact"]
         for sn in ("alt01", "alt10"):
@@ -87,9 +91,10 @@ def cmd_build(a):
     json.dump(answers, open(os.path.join(a.out, "answers.json"), "w"), indent=1)
     open(os.path.join(a.out, "answers.sha256"), "w").write(
         hashlib.sha256(open(os.path.join(a.out, "answers.json"), "rb").read()).hexdigest() + "\n")
-    est = H.assemble(dev, a.out, a.shots, len(items), dict(return_night=dict(steps=steps, chain=chain)),
+    est = H.assemble(dev, a.out, a.shots, len(items), dict(return_night=dict(steps=steps, chain=chain, edges=src)),
                      a.max_seconds)
-    print(f"return_night build: chain {chain[0]}..{chain[-1]} ({a.n} qubits), steps {steps}, {len(items)} circuits x "
+    print(f"return_night build: chain {chain} ({a.n} qubits; edges {src['source']} drop_top {src.get('drop_top')} "
+          f"dropped {src.get('dropped')}), steps {steps}, {len(items)} circuits x "
           f"{a.shots} shots; formula {est['seconds_formula']} s, with the delays' term "
           f"{est['seconds_formula_plus_delays']} s; psf-os model {est['psf_os_model']} s")
     return cmd_check(argparse.Namespace(out=a.out, dev=a.dev))
@@ -107,6 +112,7 @@ def cmd_check(a):
         r = json.load(open(os.path.join(runs, f)))
         qc = qpy.load(open(os.path.join(runs, r["export"]["qpy"]), "rb"))[0]
         c = H.common_checks(qc, dev, r["chain"], r["cz_planned"])
+        c["avoided"] = N.avoided_check(qc, r.get("avoided_edges", []))
         small = N.on_chain(qc, r["chain"])
         if small is None:
             c["as_answers"] = "FAIL an operation off the chain"
@@ -208,6 +214,8 @@ def main():
     b.add_argument("out")
     b.add_argument("--n", type=int, default=12)
     b.add_argument("--steps", default="1,2,4,6,8")
+    b.add_argument("--edges", default=None)
+    b.add_argument("--drop-top", type=float, default=0.25)
     b.add_argument("--shots", type=int, default=4000)
     b.add_argument("--max-seconds", type=float, default=120)
     c = sub.add_parser("check")

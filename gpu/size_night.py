@@ -77,15 +77,19 @@ def cmd_build(a):
     bad, src = N.bad_edges_from(a.edges, a.drop_top)
     sizes = [int(x) for x in a.sizes.split(",")]
     items, chains = [], {}
+    avoided = src.get("edges", [])
     for arr, top in (("A", False), ("B", True)):
+        # one path of the largest n per arrangement; the smaller n are its first n qubits (the same place)
+        full = N.path_scan(dev, sizes[-1], bad, from_top=top, avoid_qubits=set(chains.get(f"A{sizes[-1]}", []))
+                           if top else ())
+        if full is None:
+            raise SystemExit(f"STOP: no chain of {sizes[-1]} for arrangement {arr} (B shares no qubit with A) after "
+                             f"the dropped edges")
         for n in sizes:
-            ch = N.chain_scan(dev, n, bad, from_top=top, avoid_qubits=set(chains.get(f"A{n}", [])) if top else ())
-            if ch is None:
-                raise SystemExit(f"STOP: no chain of {n} for arrangement {arr} (B shares no qubit with A) after the "
-                                 f"dropped edges")
+            ch = full[:n]
             chains[f"{arr}{n}"] = ch
             cz = 2 * 2 * a.steps * (n - 1)
-            base = dict(arrangement=arr, n=n, chain=ch, measured=ch, steps=a.steps)
+            base = dict(arrangement=arr, n=n, chain=ch, measured=ch, steps=a.steps, avoided_edges=avoided)
             items.append((f"size_{arr}_n{n}_mirror", H.to_device(mirror(dev, ch, a.steps)),
                           dict(base, role="mirror", cz_planned=cz)))
             for ones in (0, 1):
@@ -95,12 +99,13 @@ def cmd_build(a):
         ch = chains[f"{arr}{n}"]
         items.append((f"size_{arr}_n{n}_blocks{b}", H.to_device(mirror(dev, ch, a.steps, block=b)),
                       dict(arrangement=arr, n=n, block=b, chain=ch, measured=ch, steps=a.steps, role="mirror_blocks",
+                           avoided_edges=avoided,
                            cz_planned=2 * 2 * a.steps * len(N.bonds_of(ch, b)))))
     H.write_records(dev, a.out, items, "size_night", DRAFT, a.shots)
     est = H.assemble(dev, a.out, a.shots, len(items),
                      dict(size_night=dict(sizes=sizes, steps=a.steps, chains=chains, edges=src)), a.max_seconds)
-    print(f"size_night build: sizes {sizes}, arrangements A {chains[f'A{sizes[-1]}'][0]}.. and B "
-          f"{chains[f'B{sizes[-1]}'][0]}..; edges {src}; {len(items)} circuits x {a.shots} shots; formula "
+    print(f"size_night build: sizes {sizes}, arrangement A {chains[f'A{sizes[-1]}']}, B {chains[f'B{sizes[-1]}']}; "
+          f"edges {src['source']} drop_top {src.get('drop_top')} dropped {src.get('dropped')}; {len(items)} circuits x {a.shots} shots; formula "
           f"{est['seconds_formula']} s, with the delays' term {est['seconds_formula_plus_delays']} s; psf-os model "
           f"{est['psf_os_model']} s")
     return cmd_check(argparse.Namespace(out=a.out, dev=a.dev))
@@ -117,6 +122,7 @@ def cmd_check(a):
         r = json.load(open(os.path.join(runs, f)))
         qc = qpy.load(open(os.path.join(runs, r["export"]["qpy"]), "rb"))[0]
         c = H.common_checks(qc, dev, r["chain"], r["cz_planned"])
+        c["avoided"] = N.avoided_check(qc, r.get("avoided_edges", []))
         small = N.on_chain(qc, r["chain"])
         want = (2 ** len(r["chain"]) - 1) if r["role"] == "readout1" else 0
         if small is None:

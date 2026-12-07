@@ -1,0 +1,17 @@
+# Home try-builds on the 2026-12-07 ibm_fez record (results/edge-scan-2026-12-07/fetch_in/ibm_fez/dev), --edges results/edge-scan-2026-12-07/edges/score.json --drop-top 0.25, 4 000 shots; psf-os e652257, qiskit 2.5.2
+## arrow
+arrow_night build: places A [50, 51, 52, 53, 54, 55, 59, 75, 74, 73, 79, 93] and B [155, 139, 135, 134, 133, 119, 113, 114, 115, 99, 95, 94] (12 qubits), steps [1, 2, 4]; middle states' largest probability difference 3.8e-17; 12 circuits x 4000 shots; formula 15.5 s, with the delays' term 15.5 s; psf-os model 16.4 s
+arrow_night check 12 of 12 PASS
+arrow_night check ALL PASS
+## return
+return_night build: chain [50, 51, 52, 53, 54, 55, 59, 75, 74, 73, 79, 93] (12 qubits; edges results/edge-scan-2026-12-07/edges/score.json drop_top 0.25 dropped 43), steps [1, 2, 4, 6, 8], 18 circuits x 4000 shots; formula 22.0 s, with the delays' term 22.0 s; psf-os model 23.1 s
+return_night check 18 of 18 PASS
+return_night check ALL PASS
+## size
+size_night build: sizes [4, 8, 12, 16], arrangement A [50, 51, 52, 53, 54, 55, 59, 75, 74, 73, 79, 93, 92, 91, 90, 89], B [155, 139, 135, 134, 133, 119, 113, 112, 111, 110, 109, 118, 129, 130, 131, 138]; edges results/edge-scan-2026-12-07/edges/score.json drop_top 0.25 dropped 43; 26 circuits x 4000 shots; formula 30.6 s, with the delays' term 30.6 s; psf-os model 32.0 s
+size_night check 26 of 26 PASS
+size_night check ALL PASS
+## the qubits seen beside the edge scan (57, 82, 20, 49, 149, 83) on any chain
+arrow qubits used 24 watch-list qubits on a chain: none
+return qubits used 12 watch-list qubits on a chain: none
+size qubits used 32 watch-list qubits on a chain: none

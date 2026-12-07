@@ -9,8 +9,10 @@ Read only of the device record's couplers, failed lists and instruction lengths;
     identical steps has U^T = U and U-dagger = conj(U): U|s> and U-dagger|s> give the same probabilities for any
     computational state s (checked numerically by same_probabilities). U-dagger is written out as the reversed
     sequence with every angle negated, not by Qiskit's inverse().
-  - chains: a run of n consecutive working qubits on working couplers, scanned from the bottom (arrangement A) or
-    from the top (arrangement B) of the qubit numbers, avoiding the edges dropped by an edge-scan score file.
+  - chains: path_scan, a simple path of n working qubits on working couplers (a chain that may bend; the owner's
+    decision of 2026-12-07 13:04 CET), searched from the bottom (arrangement A) or the top (arrangement B) of the
+    qubit numbers, avoiding the edges dropped by an edge-scan score file (bad_edges_from); avoided_check, no CZ on a
+    dropped edge. chain_scan (consecutive numbers only) is kept for the drafts' records.
   - length_dt: psf_os.compiled.schedule on the device record's instruction lengths.
   - the model numbers for "the existing theory": a global depolarising mix P = L P_exact + (1 - L) / 2^n with
     L = r^(2 N_cz), r the per-CZ retention of one end's <Z> read from the project's own split night of 2026-12-04
@@ -112,8 +114,8 @@ def bad_edges_from(score_file, drop_top):
     k = int(round(len(rows) * drop_top))
     bad = {tuple(sorted(int(x) for x in r["edge"].split("-"))) for r in rows[:k]}
     bad |= {tuple(sorted(int(x) for x in e.split("-"))) for e in sc.get("negative_at_kmax", [])}
-    return bad, dict(source=os.path.basename(os.path.dirname(os.path.abspath(score_file))), drop_top=drop_top,
-                     dropped=len(bad))
+    return bad, dict(source=os.path.relpath(os.path.abspath(score_file), ROOT), drop_top=drop_top, dropped=len(bad),
+                     edges=sorted([list(e) for e in bad]))
 
 
 def chain_scan(dev, n, bad=frozenset(), from_top=False, avoid_qubits=frozenset()):
@@ -129,6 +131,53 @@ def chain_scan(dev, n, bad=frozenset(), from_top=False, avoid_qubits=frozenset()
         if all(b in work and b not in bad for b in bonds):
             return qs
     return None
+
+
+def path_scan(dev, n, bad=frozenset(), from_top=False, avoid_qubits=frozenset(), limit=2_000_000):
+    """A chain that may bend: a simple path of n working qubits on working couplers not in bad, found by a depth-first
+    search in a fixed order, start qubits and neighbours upward (A) or both downward (B). The same record and the same
+    bad edges always give the same path. None when there is none; SystemExit when the search passes limit steps.
+    (Owner's decision 2026-12-07 13:04 CET: chains may bend, so that the avoided edges leave two places.)"""
+    failed = set(dev.failed_qubits) | set(avoid_qubits)
+    adj = {}
+    for a, b in dev.working_couplers():
+        e = tuple(sorted((a, b)))
+        if e in bad or a in failed or b in failed:
+            continue
+        adj.setdefault(a, set()).add(b)
+        adj.setdefault(b, set()).add(a)
+    order = sorted(adj, reverse=from_top)
+    steps = 0
+    for s in order:
+        stack = [(s, (s,))]
+        while stack:
+            v, p = stack.pop()
+            steps += 1
+            if steps > limit:
+                raise SystemExit(f"STOP: the path search passed {limit} steps")
+            if len(p) == n:
+                return list(p)
+            seen = set(p)
+            # pushed in reverse so that the first neighbour in the fixed order is tried first
+            for w in sorted(adj[v], reverse=not from_top):
+                if w not in seen:
+                    stack.append((w, p + (w,)))
+    return None
+
+
+def cz_pairs(qc):
+    """The qubit pairs that take a CZ in qc (sorted pairs)."""
+    out = set()
+    for x in qc.data:
+        if x.operation.name == "cz":
+            out.add(tuple(sorted(qc.find_bit(q).index for q in x.qubits)))
+    return out
+
+
+def avoided_check(qc, avoided):
+    """PASS when no CZ of qc acts on an avoided edge (avoided: a list of [a, b])."""
+    hit = sorted(cz_pairs(qc) & {tuple(sorted(e)) for e in avoided})
+    return "PASS" if not hit else f"FAIL CZ on avoided edges {hit[:4]}"
 
 
 def length_dt(qc, dev):

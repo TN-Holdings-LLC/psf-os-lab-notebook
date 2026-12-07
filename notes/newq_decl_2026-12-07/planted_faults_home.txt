@@ -1,0 +1,13 @@
+return_night.py ret_alt01_s2 drop_cz: FAIL as planted (FAIL ret_alt01_s2: cz_count FAIL 43 CZ, planned 44, as_answers FAIL 0.025944)
+return_night.py ret_alt01_s2 extra_x: FAIL as planted (FAIL ret_alt01_s2: as_answers FAIL 0.020764)
+return_night.py ret_zeros_s1 h_gate: FAIL as planted (FAIL ret_zeros_s1: gates FAIL ['h'], as_answers FAIL 0.327317)
+size_night.py size_A_n8_mirror drop_cz: FAIL as planted (FAIL size_A_n8_mirror: cz_count FAIL 55 CZ, planned 56, ideal FAIL P(ideal) 0.969154)
+size_night.py size_B_n12_mirror extra_x: FAIL as planted (FAIL size_B_n12_mirror: ideal FAIL P(ideal) 0.000000)
+size_night.py size_A_n4_mirror off_chain: FAIL as planted (FAIL size_A_n4_mirror: qubits FAIL [0], ideal FAIL an operation off the chain)
+arrow_night.py arrow_A_s2_B drop_cz: FAIL as planted (FAIL arrow_A_s2_B: cz_count FAIL 87 CZ, planned 88, ideal FAIL P(all 0) 0.969154, pair_gates FAIL {'rz': 684, 'sx': 368, 'cz': 88} against {'rz': 684,)
+arrow_night.py arrow_B_s1_F extra_x: FAIL as planted (FAIL arrow_B_s1_F: ideal FAIL P(all 0) 0.000000, pair_gates FAIL {'rz': 342, 'sx': 184, 'cz': 44, 'x': 1} against {'rz': 342, 'sx': 184, 'cz': 44}, pa)
+arrow_night.py arrow_A_s1_F two_x: FAIL as planted (FAIL arrow_A_s1_F: pair_gates FAIL {'x': 2, 'rz': 342, 'sx': 184, 'cz': 44} against {'rz': 342, 'sx': 184, 'cz': 44}, pair_length FAIL 1625 dt against)
+return_night.py ret_alt10_s4 avoided_cz: FAIL as planted (FAIL ret_alt10_s4: cz_count FAIL 90 CZ, planned 88, qubits FAIL [0, 1], avoided FAIL CZ on avoided edges [(0, 1)], as_answers FAIL an operation off th)
+size_night.py size_B_n16_blocks4 avoided_cz: FAIL as planted (FAIL size_B_n16_blocks4: cz_count FAIL 98 CZ, planned 96, qubits FAIL [0, 1], avoided FAIL CZ on avoided edges [(0, 1)], ideal FAIL an operation off t)
+arrow_night.py arrow_B_s4_F avoided_cz: FAIL as planted (FAIL arrow_B_s4_F: cz_count FAIL 178 CZ, planned 176, qubits FAIL [0, 1], avoided FAIL CZ on avoided edges [(0, 1)], ideal FAIL an operation off the c)
+planted faults: all caught
