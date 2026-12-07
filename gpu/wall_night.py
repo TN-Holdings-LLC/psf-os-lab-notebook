@@ -10,7 +10,7 @@ measured. M(t), the magnetisation carried across the wall, is the number of 1s i
 the wall spreads in proportion to t (ballistic); with them, the spread can slow toward sqrt(t) (diffusive, the regime
 of Ohm's law). At readable depths only the start may show; the question is at which depth the two chains differ.
 
-  build   DEV OUT [--n 12] [--steps 1,2,3,4] [--jdt 1/4] [--delta 1] [--shots 4000] [--max-seconds S]
+  build   DEV OUT [--n 12] [--steps 1,2,3] [--jdt 1/4] [--delta 1] [--shots 4000] [--max-seconds S]
   check   OUT DEV
   score   OUT
   fake    OUT [--seed N]
@@ -205,7 +205,7 @@ def main():
     b.add_argument("dev")
     b.add_argument("out")
     b.add_argument("--n", type=int, default=12)
-    b.add_argument("--steps", default="1,2,3,4")
+    b.add_argument("--steps", default="1,2,3")
     b.add_argument("--jdt", default="1/4", help="J dt in units of pi")
     b.add_argument("--delta", type=float, default=1.0)
     b.add_argument("--shots", type=int, default=4000)

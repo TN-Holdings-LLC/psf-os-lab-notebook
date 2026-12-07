@@ -8,7 +8,7 @@ U(t), barrier, R(eps) on qubit j, barrier, U(t)-dagger, measure every qubit of t
 (a Loschmidt echo, a relative of out-of-time-order correlators). U(t) is t layers of: rx(a_i) and rz(b_i) on every
 qubit (fixed angles, seed 20261207), CZ on the even bonds, CZ on the odd bonds. The chain is hyp_common.chain_of.
 
-  build   DEV OUT [--n 12] [--depths 1,3] [--eps 0,1/32,1/16,1/8,1/4] [--axes rz,rx] [--places end,middle]
+  build   DEV OUT [--n 12] [--depths 1,3] [--eps 0,1/32,1/16,1/8,1/4,1/2,1] [--axes rz,rx] [--places end,middle]
           [--shots 2000] [--max-seconds S]       eps are in units of pi
   check   OUT DEV
   score   OUT                                   the words below, from OUT/job/raw_counts.json and OUT/answers.json
@@ -230,7 +230,7 @@ def main():
     b.add_argument("out")
     b.add_argument("--n", type=int, default=12)
     b.add_argument("--depths", default="1,3")
-    b.add_argument("--eps", default="0,1/32,1/16,1/8,1/4")
+    b.add_argument("--eps", default="0,1/32,1/16,1/8,1/4,1/2,1")
     b.add_argument("--axes", default="rz,rx")
     b.add_argument("--places", default="end,middle")
     b.add_argument("--shots", type=int, default=2000)
