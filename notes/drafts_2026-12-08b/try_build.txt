@@ -1,0 +1,74 @@
+# Drafts of 2026-12-08 b: the edge scan again, and does avoiding pay (workplace)
+# qiskit 2.6.2, qiskit-aer 0.18.4, psf-os 0.3.3; records results/edge-scan-2026-12-07/fetch_in/ibm_fez/dev and results/edge-scan-2026-12-07/fetch_in/ibm_kingston/dev
+# Made-up counts are never a result.
+
+## B. edge scan, ibm_fez (gpu/edge_scan.py unchanged)
+edge_scan build: 173 edges in 5 groups (spacing 1), k = [0, 4, 16]: 15 circuits x 4000 shots; formula 18.7 s, with the delays' term 18.8 s; psf-os model 19.8 s
+edge_scan check: 15 of 15 PASS; every working edge once per k: True
+edge_scan check ALL PASS
+
+## B. edge scan, ibm_kingston
+edge_scan build: 167 edges in 5 groups (spacing 1), k = [0, 4, 16]: 15 circuits x 4000 shots; formula 18.7 s, with the delays' term 18.8 s; psf-os model 19.8 s
+edge_scan check: 15 of 15 PASS; every working edge once per k: True
+edge_scan check ALL PASS
+
+## B. dry run: made-up fez scan read against the 2026-12-07 scan
+edge_scan fake: made-up counts written; the edge made to go negative is 0-1
+edge_scan score: 173 edges, k = 0 against k = 16; FALLS WITH CZ on 144; beside, NEGATIVE AT K on 1: ['0-1']
+edge_repeat: 173 edges scored on both nights (173 earlier, 173 later)
+  ER-1 63-64: later NO FALL SEEN, d +0.013
+  ER-1 102-103: later FALLS WITH CZ, d +0.037
+  ER-1 27-28: later FALLS WITH CZ, d +0.063
+  ER-2: 13 of the earlier top 43 are in the later top 43: p 0.302 (SE 0.070); t 0.4: NOT DECIDED; t 0.5: DOES NOT STAY; t 0.6: DOES NOT STAY; beside, against chance 0.25: NOT DECIDED
+  beside: qubits below 0.5 at k = 0: earlier [20, 49, 57, 82, 149], later [], both []
+
+## B. the 2026-12-07 scan read against itself
+edge_repeat: 173 edges scored on both nights (173 earlier, 173 later)
+  ER-1 63-64: later FALLS WITH CZ, d +1.218
+  ER-1 102-103: later FALLS WITH CZ, d +1.112
+  ER-1 27-28: later FALLS WITH CZ, d +1.067
+  ER-2: 43 of the earlier top 43 are in the later top 43: p 1.000 (SE 0.000); t 0.4: STAYS; t 0.5: STAYS; t 0.6: STAYS; beside, against chance 0.25: STAYS
+  beside: qubits below 0.5 at k = 0: earlier [20, 49, 57, 82, 149], later [20, 49, 57, 82, 149], both [20, 49, 57, 82, 149]
+
+## B. kingston: made-up scan, then its avoid list
+edge_scan fake: made-up counts written; the edge made to go negative is 0-1
+edge_scan score: 167 edges, k = 0 against k = 16; FALLS WITH CZ on 137; beside, NEGATIVE AT K on 1: ['0-1']
+avoid_edges: 42 of 167 scored edges avoided; (a) 1, (b) 42, (c) 0 (an edge may carry more than one reason); low qubits []
+
+## C. avoid_pays, ibm_fez, the 2026-12-07 list, reasons a,b
+avoid_pays build: G [50, 60, 90].., W [40, 60, 3].. (listed bonds per W chain [6, 5, 4]); 18 circuits x 4000 shots; formula 22.0 s, with the delays' term 22.0 s; psf-os model 23.1 s
+avoid_pays model (from results/edge-scan-2026-12-07/edges/score.json): m(G) [0.99, 0.991, 0.984], m(W) [0.899, 0.868, 0.851], D +0.116
+avoid_pays check 18 of 18 PASS
+avoid_pays check ALL PASS
+
+## C. the same with reasons a,b,c
+avoid_pays build: G [50, 64, 94].., W [40, 60, 144].. (listed bonds per W chain [6, 5, 5]); 18 circuits x 4000 shots; formula 22.0 s, with the delays' term 22.0 s; psf-os model 23.1 s
+avoid_pays model (from results/edge-scan-2026-12-07/edges/score.json): m(G) [0.99, 0.986, 0.981], m(W) [0.899, 0.868, 0.936], D +0.084
+avoid_pays check 18 of 18 PASS
+avoid_pays check ALL PASS
+
+## C. kingston with the made-up kingston list
+avoid_pays build: G [3, 30, 60].., W [20, 60, 0].. (listed bonds per W chain [3, 3, 2]); 18 circuits x 4000 shots; formula 22.0 s, with the delays' term 22.0 s; psf-os model 23.1 s
+avoid_pays check 18 of 18 PASS
+avoid_pays check ALL PASS
+
+## C. dry run: the same made-up return everywhere
+avoid_pays fake: made-up counts written (W loss 0.0)
+avoid_pays score: interior qubits' return on the mirror, G against W (2 SE)
+  G0 50..: m 0.9707 (0.0008), P(all 0) 0.7005, listed bonds 0
+  G1 60..: m 0.9699 (0.0009), P(all 0) 0.6883, listed bonds 0
+  G2 90..: m 0.9688 (0.0009), P(all 0) 0.6877, listed bonds 0
+  W0 40..: m 0.9710 (0.0008), P(all 0) 0.7010, listed bonds 6
+  W1 60..: m 0.9707 (0.0008), P(all 0) 0.6930, listed bonds 5
+  W2 3..: m 0.9709 (0.0008), P(all 0) 0.7065, listed bonds 4
+  D = m(G) - m(W) = 0.9698 - 0.9709 = -0.0011 (SE 0.0007): NO DIFFERENCE SEEN; beside, the model's D +0.1159
+
+## C. dry run: W lowered by 0.03
+avoid_pays fake: made-up counts written (W loss 0.03)
+  D = m(G) - m(W) = 0.9698 - 0.9413 = +0.0285 (SE 0.0008): G KEEPS MORE; beside, the model's D +0.1159
+
+## C. planted faults
+avoid_pays pays_G0_mirror cz_on_listed: FAIL as planted (FAIL pays_G0_mirror: cz_count FAIL 90 CZ, planned 88, qubits FAIL [0, 1], ideal FAIL an operation off the chain, listed FAIL CZ on avoided edges [(0, 1)])
+avoid_pays pays_W1_mirror drop_cz: FAIL as planted (FAIL pays_W1_mirror: cz_count FAIL 87 CZ, planned 88, ideal FAIL P(ideal) 0.969154)
+avoid_pays pays_G2_ro1 extra_x: FAIL as planted (FAIL pays_G2_ro1: ideal FAIL P(ideal) 0.000000)
+planted faults: all caught
