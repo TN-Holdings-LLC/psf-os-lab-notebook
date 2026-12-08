@@ -48,12 +48,13 @@ def avoid_list(path, reasons="a,b,c"):
                      note_c=doc.get("note_c"), avoided=sorted([list(e) for e in bad]))
 
 
-def chain_avoiding(dev, n, bad):
+def chain_avoiding(dev, n, bad, start=0):
     """chain_of's rule (the first run of n consecutive working qubits on working couplers, scanning upward) with no
-    bond on an avoided edge. chain_of itself is unchanged."""
+    bond on an avoided edge, the scan beginning at qubit start (default 0; the owner's decision of 2026-12-08 puts the
+    wall and echo at 84..95 with start 84). chain_of itself is unchanged."""
     fail = set(dev.failed_qubits)
     work = dev.working_couplers()
-    for q in range(dev.num_qubits - n + 1):
+    for q in range(start, dev.num_qubits - n + 1):
         qs = list(range(q, q + n))
         if any(x in fail for x in qs):
             continue

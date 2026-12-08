@@ -6,11 +6,9 @@ paper 12 and only the records' numbers; no new claim. Every number in the text c
 are quoted as declared; observations outside the declared words are written "beside, not declared"; guesses are
 written "guess, not measured". No ranking of methods or vendors, and no philosophy.
 
-## Working titles (three to choose from)
+## Title (the owner's decision, 2026-12-08)
 
-1. Where the Loss Sits: A User-Side Diagnosis on IBM Heron Without the Calibration Map (home's working title)
-2. Waits, Couplers and One Edge: Declared Device Tests That Locate a Loss on ibm_fez
-3. From a Mirror's Low Values to One Coupler: Three Declared Nights on IBM Heron
+Where the Loss Sits: A User-Side Diagnosis on IBM Heron Without the Calibration Map
 
 ## 1. Introduction
 
@@ -67,20 +65,36 @@ written "guess, not measured". No ranking of methods or vendors, and no philosop
 
 ## 6. The three questions (declared 2026-12-07; not run yet) [results pending]
 
-- Arrow (`prereg/arrow_night_2026-12-07.md`), return R-1 (`prereg/return_night_2026-12-07.md`), size S-1
-  (`prereg/size_night_2026-12-07.md`). Placement avoids (a) and (b) only. The section's place only.
+Placement avoids reasons (a) and (b) of the 2026-12-07 list only; chains may bend (`newq_common.path_scan`). Order of
+nights: arrow, then return, then size.
 
-## 7. Two follow-up tests (drafts of 2026-12-08 b; not run yet) [results pending]
+- Arrow (`prereg/arrow_night_2026-12-07.md`): "forward, then back" against "back, then forward" on a real
+  Hamiltonian. No prediction: the owner named no bet; both sides' numbers stand as written in the declaration.
+- Return (`prereg/return_night_2026-12-07.md`): **R-1: at s = 2, |0101...> or |1010...> (one of them or both) reads
+  ABOVE THE EXACT** (the existing theory's model gives 0.087 to 0.133 against P_exact 0.157).
+- Size (`prereg/size_night_2026-12-07.md`): **S-1: at n = 16, MORE LOSS AT LARGER n in both arrangements, and SAME PER
+  QUBIT for the blocks circuit in both arrangements.**
+- [results: words, numbers, and whether R-1 and S-1 held]
 
-- The edge scan again (`prereg/drafts-2026-12-08b/edge_scan_repeat.md`): do the same edges stay bad from night to
-  night, and kingston's own list.
-- Does avoiding pay (`prereg/drafts-2026-12-08b/avoid_pays.md`): the same circuit on chains that avoid the listed edges
-  and on chains that run through them, in one job, the list taken from an earlier night.
+## 7. Two follow-up tests (drafts of 2026-12-08 b; not declared yet) [results pending]
+
+Order: after the three questions; the repeat scan first, "does avoiding pay" after it (it is placed from that night's
+fez list and does not run if that scan did not).
+
+- The edge scan again (`prereg/drafts-2026-12-08b/edge_scan_repeat.md`), ibm_fez and ibm_kingston on one night as two
+  jobs. **ER-1: 27-28, 63-64 and 102-103 are all three in the new night's top quarter by d.** **ER-2: at least half
+  of the 2026-12-07 top quarter (43 edges) is in the new top quarter** (p against 0.5, plain or with 2 SE: to be
+  named at the declaration). Kingston: no prediction; its avoid list.
+- Does avoiding pay (`prereg/drafts-2026-12-08b/avoid_pays.md`): G (avoiding reasons a, b, c) against W (through at
+  least 2 listed edges), three 12-qubit chains each, one job. **AP-1: G KEEPS MORE**; the model's D beside.
+- [results]
 
 ## 8. Limits
 
 - One device (ibm_fez) for the three nights; one night each; the qubits 101 to 104 and their couplers in the first two.
 - d mixes an edge's two ends (82-83); the scan reads an edge's own CZ on an idle background, not in a user's circuit.
+- Quartiles of d are the values at positions int(p x (173 - 1)) of the sorted d; with 173 edges, linear interpolation
+  and the nearest rank give the same values (the workplace VS, return 31), but another edge count need not.
 - No calibration number was read, so nothing is compared with IBM's columns here.
 
 ## Tables and figures (what each shows, and from where)

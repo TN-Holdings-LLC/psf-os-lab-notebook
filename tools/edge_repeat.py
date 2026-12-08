@@ -5,13 +5,15 @@ usage: python tools/edge_repeat.py score EARLIER_EDGES_DIR LATER_EDGES_DIR [--sh
 
 ("score": it needs the later night's counts, so a dry run of the device procedure (tools/procedure_dry.py) skips
 it as it skips the other score lines.) Both folders are edge_scan.py outputs (score.json, runs/, job/raw_counts.json). Only edges scored on both nights count.
-  - ER-1: each edge NEGATIVE AT K on the earlier night, with its word on the later night (FALLS WITH CZ or not).
+  - ER-1: each edge NEGATIVE AT K on the earlier night, with its word on the later night (FALLS WITH CZ or not); and
+    ER-1 as chosen by the owner (2026-12-08, case c): HOLDS when every such edge is in the later night's top share by d.
   - ER-2: T = the earlier night's top share of the common edges by d (round(share x common) edges, the rule of
     tools/avoid_edges.py); k = how many of T are in the later night's top share of the same common edges.
     p = k / |T|, SE = sqrt(p (1 - p) / |T|) (binomial over the |T| edges; it treats them as independent, which they are
     not quite: they share qubits). By chance alone p would be about the share (0.25). Printed for every threshold t of
     --thresholds: "STAYS" when p - t > 2 SE, "DOES NOT STAY" when t - p > 2 SE, "NOT DECIDED" otherwise (the owner
-    picks one t before the data); beside, the same against chance.
+    picks one t before the data); beside, the same against chance. At the owner's threshold 0.5 two readings are
+    printed, "plain" (p >= 0.5) and "with 2 SE" (p - 2 SE >= 0.5), for the declaration to name one.
   - Beside, no word: the qubits whose mean <Z> at k = 0 is below --z0-below on each night, and the ones on both.
 No calibration number is read. Author: The Architect (workplace, 2026-12-08; home's instruction b, item B).
 """
@@ -66,15 +68,25 @@ def main(a):
     k = int(round(len(common) * a.share))
     top1 = set(sorted(common, key=lambda e: -r1[e]["d"])[:k])
     top2 = set(sorted(common, key=lambda e: -r2[e]["d"])[:k])
+    # ER-1 as the owner chose it (2026-12-08, case c): every earlier NEGATIVE AT K edge in the later top share
+    in_top = {e: (e in top2) for e in er1}
+    out["ER1_c"] = dict(in_later_top=in_top, word="HOLDS" if er1 and all(in_top.values()) else "FAILS")
+    lines.append("  ER-1 (c, all in the later top share): " + ", ".join(f"{e} {'in' if v else 'not in'}"
+                                                                      for e, v in in_top.items())
+                 + f": {out['ER1_c']['word']}")
     hit = len(top1 & top2)
     p = hit / k
     se = math.sqrt(p * (1 - p) / k)
     thr = [float(x) for x in a.thresholds.split(",")]
     out["ER2"] = dict(top=k, kept=hit, p=p, se=se, words={str(t): word(p, se, t) for t in thr},
-                      against_chance=word(p, se, a.share), kept_edges=sorted(top1 & top2))
+                      against_chance=word(p, se, a.share), kept_edges=sorted(top1 & top2),
+                      at_0_5=dict(plain="HOLDS" if p >= 0.5 else "FAILS",
+                                  two_se="HOLDS" if p - 2 * se >= 0.5 else "FAILS"))
     lines.append(f"  ER-2: {hit} of the earlier top {k} are in the later top {k}: p {p:.3f} (SE {se:.3f}); "
                  + "; ".join(f"t {t}: {word(p, se, t)}" for t in thr) + f"; beside, against chance {a.share}: "
                  f"{word(p, se, a.share)}")
+    lines.append(f"  ER-2 at the owner's threshold 0.5: plain (p >= 0.5) {out['ER2']['at_0_5']['plain']}; "
+                 f"with 2 SE (p - 2 SE >= 0.5) {out['ER2']['at_0_5']['two_se']}")
     l1, l2 = low_qubits(a.earlier, a.z0_below), low_qubits(a.later, a.z0_below)
     out["beside_low_qubits"] = dict(earlier=l1, later=l2, both=sorted(set(l1) & set(l2)))
     lines.append(f"  beside: qubits below {a.z0_below} at k = 0: earlier {l1}, later {l2}, both {sorted(set(l1) & set(l2))}")

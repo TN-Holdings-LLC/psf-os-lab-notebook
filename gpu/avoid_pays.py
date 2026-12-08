@@ -16,7 +16,7 @@ output; the same job's own scan cannot place it), never by hand:
     taken, and only if it has at least --min-listed listed bonds.
   - A qubit may be in a G chain and in a W chain (they are separate circuits); within one arm no qubit is shared.
 
-  build   DEV OUT --list AVOID.json [--reasons a,b] [--n 12] [--steps 2] [--per-arm 3] [--min-listed 2]
+  build   DEV OUT --list AVOID.json [--reasons a,b,c] [--n 12] [--steps 2] [--per-arm 3] [--min-listed 2]
           [--shots 4000] [--max-seconds S]
   check   OUT DEV        also: no CZ of a G circuit on a listed edge; every W circuit has at least --min-listed CZ
                          bonds on listed edges
@@ -27,12 +27,13 @@ The reading (fixed before the data; binomial SEs, 2 SE):
   - m(chain) = the mean over the chain's interior qubits (two neighbours on the chain) of P(the qubit reads 0) on its
     mirror; m(arm) = the mean of its chains' m. D = m(G) - m(W), SE the chains' SEs in quadrature (different qubits,
     so not paired). **G KEEPS MORE** when D > 2 SE; **W KEEPS MORE** when D < -2 SE; **NO DIFFERENCE SEEN** otherwise.
-  - beside, no word: P(all read 0) per chain; the listed bonds each W chain runs through; the readout pair's interior
-    mean per chain; the model's D (below).
+  - beside, no word: P(all read 0) per chain; the listed bonds each W chain runs through; the list's low qubits
+    (reason c) each chain holds, so that a W chain's loss from its edges and from a qubit already low at k = 0 can be
+    read apart (the workplace VS's suggestion, return 31); the readout pair's interior mean per chain; the model's D.
   - the model (the existing view as a number before the data): each interior qubit's <Z> after the mirror is
     1 - sum over its two bonds of (CZ count on the bond) x d_e / 16, with d_e the earlier scan's d of that edge
     (a straight line through k = 0 and k = 16, floored at -1); P(0) = (1 + <Z>) / 2. It ignores single-qubit errors
-    and readout, which G and W share in kind; the scan file is the score.json next to the list.
+    and readout, which G and W share in kind; the scan file is the score.json next to the list, or in edges/ beside it.
 """
 import argparse
 import json
@@ -130,7 +131,11 @@ def cmd_build(a):
     lst = json.load(open(a.list))
     want = set(a.reasons.split(","))
     listed = {tuple(sorted(e["qubits"])) for e in lst["edges"] if want & set(e["reasons"])}
-    scan = os.path.join(os.path.dirname(os.path.abspath(a.list)), "edges", "score.json")
+    # the scan the list was made from: score.json next to the list (a night's edges/avoid_edges.json), else in edges/
+    # beside it (results/edge-scan-2026-12-07/avoid_edges.json)
+    here = os.path.dirname(os.path.abspath(a.list))
+    scan = next((p for p in (os.path.join(here, "score.json"), os.path.join(here, "edges", "score.json"))
+                 if os.path.exists(p)), os.path.join(here, "score.json"))
     d_of = {}
     if os.path.exists(scan):
         d_of = {tuple(sorted(int(x) for x in r["edge"].split("-"))): r["d"] for r in json.load(open(scan))["rows"]}
@@ -140,6 +145,7 @@ def cmd_build(a):
     for arm, chains in (("G", G), ("W", W)):
         for i, ch in enumerate(chains):
             lb = sorted([list(b) for b in bonds(ch) if b in listed])
+            lowq = sorted(set(ch) & set(lst.get("low_qubits", [])))
             base = dict(arm=arm, index=i, n=a.n, steps=a.steps, chain=ch, measured=ch, listed_bonds=lb,
                         listed=sorted([list(e) for e in listed]) if arm == "G" else [], min_listed=a.min_listed)
             items.append((f"pays_{arm}{i}_mirror", H.to_device(mirror(dev, ch, a.steps)),
@@ -147,7 +153,8 @@ def cmd_build(a):
             for ones in (0, 1):
                 items.append((f"pays_{arm}{i}_ro{ones}", H.to_device(readout(dev, ch, ones)),
                               dict(base, role=f"readout{ones}", cz_planned=0)))
-            info[f"{arm}{i}"] = dict(chain=ch, listed_bonds=lb, model_m=model_m(ch, a.steps, d_of) if d_of else None)
+            info[f"{arm}{i}"] = dict(chain=ch, listed_bonds=lb, low_qubits=lowq,
+                                     model_m=model_m(ch, a.steps, d_of) if d_of else None)
     H.write_records(dev, a.out, items, "avoid_pays", DRAFT, a.shots)
     src = dict(list=os.path.relpath(os.path.abspath(a.list), os.path.dirname(HERE)), reasons=sorted(want),
                scan=os.path.relpath(scan, os.path.dirname(HERE)) if d_of else None)
@@ -157,7 +164,8 @@ def cmd_build(a):
     model = dict(G=mg, W=mw, D=(sum(mg) / len(mg) - sum(mw) / len(mw)) if d_of else None)
     json.dump(dict(source=src, chains=info, model=model), open(os.path.join(a.out, "placement.json"), "w"), indent=1)
     print(f"avoid_pays build: G {[c[0] for c in G]}.., W {[c[0] for c in W]}.. (listed bonds per W chain "
-          f"{[len(info[f'W{i}']['listed_bonds']) for i in range(a.per_arm)]}); {len(items)} circuits x {a.shots} shots; "
+          f"{[len(info[f'W{i}']['listed_bonds']) for i in range(a.per_arm)]}; low qubits per chain "
+          f"{ {k: v['low_qubits'] for k, v in info.items() if v['low_qubits']} }); {len(items)} circuits x {a.shots} shots; "
           f"formula {est['seconds_formula']} s, with the delays' term {est['seconds_formula_plus_delays']} s; "
           f"psf-os model {est['psf_os_model']} s")
     if d_of:
@@ -229,10 +237,11 @@ def cmd_score(a):
         for ones in (0, 1):
             rn = f"pays_{r['arm']}{r['index']}_ro{ones}"
             ro[ones] = sum(_p_bit(cnt[rn], k, "1" if ones else "0")[0] for k in k_in) / len(ps)
+        lowq = place["chains"][f"{r['arm']}{r['index']}"].get("low_qubits", [])
         per[f"{r['arm']}{r['index']}"] = dict(arm=r["arm"], m=m, se=se, p_all=p_all, readout_interior=ro,
-                                              listed_bonds=r["listed_bonds"])
+                                              listed_bonds=r["listed_bonds"], low_qubits=lowq)
         lines.append(f"  {r['arm']}{r['index']} {r['chain'][0]}..: m {m:.4f} ({se:.4f}), P(all 0) {p_all:.4f}, "
-                     f"listed bonds {len(r['listed_bonds'])}")
+                     f"listed bonds {len(r['listed_bonds'])}, low qubits {lowq}")
     arm = {}
     for x in ("G", "W"):
         v = [p for p in per.values() if p["arm"] == x]
@@ -271,7 +280,7 @@ def main():
     b.add_argument("dev")
     b.add_argument("out")
     b.add_argument("--list", required=True)
-    b.add_argument("--reasons", default="a,b")
+    b.add_argument("--reasons", default="a,b,c")  # the owner's decision of 2026-12-08: G and W by a, b and c
     b.add_argument("--n", type=int, default=12)
     b.add_argument("--steps", type=int, default=2)
     b.add_argument("--per-arm", type=int, default=3)

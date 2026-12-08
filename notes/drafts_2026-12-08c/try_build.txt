@@ -1,0 +1,105 @@
+# Drafts with the owner's decisions of 2026-12-08 written in (workplace, instruction c)
+# qiskit 2.6.2, qiskit-aer 0.18.4, psf-os 0.3.3; records results/edge-scan-2026-12-07/fetch_in/ibm_fez/dev and results/edge-scan-2026-12-07/fetch_in/ibm_kingston/dev; made-up counts are never a result
+
+## 1. the edge scan again: fez and kingston builds (gpu/edge_scan.py unchanged)
+edge_scan build: 173 edges in 5 groups (spacing 1), k = [0, 4, 16]: 15 circuits x 4000 shots; formula 18.7 s, with the delays' term 18.8 s; psf-os model 19.8 s
+edge_scan check: 15 of 15 PASS; every working edge once per k: True
+edge_scan check ALL PASS
+edge_scan build: 167 edges in 5 groups (spacing 1), k = [0, 4, 16]: 15 circuits x 4000 shots; formula 18.7 s, with the delays' term 18.8 s; psf-os model 19.8 s
+edge_scan check: 15 of 15 PASS; every working edge once per k: True
+edge_scan check ALL PASS
+
+## 1. dry run: made-up fez scan against 2026-12-07
+edge_scan fake: made-up counts written; the edge made to go negative is 0-1
+edge_scan score: 173 edges, k = 0 against k = 16; FALLS WITH CZ on 144; beside, NEGATIVE AT K on 1: ['0-1']
+edge_repeat: 173 edges scored on both nights (173 earlier, 173 later)
+  ER-1 63-64: later NO FALL SEEN, d +0.013
+  ER-1 102-103: later FALLS WITH CZ, d +0.037
+  ER-1 27-28: later FALLS WITH CZ, d +0.063
+  ER-1 (c, all in the later top share): 63-64 not in, 102-103 not in, 27-28 not in: FAILS
+  ER-2: 13 of the earlier top 43 are in the later top 43: p 0.302 (SE 0.070); t 0.4: NOT DECIDED; t 0.5: DOES NOT STAY; t 0.6: DOES NOT STAY; beside, against chance 0.25: NOT DECIDED
+  ER-2 at the owner's threshold 0.5: plain (p >= 0.5) FAILS; with 2 SE (p - 2 SE >= 0.5) FAILS
+  beside: qubits below 0.5 at k = 0: earlier [20, 49, 57, 82, 149], later [], both []
+
+## 1. 2026-12-07 against itself
+edge_repeat: 173 edges scored on both nights (173 earlier, 173 later)
+  ER-1 63-64: later FALLS WITH CZ, d +1.218
+  ER-1 102-103: later FALLS WITH CZ, d +1.112
+  ER-1 27-28: later FALLS WITH CZ, d +1.067
+  ER-1 (c, all in the later top share): 63-64 in, 102-103 in, 27-28 in: HOLDS
+  ER-2: 43 of the earlier top 43 are in the later top 43: p 1.000 (SE 0.000); t 0.4: STAYS; t 0.5: STAYS; t 0.6: STAYS; beside, against chance 0.25: STAYS
+  ER-2 at the owner's threshold 0.5: plain (p >= 0.5) HOLDS; with 2 SE (p - 2 SE >= 0.5) HOLDS
+  beside: qubits below 0.5 at k = 0: earlier [20, 49, 57, 82, 149], later [20, 49, 57, 82, 149], both [20, 49, 57, 82, 149]
+
+## 1. the night's lists from the made-up scans
+avoid_edges: 43 of 173 scored edges avoided; (a) 1, (b) 43, (c) 0 (an edge may carry more than one reason); low qubits []
+edge_scan fake: made-up counts written; the edge made to go negative is 0-1
+edge_scan score: 167 edges, k = 0 against k = 16; FALLS WITH CZ on 137; beside, NEGATIVE AT K on 1: ['0-1']
+avoid_edges: 42 of 167 scored edges avoided; (a) 1, (b) 42, (c) 0 (an edge may carry more than one reason); low qubits []
+
+## 2. avoid_pays try-build (2026-12-07 list, reasons a,b,c; not the night's chains)
+avoid_pays build: G [50, 64, 94].., W [40, 60, 144].. (listed bonds per W chain [6, 5, 5]; low qubits per chain {'W0': [49], 'W2': [149]}); 18 circuits x 4000 shots; formula 22.0 s, with the delays' term 22.0 s; psf-os model 23.1 s
+avoid_pays model (from results/edge-scan-2026-12-07/edges/score.json): m(G) [0.99, 0.986, 0.981], m(W) [0.899, 0.868, 0.936], D +0.084
+avoid_pays check 18 of 18 PASS
+avoid_pays check ALL PASS
+
+## 2. avoid_pays with a made-up repeat night's list (the list beside its score.json, as the night will have it)
+avoid_pays build: G [3, 38, 73].., W [140, 42, 120].. (listed bonds per W chain [6, 4, 4]; low qubits per chain {}); 18 circuits x 4000 shots; formula 22.0 s, with the delays' term 22.0 s; psf-os model 23.1 s
+avoid_pays model (from ../../../..OUT/fez/score.json): m(G) [0.985, 0.98, 0.987], m(W) [0.974, 0.978, 0.976], D +0.008
+avoid_pays check 18 of 18 PASS
+avoid_pays check ALL PASS
+
+## 2. kingston with the made-up kingston list
+avoid_pays build: G [3, 30, 60].., W [20, 60, 0].. (listed bonds per W chain [3, 3, 2]; low qubits per chain {}); 18 circuits x 4000 shots; formula 22.0 s, with the delays' term 22.0 s; psf-os model 23.1 s
+avoid_pays model (from ../../../..OUT/king/score.json): m(G) [0.985, 0.984, 0.982], m(W) [0.982, 0.979, 0.955], D +0.012
+avoid_pays check 18 of 18 PASS
+avoid_pays check ALL PASS
+
+## 2. dry runs of score
+avoid_pays fake: made-up counts written (W loss 0.0)
+avoid_pays score: interior qubits' return on the mirror, G against W (2 SE)
+  G0 50..: m 0.9707 (0.0008), P(all 0) 0.7005, listed bonds 0, low qubits []
+  G1 64..: m 0.9699 (0.0009), P(all 0) 0.6883, listed bonds 0, low qubits []
+  G2 94..: m 0.9688 (0.0009), P(all 0) 0.6877, listed bonds 0, low qubits []
+  W0 40..: m 0.9710 (0.0008), P(all 0) 0.7010, listed bonds 6, low qubits [49]
+  W1 60..: m 0.9707 (0.0008), P(all 0) 0.6930, listed bonds 5, low qubits []
+  W2 144..: m 0.9709 (0.0008), P(all 0) 0.7065, listed bonds 5, low qubits [149]
+  D = m(G) - m(W) = 0.9698 - 0.9709 = -0.0011 (SE 0.0007): NO DIFFERENCE SEEN; beside, the model's D +0.0845
+avoid_pays fake: made-up counts written (W loss 0.03)
+  D = m(G) - m(W) = 0.9698 - 0.9413 = +0.0285 (SE 0.0008): G KEEPS MORE; beside, the model's D +0.0845
+
+## 2. planted faults
+avoid_pays pays_G0_mirror cz_on_listed: FAIL as planted (FAIL pays_G0_mirror: cz_count FAIL 90 CZ, planned 88, qubits FAIL [0, 1], ideal FAIL an operation off the chain, listed FAIL CZ on avoided edges [(0, 1)])
+avoid_pays pays_W1_mirror drop_cz: FAIL as planted (FAIL pays_W1_mirror: cz_count FAIL 87 CZ, planned 88, ideal FAIL P(ideal) 0.969154)
+avoid_pays pays_G2_ro1 extra_x: FAIL as planted (FAIL pays_G2_ro1: ideal FAIL P(ideal) 0.000000)
+planted faults: all caught
+
+## 3. wall (wall and echo --start-at 84)
+wall_night build: chain 84..95 (12 qubits), steps [1, 2, 3], J dt 0.7854, Delta 1.0; 6 circuits x 4000 shots; CZ {'wall_xx_t1': 44, 'wall_xxz_t1': 66, 'wall_xx_t2': 88, 'wall_xxz_t2': 132, 'wall_xx_t3': 132, 'wall_xxz_t3': 198}; formula 9.1 s, with the delays' term 9.1 s; psf-os model 9.7 s
+wall_night check 6 of 6 PASS
+wall_night check ALL PASS
+
+## 3. echo (wall and echo --start-at 84)
+echo_night build: chain 84..95 (12 qubits), depths [1, 3], 50 circuits x 2000 shots; formula 29.5 s, with the delays' term 29.5 s; psf-os model 31.8 s
+echo_night check 50 of 50 PASS
+echo_night check ALL PASS
+
+## 3. demon (wall and echo --start-at 84)
+demon_night build: B, A, C = [1, 2, 3]; thetas [0.25, 0.5, 0.75, 1.0] pi, phi 1.0 pi; 8 circuits x 4000 shots; formula 11.2 s, with the delays' term 11.2 s; psf-os model 11.9 s
+bit order, noise-free demon_th1o2_ff (aer): P(C=0) 1.000 (exact 1.000), P(B=1) 0.498 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_ff (join_data): P(C=0) 1.000 (exact 1.000), P(B=1) 0.498 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_ff (join_data read backwards, must not read as exact): P(C=0) 0.502, P(B=1) 0.000: PASS
+bit order, noise-free demon_th1o2_rec (aer): P(C=0) 0.494 (exact 0.500), P(B=1) 0.506 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_rec (join_data): P(C=0) 0.494 (exact 0.500), P(B=1) 0.506 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_rec (join_data read backwards, not decisive on this arm): P(C=0) 0.494, P(B=1) 0.506: PASS
+demon_night check 8 of 8 PASS
+demon_night check ALL PASS
+
+## 3. planted faults
+wall_night.py wall_xx_t2 drop_cz: FAIL as planted (FAIL wall_xx_t2: cz_count FAIL 87 CZ, planned 88)
+wall_night.py wall_xxz_t1 cz_on_avoided: FAIL as planted (FAIL wall_xxz_t1: cz_count FAIL 68 CZ, planned 66, qubits FAIL [0, 1], avoided FAIL CZ on avoided edges [(0, 1)], as_answers FAIL an operation off the chain)
+echo_night.py echo_t1_rz_end_e1o4 extra_x: FAIL as planted (FAIL echo_t1_rz_end_e1o4: as_answers FAIL 0.027884 against 0.972116)
+echo_night.py echo_t3_none_none_e0 cz_on_avoided: FAIL as planted (FAIL echo_t3_none_none_e0: cz_count FAIL 68 CZ, planned 66, qubits FAIL [0, 1], avoided FAIL CZ on avoided edges [(0, 1)], as_answers FAIL an operation off the )
+demon_night.py demon_th1o4_ff drop_cz: FAIL as planted (FAIL demon_th1o4_ff: cz_count FAIL 2 CZ, planned 3, cz_is_three FAIL 2 CZ (CNOT 1 + controlled ry 2))
+demon_night.py demon_th1o2_rec cz_on_avoided: FAIL as planted (FAIL demon_th1o2_rec: cz_count FAIL 5 CZ, planned 3, qubits FAIL [0], avoided FAIL CZ on avoided edges [(0, 1)], cz_is_three FAIL 5 CZ (CNOT 1 + controlled ry 2)
+planted faults: all caught

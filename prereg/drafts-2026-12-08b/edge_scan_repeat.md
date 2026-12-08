@@ -1,9 +1,10 @@
 # DRAFT (not declared): the edge scan again on ibm_fez, and a first scan of ibm_kingston
 
-Workplace Claude, 2026-12-08; author The Architect. Home's instruction b of 2026-12-08, item B. **Not declared**; the
-choices marked [OWNER] are open. Tool: `gpu/edge_scan.py` unchanged (the build of the declaration 4d660f04:
-k = 0, 4, 16, spacing 1, 4 000 shots). New, for the reading only: `tools/edge_repeat.py` (an earlier scan against a
-later one). psf-os 0.3.3.
+Workplace Claude, 2026-12-08; author The Architect. Home's instructions b and c of 2026-12-08, item B; the owner's
+decisions of 2026-12-08 01:26 CET (`notes/psfos_0.4_plan/workplace_order_from_2026-12-08.md`, last section) are
+written in. **Not declared.** Tool: `gpu/edge_scan.py` unchanged (the build of the declaration 4d660f04:
+k = 0, 4, 16, spacing 1, 4 000 shots). New, for the reading only: `tools/edge_repeat.py score` (an earlier scan
+against a later one). psf-os 0.3.3.
 
 ## Why
 
@@ -17,44 +18,45 @@ ibm_kingston needs its own list before the three questions run there.
 | ibm_fez | 2026-12-07 fetch | 173 in 5 groups | 15 x 4 000 | 18.7 s | 18.8 s | 19.8 s |
 | ibm_kingston | 2026-12-07 fetch | 167 in 5 groups | 15 x 4 000 | 18.7 s | 18.8 s | 19.8 s |
 
-One device per night, or both on one night as two jobs (the queue rule per device, at most 3 pending) [OWNER].
+Both devices on one night, as two jobs (the owner's decision). The queue rule is read per device (at most 3 pending);
+a device over the limit is not run, and only the device that ran is recorded. The order of nights: after the three
+questions (arrow, return, size), before "does avoiding pay".
 
-## Predictions for ibm_fez (numbers before the data) [OWNER: which to declare]
+## Predictions for ibm_fez (numbers before the data; the owner's choices)
 
-- **ER-1** (with a record behind it: 2026-12-04 and 2026-12-07). Three ways to say it, from weak to strong:
-  - ER-1a: 27-28, 63-64 and 102-103 FALL WITH CZ again. Weak: 134 of 173 edges (77 %) fell on 2026-12-07.
-  - ER-1b: the same three are NEGATIVE AT K again.
-  - ER-1c: the same three are in the top quarter by d again.
-  102-103 alone has two nights behind it (d +1.163 on 2026-12-04, +1.112 on 2026-12-07); the other two have one.
-- **ER-2.** T = the 43 edges of the 2026-12-07 top quarter by d (among edges scored on both nights; the same 43 if
-  all 173 are scored again). p = the share of T in the new night's top quarter. By chance p would be about 0.25.
-  SE = sqrt(p (1 - p) / 43), binomial over the 43 edges; it treats them as independent, which they are not quite (they
-  share qubits), so the SE is too small by an unknown amount (guess, not measured).
-  The threshold t is chosen before the data [OWNER]:
-  | t | "STAYS" needs (p - t > 2 SE) at, for example, p = 0.7 (SE 0.070) | meaning |
-  |---|---|---|
-  | 0.4 | yes | the top quarter is mostly made again |
-  | 0.5 | yes | half of it stays (home's example) |
-  | 0.6 | no (0.70 - 0.60 < 0.14) | most of it stays |
-  Words: STAYS when p - t > 2 SE; DOES NOT STAY when t - p > 2 SE; NOT DECIDED otherwise. Beside, the same against
-  chance (0.25).
-- Beside, no word: the qubits below 0.5 at k = 0 on each night (2026-12-07: 20, 49, 57, 82, 149) and those on both.
+- **ER-1** (case c): 27-28, 63-64 and 102-103, NEGATIVE AT K on 2026-12-07, are all three in the new night's top
+  quarter by d (among the edges scored on both nights). It holds only when all three are. 102-103 has two nights
+  behind it (d +1.163 on 2026-12-04, +1.112 on 2026-12-07); 27-28 and 63-64 one.
+- **ER-2** (threshold 0.5): T = the 43 edges of the 2026-12-07 top quarter by d (among edges scored on both nights;
+  the same 43 if all 173 are scored again); p = the share of T in the new night's top quarter. By chance p would be
+  about 0.25. SE = sqrt(p (1 - p) / 43), binomial over the 43 edges; it treats them as independent, which they are not
+  quite (they share qubits), so the SE is too small by an unknown amount (guess, not measured).
+  **To decide before the declaration:** how p meets 0.5. Both are printed by `edge_repeat.py`:
+  | reading | holds when | at p = 0.60 (SE 0.075) | at p = 0.70 (SE 0.070) |
+  |---|---|---|---|
+  | plain | p >= 0.5 | holds | holds |
+  | with 2 SE | p - 2 SE >= 0.5 | does not (0.45) | holds (0.56) |
+- Beside, no word: the words at the thresholds 0.4 and 0.6 and against chance; the qubits below 0.5 at k = 0 on each
+  night (2026-12-07: 20, 49, 57, 82, 149) and those on both.
 
 ## ibm_kingston
 
-A first scan: no prediction. After the scan, its avoid list is made by the same rule as ibm_fez's:
-`python tools/avoid_edges.py OUT/edges_kingston OUT/edges_kingston/avoid_edges.json` (copied into the night's
-`results/` folder as `avoid_edges.json`). Rule (c) on kingston is again "after the data, for placement only".
+A first scan: no prediction. After the scan its avoid list is made by the same rule as ibm_fez's
+(`tools/avoid_edges.py`, the line in the procedure below), and kept in the night's `results/` folder as
+`edges_kingston/avoid_edges.json`. Rule (c) on kingston is again "after the data, for placement only". The fez scan of
+the same night also gets its list (`edges/avoid_edges.json`): "does avoiding pay" is placed from it.
 
-## Dry runs (made-up counts, never a result; `notes/drafts_2026-12-08b/try_build.txt`)
+## Dry runs (made-up counts, never a result; `notes/drafts_2026-12-08c/try_build.txt`)
 
-- `edge_scan.py fake` then `score` on a fez try-build, read by `edge_repeat.py` against the 2026-12-07 scan: the
-  made-up edges are random, so p came out 13 of 43 = 0.302 (SE 0.070), near chance: NOT DECIDED at t = 0.4, DOES NOT
-  STAY at 0.5 and 0.6. The 2026-12-07 scan read against itself: 43 of 43, STAYS at every t.
-- kingston: `fake`, `score`, then `avoid_edges.py` on the made-up scan: the list is made (42 edges on the made-up
-  counts).
+- `edge_scan.py fake` then `score` on a fez try-build, read by `edge_repeat.py score` against the 2026-12-07 scan: the
+  made-up edges are random, so ER-1 FAILS (none of the three in the top quarter) and p = 13 of 43 = 0.302 (SE 0.070):
+  ER-2 does not hold in either reading. The 2026-12-07 scan read against itself: ER-1 HOLDS, p = 43 of 43, ER-2 holds
+  in both readings.
+- kingston: `fake`, `score`, then `avoid_edges.py` on the made-up scan: the list is made.
 
-## Device procedure (draft; rule 6 run on the 2026-12-07 record, `notes/drafts_2026-12-08b/procedure_dry_workplace.txt`)
+## Device procedure (draft; rule 6 run on the 2026-12-07 record, `notes/drafts_2026-12-08c/procedure_dry_workplace.txt`)
+
+The run script runs a device's lines only when that device's queue line passes; the other device is then still run.
 
 ```
 python gpu/daily_fetch.py OUT/fetch_in
@@ -65,9 +67,15 @@ python gpu/edge_scan.py check OUT/edges OUT/fetch_in/$DEV/dev
 python -m psf_os submit --job OUT/edges/job ; python -m psf_os collect --job OUT/edges/job --wait-min 20
 python gpu/edge_scan.py score OUT/edges
 python tools/edge_repeat.py score results/edge-scan-2026-12-07/edges OUT/edges --out OUT/edges/repeat.json
+python tools/avoid_edges.py score OUT/edges OUT/edges/avoid_edges.json
+DEV=ibm_kingston
+python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
+python gpu/edge_scan.py build OUT/fetch_in/$DEV/dev OUT/edges_kingston --k 0,4,16 --spacing 1 --shots 4000
+python gpu/edge_scan.py check OUT/edges_kingston OUT/fetch_in/$DEV/dev
+python -m psf_os submit --job OUT/edges_kingston/job ; python -m psf_os collect --job OUT/edges_kingston/job --wait-min 20
+python gpu/edge_scan.py score OUT/edges_kingston
+python tools/avoid_edges.py score OUT/edges_kingston OUT/edges_kingston/avoid_edges.json
 ```
-For kingston the same lines with `DEV=ibm_kingston` and `OUT/edges_kingston`, the last line replaced by the
-`avoid_edges.py` line above.
 
 ## Limits
 

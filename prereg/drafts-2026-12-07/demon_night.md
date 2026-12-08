@@ -10,7 +10,7 @@ is physics only: "with this circuit, this number".
 - **Placement re-chosen 2026-12-08** (home's instruction of 2026-12-08, item 2): `--avoid results/edge-scan-2026-12-07/avoid_edges.json` (reasons a, b, c
   of the 2026-12-07 edge scan; (c) added after the data, for placement only). On the 2026-12-07 fez record B, A, C =
   1, 2, 3 (0-1 is in the top quarter by d). 1-2 has d +0.109, SE 0.007: the 44th edge by d, just outside the top
-  quarter (43 edges). [OWNER: whether to move off it.]
+  quarter (43 edges). **The owner's decision (2026-12-08): the demon stays on 1, 2, 3.**
 
 Three qubits of a chain, B - A - C (A in the middle, coupled to both; on the 2026-12-04 fez record B, A, C = 0, 1, 2):
 
@@ -65,7 +65,7 @@ after reading them for this form. None in this draft.
   "111"), so its backward reading is recorded only. A parser made to read backwards fails `check` on the FF arm on
   both paths. The workplace VS read the same rows from the same circuits by hand (return 26).
 
-## Device procedure (draft; rule 6 run 2026-12-08 on the 2026-12-07 fez record, `notes/drafts_2026-12-08/`)
+## Device procedure (draft; rule 6 run 2026-12-08 on the 2026-12-07 fez record, `notes/drafts_2026-12-08c/`)
 
 ```
 python gpu/daily_fetch.py OUT/fetch_in

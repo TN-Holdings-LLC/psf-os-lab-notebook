@@ -10,7 +10,7 @@ qubit (fixed angles, seed 20261207), CZ on the even bonds, CZ on the odd bonds. 
 
   build   DEV OUT [--n 12] [--depths 1,3] [--eps 0,1/32,1/16,1/8,1/4,1/2,1] [--axes rz,rx] [--places end,middle]
           [--shots 2000] [--max-seconds S]
-          [--avoid AVOID_EDGES.json]       eps are in units of pi
+          [--avoid AVOID_EDGES.json [--start-at Q]]       eps are in units of pi
   check   OUT DEV
   score   OUT                                   the words below, from OUT/job/raw_counts.json and OUT/answers.json
   fake    OUT [--seed N]                        made-up counts for a dry run of score (never a result)
@@ -111,7 +111,7 @@ def cmd_build(a):
     if os.path.exists(a.out):
         raise SystemExit(f"STOP: {a.out} exists")
     bad, av = H.avoid_list(a.avoid)
-    chain = H.chain_avoiding(dev, a.n, bad) if av else H.chain_of(dev, a.n)
+    chain = H.chain_avoiding(dev, a.n, bad, a.start_at) if av else H.chain_of(dev, a.n)
     depths = [int(x) for x in a.depths.split(",")]
     epss = [float(Fraction(x)) for x in a.eps.split(",")]
     if 0.0 not in epss:
@@ -248,6 +248,7 @@ def main():
     b.add_argument("--shots", type=int, default=2000)
     b.add_argument("--max-seconds", type=float, default=120)
     b.add_argument("--avoid", default=None, help="tools/avoid_edges.py's list: no bond on an edge with reason a, b or c")
+    b.add_argument("--start-at", type=int, default=0, help="with --avoid: begin the scan for the chain at this qubit")
     c = sub.add_parser("check")
     c.add_argument("out")
     c.add_argument("dev")
