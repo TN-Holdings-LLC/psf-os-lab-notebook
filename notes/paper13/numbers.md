@@ -49,6 +49,6 @@ q101) can differ in the last digit.
 | beside: edges with d below 0 by more than 2 SE (computed from the rows) | 81-82 -0.491, 57-67 -0.217, 47-57 -0.177, 82-83 -0.089, 96-103 -0.037, 98-111 -0.022 | `results/edge-scan-2026-12-07/edges/score.json, rows[].d, se` |
 | charged seconds | 18 s | `results/edge-scan-2026-12-07/edges/job/raw_counts.json, metrics.usage.qpu_charge_time_seconds` |
 | avoid list: edges (a, b, c); low qubits (c, added after the data) | 49 (3, 43, 10); [20, 49, 57, 82, 149] | `results/edge-scan-2026-12-07/avoid_edges.json, counts, low_qubits` |
-| beside: qubits 82 and 83 on 82-83, k= 0 (second hand) | q82 clbit 44: 0 in 1172, 1 in 2828, <Z> -0.414; q83 clbit 45: 0 in 3413, 1 in 587, <Z> +0.707 | `notes/workplace_vs_2026-12-08/vs_30/out_q83.txt, line 1` |
-| beside: qubits 82 and 83 on 82-83, k=16 (second hand) | q82 clbit 44: 0 in 3588, 1 in 412, <Z> +0.794; q83 clbit 45: 0 in 1355, 1 in 2645, <Z> -0.323 | `notes/workplace_vs_2026-12-08/vs_30/out_q83.txt, line 2` |
+| beside: own <Z> of 82 and 83 on 82-83, k= 0 (second hand) | 82 -0.414, 83 +0.707 | `notes/workplace_vs_2026-12-08/vs_30/out_q83.txt, line 1` |
+| beside: own <Z> of 82 and 83 on 82-83, k=16 (second hand) | 82 +0.794, 83 -0.323 | `notes/workplace_vs_2026-12-08/vs_30/out_q83.txt, line 2` |
 | second hand (home VS, own code): agreement | all 173 edges agree with `edges/score.json` (d, SE, | `results/edge-scan-2026-12-07/README.md, line 67` |

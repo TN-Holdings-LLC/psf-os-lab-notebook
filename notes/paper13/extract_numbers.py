@@ -103,8 +103,10 @@ def main(out):
     rel = "notes/workplace_vs_2026-12-08/vs_30/out_q83.txt"
     for needle in ("82-83 k= 0", "82-83 k=16"):
         n, ln = line_of(rel, needle)
-        add("edge scan", f"beside: qubits 82 and 83 on 82-83, {needle[6:].strip()} (second hand)", ln[ln.index("q82"):],
-            f"{rel}, line {n}")
+        import re
+        zs = re.findall(r"<Z> ([+-][0-9.]+)", ln)
+        add("edge scan", f"beside: own <Z> of 82 and 83 on 82-83, {needle[6:].strip()} (second hand)",
+            f"82 {zs[0]}, 83 {zs[1]}", f"{rel}, line {n}")
     rel = "results/edge-scan-2026-12-07/README.md"
     n, ln = line_of(rel, "all 173 edges agree")
     add("edge scan", "second hand (home VS, own code): agreement", ln[ln.index("all 173"):][:60], f"{rel}, line {n}")
