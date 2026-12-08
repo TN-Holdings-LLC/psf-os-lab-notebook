@@ -44,3 +44,14 @@
 - 受領の文の「7 日以内」の言い方。
 - 計画 F：夜を psf-os 0.4 に移すときに qiskit 2.6.x にするか（家の勧めは「する」）。
 - 追跡されているが無視の指定に入っている 47 ファイル（家の勧めはそのまま）。
+
+## オーナーの決定（2026-12-08 01:26 CET「推薦通りで良い」：家の勧めをすべて採用）
+- 辺の健康診断の繰り返し（`prereg/drafts-2026-12-08b/edge_scan_repeat.md`）：ER-1 は案 c（12-07 の NEGATIVE AT K の 3 辺が
+  また d の上位 4 分の 1）。ER-2 の閾 0.5。fez と kingston は同じ晩に別のジョブ（待ちの規則は装置ごと、混んでいる方は流さない）。
+- 避けると得か（`prereg/drafts-2026-12-08b/avoid_pays.md`）：G・W とも一覧の理由 a・b・c で選ぶ。W の最低本数 2。予言は
+  G KEEPS MORE（大きさは付けない、見込みの D は横に）。一覧は繰り返しの fez の走査から `tools/avoid_edges.py` で作るもの（規則で
+  鎖を決める）。だから繰り返しの後に流す。
+- 晩の順：arrow → return → size → 繰り返し（fez・kingston）→ 避けると得か。その後に壁 → こだま → 悪魔。
+- 壁・こだまの鎖は 84〜95（83 から始めない）。悪魔は 1-2 のまま。
+- 推薦：Patel と Hashim の 2 人。Hashim 氏の宛名は「Dear Akel Hashim,」。送る前に家で arXiv の推薦者ページを確かめる。
+- 論文 13 の題：「Where the Loss Sits: A User-Side Diagnosis on IBM Heron Without the Calibration Map」。
