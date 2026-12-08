@@ -7,6 +7,11 @@ is physics only: "with this circuit, this number".
 
 ## Circuits (8 on the defaults)
 
+- **Placement re-chosen 2026-12-08** (home's instruction of 2026-12-08, item 2): `--avoid results/edge-scan-2026-12-07/avoid_edges.json` (reasons a, b, c
+  of the 2026-12-07 edge scan; (c) added after the data, for placement only). On the 2026-12-07 fez record B, A, C =
+  1, 2, 3 (0-1 is in the top quarter by d). 1-2 has d +0.109, SE 0.007: the 44th edge by d, just outside the top
+  quarter (43 edges). [OWNER: whether to move off it.]
+
 Three qubits of a chain, B - A - C (A in the middle, coupled to both; on the 2026-12-04 fez record B, A, C = 0, 1, 2):
 
 1. A disordered on purpose: rx(theta) on A.
@@ -60,13 +65,13 @@ after reading them for this form. None in this draft.
   "111"), so its backward reading is recorded only. A parser made to read backwards fails `check` on the FF arm on
   both paths. The workplace VS read the same rows from the same circuits by hand (return 26).
 
-## Device procedure (draft; rule 6 not yet run)
+## Device procedure (draft; rule 6 run 2026-12-08 on the 2026-12-07 fez record, `notes/drafts_2026-12-08/`)
 
 ```
 python gpu/daily_fetch.py OUT/fetch_in
 DEV=ibm_fez
 python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
-python gpu/demon_night.py build OUT/fetch_in/$DEV/dev OUT/demon
+python gpu/demon_night.py build OUT/fetch_in/$DEV/dev OUT/demon --avoid results/edge-scan-2026-12-07/avoid_edges.json
 python gpu/demon_night.py check OUT/demon OUT/fetch_in/$DEV/dev
 python -m psf_os submit --job OUT/demon/job ; python -m psf_os collect --job OUT/demon/job --wait-min 20
 python gpu/demon_night.py score OUT/demon

@@ -9,7 +9,8 @@ U(t), barrier, R(eps) on qubit j, barrier, U(t)-dagger, measure every qubit of t
 qubit (fixed angles, seed 20261207), CZ on the even bonds, CZ on the odd bonds. The chain is hyp_common.chain_of.
 
   build   DEV OUT [--n 12] [--depths 1,3] [--eps 0,1/32,1/16,1/8,1/4,1/2,1] [--axes rz,rx] [--places end,middle]
-          [--shots 2000] [--max-seconds S]       eps are in units of pi
+          [--shots 2000] [--max-seconds S]
+          [--avoid AVOID_EDGES.json]       eps are in units of pi
   check   OUT DEV
   score   OUT                                   the words below, from OUT/job/raw_counts.json and OUT/answers.json
   fake    OUT [--seed N]                        made-up counts for a dry run of score (never a result)
@@ -109,7 +110,8 @@ def cmd_build(a):
     dev = S.load_dev(a.dev)
     if os.path.exists(a.out):
         raise SystemExit(f"STOP: {a.out} exists")
-    chain = H.chain_of(dev, a.n)
+    bad, av = H.avoid_list(a.avoid)
+    chain = H.chain_avoiding(dev, a.n, bad) if av else H.chain_of(dev, a.n)
     depths = [int(x) for x in a.depths.split(",")]
     epss = [float(Fraction(x)) for x in a.eps.split(",")]
     if 0.0 not in epss:
@@ -127,7 +129,8 @@ def cmd_build(a):
             answers[nm] = dict(p_all_zero=p0, z=z)
             items.append((nm, qc, dict(depth=t, eps_over_pi=e, axis=ax, place=pl, inserted_on=j, chain=chain,
                                        measured=chain, cz_planned=cz)))
-    H.write_records(dev, a.out, items, "echo_night", "prereg/drafts-2026-12-07/echo_night.md", a.shots)
+    H.write_records(dev, a.out, items, "echo_night", "prereg/drafts-2026-12-07/echo_night.md", a.shots,
+                    extra_rec=dict(avoided_edges=av["avoided"] if av else [], avoid_source=av["source"] if av else None))
     json.dump(answers, open(os.path.join(a.out, "answers.json"), "w"), indent=1)
     open(os.path.join(a.out, "answers.sha256"), "w").write(
         hashlib.sha256(open(os.path.join(a.out, "answers.json"), "rb").read()).hexdigest() + "\n")
@@ -152,15 +155,24 @@ def cmd_check(a):
         r = json.load(open(os.path.join(runs, f)))
         qc = qpy.load(open(os.path.join(runs, r["export"]["qpy"]), "rb"))[0]
         c = H.common_checks(qc, dev, r["chain"], r["cz_planned"])
+        c["avoided"] = H.avoided_cz_check(qc, r.get("avoided_edges"))
         pos = {q: i for i, q in enumerate(r["chain"])}
         small = QuantumCircuit(len(pos))
+        off = False
         for x in qc.data:
             if x.operation.name in ("barrier", "measure", "delay"):
                 continue
-            small.append(x.operation, [pos[qc.find_bit(q).index] for q in x.qubits])
-        p0 = float(Statevector(small).probabilities()[0])
-        c["as_answers"] = "PASS" if abs(p0 - answers[f[:-5]]["p_all_zero"]) < 1e-9 else \
-            f"FAIL {p0:.6f} against {answers[f[:-5]]['p_all_zero']:.6f}"
+            qs = [qc.find_bit(q).index for q in x.qubits]
+            if any(q not in pos for q in qs):
+                off = True  # reported as a FAIL, not raised (workplace 2026-12-08)
+                break
+            small.append(x.operation, [pos[q] for q in qs])
+        if off:
+            c["as_answers"] = "FAIL an operation off the chain"
+        else:
+            p0 = float(Statevector(small).probabilities()[0])
+            c["as_answers"] = "PASS" if abs(p0 - answers[f[:-5]]["p_all_zero"]) < 1e-9 else \
+                f"FAIL {p0:.6f} against {answers[f[:-5]]['p_all_zero']:.6f}"
         c["ok"] = all(v == "PASS" for v in c.values())
         res[f[:-5]] = c
     json.dump(res, open(os.path.join(a.out, "check.json"), "w"), indent=1)
@@ -235,6 +247,7 @@ def main():
     b.add_argument("--places", default="end,middle")
     b.add_argument("--shots", type=int, default=2000)
     b.add_argument("--max-seconds", type=float, default=120)
+    b.add_argument("--avoid", default=None, help="tools/avoid_edges.py's list: no bond on an edge with reason a, b or c")
     c = sub.add_parser("check")
     c.add_argument("out")
     c.add_argument("dev")

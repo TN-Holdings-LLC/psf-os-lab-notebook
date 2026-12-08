@@ -35,6 +35,44 @@ def chain_of(dev, n):
     raise SystemExit(f"STOP: no run of {n} consecutive working qubits on working couplers in the record")
 
 
+def avoid_list(path, reasons="a,b,c"):
+    """The avoided edges of tools/avoid_edges.py's list (results/<scan>/avoid_edges.json) with one of the given
+    reasons, as sorted pairs; and a record of where they came from. (Workplace 2026-12-08: the echo, demon and wall
+    drafts use a, b and c, the owner's rule of 2026-12-07 12:54 CET; c was added after the data, for placement only.)"""
+    if not path:
+        return set(), None
+    doc = json.load(open(path))
+    want = set(reasons.split(","))
+    bad = {tuple(sorted(e["qubits"])) for e in doc["edges"] if want & set(e["reasons"])}
+    return bad, dict(source=os.path.relpath(os.path.abspath(path), os.path.dirname(HERE)), reasons=sorted(want),
+                     note_c=doc.get("note_c"), avoided=sorted([list(e) for e in bad]))
+
+
+def chain_avoiding(dev, n, bad):
+    """chain_of's rule (the first run of n consecutive working qubits on working couplers, scanning upward) with no
+    bond on an avoided edge. chain_of itself is unchanged."""
+    fail = set(dev.failed_qubits)
+    work = dev.working_couplers()
+    for q in range(dev.num_qubits - n + 1):
+        qs = list(range(q, q + n))
+        if any(x in fail for x in qs):
+            continue
+        bonds = [tuple(sorted((qs[i], qs[i + 1]))) for i in range(n - 1)]
+        if all(b in work and b not in bad for b in bonds):
+            return qs
+    raise SystemExit(f"STOP: no run of {n} consecutive working qubits whose bonds avoid the listed edges")
+
+
+def avoided_cz_check(qc, avoided):
+    """PASS when no CZ of qc acts on an avoided edge (avoided: list of [a, b]; empty or None passes)."""
+    pairs = set()
+    for x in qc.data:
+        if x.operation.name == "cz":
+            pairs.add(tuple(sorted(qc.find_bit(q).index for q in x.qubits)))
+    hit = sorted(pairs & {tuple(sorted(e)) for e in (avoided or [])})
+    return "PASS" if not hit else f"FAIL CZ on avoided edges {hit[:4]}"
+
+
 def to_device(qc):
     from qiskit.circuit.equivalence_library import SessionEquivalenceLibrary
     from qiskit.transpiler import PassManager
