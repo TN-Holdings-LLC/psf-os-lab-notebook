@@ -8,7 +8,7 @@ it as it skips the other score lines.) Both folders are edge_scan.py outputs (sc
   - ER-1: each edge NEGATIVE AT K on the earlier night, with its word on the later night (FALLS WITH CZ or not); and
     ER-1 as chosen by the owner (2026-12-08, case c): HOLDS when every such edge is in the later night's top share by d.
   - ER-2: T = the earlier night's top share of the common edges by d (round(share x common) edges, the rule of
-    tools/avoid_edges.py); k = how many of T are in the later night's top share of the same common edges.
+    tools/avoid_edges.py; d as score.json writes it, 4 decimals, ties broken by the edge's qubit numbers); k = how many of T are in the later night's top share of the same common edges.
     p = k / |T|, SE = sqrt(p (1 - p) / |T|) (binomial over the |T| edges; it treats them as independent, which they are
     not quite: they share qubits). By chance alone p would be about the share (0.25). Printed for every threshold t of
     --thresholds: "STAYS" when p - t > 2 SE, "DOES NOT STAY" when t - p > 2 SE, "NOT DECIDED" otherwise (the owner
@@ -66,8 +66,10 @@ def main(a):
         lines.append(f"  ER-1 {e}: later {v['later_word']}" + (f", d {v['later_d']:+.3f}" if v["later_d"] is not None
                                                                  else ""))
     k = int(round(len(common) * a.share))
-    top1 = set(sorted(common, key=lambda e: -r1[e]["d"])[:k])
-    top2 = set(sorted(common, key=lambda e: -r2[e]["d"])[:k])
+    # ranked by score.json's d as written (4 decimals); ties broken by the edge's qubit numbers (workplace VS, return 32)
+    tie = lambda e: tuple(int(x) for x in e.split("-"))  # noqa: E731
+    top1 = set(sorted(common, key=lambda e: (-r1[e]["d"], tie(e)))[:k])
+    top2 = set(sorted(common, key=lambda e: (-r2[e]["d"], tie(e)))[:k])
     # ER-1 as the owner chose it (2026-12-08, case c): every earlier NEGATIVE AT K edge in the later top share
     in_top = {e: (e in top2) for e in er1}
     out["ER1_c"] = dict(in_later_top=in_top, word="HOLDS" if er1 and all(in_top.values()) else "FAILS")

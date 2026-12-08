@@ -1,0 +1,21 @@
+edges: earlier 173, later 173, common 173; top 43
+  earlier: 43rd 131-132 d +0.121, 44th 1-2 d +0.109, no tie at the boundary
+  later: 43rd 29-30 d +0.064, 44th 152-153 d +0.064, no tie at the boundary
+earlier negative at k: ['63-64', '102-103', '27-28']
+  27-28: in earlier list True; later d +0.063, later rank 46 of 173, in later top False
+  63-64: in earlier list True; later d +0.013, later rank 147 of 173, in later top False
+  102-103: in earlier list True; later d +0.037, later rank 97 of 173, in later top False
+ER-1 (c): FAILS
+ER-2: k 13 of 43, p 0.302, SE 0.070, p - 2 SE 0.162; plain (p >= 0.5) FAILS; with 2 SE FAILS
+  kept: ['0-1', '18-31', '21-36', '23-24', '39-53', '43-56', '44-45', '66-67', '87-97', '103-104', '123-124', '131-132', '149-150']
+--- 12-07 against itself
+edges: earlier 173, later 173, common 173; top 43
+  earlier: 43rd 131-132 d +0.121, 44th 1-2 d +0.109, no tie at the boundary
+  later: 43rd 131-132 d +0.121, 44th 1-2 d +0.109, no tie at the boundary
+earlier negative at k: ['63-64', '102-103', '27-28']
+  27-28: in earlier list True; later d +1.067, later rank 3 of 173, in later top True
+  63-64: in earlier list True; later d +1.218, later rank 1 of 173, in later top True
+  102-103: in earlier list True; later d +1.112, later rank 2 of 173, in later top True
+ER-1 (c): HOLDS
+ER-2: k 43 of 43, p 1.000, SE 0.000, p - 2 SE 1.000; plain (p >= 0.5) HOLDS; with 2 SE HOLDS
+  kept: ['0-1', '6-7', '11-12', '11-18', '12-13', '13-14', '17-27', '18-31', '21-36', '23-24', '26-27', '27-28', '31-32', '33-39', '34-35', '38-49', '39-53', '40-41', '41-42', '43-44', '43-56', '44-45', '48-49', '49-50', '56-63', '63-64', '66-67', '67-68', '68-69', '69-70', '87-97', '102-103', '103-104', '104-105', '116-121', '123-124', '126-127', '127-128', '131-132', '147-148', '149-150', '153-154', '154-155']
