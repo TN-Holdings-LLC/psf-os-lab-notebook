@@ -29,7 +29,9 @@ questions (arrow, return, size), before "does avoiding pay".
   behind it (d +1.163 on 2026-12-04, +1.112 on 2026-12-07); 27-28 and 63-64 one.
 - **ER-2** (threshold 0.5): T = the 43 edges of the 2026-12-07 top quarter by d (among edges scored on both nights;
   the same 43 if all 173 are scored again); p = the share of T in the new night's top quarter. By chance p would be
-  about 0.25. SE = sqrt(p (1 - p) / 43), binomial over the 43 edges; it treats them as independent, which they are not
+  about 0.25. The ranking uses d as score.json writes it (4 decimals), ties broken by the edge's qubit numbers, the
+  same rule as `tools/avoid_edges.py` (the workplace VS, return 32: on a made-up night the 43rd and 44th edges were
+  0.064 and 0.064 at 3 decimals). SE = sqrt(p (1 - p) / 43), binomial over the 43 edges; it treats them as independent, which they are not
   quite (they share qubits), so the SE is too small by an unknown amount (guess, not measured).
   **To decide before the declaration:** how p meets 0.5. Both are printed by `edge_repeat.py`:
   | reading | holds when | at p = 0.60 (SE 0.075) | at p = 0.70 (SE 0.070) |
