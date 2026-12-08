@@ -55,3 +55,4 @@
 - 壁・こだまの鎖は 84〜95（83 から始めない）。悪魔は 1-2 のまま。
 - 推薦：Patel と Hashim の 2 人。Hashim 氏の宛名は「Dear Akel Hashim,」。送る前に家で arXiv の推薦者ページを確かめる。
 - 論文 13 の題：「Where the Loss Sits: A User-Side Diagnosis on IBM Heron Without the Calibration Map」。
+- ER-2 の比べ方（2026-12-08 01:43 CET）：p ≥ 0.5 で成立（そのまま）。横に p − 2 SE が偶然の 0.25 を超えるかと、2 SE を引いた読みも出す。

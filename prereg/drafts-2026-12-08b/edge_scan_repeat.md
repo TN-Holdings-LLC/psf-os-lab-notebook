@@ -31,11 +31,9 @@ questions (arrow, return, size), before "does avoiding pay".
   the same 43 if all 173 are scored again); p = the share of T in the new night's top quarter. By chance p would be
   about 0.25. SE = sqrt(p (1 - p) / 43), binomial over the 43 edges; it treats them as independent, which they are not
   quite (they share qubits), so the SE is too small by an unknown amount (guess, not measured).
-  **To decide before the declaration:** how p meets 0.5. Both are printed by `edge_repeat.py`:
-  | reading | holds when | at p = 0.60 (SE 0.075) | at p = 0.70 (SE 0.070) |
-  |---|---|---|---|
-  | plain | p >= 0.5 | holds | holds |
-  | with 2 SE | p - 2 SE >= 0.5 | does not (0.45) | holds (0.56) |
+  **ER-2 holds when p >= 0.5** (the plain reading; the owner's decision of 2026-12-08, 01:43 CET: 0.5 is already
+  twice chance, so 2 SE is not taken off again). Beside, no word: whether p - 2 SE is above chance (0.25), and the
+  "with 2 SE" reading (p - 2 SE >= 0.5); `edge_repeat.py` prints both.
 - Beside, no word: the words at the thresholds 0.4 and 0.6 and against chance; the qubits below 0.5 at k = 0 on each
   night (2026-12-07: 20, 49, 57, 82, 149) and those on both.
 
