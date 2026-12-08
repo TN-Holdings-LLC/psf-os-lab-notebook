@@ -1,0 +1,22 @@
+== (1) venv with qiskit 2.6.2 and no psf-verify, no PYTHONPATH
+<!-- psf-verify-poc-check -->
+### psf-verify recount
+
+**RECOUNT NOT POSSIBLE**
+
+psf-verify is not installed in this Python: install it with `pip install git+https://github.com/TN-Holdings-LLC/psf-verify@v0.1.0` (or `pip install .` in a clone).
+
+#### What this checks
+
+This recount checks only that the numbers in the report follow from the counts written in the same report. It does not check that the counts came from a device, or from the device the report names. The exact answers are taken from the report as written, and the Clifford twin's row is not recounted (its exact answer needs the twin circuit, which the report does not carry).
+
+exit 2
+
+== (2) same venv, PYTHONPATH = psf-verify finish-2026-12-07f (413efaa) tree
+**RECOUNT MATCHES**
+psf-verify 0.1.0 rebuilt the card of each user circuit from the report's `manifest` and `counts`, and compared it with the report's `cards`.
+exit 0
+
+== (3) venv with psf-verify 6796757 installed
+**RECOUNT MATCHES**
+exit 0

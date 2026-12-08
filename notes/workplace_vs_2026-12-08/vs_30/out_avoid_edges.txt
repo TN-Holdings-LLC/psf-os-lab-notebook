@@ -1,0 +1,12 @@
+   low qubit 20: k=0 own <Z> per group g0 +0.240
+   low qubit 49: k=0 own <Z> per group g1 -0.146, g2 -0.157, g3 -0.161
+   low qubit 57: k=0 own <Z> per group g1 -0.003, g2 +0.048
+   low qubit 82: k=0 own <Z> per group g1 -0.400, g2 -0.414
+   low qubit 149: k=0 own <Z> per group g1 +0.157, g2 +0.178
+scanned edges 173
+(a) k=16 mean below 0 by > 2 SE: 3: 27-28 (mean -0.120, SE 0.011), 63-64 (mean -0.304, SE 0.010), 102-103 (mean -0.201, SE 0.011)
+(b) 43rd by d: 131-132 d 0.122; 44th: 1-2 d 0.109; gap 0.013
+(c) k=0 own <Z> < 0.5: qubits [20, 49, 57, 82, 149]; scanned edges touching them 10: 20-21, 48-49, 57-67, 81-82, 149-150, 47-57, 49-50, 82-83, 148-149, 38-49
+union: 49 edges (a 3, b 43, c 10)
+avoid_edges.json: 49 edges; only in mine []; only in avoid_edges.json []
+avoid_edges.json low_qubits [20, 49, 57, 82, 149]  counts {'a': 3, 'b': 43, 'c': 10, 'edges': 49, 'scored': 173}

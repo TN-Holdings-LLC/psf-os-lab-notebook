@@ -1,0 +1,12 @@
+arrow_A_s1_B: barrier 2, cz 44, measure 12, rz 342, sx 184
+arrow_A_s1_F: barrier 2, cz 44, measure 12, rz 342, sx 184
+arrow_A_s2_B: barrier 2, cz 88, measure 12, rz 684, sx 368
+arrow_A_s2_F: barrier 2, cz 88, measure 12, rz 684, sx 368
+arrow_A_s4_B: barrier 2, cz 176, measure 12, rz 1368, sx 736
+arrow_A_s4_F: barrier 2, cz 176, measure 12, rz 1368, sx 736
+arrow_B_s1_B: barrier 2, cz 44, measure 12, rz 342, sx 184
+arrow_B_s1_F: barrier 2, cz 44, measure 12, rz 342, sx 184
+arrow_B_s2_B: barrier 2, cz 88, measure 12, rz 684, sx 368
+arrow_B_s2_F: barrier 2, cz 88, measure 12, rz 684, sx 368
+arrow_B_s4_B: barrier 2, cz 176, measure 12, rz 1368, sx 736
+arrow_B_s4_F: barrier 2, cz 176, measure 12, rz 1368, sx 736

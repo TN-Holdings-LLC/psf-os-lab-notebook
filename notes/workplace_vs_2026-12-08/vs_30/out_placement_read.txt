@@ -1,0 +1,21 @@
+my avoid list: 49 edges
+  circuit-41: two-qubit gates 44 on pairs 83-84 x4, 84-85 x4, 85-86 x4, 86-87 x4, 87-88 x4, 88-89 x4, 89-90 x4, 90-91 x4, 91-92 x4, 92-93 x4, 93-94 x4
+  circuit-51: two-qubit gates 88 on pairs 83-84 x8, 84-85 x8, 85-86 x8, 86-87 x8, 87-88 x8, 88-89 x8, 89-90 x8, 90-91 x8, 91-92 x8, 92-93 x8, 93-94 x8
+  circuit-61: two-qubit gates 132 on pairs 83-84 x12, 84-85 x12, 85-86 x12, 86-87 x12, 87-88 x12, 88-89 x12, 89-90 x12, 90-91 x12, 91-92 x12, 92-93 x12, 93-94 x12
+  circuit-46: two-qubit gates 66 on pairs 83-84 x6, 84-85 x6, 85-86 x6, 86-87 x6, 87-88 x6, 88-89 x6, 89-90 x6, 90-91 x6, 91-92 x6, 92-93 x6, 93-94 x6
+  circuit-56: two-qubit gates 132 on pairs 83-84 x12, 84-85 x12, 85-86 x12, 86-87 x12, 87-88 x12, 88-89 x12, 89-90 x12, 90-91 x12, 91-92 x12, 92-93 x12, 93-94 x12
+  circuit-66: two-qubit gates 198 on pairs 83-84 x18, 84-85 x18, 85-86 x18, 86-87 x18, 87-88 x18, 88-89 x18, 89-90 x18, 90-91 x18, 91-92 x18, 92-93 x18, 93-94 x18
+== OUT_WALL: 6 circuits; two-qubit gate kinds {'cz': 660}; pairs used 83-84, 84-85, 85-86, 86-87, 87-88, 88-89, 89-90, 90-91, 91-92, 92-93, 93-94
+   qubits touched [83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94]; measured [83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94]
+   pairs on my avoid list: none
+  circuit-59: two-qubit gates 3 on pairs 1-2 x1, 2-3 x2
+  circuit-63: two-qubit gates 3 on pairs 1-2 x1, 2-3 x2
+  circuit-47: two-qubit gates 3 on pairs 1-2 x1, 2-3 x2
+  circuit-51: two-qubit gates 3 on pairs 1-2 x1, 2-3 x2
+  circuit-41: two-qubit gates 3 on pairs 1-2 x1, 2-3 x2
+  circuit-45: two-qubit gates 3 on pairs 1-2 x1, 2-3 x2
+  circuit-53: two-qubit gates 3 on pairs 1-2 x1, 2-3 x2
+  circuit-57: two-qubit gates 3 on pairs 1-2 x1, 2-3 x2
+== OUT_DEMON: 8 circuits; two-qubit gate kinds {'cz': 24}; pairs used 1-2, 2-3
+   qubits touched [1, 2, 3]; measured [1, 2, 3]
+   pairs on my avoid list: none
