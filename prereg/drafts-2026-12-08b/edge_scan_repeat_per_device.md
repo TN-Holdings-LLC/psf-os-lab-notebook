@@ -59,8 +59,8 @@ the part(s) that ran (`edges/` for fez, `edges_kingston/` for kingston, the same
 
 A first scan: no prediction. After the scan its avoid list is made by the same rule as ibm_fez's
 (`tools/avoid_edges.py`, the line in the procedure below), and kept in the night's `results/` folder as
-`edges_kingston/avoid_edges.json`. Rule (c) on kingston is again "after the data, for placement only". The fez scan of
-the same night also gets its list (`edges/avoid_edges.json`): "does avoiding pay" is placed from it.
+`edges_kingston/avoid_edges.json`. Rule (c) on kingston is again "after the data, for placement only". The fez scan
+(part F) also gets its list (`edges/avoid_edges.json`): "does avoiding pay" is placed from it.
 
 ## Dry runs (made-up counts, never a result; `notes/drafts_2026-12-08c/try_build.txt`)
 
