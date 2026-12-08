@@ -11,7 +11,7 @@ the wall spreads in proportion to t (ballistic); with them, the spread can slow 
 of Ohm's law). At readable depths only the start may show; the question is at which depth the two chains differ.
 
   build   DEV OUT [--n 12] [--steps 1,2,3] [--jdt 1/4] [--delta 1] [--shots 4000] [--max-seconds S]
-          [--avoid AVOID_EDGES.json]
+          [--avoid AVOID_EDGES.json [--start-at Q]]
   check   OUT DEV
   score   OUT
   fake    OUT [--seed N]
@@ -82,7 +82,7 @@ def cmd_build(a):
     if os.path.exists(a.out):
         raise SystemExit(f"STOP: {a.out} exists")
     bad, av = H.avoid_list(a.avoid)
-    chain = H.chain_avoiding(dev, a.n, bad) if av else H.chain_of(dev, a.n)
+    chain = H.chain_avoiding(dev, a.n, bad, a.start_at) if av else H.chain_of(dev, a.n)
     steps = [int(x) for x in a.steps.split(",")]
     jdt = float(Fraction(a.jdt)) * math.pi
     items, answers = [], {}
@@ -223,6 +223,7 @@ def main():
     b.add_argument("--shots", type=int, default=4000)
     b.add_argument("--max-seconds", type=float, default=120)
     b.add_argument("--avoid", default=None, help="tools/avoid_edges.py's list: no bond on an edge with reason a, b or c")
+    b.add_argument("--start-at", type=int, default=0, help="with --avoid: begin the scan for the chain at this qubit")
     c = sub.add_parser("check")
     c.add_argument("out")
     c.add_argument("dev")

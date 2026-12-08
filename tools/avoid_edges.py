@@ -1,6 +1,8 @@
 """The edges to avoid after the edge scan of 2026-12-07 (the owner's decision of 2026-12-07, 12:54 CET).
 
-usage: python tools/avoid_edges.py EDGES_DIR OUT.json [--drop-top 0.25] [--z0-below 0.5]
+usage: python tools/avoid_edges.py [score] EDGES_DIR OUT.json [--drop-top 0.25] [--z0-below 0.5]
+       ("score" may lead: a device procedure's dry run (tools/procedure_dry.py) then skips the line, which needs the
+       night's counts; the same files either way.)
        (EDGES_DIR = results/edge-scan-2026-12-07/edges; OUT = results/edge-scan-2026-12-07/avoid_edges.json)
 
 An edge is avoided for one or more reasons:
@@ -79,6 +81,8 @@ def main(edges_dir, out, drop_top, z0_below):
 
 
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "score":
+        del sys.argv[1]
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("edges_dir")
     ap.add_argument("out")
