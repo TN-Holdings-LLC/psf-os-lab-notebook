@@ -67,3 +67,19 @@ Home's VS, 2026-12-07, with its own code (`second_hand/edge_second_hand.py`; rea
 manifest and the raw counts; no `edge_scan.py` or `split1014.py`): all 173 edges agree with `edges/score.json` (d, SE,
 word, mean at k = 16, NEGATIVE AT K); FALLS WITH CZ on 134; NEGATIVE AT K on 27-28, 63-64 and 102-103; ES-1 holds.
 Report: `second_hand/report_ja.md`; numbers: `second_hand/edge_second_hand.json`; `second_hand/SHA256SUMS`.
+
+## Reproduce
+
+Added 2026-12-09 (home's instruction of 2026-12-09); nothing above is changed.
+
+- **Re-score from the raw counts.** From the notebook's root, with psf-os 0.3.3 on the path:
+  `python reproduce.py edge-scan-2026-12-07`. It copies `edges/` to a temporary folder, runs the declared
+  `gpu/edge_scan.py score` on the copy (the run script's line) and compares the new `edges/score.json` with this one.
+  By hand: copy `edges/`, delete the copy's `score.json` and `score.txt`, run `python gpu/edge_scan.py score COPY/edges`,
+  compare.
+- **Versions.** The night: `versions.txt` and psf-os 0.3.3 (e652257). The re-score of 2026-12-09 (workplace cloud
+  workspace: Python 3.13.18, qiskit 2.6.2, qiskit-aer 0.18.4, numpy 2.5.3, psf-os 0.3.3): `reproduce.py` SAME; by hand,
+  `edges/score.json` and `edges/score.txt` byte for byte the same (home found the same on 2026-12-07).
+- **Second hand without the tool.** `second_hand/edge_second_hand.py` (home VS, above); the workplace VS rebuilt the
+  avoid list from the raw counts with its own code (`notes/workplace_vs_2026-12-08/vs_30/`).
+- **Run it again on a device.** `docs/REPRODUCE.md`, "Run a declared night again on a device".
