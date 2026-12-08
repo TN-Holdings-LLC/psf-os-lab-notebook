@@ -1,0 +1,26 @@
+######## reasons a,b
+device: 156 qubits, 176 couplers listed, failed qubits [72], failed couplers [(32, 33)]
+listed edges with reasons ['a', 'b']: 43
+consecutive 12-chains on working couplers: 33; top 8 by listed bonds: 40..51 (6), 41..52 (5), 60..71 (5), 3..14 (4), 4..15 (4), 21..32 (4), 42..53 (4), 43..54 (4)
+W (mine): 40..51 (6 listed: 40-41, 41-42, 43-44, 44-45, 48-49, 49-50); 60..71 (5 listed: 63-64, 66-67, 67-68, 68-69, 69-70); 3..14 (4 listed: 6-7, 11-12, 12-13, 13-14)
+W (placement.json): 40.. (6), 60.. (5), 3.. (4); same as mine: True
+G (placement.json):
+   G0: 50.. 12 qubits, distinct True; bonds on working couplers 11/11; listed bonds none; low qubits (reason c) on it none
+   G1: 60.. 12 qubits, distinct True; bonds on working couplers 11/11; listed bonds none; low qubits (reason c) on it [82]
+   G2: 90.. 12 qubits, distinct True; bonds on working couplers 11/11; listed bonds none; low qubits (reason c) on it none
+   shared qubits between G chains: G0-G1 none, G0-G2 none, G1-G2 none
+job qpy: 18 circuits; CZ pairs 64; pairs outside the G and W chains' bonds none; listed pairs among G bonds none; listed pairs used in all 15 (all from W: True)
+######## reasons a,b,c
+device: 156 qubits, 176 couplers listed, failed qubits [72], failed couplers [(32, 33)]
+listed edges with reasons ['a', 'b', 'c']: 49
+consecutive 12-chains on working couplers: 33; top 8 by listed bonds: 40..51 (6), 41..52 (5), 60..71 (5), 144..155 (5), 3..14 (4), 4..15 (4), 20..31 (4), 21..32 (4)
+W (mine): 40..51 (6 listed: 40-41, 41-42, 43-44, 44-45, 48-49, 49-50); 60..71 (5 listed: 63-64, 66-67, 67-68, 68-69, 69-70); 144..155 (5 listed: 147-148, 148-149, 149-150, 153-154, 154-155)
+W (placement.json): 40.. (6), 60.. (5), 144.. (5); same as mine: True
+G (placement.json):
+   G0: 50.. 12 qubits, distinct True; bonds on working couplers 11/11; listed bonds none; low qubits (reason c) on it none
+   G1: 64.. 12 qubits, distinct True; bonds on working couplers 11/11; listed bonds none; low qubits (reason c) on it none
+   G2: 94.. 12 qubits, distinct True; bonds on working couplers 11/11; listed bonds none; low qubits (reason c) on it none
+   shared qubits between G chains: G0-G1 none, G0-G2 none, G1-G2 none
+job qpy: 18 circuits; CZ pairs 64; pairs outside the G and W chains' bonds none; listed pairs among G bonds none; listed pairs used in all 16 (all from W: True)
+ab : qubits in both G and W [50, 51, 60, 61] | interior in both [61]
+abc : qubits in both G and W [50, 51, 64, 65, 155] | interior in both [65]

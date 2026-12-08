@@ -1,0 +1,15 @@
+1. DD night DQ2 (t = 4 |0> mirror, s00), DD minus no DD
+   q101: +0.009 (SE 0.025); dd_side.json +0.009 (0.025) NO CHANGE SEEN: same  [with DD / without: A0 0.036 / 0.018; A1 0.192 / 0.206; A2 0.312 / 0.290]
+   q102: +0.008 (SE 0.026); dd_side.json +0.008 (0.026) NO CHANGE SEEN: same  [with DD / without: A0 0.164 / 0.144; A1 0.140 / 0.124; A2 0.018 / 0.030]
+   q103: -0.004 (SE 0.026); dd_side.json -0.004 (0.026) NO CHANGE SEEN: same  [with DD / without: A0 0.138 / 0.108; A1 0.138 / 0.146; A2 0.178 / 0.212]
+   q104: +0.033 (SE 0.026); dd_side.json +0.033 (0.026) NO CHANGE SEEN: same  [with DD / without: A0 -0.082 / -0.044; A1 -0.042 / -0.092; A2 -0.056 / -0.144]
+2. Split night SQ-B, d over 16 CZ
+   101-102: d +0.090 (SE 0.009); ends k=0 +0.892 +0.863, k=16 +0.759 +0.816; score.json +0.090 (0.009) FALLS WITH CZ: same
+   102-103: d +1.163 (SE 0.012); ends k=0 +0.885 +0.916, k=16 -0.395 -0.130; score.json +1.163 (0.012) FALLS WITH CZ: same
+   103-104: d +0.028 (SE 0.006); ends k=0 +0.931 +0.945, k=16 +0.885 +0.935; score.json +0.028 (0.006) FALLS WITH CZ: same
+3. Edge scan: 173 edges
+   ds[int(p x (n - 1))] (numbers.md's rule): -0.491 (index 0), 0.017 (index 43), 0.035 (index 86), 0.109 (index 129), 1.218 (index 172)
+   numpy linear (beside):                   -0.491, 0.017, 0.035, 0.109, 1.218
+   nearest rank ceil(p x n) (beside):       -0.491, 0.017, 0.035, 0.109, 1.218
+   score.json d column, same rule: -0.491, 0.017, 0.035, 0.109, 1.218; largest |mine - score.json| over the sorted columns 5.0e-05
+4. Edge scan charge: metrics.usage.qpu_charge_time_seconds 18 s, status complete, job status DONE
