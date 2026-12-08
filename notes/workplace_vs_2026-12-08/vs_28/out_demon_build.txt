@@ -1,0 +1,11 @@
+demon_night build: B, A, C = [0, 1, 2]; thetas [0.25, 0.5, 0.75, 1.0] pi, phi 1.0 pi; 8 circuits x 4000 shots; formula 11.2 s, with the delays' term 11.2 s; psf-os model 11.9 s
+bit order, noise-free demon_th1o2_ff (aer): P(C=0) 1.000 (exact 1.000), P(B=1) 0.498 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_ff (join_data): P(C=0) 1.000 (exact 1.000), P(B=1) 0.498 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_ff (join_data read backwards, must not read as exact): P(C=0) 0.502, P(B=1) 0.000: PASS
+bit order, noise-free demon_th1o2_rec (aer): P(C=0) 0.494 (exact 0.500), P(B=1) 0.506 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_rec (join_data): P(C=0) 0.494 (exact 0.500), P(B=1) 0.506 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_rec (join_data read backwards, not decisive on this arm): P(C=0) 0.494, P(B=1) 0.506: PASS
+demon_night check 8 of 8 PASS
+demon_night check ALL PASS
+demon_th1o2_ff join_data_keys {"000": 2008, "001": 1992}
+demon_th1o2_rec join_data_keys {"111": 2024, "000": 1976}

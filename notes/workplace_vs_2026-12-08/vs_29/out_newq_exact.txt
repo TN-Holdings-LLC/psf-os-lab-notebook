@@ -1,0 +1,11 @@
+1. max |P(U|0>) - P(U^dag|0>)| over 4096 outcomes
+   main step, s = 1: inverse() 1.7e-17; by hand 0.0e+00; inverse() vs by hand 1.7e-17
+   main step, s = 2: inverse() 2.4e-17; by hand 0.0e+00; inverse() vs by hand 2.4e-17
+   main step, s = 4: inverse() 6.6e-17; by hand 0.0e+00; inverse() vs by hand 6.6e-17
+   control step, s = 1: inverse() 2.3e-04; by hand 2.3e-04; inverse() vs by hand 3.5e-17
+   control step, s = 2: inverse() 2.6e-04; by hand 2.6e-04; inverse() vs by hand 3.1e-17
+   control step, s = 4: inverse() 2.5e-04; by hand 2.5e-04; inverse() vs by hand 2.8e-16
+2. return probability |<b|U^s|b>|^2 (main step)
+   0101... (q0 = 0, q1 = 1, ...): s=1 0.551, s=2 0.157, s=4 0.052, s=6 0.030, s=8 0.026
+   1010... (q0 = 1, q1 = 0, ...): s=1 0.551, s=2 0.157, s=4 0.052, s=6 0.030, s=8 0.026
+   00...0: s=1 0.551, s=2 0.157, s=4 0.052, s=6 0.030, s=8 0.026
