@@ -26,9 +26,11 @@
 #   DRY_FETCH_IN              a recorded fetch_in folder (results/<night>/fetch_in): copied in place of the fetch, and
 #                             the script stops before sending (a dry run; nothing reaches IBM)
 #
-# Example (the edge scan of 2026-12-07 again; see docs/REPRODUCE.md):
+# Copy this script out of the notebook before running it: it moves the notebook to the declaration's commit, which
+# may not hold this file. Example (the edge scan of 2026-12-07 again; see docs/REPRODUCE.md, section 4):
+#   cp ~/psf-os-lab-notebook/tools/run_declared_night.sh ~/
 #   NB=~/psf-os-lab-notebook PSFOS=~/psf-os OUT_ROOT=~/nights DECL=4d660f04 DEV=ibm_fez TOOL=edge_scan.py SUB=edges \
-#   BUILD_ARGS="--k 0,4,16 --spacing 1 --shots 4000" NAME=edge_scan bash tools/run_declared_night.sh
+#   BUILD_ARGS="--k 0,4,16 --spacing 1 --shots 4000" NAME=edge_scan bash ~/run_declared_night.sh
 set -euo pipefail
 
 stop() { echo "STOP: $*"; exit 1; }

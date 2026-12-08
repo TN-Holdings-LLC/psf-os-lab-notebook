@@ -50,6 +50,10 @@ Added on 2026-12-07: `dd-night-2026-12-03b` (through `tools/rescore_dd_night.py`
 qiskit 2.6.2, qiskit-aer 0.18.4, psf-os 0.3.3, this notebook's branch finish-2026-12-07f): **102 of 102 reproduced**,
 in 9 minutes.
 
+Added on 2026-12-09: `edge-scan-2026-12-07` (the edge scan's declared tool, `gpu/edge_scan.py score`, on its recorded
+`edges/`); no earlier entry changed. On the workplace's cloud workspace (Python 3.13, qiskit 2.6.2, qiskit-aer 0.18.4,
+psf-os 0.3.3, this notebook at bac3b5fb): **103 of 103 reproduced**, in 9 minutes.
+
 ## 3. Tell us what came out
 
 Please open an issue with the **Reproduction report** template (`.github/ISSUE_TEMPLATE/reproduction.md`), or send the
@@ -63,8 +67,75 @@ same fields by any other way:
 
 A `DIFFERENT` or a `FAILED` is as useful to us as a `SAME`.
 
+## 4. Run a declared night again on a device
+
+Sections 1 to 3 need no IBM account. This section does: it runs one of this notebook's declared device nights again,
+word for word, on your own IBM Quantum account. The account, its key and its costs are yours; nothing here reads or
+asks for the key. Save the account once yourself with qiskit-ibm-runtime (`QiskitRuntimeService.save_account`, as its
+documentation says), before you start.
+
+### Environment
+
+The device nights were built with psf-os 0.3.3 and qiskit 2.5.2 (`results/ENVIRONMENT.md`). Use those, not psf-os 0.4
+or a newer qiskit:
+
+```
+git clone https://github.com/TN-Holdings-LLC/psf-os
+git -C psf-os checkout e652257          # psf-os 0.3.3 as the nights used it
+git clone https://github.com/TN-Holdings-LLC/psf-os-lab-notebook
+python -m venv venv-night && source venv-night/bin/activate
+pip install "qiskit==2.5.2" "qiskit-aer==0.18.0" qiskit-ibm-runtime numpy
+```
+
+The nights' psf-os is commit e652257, one commit after the tag `v0.3.3` (a45c54a); both say `__version__` 0.3.3. The
+commit between them changes `psf_os/feedforward.py`, the changelog, the README and one test. For the edge scan of
+2026-12-07, the tag builds the same circuits byte for byte (checked at the workplace on 2026-12-09); for the other
+nights this has not been checked. If your clone does not hold e652257, run with `EXPECT_PSFOS=a45c54a` and say so in
+your report.
+
+### The template
+
+`tools/run_declared_night.sh` runs the flow of the owner's run scripts (each night's `results/*/run_*.sh`): it moves
+the notebook to the declaration's commit, fetches the device records, reads the queue rule, builds, checks (the
+check's last line must say `ALL PASS`), sends, collects, scores and writes the versions. Everything machine-specific
+comes from the environment; the head of the script lists every variable. Before anything changes it stops, with the
+reason, when an input is missing, when the notebook checkout has uncommitted or untracked files, when the notebook
+does not hold the declaration's commit, or when psf-os or qiskit is another version. It makes no git network step.
+
+Copy the script out of the notebook first (it moves the notebook to an older commit while it runs), and give it the
+declaration's own values. The edge scan of 2026-12-07 (`prereg/edge_scan_2026-12-07.md`, declared at 4d660f04):
+
+```
+cp psf-os-lab-notebook/tools/run_declared_night.sh .
+NB=$PWD/psf-os-lab-notebook PSFOS=$PWD/psf-os OUT_ROOT=$PWD/nights \
+DECL=4d660f04 DEV=ibm_fez TOOL=edge_scan.py SUB=edges NAME=edge_scan \
+BUILD_ARGS="--k 0,4,16 --spacing 1 --shots 4000" \
+bash run_declared_night.sh
+```
+
+It waits for Enter before sending (`CONFIRM=0` sends without asking). `WATCH_QUBITS="..."` prints which of the named
+qubits a built chain holds, as a note. To see everything up to the send without reaching IBM, add
+`DRY_FETCH_IN=psf-os-lab-notebook/results/edge-scan-2026-12-07/fetch_in`: the recorded device records are used in
+place of the fetch, and the script stops before sending. With that dry run, `queue.txt`, `build.txt` and `check.txt`
+came out byte-equal to the night's own, and the 15 circuits byte-equal (workplace, 2026-12-09).
+
+### The queue rule and the seconds
+
+The declaration's queue rule is part of the night: with more than 3 pending jobs on the device at the fetch
+(`MAX_PENDING`, as the declaration writes it), the script stops and nothing is sent. Run it again later; a night that
+was not sent is not a result. The device seconds are the declaration's formula, 2.6 + 0.000269 × circuits × shots
+(18.7 s for the edge scan: 15 circuits × 4 000 shots), and the build line prints them before the send.
+
+### What to expect
+
+The device is not the same device on another day: its qubits and couplers drift between calibrations, and a night run
+again reads the device of that day. So compare what the declaration says to compare, not every number: the declared
+words (each night's README states them, and the score prints them), and each movement against the night's own within
+2 standard errors. Differences are expected and are what we want to hear about: please send the night's folder (or its
+`score.txt`, `versions.txt` and `queue.txt`) with the fields of section 3.
+
 ## What this does not reproduce
 
 - The exact answers: each result folder's README names the scripts that computed them (a GPU for the deep ones).
 - The device runs themselves: those need an IBM account and a device; the steps are in psf-os's README
-  (`## Reproduce`, level 3).
+  (`## Reproduce`, level 3), and section 4 above runs a declared night again with this notebook's template.
