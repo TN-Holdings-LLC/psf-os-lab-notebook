@@ -83,9 +83,13 @@ or a newer qiskit:
 git clone https://github.com/TN-Holdings-LLC/psf-os
 git -C psf-os checkout e652257          # psf-os 0.3.3 as the nights used it
 git clone https://github.com/TN-Holdings-LLC/psf-os-lab-notebook
-python -m venv venv-night && source venv-night/bin/activate
+python -m venv venv-night && source venv-night/bin/activate     # Windows: venv-night\Scripts\activate
 pip install "qiskit==2.5.2" "qiskit-aer==0.18.0" qiskit-ibm-runtime numpy
 ```
+
+qiskit-aer is used only for the checks. The edge scan of 2026-12-07 was built with qiskit-aer 0.17.2 and Python 3.12
+(its `edges/job/manifest.json`); qiskit-aer 0.18.0 (Python 3.13) and 0.18.4 (Python 3.11) built the same circuits byte
+for byte. Other nights have not been checked with other qiskit-aer versions.
 
 The nights' psf-os is commit e652257, one commit after the tag `v0.3.3` (a45c54a); both say `__version__` 0.3.3. The
 commit between them changes `psf_os/feedforward.py`, the changelog, the README and one test. For the edge scan of
@@ -101,6 +105,11 @@ check's last line must say `ALL PASS`), sends, collects, scores and writes the v
 comes from the environment; the head of the script lists every variable. Before anything changes it stops, with the
 reason, when an input is missing, when the notebook checkout has uncommitted or untracked files, when the notebook
 does not hold the declaration's commit, or when psf-os or qiskit is another version. It makes no git network step.
+On every exit, also after a stop, it puts the notebook back on the branch (or commit) it was on. A second run on the
+same day writes to `NAME_<date>_2`, and so on, so a folder of an earlier try is never written over. Lines the
+declaration writes after the score (for example `tools/edge_repeat.py` and `tools/avoid_edges.py` in the repeat scan's
+draft) are not run by the template: run them by hand afterwards, as the declaration writes them, with the notebook at
+the declaration's commit (`git checkout DECL`, and back afterwards).
 
 Copy the script out of the notebook first (it moves the notebook to an older commit while it runs), and give it the
 declaration's own values. The edge scan of 2026-12-07 (`prereg/edge_scan_2026-12-07.md`, declared at 4d660f04):
@@ -116,8 +125,14 @@ bash run_declared_night.sh
 It waits for Enter before sending (`CONFIRM=0` sends without asking). `WATCH_QUBITS="..."` prints which of the named
 qubits a built chain holds, as a note. To see everything up to the send without reaching IBM, add
 `DRY_FETCH_IN=psf-os-lab-notebook/results/edge-scan-2026-12-07/fetch_in`: the recorded device records are used in
-place of the fetch, and the script stops before sending. With that dry run, `queue.txt`, `build.txt` and `check.txt`
-came out byte-equal to the night's own, and the 15 circuits byte-equal (workplace, 2026-12-09).
+place of the fetch, and the script stops before sending (the recorded folder is copied before the notebook moves:
+the declaration's commit does not hold it yet). With that dry run, `queue.txt`, `build.txt` and `check.txt` came out
+byte-equal to the night's own, and the 15 circuits byte-equal (Linux, 2026-12-09).
+
+On Windows (Git Bash, a second trial on 2026-12-09): Windows Python writes its text files with CRLF line ends, so
+`queue.txt`, `build.txt` and `check.txt` differ from the records by one CR per line and are the same once it is taken
+away (`diff --strip-trailing-cr`); the 15 circuits were byte-equal as they were. The `:` in the script's `PYTHONPATH`
+reached Windows Python under Git Bash without change.
 
 ### The queue rule and the seconds
 

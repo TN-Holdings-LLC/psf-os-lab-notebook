@@ -74,7 +74,8 @@ A first scan: no prediction. After the scan its avoid list is made by the same r
 
 The lines from `DEV=ibm_fez` to the second `DEV=` are part F; the lines from `DEV=ibm_kingston` on are part K. A night
 runs the part of each device that has not yet run, and only when that device's queue line passes; the other part is
-then still run if it is due. The fetch line runs every night.
+then still run if it is due. The fetch line runs every night. With `tools/run_declared_night.sh` (one device, up to its score line, per
+run), the `edge_repeat.py` and `avoid_edges.py` lines are run by hand after it (`docs/REPRODUCE.md`, section 4).
 
 ```
 python gpu/daily_fetch.py OUT/fetch_in
