@@ -297,6 +297,9 @@ RESULTS = {
     # the night machine's absolute path) and runs gpu/ohm_ruler_dd.py score unchanged
     "dd-night-2026-12-03b": ("results/dd-night-2026-12-03b", ["dd", "base", "base_answers"],
                              ["tools/rescore_dd_night.py", "{T}"], "dd/dd_side.json"),
+    # added 2026-12-09 at the workplace (home's instruction of 2026-12-09): the edge scan, by its declared tool
+    "edge-scan-2026-12-07": ("results/edge-scan-2026-12-07", ["edges"], ["gpu/edge_scan.py", "score", "{T}/edges"],
+                             "edges/score.json"),
 }
 
 
