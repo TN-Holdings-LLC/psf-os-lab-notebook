@@ -91,3 +91,13 @@ assignment of helpers to the Z on a / Z on b found by trying every assignment: o
   the return probability against `model_p`, in the shape of the return night; seconds by the formula.
 - D: the far CZ at d = 2..6 against the swap route on the same two qubits, reading <X_a Z_b> after preparing both in
   |+> (ideal 1), with the Pauli frame applied to the recorded bits (the protocol's own correction, known per shot).
+
+## Taken into psf-os 0.4.1 (A and B; the owner's decision of 2026-12-09, 02:29 CET)
+
+`psf_os.cost` (`psf-os cost --job JOB_DIR [--r-low X --r-high Y] [--avoid AVOID.json]`) and `psf_os.layers`, on the
+psf-os branch `work-0.4.1`. Changes from these prototypes: r has no default (the user gives it), there is no threshold,
+the seconds also carry the delays the device charges, CZ inside conditional blocks are counted, and circuits with
+conditionals pass the check as "outside the form (conditional operations): a separate road". On the edge scan record
+and the three questions' try-builds, psf-os 0.4.1 gives the prototype's numbers field for field (circuits, CZ min, max
+and total, edges, length, the most CZ on one qubit, seconds, both retentions); its outputs are in
+`psfos041_cost_2026-12-09.txt`. C and D stay here until they have been tried on a device.
