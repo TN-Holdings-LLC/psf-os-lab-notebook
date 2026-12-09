@@ -49,6 +49,10 @@ phi = 0 it prints home's lines again). With relaxation g = 0.02 per step and a d
 - Noise-free D stays 0 for every phi.
 - The model's D is far smaller than the night's (s = 2: thousandths against -0.10 and -0.20); its sizes show only the
   shape, not the size.
+- In the model the added phi and the device's eps are the same operation, so D depends on eps + phi alone: that D is
+  odd about phi = -eps, and crosses 0 there, holds by construction (the workplace VS, return 37). On the device a
+  turn may differ from qubit to qubit or carry parts other than Z; then D may cross 0 at different phi at A and B, or
+  not cross 0 in the range, and still be within the phase account (guess, not measured).
 
 ## The reading (draft; [OWNER] names the words and any bet before a declaration; binomial SEs, 2 SE)
 
@@ -69,7 +73,9 @@ phi = 0 it prints home's lines again). With relaxation g = 0.02 per step and a d
 - **Something the phase account does not cover.** D DOES NOT MOVE WITH THE PHASE at both places while D(0) stays
   away from 0 as on 2026-12-09.
 - Neither word alone says which mechanism; a turn larger than the range (|eps| well above 0.2) would move D too little
-  to see here (guess, not measured).
+  to see here (guess, not measured). THE SIGN DOES NOT TURN, or a turn at different phi at A and B, is not by itself
+  against the phase account (a turn that differs between qubits, or has parts other than Z; guess, not measured);
+  only D DOES NOT MOVE WITH THE PHASE is.
 
 ## Checks, try-build, planted faults, dry runs (`notes/drafts_2026-12-10/try_build.txt`)
 

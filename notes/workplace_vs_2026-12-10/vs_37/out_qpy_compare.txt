@@ -1,0 +1,13 @@
+place A F: phi=0 1154 ops, arrow s=2 1154 ops: SAME; ops {'rz': 684, 'sx': 368, 'cz': 88, 'barrier': 2, 'measure': 12}; measured [50, 51, 52, 53, 54, 55, 59, 75, 74, 73, 79, 93]
+    question 3's night record arrow_A_s2_F: 1154 ops; measured qubits the same True; ops the same as phi=0 True
+    phi=+0.1 beside: 1202 ops; counts change {'rz': 48}; non-rz operations the same True
+place A B: phi=0 1154 ops, arrow s=2 1154 ops: SAME; ops {'rz': 684, 'sx': 368, 'cz': 88, 'barrier': 2, 'measure': 12}; measured [50, 51, 52, 53, 54, 55, 59, 75, 74, 73, 79, 93]
+    question 3's night record arrow_A_s2_B: 1154 ops; measured qubits the same True; ops the same as phi=0 True
+    phi=+0.1 beside: 1202 ops; counts change {'rz': 48}; non-rz operations the same True
+place B F: phi=0 1154 ops, arrow s=2 1154 ops: SAME; ops {'rz': 684, 'sx': 368, 'cz': 88, 'barrier': 2, 'measure': 12}; measured [155, 139, 135, 134, 133, 119, 113, 114, 115, 99, 95, 94]
+    question 3's night record arrow_B_s2_F: 1154 ops; measured qubits the same True; ops the same as phi=0 True
+    phi=+0.1 beside: 1202 ops; counts change {'rz': 48}; non-rz operations the same True
+place B B: phi=0 1154 ops, arrow s=2 1154 ops: SAME; ops {'rz': 684, 'sx': 368, 'cz': 88, 'barrier': 2, 'measure': 12}; measured [155, 139, 135, 134, 133, 119, 113, 114, 115, 99, 95, 94]
+    question 3's night record arrow_B_s2_B: 1154 ops; measured qubits the same True; ops the same as phi=0 True
+    phi=+0.1 beside: 1202 ops; counts change {'rz': 48}; non-rz operations the same True
+phi = 0 against arrow_night s = 2, all four: SAME
