@@ -1,0 +1,15 @@
+## MAX_PENDING=0
+notebook at 4d660f04 (declaration 4d660f04); psf-os e652257; qiskit 2.5.2; device ibm_fez
+DRY RUN: the recorded fetch_in was copied from <S>/v34/psf-os-lab-notebook/results/edge-scan-2026-12-07/fetch_in (daily_fetch not run)
+queue: ibm_fez 1 pending (read 2026-12-07T11:34:44.705585+00:00); at most 0: no run
+STOP: more than 0 pending jobs on ibm_fez at this fetch: not sent (as declared)
+notebook back at work-2026-12-09
+exit 1
+-- git status:
+On branch work-2026-12-09
+nothing to commit, working tree clean
+-- head a5aeb4a8
+## nights:
+edge_scan_2026-12-09
+edge_scan_2026-12-09_2
+edge_scan_2026-12-09_3

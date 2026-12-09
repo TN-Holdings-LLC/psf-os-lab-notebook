@@ -1,0 +1,16 @@
+## nights/edge_scan_2026-12-09 against results/edge-scan-2026-12-07
+queue.txt: as is different; with --strip-trailing-cr same
+build.txt: as is different; with --strip-trailing-cr same
+check.txt: as is different; with --strip-trailing-cr same
+runs qpy: 15 of 15 same bytes (record gunzipped)
+job/circuits.qpy: same bytes
+## nights/edge_scan_2026-12-09_2 against results/edge-scan-2026-12-07
+queue.txt: as is different; with --strip-trailing-cr same
+build.txt: as is different; with --strip-trailing-cr same
+check.txt: as is different; with --strip-trailing-cr same
+runs qpy: 15 of 15 same bytes (record gunzipped)
+job/circuits.qpy: same bytes
+## the _3 folder (MAX_PENDING=0):
+fetch_in
+queue.txt
+## the record's build.txt lines: 3; check.txt lines: 2
