@@ -1,0 +1,12 @@
+  ff_coh1-0: if_else 0, control-flow ops none; cz with every block 8, true bodies only 8, no block 8
+  ff_coh1_floor-0: if_else 0, control-flow ops none; cz with every block 8, true bodies only 8, no block 8
+  ff_coh1_off-0: if_else 0, control-flow ops none; cz with every block 3, true bodies only 3, no block 3
+  ff_rd1-0: if_else 1, control-flow ops ['if_else']; cz with every block 2, true bodies only 2, no block 1
+  ff_rd1_floor-0: if_else 1, control-flow ops ['if_else']; cz with every block 2, true bodies only 2, no block 1
+  ff_rd1_off-0: if_else 0, control-flow ops none; cz with every block 1, true bodies only 1, no block 1
+  ksent_n40_D24-fold_rule-0: if_else 0, control-flow ops none; cz with every block 960, true bodies only 960, no block 960
+  ksent_n40_D24-fold_rule-1: if_else 0, control-flow ops none; cz with every block 960, true bodies only 960, no block 960
+  ksent_n40_D24-fold_rule-2: if_else 0, control-flow ops none; cz with every block 960, true bodies only 960, no block 960
+  ksent_n40_D24-fold_rule-3: if_else 0, control-flow ops none; cz with every block 960, true bodies only 960, no block 960
+circuits 10; with if_else 2: ['ff_rd1-0', 'ff_rd1_floor-0']
+cz total: every block 3864; true bodies only 3864; no block 3862
