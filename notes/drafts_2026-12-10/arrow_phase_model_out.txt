@@ -1,0 +1,21 @@
+# the home model again (phi = 0): the same lines as notes/arrow_night_2026-12-09/model_check_out.txt
+relaxation only                  s1 D=+0.0000 s2 D=+0.0000 s4 D=+0.0000
+Z turn only                      s1 D=+0.0000 s2 D=-0.0000 s4 D=-0.0000
+relaxation + Z turn              s1 D=+0.0000 s2 D=+0.0023 s4 D=+0.0305
+relaxation + Z turn, other sign  s1 D=-0.0000 s2 D=-0.0023 s4 D=-0.0305
+
+# D against the added phi (relaxation g = 0.02 per step; the device's own turn eps per step)
+eps +0.00 s2: phi -0.30 D -0.0039  phi -0.20 D -0.0037  phi -0.10 D -0.0023  phi -0.05 D -0.0012  phi +0.00 D +0.0000  phi +0.05 D +0.0012  phi +0.10 D +0.0023  phi +0.20 D +0.0037  phi +0.30 D +0.0039
+eps +0.00 s4: phi -0.30 D +0.0019  phi -0.20 D -0.0127  phi -0.10 D -0.0305  phi -0.05 D -0.0217  phi +0.00 D +0.0000  phi +0.05 D +0.0217  phi +0.10 D +0.0305  phi +0.20 D +0.0127  phi +0.30 D -0.0019
+eps +0.10 s2: phi -0.30 D -0.0037  phi -0.20 D -0.0023  phi -0.10 D +0.0000  phi -0.05 D +0.0012  phi +0.00 D +0.0023  phi +0.05 D +0.0032  phi +0.10 D +0.0037  phi +0.20 D +0.0039  phi +0.30 D +0.0029
+eps +0.10 s4: phi -0.30 D -0.0127  phi -0.20 D -0.0305  phi -0.10 D +0.0000  phi -0.05 D +0.0217  phi +0.00 D +0.0305  phi +0.05 D +0.0248  phi +0.10 D +0.0127  phi +0.20 D -0.0019  phi +0.30 D -0.0038
+eps -0.10 s2: phi -0.30 D -0.0029  phi -0.20 D -0.0039  phi -0.10 D -0.0037  phi -0.05 D -0.0032  phi +0.00 D -0.0023  phi +0.05 D -0.0012  phi +0.10 D +0.0000  phi +0.20 D +0.0023  phi +0.30 D +0.0037
+eps -0.10 s4: phi -0.30 D +0.0038  phi -0.20 D +0.0019  phi -0.10 D -0.0127  phi -0.05 D -0.0248  phi +0.00 D -0.0305  phi +0.05 D -0.0217  phi +0.10 D +0.0000  phi +0.20 D +0.0305  phi +0.30 D +0.0127
+eps +0.30 s2: phi -0.30 D +0.0000  phi -0.20 D +0.0023  phi -0.10 D +0.0037  phi -0.05 D +0.0040  phi +0.00 D +0.0039  phi +0.05 D +0.0035  phi +0.10 D +0.0029  phi +0.20 D +0.0013  phi +0.30 D -0.0001
+eps +0.30 s4: phi -0.30 D +0.0000  phi -0.20 D +0.0305  phi -0.10 D +0.0127  phi -0.05 D +0.0029  phi +0.00 D -0.0019  phi +0.05 D -0.0034  phi +0.10 D -0.0038  phi +0.20 D -0.0040  phi +0.30 D -0.0036
+
+# noise-free (g = 0): D stays 0 for every phi (the circuits' readings agree without relaxation)
+  phi -0.30 D +0.0e+00  phi -0.20 D +0.0e+00  phi -0.10 D +3.3e-16  phi -0.05 D -8.9e-16  phi +0.00 D +0.0e+00  phi +0.05 D +8.9e-16  phi +0.10 D -3.3e-16  phi +0.20 D +0.0e+00  phi +0.30 D +0.0e+00
+
+# the return itself, P_F and P_B (g = 0.02, eps = 0, s = 2): the added phi also lowers both returns
+  phi -0.30 P_F 0.708 P_B 0.711  phi -0.20 P_F 0.851 P_B 0.854  phi -0.10 P_F 0.955 P_B 0.957  phi -0.05 P_F 0.983 P_B 0.985  phi +0.00 P_F 0.994 P_B 0.994  phi +0.05 P_F 0.985 P_B 0.983  phi +0.10 P_F 0.957 P_B 0.955  phi +0.20 P_F 0.854 P_B 0.851  phi +0.30 P_F 0.711 P_B 0.708
