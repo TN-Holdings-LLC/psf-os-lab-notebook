@@ -5,7 +5,7 @@ Workplace Claude, 2026-12-09; author The Architect. Home's instruction of 2026-1
 the formulas cannot place are refused with a reason) is unchanged; whether any of this is taken up is the owner's
 decision, after these results. No declared declaration, tool or record changes; psf-os is not changed. Placement is by
 formula only (`gpu/newq_common.path_scan`); nothing is compared with a search-type router. The retention model is the
-declarations' (`newq_common.model_p`: L = r^(2 N_cz), r = 0.9932 to 0.9981 from the split night of 2026-12-04). No
+declarations' (`newq_common.model_p`: L = r^(2 N_cz), r from 1 - 6.8e-3 to 1 - 1.9e-3, from the split night of 2026-12-04, used unrounded). No
 calibration number is read: the device record gives couplers, failed lists and instruction lengths only.
 
 The idea in one line: the instructions are only layers of CZ on physical edges and one-qubit operations; generality
@@ -52,7 +52,10 @@ workspace.
 meets once, CZ = 3 n(n-1)/2, the order ends reversed; for n = 3, 5, 6 also the operator with an explicit reversal
 appended, and a wrong angle is caught. Built on the 12-07 fez record (path_scan avoiding the 49 listed edges) for
 n = 8, 12, 16: the check passes; 84, 198, 360 CZ in 24, 36, 48 CZ layers. The table (`swap_table_2026-12-09.txt`):
-n = 12 gives L = 0.07..0.48 for the whole register (0.80..0.94 for one logical qubit, 33 CZ).
+n = 12 gives L = 0.07..0.48 for the whole register (0.80..0.94 for one logical qubit, 33 CZ). L is r to a high
+power (396 at n = 12), so its second digit moves with r's fifth: the tables use r unrounded as
+`newq_common.retention_from_split_night` reads it (with r rounded to four places the upper end of n = 12 is 0.47;
+the workplace VS, return 35).
 
 **D**: `verify` d = 1..8, three random inputs each with a spectator entangled with a and b, every helper outcome
 (2^(d-1)): the result equals CZ_ab to 1e-15 after the stated Z corrections; dropping one bit from a correction is
@@ -62,12 +65,23 @@ from the edge scan's own k = 0 readings (sx, delay, sx-dagger, measure; ideal |0
 over 155 qubits, with the delay's loss in it, so above the read-out alone. With L x (1 - 2 eps)^(d-1) (a guess, not
 measured; mid-circuit read-out and the wait for its result are not in it), the measured route comes out below the
 swap route at every d in the table. That says the read-out, not the CZ count, sets this route's cost here; it has not
-been measured.
+been measured. The largest eps in that reading is about 0.70 (a qubit of the avoid list's reason c): a helper like it
+would make (1 - 2 eps) negative, so helpers would be chosen off the avoid list's reason (c) qubits as well (guess, not
+measured; the workplace VS, return 35).
 
 Corrections of D: only Z on a and Z on b, after everything. For a Z-basis reading of a and b they change no count.
 Before later gates they can be carried as a Pauli frame in software. Applied in real time in psf-os's feed-forward form
 (conditions on one bit or a register value table; no expressions, as IBM runs none), a parity of k bits is 2^(k-1)
 value tests: 48 tests at d = 12.
+
+## Second hand (the workplace VS, return 35, own code)
+
+C: n = 3..8 (and 9, 10) with its own network: the unitary equals all the rzz followed by the reversal to about 1e-15,
+CZ 3 n(n-1)/2 in 3 n layers; n = 12: 198 CZ, 36 layers. D: d = 2..4 with qiskit-aer's mid-circuit measurements and
+`if_test` corrections (another road than the workplace's deferred measurement): six checks (<X_a Z_b>, <Z_a X_b>, and
+one of a, b in |0> or |1>) all as CZ, broken without the corrections; d CZ, 2 CZ layers, d - 1 measurements; the
+assignment of helpers to the Z on a / Z on b found by trying every assignment: one passes, the same as
+`teleport_cz.circuit`. The read-out guess's quartiles the same (0.026 / 0.038 / 0.066).
 
 ## If the prototypes were tried on a device (ideas only; nothing declared)
 

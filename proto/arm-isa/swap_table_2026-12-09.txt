@@ -1,4 +1,4 @@
-swap network, all-to-all ZZ on a chain; model L = r^(2 N_cz), r 0.9932..0.9981 (the split night); one logical qubit: r^(CZ it takes part in)
+swap network, all-to-all ZZ on a chain; model L = r^(2 N_cz), r 1 - 6.8e-03 .. 1 - 1.9e-03 (the split night, unrounded); one logical qubit: r^(CZ it takes part in)
 | n | fused gates | CZ | CZ layers | L (whole register) | CZ on one logical qubit | r^that | CZ on an inner position |
 |---|---|---|---|---|---|---|---|
 | 4 | 6 | 18 | 12 | 0.78..0.93 | 9 | 0.94..0.98 | 12 |

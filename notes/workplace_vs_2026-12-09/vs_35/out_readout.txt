@@ -1,0 +1,3 @@
+A (each circuit once): 155 qubits; quartiles (linear) 0.026 / 0.038 / 0.066; (nearest rank) 0.026 / 0.038 / 0.066; min 0.009, max 0.703
+B (once per edge): 155 qubits; quartiles (linear) 0.026 / 0.038 / 0.066; (nearest rank) 0.026 / 0.038 / 0.066; min 0.009, max 0.703
+qubits on edges of more than one k = 0 circuit: 146; largest spread of their <Z> between circuits 0.096
