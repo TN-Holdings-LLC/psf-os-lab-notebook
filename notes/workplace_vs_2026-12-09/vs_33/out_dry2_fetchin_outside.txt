@@ -1,0 +1,9 @@
+notebook at 4d660f04 (declaration 4d660f04); psf-os e652257; qiskit 2.5.2; device ibm_fez
+DRY RUN: the recorded fetch_in was copied from <S>/v33/fetch_in_0712 (daily_fetch not run)
+queue: ibm_fez 1 pending (read 2026-12-07T11:34:44.705585+00:00); at most 3: run
+edge_scan build: 173 edges in 5 groups (spacing 1), k = [0, 4, 16]: 15 circuits x 4000 shots; formula 18.7 s, with the delays' term 18.8 s; psf-os model 19.8 s
+edge_scan check: 15 of 15 PASS; every working edge once per k: True
+edge_scan check ALL PASS
+edge_scan check: 15 of 15 PASS; every working edge once per k: True
+edge_scan check ALL PASS
+DRY RUN: stopped before sending. Built and checked in <S>/v33/nights/edge_scan_2026-12-09

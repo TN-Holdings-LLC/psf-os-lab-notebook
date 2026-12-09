@@ -1,0 +1,12 @@
+## (1) an untracked file in the notebook clone
+STOP: the notebook checkout is not clean (commit or move away what git status lists)
+exit 1
+notebook head after: 038db9ab; status lines 0
+## (2) psf-os at a45c54a, no EXPECT_PSFOS
+STOP: psf-os is at a45c54a, not e652257 (git -C <S>/v33/psf-os checkout e652257)
+exit 1
+notebook head after: 038db9ab
+## (3) NB not given
+STOP: NB is not set (see the head of this script)
+exit 1
+nights_stop exists: no
