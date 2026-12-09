@@ -1,0 +1,3 @@
+edge_scan build: 167 edges in 5 groups (spacing 1), k = [0, 4, 16]: 15 circuits x 4000 shots; formula 18.7 s, with the delays' term 18.8 s; psf-os model 19.8 s
+edge_scan check: 15 of 15 PASS; every working edge once per k: True
+edge_scan check ALL PASS

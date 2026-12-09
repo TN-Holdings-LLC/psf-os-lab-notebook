@@ -1,0 +1,15 @@
+{
+ "circuits": 15,
+ "groups": 5,
+ "edges": 167,
+ "shots": 4000,
+ "k": [
+  0,
+  4,
+  16
+ ],
+ "spacing": 1,
+ "seconds_formula": 18.7,
+ "seconds_formula_plus_delays": 18.8,
+ "psf_os_model": 19.8
+}

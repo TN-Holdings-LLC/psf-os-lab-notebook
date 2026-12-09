@@ -1,0 +1,516 @@
+{
+ "source": "../../../mnt/c/Users/Administrator/Desktop/psf_zero_project/edge_repeat_K_2026-12-09/edges_kingston",
+ "rule": {
+  "a": "NEGATIVE AT K in score.json",
+  "b": "the top 0.25 of the 167 scored edges by d (42 edges)",
+  "c": "touches a qubit whose mean <Z> over its k = 0 readings is below 0.5"
+ },
+ "note_c": "(c) is a rule added after the data were seen: for placing circuits only, never a word of a declaration",
+ "low_qubits": [
+  79
+ ],
+ "low_qubits_z0": {
+  "79": [
+   0.291,
+   0.233
+  ]
+ },
+ "counts": {
+  "a": 1,
+  "b": 42,
+  "c": 2,
+  "edges": 44,
+  "scored": 167
+ },
+ "edges": [
+  {
+   "edge": "0-1",
+   "qubits": [
+    0,
+    1
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "3-4",
+   "qubits": [
+    3,
+    4
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "5-6",
+   "qubits": [
+    5,
+    6
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "6-7",
+   "qubits": [
+    6,
+    7
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "9-10",
+   "qubits": [
+    9,
+    10
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "14-15",
+   "qubits": [
+    14,
+    15
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "17-27",
+   "qubits": [
+    17,
+    27
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "18-31",
+   "qubits": [
+    18,
+    31
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "21-22",
+   "qubits": [
+    21,
+    22
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "21-36",
+   "qubits": [
+    21,
+    36
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "23-24",
+   "qubits": [
+    23,
+    24
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "28-29",
+   "qubits": [
+    28,
+    29
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "32-33",
+   "qubits": [
+    32,
+    33
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "37-45",
+   "qubits": [
+    37,
+    45
+   ],
+   "reasons": [
+    "a",
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "47-48",
+   "qubits": [
+    47,
+    48
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "47-57",
+   "qubits": [
+    47,
+    57
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "49-50",
+   "qubits": [
+    49,
+    50
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "50-51",
+   "qubits": [
+    50,
+    51
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "53-54",
+   "qubits": [
+    53,
+    54
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "55-59",
+   "qubits": [
+    55,
+    59
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "59-75",
+   "qubits": [
+    59,
+    75
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "63-64",
+   "qubits": [
+    63,
+    64
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "64-65",
+   "qubits": [
+    64,
+    65
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "72-73",
+   "qubits": [
+    72,
+    73
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "73-79",
+   "qubits": [
+    73,
+    79
+   ],
+   "reasons": [
+    "c"
+   ],
+   "low_qubits": [
+    79
+   ]
+  },
+  {
+   "edge": "74-75",
+   "qubits": [
+    74,
+    75
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "76-81",
+   "qubits": [
+    76,
+    81
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "79-93",
+   "qubits": [
+    79,
+    93
+   ],
+   "reasons": [
+    "c"
+   ],
+   "low_qubits": [
+    79
+   ]
+  },
+  {
+   "edge": "84-85",
+   "qubits": [
+    84,
+    85
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "85-86",
+   "qubits": [
+    85,
+    86
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "86-87",
+   "qubits": [
+    86,
+    87
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "93-94",
+   "qubits": [
+    93,
+    94
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "102-103",
+   "qubits": [
+    102,
+    103
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "103-104",
+   "qubits": [
+    103,
+    104
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "104-105",
+   "qubits": [
+    104,
+    105
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "111-112",
+   "qubits": [
+    111,
+    112
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "119-133",
+   "qubits": [
+    119,
+    133
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "127-128",
+   "qubits": [
+    127,
+    128
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "129-130",
+   "qubits": [
+    129,
+    130
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "131-132",
+   "qubits": [
+    131,
+    132
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "132-133",
+   "qubits": [
+    132,
+    133
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "138-151",
+   "qubits": [
+    138,
+    151
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "139-155",
+   "qubits": [
+    139,
+    155
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  },
+  {
+   "edge": "150-151",
+   "qubits": [
+    150,
+    151
+   ],
+   "reasons": [
+    "b"
+   ],
+   "low_qubits": []
+  }
+ ]
+}

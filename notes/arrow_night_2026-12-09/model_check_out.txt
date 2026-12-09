@@ -1,0 +1,20 @@
+# home, 2026-12-09, no device: python3 model_check_statevector.py
+eps +0.00 zeta +0.00: s1 D=+0.0000 s2 D=+0.0000 s4 D=+0.0000
+eps +0.05 zeta +0.00: s1 D=-0.0000 s2 D=-0.0000 s4 D=+0.0000
+eps -0.05 zeta +0.00: s1 D=+0.0000 s2 D=+0.0000 s4 D=-0.0000
+eps +0.00 zeta +0.05: s1 D=+0.0000 s2 D=+0.0000 s4 D=+0.0000
+eps +0.00 zeta -0.05: s1 D=+0.0000 s2 D=-0.0000 s4 D=+0.0000
+random eps/zeta 0 s1 D=+0.0000 s2 D=-0.0000 s4 D=+0.0000
+random eps/zeta 1 s1 D=-0.0000 s2 D=-0.0000 s4 D=-0.0000
+random eps/zeta 2 s1 D=+0.0000 s2 D=-0.0000 s4 D=+0.0000
+compiled rx check 0.25 True
+compiled rx check -0.25 True
+sx over-rotation +0.02: s1 D=-0.0000 s2 D=-0.0000 s4 D=-0.0000
+sx over-rotation -0.02: s1 D=+0.0000 s2 D=-0.0000 s4 D=-0.0000
+
+# python3 model_check_density.py
+relaxation only                  s1 D=+0.0000 s2 D=+0.0000 s4 D=+0.0000
+Z turn only                      s1 D=+0.0000 s2 D=-0.0000 s4 D=-0.0000
+relaxation + Z turn              s1 D=+0.0000 s2 D=+0.0023 s4 D=+0.0305
+relaxation + Z turn, other sign  s1 D=-0.0000 s2 D=-0.0023 s4 D=-0.0305
+sx axis error only               s1 D=-0.0000 s2 D=-0.0000 s4 D=-0.0000

@@ -1,0 +1,47 @@
+psf-os 0.3.3
+qiskit_runtime_service.__init__:WARNING:2026-12-09 11:41:46,121: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-09 11:41:46,121: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-09 11:41:47,000: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-09 11:41:47,678: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-09 11:41:52,356: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-09 11:41:52,356: Using instance: open-instance, plan: open
+/mnt/c/Users/Administrator/Desktop/psf_zero_project/edge_repeat_K_2026-12-09/fetch_in/ibm_marrakesh/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-09 11:41:54,199: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-09 11:41:55,089: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-09 11:42:00,084: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-09 11:42:00,084: Using instance: open-instance, plan: open
+/mnt/c/Users/Administrator/Desktop/psf_zero_project/edge_repeat_K_2026-12-09/fetch_in/ibm_fez/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-09 11:42:01,954: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-09 11:42:03,057: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-09 11:42:06,851: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-09 11:42:06,851: Using instance: open-instance, plan: open
+/mnt/c/Users/Administrator/Desktop/psf_zero_project/edge_repeat_K_2026-12-09/fetch_in/ibm_kingston/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-09 11:42:08,243: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-09 11:42:09,031: Using instance: open-instance, plan: open
+queue {'ibm_marrakesh': 1, 'ibm_fez': 1, 'ibm_kingston': 1} -> chosen ['ibm_marrakesh', 'ibm_fez', 'ibm_kingston']
+fetched: ibm_marrakesh, ibm_fez, ibm_kingston
+queue: ibm_kingston 1 pending (read 2026-12-09T10:41:48.070094+00:00); at most 3: run
+edge_scan build: 167 edges in 5 groups (spacing 1), k = [0, 4, 16]: 15 circuits x 4000 shots; formula 18.7 s, with the delays' term 18.8 s; psf-os model 19.8 s
+edge_scan check: 15 of 15 PASS; every working edge once per k: True
+edge_scan check ALL PASS
+edge_scan check: 15 of 15 PASS; every working edge once per k: True
+edge_scan check ALL PASS
+qiskit_runtime_service.__init__:WARNING:2026-12-09 11:42:17,651: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-09 11:42:17,707: Using instance: open-instance, plan: open
+submitted job dccj134o4aoc73fg53eg (stay); results: psf-os collect --job /mnt/c/Users/Administrator/Desktop/psf_zero_project/edge_repeat_K_2026-12-09/edges_kingston/job
+qiskit_runtime_service.__init__:WARNING:2026-12-09 11:42:24,017: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+status DONE; raw_counts.json written
+edge_scan score: 167 edges, k = 0 against k = 16; FALLS WITH CZ on 148; beside, NEGATIVE AT K on 1: ['37-45']
+edge, d (SE), word, mean <Z> at K (ranked by d)
+  37-45: +1.2360 (0.0097) FALLS WITH CZ, -0.2835 NEGATIVE AT K
+  9-10: +0.9133 (0.0096) FALLS WITH CZ, +0.0415
+  59-75: +0.9107 (0.0084) FALLS WITH CZ, +0.0620
+  5-6: +0.8553 (0.0075) FALLS WITH CZ, +0.1030
+  84-85: +0.8465 (0.0119) FALLS WITH CZ, +0.0668
+  47-57: +0.7762 (0.0101) FALLS WITH CZ, +0.1893
+  111-112: +0.6833 (0.0117) FALLS WITH CZ, +0.2378
+  93-94: +0.6803 (0.0100) FALLS WITH CZ, +0.2702
+  132-133: +0.6425 (0.0097) FALLS WITH CZ, +0.2838
+  131-132: +0.6410 (0.0117) FALLS WITH CZ, +0.2253
+avoid_edges: 44 of 167 scored edges avoided; (a) 1, (b) 42, (c) 2 (an edge may carry more than one reason); low qubits [79]
+DONE: /mnt/c/Users/Administrator/Desktop/psf_zero_project/edge_repeat_K_2026-12-09

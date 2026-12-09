@@ -1,0 +1,19 @@
+psf-os 0.3.3
+qiskit_runtime_service.__init__:WARNING:2026-12-08 11:25:19,199: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-08 11:25:19,199: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-08 11:25:20,649: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-08 11:25:21,447: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-08 11:25:25,893: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-08 11:25:25,894: Using instance: open-instance, plan: open
+/mnt/c/Users/Administrator/Desktop/psf_zero_project/arrow_night_2026-12-08/fetch_in/ibm_marrakesh/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-08 11:25:27,657: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-08 11:25:28,578: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-08 11:25:33,032: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-08 11:25:33,032: Using instance: open-instance, plan: open
+/mnt/c/Users/Administrator/Desktop/psf_zero_project/arrow_night_2026-12-08/fetch_in/ibm_kingston/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-08 11:25:34,774: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-08 11:25:36,123: Using instance: open-instance, plan: open
+queue {'ibm_marrakesh': 0, 'ibm_fez': 1158, 'ibm_kingston': 0} -> chosen ['ibm_marrakesh', 'ibm_kingston']
+fetched: ibm_marrakesh, ibm_kingston
+queue: ibm_fez 1158 pending (read 2026-12-08T10:25:21.913272+00:00); at most 3: no run
+STOP: 4 or more pending jobs on ibm_fez at this fetch: not sent (as declared)

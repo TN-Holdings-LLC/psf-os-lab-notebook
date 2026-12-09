@@ -1,0 +1,10 @@
+arrow_night score: D = P_F(all 0) - P_B(all 0) (2 SE)
+  A s1: P_F 0.4880, P_B 0.5180, D -0.0300 (0.0112): BACKWARD FIRST RETURNS MORE
+  A s2: P_F 0.3922, P_B 0.4910, D -0.0988 (0.0110): BACKWARD FIRST RETURNS MORE
+  A s4: P_F 0.2735, P_B 0.3580, D -0.0845 (0.0104): BACKWARD FIRST RETURNS MORE
+  B s1: P_F 0.5178, P_B 0.5875, D -0.0697 (0.0111): BACKWARD FIRST RETURNS MORE
+  B s2: P_F 0.3305, P_B 0.5295, D -0.1990 (0.0108): BACKWARD FIRST RETURNS MORE
+  B s4: P_F 0.1062, P_B 0.2542, D -0.1480 (0.0084): BACKWARD FIRST RETURNS MORE
+  beside, s1: D has the same sign at A and B
+  beside, s2: D has the same sign at A and B
+  beside, s4: D has the same sign at A and B

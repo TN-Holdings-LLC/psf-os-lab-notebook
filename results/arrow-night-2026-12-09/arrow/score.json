@@ -1,0 +1,59 @@
+{
+ "A_s1": {
+  "place": "A",
+  "steps": 1,
+  "p_F": 0.488,
+  "p_B": 0.518,
+  "D": -0.030000000000000027,
+  "se": 0.011175106263476871,
+  "word": "BACKWARD FIRST RETURNS MORE"
+ },
+ "A_s2": {
+  "place": "A",
+  "steps": 2,
+  "p_F": 0.39225,
+  "p_B": 0.491,
+  "D": -0.09875,
+  "se": 0.011048856699903388,
+  "word": "BACKWARD FIRST RETURNS MORE"
+ },
+ "A_s4": {
+  "place": "A",
+  "steps": 4,
+  "p_F": 0.2735,
+  "p_B": 0.358,
+  "D": -0.08449999999999996,
+  "se": 0.010350528368155898,
+  "word": "BACKWARD FIRST RETURNS MORE"
+ },
+ "B_s1": {
+  "place": "B",
+  "steps": 1,
+  "p_F": 0.51775,
+  "p_B": 0.5875,
+  "D": -0.06974999999999998,
+  "se": 0.01109085983479189,
+  "word": "BACKWARD FIRST RETURNS MORE"
+ },
+ "B_s2": {
+  "place": "B",
+  "steps": 2,
+  "p_F": 0.3305,
+  "p_B": 0.5295,
+  "D": -0.19899999999999995,
+  "se": 0.01084434760601116,
+  "word": "BACKWARD FIRST RETURNS MORE"
+ },
+ "B_s4": {
+  "place": "B",
+  "steps": 4,
+  "p_F": 0.10625,
+  "p_B": 0.25425,
+  "D": -0.14799999999999996,
+  "se": 0.008434569861587488,
+  "word": "BACKWARD FIRST RETURNS MORE"
+ },
+ "sign_s1": "same",
+ "sign_s2": "same",
+ "sign_s4": "same"
+}
