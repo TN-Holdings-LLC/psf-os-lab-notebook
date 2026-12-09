@@ -1,0 +1,19 @@
+# psf-os 0.4.1 (work-0.4.1, the workplace 2026-12-09) 'psf-os cost' on the notebook's records and the three questions' try-builds
+# r as gpu/newq_common.retention_from_split_night reads it, unrounded (printed as 1 - x)
+## edge scan 2026-12-07 (the record's job), no avoid list
+cost: 15 circuits; CZ 0..736 per circuit (3460 in all) on 173 edges; length 699..779 dt; one qubit at most 16 CZ; whole circuit (the one with the most CZ) 0.00..0.06, one qubit 0.90..0.97 (r 1 - 6.8e-03 .. 1 - 1.9e-03; which one to read depends on what the job reads); 15 x 4000 shots: 18.7 s by the formula, 18.8 s with the delays; edge layers: PASS 15, outside the form 0, FAIL 0
+cost: a reading, not a rule: it does not decide whether the job is sent
+## edge scan with the avoid list made from it (the scan covers every edge, so the listed ones fail the check: as expected)
+cost: 15 circuits; CZ 0..736 per circuit (3460 in all) on 173 edges; length 699..779 dt; one qubit at most 16 CZ; 15 x 4000 shots: 18.7 s by the formula, 18.8 s with the delays; edge layers: PASS 5, outside the form 0, FAIL 10
+## arrow (try-build as declared, with the avoid list)
+cost: 12 circuits; CZ 44..176 per circuit (1232 in all) on 22 edges; length 1619..2387 dt; one qubit at most 32 CZ; whole circuit (the one with the most CZ) 0.09..0.52, one qubit 0.80..0.94 (r 1 - 6.8e-03 .. 1 - 1.9e-03; which one to read depends on what the job reads); 12 x 4000 shots: 15.5 s by the formula, 15.5 s with the delays; edge layers: PASS 12, outside the form 0, FAIL 0
+## return (try-build as declared, with the avoid list)
+cost: 18 circuits; CZ 0..176 per circuit (1386 in all) on 11 edges; length 415..1919 dt; one qubit at most 32 CZ; whole circuit (the one with the most CZ) 0.09..0.52, one qubit 0.80..0.94 (r 1 - 6.8e-03 .. 1 - 1.9e-03; which one to read depends on what the job reads); 18 x 4000 shots: 22.0 s by the formula, 22.0 s with the delays; edge layers: PASS 18, outside the form 0, FAIL 0
+## size (try-build as declared, with the avoid list)
+cost: 26 circuits; CZ 0..120 per circuit (768 in all) on 30 edges; length 415..2291 dt; one qubit at most 16 CZ; whole circuit (the one with the most CZ) 0.20..0.64, one qubit 0.90..0.97 (r 1 - 6.8e-03 .. 1 - 1.9e-03; which one to read depends on what the job reads); 26 x 4000 shots: 30.6 s by the formula, 30.6 s with the delays; edge layers: PASS 26, outside the form 0, FAIL 0
+## a feed-forward record (ff-night-2026-11-17/coh): conditionals are a separate road
+cost: 10 circuits; CZ 1..960 per circuit (3864 in all) on 42 edges; length unknown (no instruction lengths in the device record); one qubit at most 48 CZ; 10 x 4000 shots: 13.4 s by the formula, 13.4 s with the delays; edge layers: PASS 8, outside the form 2, FAIL 0
+## per circuit (arrow, first three lines)
+  0 circuit-71: CZ 44 on 11 edges, 44 CZ layers; 1619 dt; one qubit at most 8 CZ; whole 0.55..0.85, one qubit 0.95..0.99; layers PASS
+  1 circuit-67: CZ 44 on 11 edges, 44 CZ layers; 1619 dt; one qubit at most 8 CZ; whole 0.55..0.85, one qubit 0.95..0.99; layers PASS
+  2 circuit-79: CZ 88 on 11 edges, 52 CZ layers; 1875 dt; one qubit at most 16 CZ; whole 0.30..0.72, one qubit 0.90..0.97; layers PASS
