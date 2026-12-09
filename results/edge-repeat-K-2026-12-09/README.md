@@ -42,3 +42,23 @@ agree with `edges_kingston/score.json` (d, SE, word, NEGATIVE AT K); the avoid l
 reasons (no tie at the top-quarter cut). Beside: on 47-57 one end falls to -0.28 at k = 16 while the mean of the two
 ends stays above 0, so it is not NEGATIVE AT K, the same shape as fez's 82-83 on 2026-12-07.
 `second_hand/report_ja.md`, `SHA256SUMS`.
+
+## Reproduce
+
+Added 2026-12-10 at the workplace (home's instruction of 2026-12-10); nothing above is changed.
+
+- **Re-score from the raw counts.** From the notebook's root, with psf-os 0.3.3 on the path:
+  `python reproduce.py edge-repeat-K-2026-12-09 edge-repeat-K-2026-12-09-avoid`. The first copies `edges_kingston/` to a
+  temporary folder, runs the declared `gpu/edge_scan.py score` on the copy and compares the new
+  `edges_kingston/score.json` with this one. The second runs `tools/avoid_edges.py` unchanged on a copy (through
+  `tools/rescore_avoid_edges.py`) and compares the new `edges_kingston/avoid_edges.json` with this one; the wrapper puts
+  back the record's `source` field, which holds the path of the folder the list was made from (on the night, the night
+  machine's folder; in a copy, a temporary folder). By hand: copy `edges_kingston/`, delete the copy's `score.json` and
+  `score.txt`, run `python gpu/edge_scan.py score COPY/edges_kingston`, then
+  `python tools/avoid_edges.py COPY/edges_kingston COPY/edges_kingston/avoid_edges.json`, compare (all but `source`).
+- **Versions.** The night: `versions.txt` and psf-os 0.3.3 (e652257). The re-score of 2026-12-10 (workplace cloud
+  workspace: Python 3.13.18, qiskit 2.6.2, numpy 2.5.3, psf-os 0.3.3): `reproduce.py` SAME for both; by hand,
+  `edges_kingston/score.json` and `score.txt` byte for byte the same, and `avoid_edges.json` byte for byte the same
+  once `source` is put back (44 edges; (a) 1, (b) 42, (c) 2; low qubit 79).
+- **Second hand without the tool.** `second_hand/` (home VS, above).
+- **Run it again on a device.** `docs/REPRODUCE.md`, "Run a declared night again on a device".

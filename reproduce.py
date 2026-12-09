@@ -300,6 +300,16 @@ RESULTS = {
     # added 2026-12-09 at the workplace (home's instruction of 2026-12-09): the edge scan, by its declared tool
     "edge-scan-2026-12-07": ("results/edge-scan-2026-12-07", ["edges"], ["gpu/edge_scan.py", "score", "{T}/edges"],
                              "edges/score.json"),
+    # added 2026-12-10 at the workplace (home's instruction of 2026-12-10): question 3 (the arrow night) and the first
+    # ibm_kingston scan, by their declared tools; the kingston avoid list through tools/rescore_avoid_edges.py, which
+    # runs tools/avoid_edges.py unchanged and puts back the record's "source" (the path of the folder it was made from)
+    "arrow-night-2026-12-09": ("results/arrow-night-2026-12-09", ["arrow"], ["gpu/arrow_night.py", "score", "{T}/arrow"],
+                               "arrow/score.json"),
+    "edge-repeat-K-2026-12-09": ("results/edge-repeat-K-2026-12-09", ["edges_kingston"],
+                                 ["gpu/edge_scan.py", "score", "{T}/edges_kingston"], "edges_kingston/score.json"),
+    "edge-repeat-K-2026-12-09-avoid": ("results/edge-repeat-K-2026-12-09", ["edges_kingston"],
+                                       ["tools/rescore_avoid_edges.py", "{T}", "edges_kingston"],
+                                       "edges_kingston/avoid_edges.json"),
 }
 
 
