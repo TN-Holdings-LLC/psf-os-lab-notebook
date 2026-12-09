@@ -1,0 +1,13 @@
+# psf-os work-0.4.1 (4520a52), psf-verify 0.1.0 and psf-os on PYTHONPATH (no install), qiskit 2.6.2, Python 3.11
+## python -m psf_os cost --job <notebook>/results/edge-scan-2026-12-07/edges/job --r-low <r low> --r-high <r high>  (r as read in item 1, full precision): exit 0; last 2 lines
+cost: 15 circuits; CZ 0..736 per circuit (3460 in all) on 173 edges; length 699..779 dt; one qubit at most 16 CZ; whole circuit (the one with the most CZ) 0.00..0.06, one qubit 0.90..0.97 (r 1 - 6.8e-03 .. 1 - 1.9e-03; which one to read depends on what the job reads); 15 x 4000 shots: 18.7 s by the formula, 18.8 s with the delays; edge layers: PASS 15, outside the form 0, FAIL 0
+cost: a reading, not a rule: it does not decide whether the job is sent
+## python -m psf_os cost --job <notebook>/results/ff-night-2026-11-17/coh/job (no r): last 3 lines
+  9 ksent_n40_D24-fold_rule-3: CZ 960 on 40 edges, 48 CZ layers; length unknown; one qubit at most 48 CZ; layers PASS
+cost: 10 circuits; CZ 1..960 per circuit (3864 in all) on 42 edges; length unknown (no instruction lengths in the device record); one qubit at most 48 CZ; 10 x 4000 shots: 13.4 s by the formula, 13.4 s with the delays; edge layers: PASS 8, outside the form 2, FAIL 0
+cost: a reading, not a rule: it does not decide whether the job is sent
+## PSF_OS_NOTEBOOK=<notebook> python -m pytest -q tests/test_cost_layers.py
+.........                                                                [100%]
+9 passed in 10.69s
+## without PSF_OS_NOTEBOOK
+8 passed, 1 skipped

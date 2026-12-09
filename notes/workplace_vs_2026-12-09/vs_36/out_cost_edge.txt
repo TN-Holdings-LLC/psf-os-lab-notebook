@@ -1,0 +1,19 @@
+  circuit-41: cz 0, pairs 0, largest cz on one qubit 0, largest per-qubit delay 272 dt
+  circuit-42: cz 184, pairs 46, largest cz on one qubit 4, largest per-qubit delay 204 dt
+  circuit-43: cz 736, pairs 46, largest cz on one qubit 16, largest per-qubit delay 0 dt
+  circuit-44: cz 0, pairs 0, largest cz on one qubit 0, largest per-qubit delay 272 dt
+  circuit-45: cz 168, pairs 42, largest cz on one qubit 4, largest per-qubit delay 204 dt
+  circuit-46: cz 672, pairs 42, largest cz on one qubit 16, largest per-qubit delay 0 dt
+  circuit-47: cz 0, pairs 0, largest cz on one qubit 0, largest per-qubit delay 272 dt
+  circuit-48: cz 168, pairs 42, largest cz on one qubit 4, largest per-qubit delay 204 dt
+  circuit-49: cz 672, pairs 42, largest cz on one qubit 16, largest per-qubit delay 0 dt
+  circuit-50: cz 0, pairs 0, largest cz on one qubit 0, largest per-qubit delay 352 dt
+  circuit-51: cz 116, pairs 29, largest cz on one qubit 4, largest per-qubit delay 264 dt
+  circuit-52: cz 464, pairs 29, largest cz on one qubit 16, largest per-qubit delay 0 dt
+  circuit-53: cz 0, pairs 0, largest cz on one qubit 0, largest per-qubit delay 352 dt
+  circuit-54: cz 56, pairs 14, largest cz on one qubit 4, largest per-qubit delay 264 dt
+  circuit-55: cz 224, pairs 14, largest cz on one qubit 16, largest per-qubit delay 0 dt
+circuits 15, shots 4000; cz min 0, max 736, sum 3460; distinct pairs 173; largest cz on one qubit 16
+seconds 2.6 + 2.69e-4 x 15 x 4000 = 18.7; delays: sum over circuits of the largest per-qubit delay 2660 dt x dt 4e-09 s x 4000 = 0.04 s; with them 18.8
+r: low 1 - 6.76e-03, high 1 - 1.87e-03 (SQ_B 101-102, 103-104, k 0 and 16)
+whole circuit (cz 736): L = r^1472 = 0.000..0.063 (2 places 0.00..0.06); one qubit (cz 16): r^16 = 0.897..0.970 (2 places 0.90..0.97)
