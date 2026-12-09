@@ -311,3 +311,12 @@ Items (the numbers of the workplace's list):
 that night, re-score the same records with psf-os 0.4 (`reproduce.py --psf-os` at the 0.4 checkout, every entry, with
 `--gate-hash`) and check that the numbers are the same; the move waits if any entry differs. Until then the nights
 stay on psf-os 0.3.3 and qiskit 2.5.2, and a QPY meant for the night's machine is written on 2.5.2.
+
+### G. A candidate for psf-verify 0.2: the mirror ruler in both orders (2026-12-10, home's instruction, item 4)
+
+Question 3 (2026-12-09, `results/arrow-night-2026-12-09`) ran U then U-dagger and U-dagger then U on the same chain
+with the same CZ count, gate counts and length, and P(all 0) differed by up to 0.20 (place B, s = 2). A mirror
+ruler that runs one order alone carries that difference inside its reading. Candidate: the mirror ruler runs both
+orders (U then U-dagger, and U-dagger then U) in the same job and reports them side by side, with their mean and
+their difference (2 SE) beside the mirror's usual reading. Cost: twice the mirror circuits. Not designed yet; for the
+0.2 plan.
