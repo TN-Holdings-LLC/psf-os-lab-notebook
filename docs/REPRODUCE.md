@@ -84,14 +84,15 @@ git clone https://github.com/TN-Holdings-LLC/psf-os
 git -C psf-os checkout e652257          # psf-os 0.3.3 as the nights used it
 git clone https://github.com/TN-Holdings-LLC/psf-os-lab-notebook
 python -m venv venv-night && source venv-night/bin/activate
-pip install "qiskit==2.5.2" "qiskit-aer==0.18.0" qiskit-ibm-runtime numpy
+pip install "qiskit==2.5.2" "qiskit-aer==0.17.2" "qiskit-ibm-runtime==0.49.0" numpy   # as in results/edge-scan-2026-12-07/versions.txt
 ```
 
-The nights' psf-os is commit e652257, one commit after the tag `v0.3.3` (a45c54a); both say `__version__` 0.3.3. The
-commit between them changes `psf_os/feedforward.py`, the changelog, the README and one test. For the edge scan of
-2026-12-07, the tag builds the same circuits byte for byte (checked at the workplace on 2026-12-09); for the other
-nights this has not been checked. If your clone does not hold e652257, run with `EXPECT_PSFOS=a45c54a` and say so in
-your report.
+The nights' psf-os is commit e652257, which is what the public tag `v0.3.3` points to on GitHub
+(`git ls-remote https://github.com/TN-Holdings-LLC/psf-os` shows `refs/tags/v0.3.3^{}` = e652257..., checked
+2026-12-09). A clone made before the tag was moved may still hold an older local `v0.3.3` (a45c54a, one commit
+earlier: it lacks a change to `psf_os/feedforward.py`, the changelog, the README and one test); fetch the tags again
+(`git fetch --tags --force`). For the edge scan of 2026-12-07, a45c54a builds the same circuits byte for byte (checked
+at the workplace on 2026-12-09); for the other nights this has not been checked.
 
 ### The template
 
