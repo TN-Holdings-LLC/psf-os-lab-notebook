@@ -1,4 +1,4 @@
-far CZ at chain distance d; model L = r^(2 N_cz), r 0.9932..0.9981 (the split night). Read-out error guess eps from the edge scan's own k = 0 readings (155 qubits): quartiles 0.026 / 0.038 / 0.066 (with the delay's loss in it). Teleport: L x (1 - 2 eps)^(d-1), a guess (not measured): mid-circuit read-out and the waiting for it are not in it.
+far CZ at chain distance d; model L = r^(2 N_cz), r 1 - 6.8e-03 .. 1 - 1.9e-03 (the split night, unrounded). Read-out error guess eps from the edge scan's own k = 0 readings (155 qubits): quartiles 0.026 / 0.038 / 0.066 (with the delay's loss in it). Teleport: L x (1 - 2 eps)^(d-1), a guess (not measured): mid-circuit read-out and the waiting for it are not in it.
 | d | swap: CZ (one way) | L | swap and back: CZ | L | teleport: CZ | CZ layers | measurements | L x read-out (eps q75..q25) | value-table tests |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 1 | 0.99..1.00 | 1 | 0.99..1.00 | 1 | 1 | 0 | 0.99..1.00 | 0 |

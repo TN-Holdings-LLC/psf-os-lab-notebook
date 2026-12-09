@@ -24,7 +24,7 @@ AVOID = os.path.join(ROOT, "results", "edge-scan-2026-12-07", "avoid_edges.json"
 
 def test_formulas():
     assert cost.seconds_formula(15, 4000) == pytest.approx(18.74)
-    assert cost.retention(198, 0.9932) == pytest.approx(0.9932 ** 396)
+    assert cost.retention(198, 0.99) == pytest.approx(0.99 ** 396)
     lo, hi = __import__("newq_common").retention_from_split_night()
     assert 0.993 < lo < hi < 0.999
 

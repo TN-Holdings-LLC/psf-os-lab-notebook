@@ -175,8 +175,9 @@ def main(argv=None):
     if a.cmd == "table":
         lo, hi = (int(x) for x in a.n.split(".."))
         rows, (r_lo, r_hi) = table(range(lo, hi + 1))
-        print(f"swap network, all-to-all ZZ on a chain; model L = r^(2 N_cz), r {r_lo:.4f}..{r_hi:.4f} "
-              "(the split night); one logical qubit: r^(CZ it takes part in)")
+        import cost
+        print(f"swap network, all-to-all ZZ on a chain; model L = r^(2 N_cz), r {cost.r_text(r_lo, r_hi)} "
+              "(the split night, unrounded); one logical qubit: r^(CZ it takes part in)")
         print("| n | fused gates | CZ | CZ layers | L (whole register) | CZ on one logical qubit | r^that | CZ on an inner position |")
         print("|---|---|---|---|---|---|---|---|")
         for c in rows:

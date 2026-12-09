@@ -232,7 +232,8 @@ def main(argv=None):
         print("verify ALL PASS" if ok else "verify FAIL")
         return 0 if ok else 1
     rows, (r_lo, r_hi), ro = table(a.dmax, a.edges_dir)
-    print(f"far CZ at chain distance d; model L = r^(2 N_cz), r {r_lo:.4f}..{r_hi:.4f} (the split night). Read-out error "
+    import cost
+    print(f"far CZ at chain distance d; model L = r^(2 N_cz), r {cost.r_text(r_lo, r_hi)} (the split night, unrounded). Read-out error "
           f"guess eps from the edge scan's own k = 0 readings ({ro['qubits']} qubits): quartiles {ro['q25']:.3f} / "
           f"{ro['median']:.3f} / {ro['q75']:.3f} (with the delay's loss in it). Teleport: L x (1 - 2 eps)^(d-1), "
           "a guess (not measured): mid-circuit read-out and the waiting for it are not in it.")

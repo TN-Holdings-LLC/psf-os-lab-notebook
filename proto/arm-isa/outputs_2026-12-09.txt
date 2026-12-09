@@ -1,31 +1,31 @@
 # cost.py and layers.py on the 12-07 fez record (workplace 2026-12-09); the three questions built as declared into a scratch folder
 ## edge_scan
-cost: 15 circuits; CZ 0..736 per circuit (3460 in all) on 173 edges; length 699..779 dt; model retention of the circuit with the most CZ 0.00..0.06 (L = r^(2 N_cz), r 0.9932..0.9981); one qubit: at most 16 CZ, r^that 0.90..0.97; 15 x 4000 shots: 18.7 s by the formula
+cost: 15 circuits; CZ 0..736 per circuit (3460 in all) on 173 edges; length 699..779 dt; model retention of the circuit with the most CZ 0.00..0.06 (L = r^(2 N_cz), r 1 - 6.8e-03 .. 1 - 1.9e-03); one qubit: at most 16 CZ, r^that 0.90..0.97; 15 x 4000 shots: 18.7 s by the formula
 cost: DO NOT SEND (low end 0.00 against the threshold 0.5)
 layers: 15 circuits; fit the form 15 of 15; rebuilt with the same wires 15 of 15; check PASS 5 of 15; CZ layers at most 16
 ## arrow
-cost: 12 circuits; CZ 44..176 per circuit (1232 in all) on 22 edges; length 1619..2387 dt; model retention of the circuit with the most CZ 0.09..0.52 (L = r^(2 N_cz), r 0.9932..0.9981); one qubit: at most 32 CZ, r^that 0.80..0.94; 12 x 4000 shots: 15.5 s by the formula
+cost: 12 circuits; CZ 44..176 per circuit (1232 in all) on 22 edges; length 1619..2387 dt; model retention of the circuit with the most CZ 0.09..0.52 (L = r^(2 N_cz), r 1 - 6.8e-03 .. 1 - 1.9e-03); one qubit: at most 32 CZ, r^that 0.80..0.94; 12 x 4000 shots: 15.5 s by the formula
 cost: DO NOT SEND (low end 0.09 against the threshold 0.5)
 layers: 12 circuits; fit the form 12 of 12; rebuilt with the same wires 12 of 12; check PASS 12 of 12; CZ layers at most 68
 ## return
-cost: 18 circuits; CZ 0..176 per circuit (1386 in all) on 11 edges; length 415..1919 dt; model retention of the circuit with the most CZ 0.09..0.52 (L = r^(2 N_cz), r 0.9932..0.9981); one qubit: at most 32 CZ, r^that 0.80..0.94; 18 x 4000 shots: 22.0 s by the formula
+cost: 18 circuits; CZ 0..176 per circuit (1386 in all) on 11 edges; length 415..1919 dt; model retention of the circuit with the most CZ 0.09..0.52 (L = r^(2 N_cz), r 1 - 6.8e-03 .. 1 - 1.9e-03); one qubit: at most 32 CZ, r^that 0.80..0.94; 18 x 4000 shots: 22.0 s by the formula
 cost: DO NOT SEND (low end 0.09 against the threshold 0.5)
 layers: 18 circuits; fit the form 18 of 18; rebuilt with the same wires 18 of 18; check PASS 18 of 18; CZ layers at most 50
 ## size
-cost: 26 circuits; CZ 0..120 per circuit (768 in all) on 30 edges; length 415..2291 dt; model retention of the circuit with the most CZ 0.20..0.64 (L = r^(2 N_cz), r 0.9932..0.9981); one qubit: at most 16 CZ, r^that 0.90..0.97; 26 x 4000 shots: 30.6 s by the formula
+cost: 26 circuits; CZ 0..120 per circuit (768 in all) on 30 edges; length 415..2291 dt; model retention of the circuit with the most CZ 0.20..0.64 (L = r^(2 N_cz), r 1 - 6.8e-03 .. 1 - 1.9e-03); one qubit: at most 16 CZ, r^that 0.90..0.97; 26 x 4000 shots: 30.6 s by the formula
 cost: DO NOT SEND (low end 0.20 against the threshold 0.5)
 layers: 26 circuits; fit the form 26 of 26; rebuilt with the same wires 26 of 26; check PASS 26 of 26; CZ layers at most 68
 ## swap network n=8
 build: n=8 on the chain [6, 5, 4, 3, 16, 23, 22, 21]; 84 CZ; logical qubit at each chain position after the network: [7, 6, 5, 4, 3, 2, 1, 0]
-cost: 1 circuits; CZ 84..84 per circuit (84 in all) on 7 edges; length 973..973 dt; model retention of the circuit with the most CZ 0.32..0.73 (L = r^(2 N_cz), r 0.9932..0.9981); one qubit: at most 24 CZ, r^that 0.85..0.96; 1 x 4000 shots: 3.7 s by the formula
+cost: 1 circuits; CZ 84..84 per circuit (84 in all) on 7 edges; length 973..973 dt; model retention of the circuit with the most CZ 0.32..0.73 (L = r^(2 N_cz), r 1 - 6.8e-03 .. 1 - 1.9e-03); one qubit: at most 24 CZ, r^that 0.85..0.96; 1 x 4000 shots: 3.7 s by the formula
 layers: 1 circuits; fit the form 1 of 1; rebuilt with the same wires 1 of 1; check PASS 1 of 1; CZ layers at most 24
 ## swap network n=12
 build: n=12 on the chain [50, 51, 52, 53, 54, 55, 59, 75, 74, 73, 79, 93]; 198 CZ; logical qubit at each chain position after the network: [11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0]
-cost: 1 circuits; CZ 198..198 per circuit (198 in all) on 11 edges; length 1249..1249 dt; model retention of the circuit with the most CZ 0.07..0.48 (L = r^(2 N_cz), r 0.9932..0.9981); one qubit: at most 36 CZ, r^that 0.78..0.93; 1 x 4000 shots: 3.7 s by the formula
+cost: 1 circuits; CZ 198..198 per circuit (198 in all) on 11 edges; length 1249..1249 dt; model retention of the circuit with the most CZ 0.07..0.48 (L = r^(2 N_cz), r 1 - 6.8e-03 .. 1 - 1.9e-03); one qubit: at most 36 CZ, r^that 0.78..0.93; 1 x 4000 shots: 3.7 s by the formula
 layers: 1 circuits; fit the form 1 of 1; rebuilt with the same wires 1 of 1; check PASS 1 of 1; CZ layers at most 36
 ## swap network n=16
 build: n=16 on the chain [50, 51, 52, 53, 54, 55, 59, 75, 74, 73, 79, 93, 92, 91, 90, 89]; 360 CZ; logical qubit at each chain position after the network: [15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0]
-cost: 1 circuits; CZ 360..360 per circuit (360 in all) on 15 edges; length 1525..1525 dt; model retention of the circuit with the most CZ 0.01..0.26 (L = r^(2 N_cz), r 0.9932..0.9981); one qubit: at most 48 CZ, r^that 0.72..0.91; 1 x 4000 shots: 3.7 s by the formula
+cost: 1 circuits; CZ 360..360 per circuit (360 in all) on 15 edges; length 1525..1525 dt; model retention of the circuit with the most CZ 0.01..0.26 (L = r^(2 N_cz), r 1 - 6.8e-03 .. 1 - 1.9e-03); one qubit: at most 48 CZ, r^that 0.72..0.91; 1 x 4000 shots: 3.7 s by the formula
 layers: 1 circuits; fit the form 1 of 1; rebuilt with the same wires 1 of 1; check PASS 1 of 1; CZ layers at most 48
 ## verify
 verify n=2: max amplitude difference 3.6e-16; CZ 3 (formula 3); pairs met 1 of 1; order reversed True: PASS

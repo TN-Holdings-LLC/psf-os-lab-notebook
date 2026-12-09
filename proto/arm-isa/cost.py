@@ -8,12 +8,13 @@ record (couplers, failed lists, instruction lengths; no error number), it prints
   - circuits and shots; CZ per circuit (min..max) and in all; the distinct edges that take a CZ;
   - the length per circuit (dt, min..max), from psf_os.compiled.schedule on the record's instruction lengths;
   - the model retention L = r^(2 N_cz) of the circuit with the most CZ, for r from the project's own split night
-    (gpu/newq_common.retention_from_split_night: 0.9932 to 0.9981), the declarations' model (newq_common.model_p);
+    (gpu/newq_common.retention_from_split_night, about 1 - 6.8e-3 to 1 - 1.9e-3, used unrounded), the declarations'
+    model (newq_common.model_p);
   - beside it, for readings of one qubit (the edge scan reads each edge's own <Z>): the most CZ that touch one qubit
     in one circuit, and r^(that number), the split night's own meaning of r (per CZ, one end's <Z>). The whole-circuit
     L above is for readings of the whole register; for a circuit of many CZ in parallel it is far below what one
     qubit sees;
-  - the seconds by the formula 2.6 + 0.000269 x circuits x shots.
+  - the seconds by the formula 2.6 + 2.69e-4 x circuits x shots.
 With --min-retention X it also says SEND or DO NOT SEND: DO NOT SEND when the low end of L (r = the low r) for the
 circuit with the most CZ is below X (exit code 3). The threshold is the reader's; this prototype sets none.
 
@@ -31,7 +32,12 @@ sys.path.insert(0, os.path.join(ROOT, "gpu"))
 import newq_common as N  # noqa: E402  (read only: retention_from_split_night, length_dt)
 import split1014 as S  # noqa: E402  (read only: load_dev)
 
-SECONDS = (2.6, 0.000269)
+SECONDS = (2.6, 2.69e-4)
+
+
+def r_text(r_lo, r_hi):
+    """r written as 1 - x (x in e-notation), so that no long decimal is written in the records."""
+    return f"1 - {1 - r_lo:.1e} .. 1 - {1 - r_hi:.1e}"
 
 
 def seconds_formula(n_circuits, shots):
@@ -114,7 +120,7 @@ def line(c):
     bad = f"; {len(c['edges_not_working'])} CZ edges NOT on working couplers" if c["edges_not_working"] else ""
     return (f"cost: {c['circuits']} circuits; CZ {c['cz_min']}..{c['cz_max']} per circuit ({c['cz_total']} in all) on "
             f"{c['edges']} edges{bad}; length {ln}; model retention of the circuit with the most CZ "
-            f"{c['retention_low']:.2f}..{c['retention_high']:.2f} (L = r^(2 N_cz), r {c['r_low']:.4f}..{c['r_high']:.4f}); "
+            f"{c['retention_low']:.2f}..{c['retention_high']:.2f} (L = r^(2 N_cz), r {r_text(c['r_low'], c['r_high'])}); "
             f"one qubit: at most {c['cz_per_qubit_max']} CZ, r^that {c['one_qubit_low']:.2f}..{c['one_qubit_high']:.2f}; {sec}")
 
 
