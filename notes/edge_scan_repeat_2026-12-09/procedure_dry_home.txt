@@ -1,0 +1,18 @@
+# rule 6 at home, 2026-12-09: prereg/edge_scan_repeat_2026-12-09.md on the 2026-12-07 record (results/edge-scan-2026-12-07/fetch_in; fez and kingston dev); psf-os e652257, qiskit 2.5.2; --answers /dev/null (no line reads it)
+SKIPPED     python gpu/daily_fetch.py OUT/fetch_in   (reads IBM: the recorded device folder is copied instead)
+PASS        DEV=ibm_fez
+PASS        python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
+PASS        python gpu/edge_scan.py build OUT/fetch_in/$DEV/dev OUT/edges --k 0,4,16 --spacing 1 --shots 4000
+PASS        python gpu/edge_scan.py check OUT/edges OUT/fetch_in/$DEV/dev
+SKIPPED     python -m psf_os submit --job OUT/edges/job ; python -m psf_os collect --job OUT/edges/job --wait-min 20   (reaches IBM: not run)
+SKIPPED     python gpu/edge_scan.py score OUT/edges   (needs the device's counts: not run)
+SKIPPED     python tools/edge_repeat.py score results/edge-scan-2026-12-07/edges OUT/edges --out OUT/edges/repeat.json   (needs the device's counts: not run)
+SKIPPED     python tools/avoid_edges.py score OUT/edges OUT/edges/avoid_edges.json   (needs the device's counts: not run)
+PASS        DEV=ibm_kingston
+PASS        python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
+PASS        python gpu/edge_scan.py build OUT/fetch_in/$DEV/dev OUT/edges_kingston --k 0,4,16 --spacing 1 --shots 4000
+PASS        python gpu/edge_scan.py check OUT/edges_kingston OUT/fetch_in/$DEV/dev
+SKIPPED     python -m psf_os submit --job OUT/edges_kingston/job ; python -m psf_os collect --job OUT/edges_kingston/job --wait-min 20   (reaches IBM: not run)
+SKIPPED     python gpu/edge_scan.py score OUT/edges_kingston   (needs the device's counts: not run)
+SKIPPED     python tools/avoid_edges.py score OUT/edges_kingston OUT/edges_kingston/avoid_edges.json   (needs the device's counts: not run)
+procedure_dry: 16 lines, PASS 8, FAIL 0, SKIPPED 8, NOT REACHED 0

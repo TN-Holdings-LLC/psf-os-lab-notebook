@@ -1,0 +1,15 @@
+# made-up counts, never a result (home, 2026-12-09): the score lines of part K and part F on try-builds from the 2026-12-07 record
+edge_scan check ALL PASS
+edge_scan score: 167 edges, k = 0 against k = 16; FALLS WITH CZ on 137; beside, NEGATIVE AT K on 1: ['0-1']
+edge, d (SE), word, mean <Z> at K (ranked by d)
+avoid_edges: 42 of 167 scored edges avoided; (a) 1, (b) 42, (c) 0 (an edge may carry more than one reason); low qubits []
+edge_scan check ALL PASS
+edge_scan score: 173 edges, k = 0 against k = 16; FALLS WITH CZ on 144; beside, NEGATIVE AT K on 1: ['0-1']
+edge, d (SE), word, mean <Z> at K (ranked by d)
+avoid_edges: 43 of 173 scored edges avoided; (a) 1, (b) 43, (c) 0 (an edge may carry more than one reason); low qubits []
+  ER-1 102-103: later FALLS WITH CZ, d +0.037
+  ER-1 27-28: later FALLS WITH CZ, d +0.063
+  ER-1 (c, all in the later top share): 63-64 not in, 102-103 not in, 27-28 not in: FAILS
+  ER-2: 13 of the earlier top 43 are in the later top 43: p 0.302 (SE 0.070); t 0.4: NOT DECIDED; t 0.5: DOES NOT STAY; t 0.6: DOES NOT STAY; beside, against chance 0.25: NOT DECIDED
+  ER-2 at the owner's threshold 0.5: plain (p >= 0.5) FAILS; with 2 SE (p - 2 SE >= 0.5) FAILS
+  beside: qubits below 0.5 at k = 0: earlier [20, 49, 57, 82, 149], later [], both []
