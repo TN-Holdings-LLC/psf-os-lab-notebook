@@ -53,5 +53,8 @@ Declaration: `prereg/arrow_night_2026-12-07.md` (declared in 161f419c). Run scri
 
 ## Second hand
 
-Pending: an independent rescore from `arrow/job/raw_counts.json` and `arrow/runs/*.json` with the second hand's own
-code (home's VS).
+Home's VS, 2026-12-09, with its own code (`second_hand/arrow_second_hand.py`; no tool of this notebook): the six D,
+SE and words agree with `arrow/score.json` (difference 0). In every pair F and B take the same CZ count, the same
+one-qubit gate counts and the same length (from the instruction lengths), so the difference comes from the order of
+the gates, not their amount. Beside, per qubit (no word): most qubits return to 0 more often in B (largest: qubit 155
+at B, s = 4, -0.18); qubit 93 at A, s = 4, returns more in F (+0.07). `second_hand/report_ja.md`, `SHA256SUMS`.

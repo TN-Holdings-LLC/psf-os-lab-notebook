@@ -37,5 +37,8 @@ prediction; its place is free of the order of nights (owner, 2026-12-09 01:21 CE
 
 ## Second hand
 
-Pending: an independent rescore from `edges_kingston/job/raw_counts.json` and `edges_kingston/runs/*.json` with the
-second hand's own code (home's VS).
+Home's VS, 2026-12-09, with its own code (`second_hand/edge_second_hand.py`, `avoid_second_hand.py`): all 167 edges
+agree with `edges_kingston/score.json` (d, SE, word, NEGATIVE AT K); the avoid list is the same 44 edges with the same
+reasons (no tie at the top-quarter cut). Beside: on 47-57 one end falls to -0.28 at k = 16 while the mean of the two
+ends stays above 0, so it is not NEGATIVE AT K, the same shape as fez's 82-83 on 2026-12-07.
+`second_hand/report_ja.md`, `SHA256SUMS`.
