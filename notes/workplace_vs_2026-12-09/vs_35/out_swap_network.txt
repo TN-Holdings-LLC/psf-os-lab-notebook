@@ -1,0 +1,12 @@
+n= 2: max |U - phase x target| 1.1e-16; final order reversed True; pairs met 1 of 1; CZ 3 (3n(n-1)/2 = 3); CZ layers 3 (3n = 6; n = 2 has one layer, 3): PASS
+n= 3: max |U - phase x target| 2.8e-16; final order reversed True; pairs met 3 of 3; CZ 9 (3n(n-1)/2 = 9); CZ layers 9 (3n = 9; n = 2 has one layer, 3): PASS
+n= 4: max |U - phase x target| 4.4e-16; final order reversed True; pairs met 6 of 6; CZ 18 (3n(n-1)/2 = 18); CZ layers 12 (3n = 12; n = 2 has one layer, 3): PASS
+n= 5: max |U - phase x target| 8.5e-16; final order reversed True; pairs met 10 of 10; CZ 30 (3n(n-1)/2 = 30); CZ layers 15 (3n = 15; n = 2 has one layer, 3): PASS
+n= 6: max |U - phase x target| 1.2e-15; final order reversed True; pairs met 15 of 15; CZ 45 (3n(n-1)/2 = 45); CZ layers 18 (3n = 18; n = 2 has one layer, 3): PASS
+n= 7: max |U - phase x target| 1.5e-15; final order reversed True; pairs met 21 of 21; CZ 63 (3n(n-1)/2 = 63); CZ layers 21 (3n = 21; n = 2 has one layer, 3): PASS
+n= 8: max |U - phase x target| 1.9e-15; final order reversed True; pairs met 28 of 28; CZ 84 (3n(n-1)/2 = 84); CZ layers 24 (3n = 24; n = 2 has one layer, 3): PASS
+n= 9: max |U - phase x target| 2.4e-15; final order reversed True; pairs met 36 of 36; CZ 108 (3n(n-1)/2 = 108); CZ layers 27 (3n = 27; n = 2 has one layer, 3): PASS
+n=10: max |U - phase x target| 3.3e-15; final order reversed True; pairs met 45 of 45; CZ 135 (3n(n-1)/2 = 135); CZ layers 30 (3n = 30; n = 2 has one layer, 3): PASS
+ALL PASS
+n=12: fused gates 66, CZ 198, CZ layers 36; L = r^(2 x 198) = r^396: r 0.9932 -> 0.067, r 1 - 1.9e-3 -> 0.471; rounded to 2 places 0.07..0.47
+split night r unrounded: rounds to 0.9932 and 1 - 1.9e-03; L at n=12 = 0.068..0.476 (2 places 0.07..0.48); r giving L >= 0.475 needs r >= 1 - 1.88e-03: high r meets it True

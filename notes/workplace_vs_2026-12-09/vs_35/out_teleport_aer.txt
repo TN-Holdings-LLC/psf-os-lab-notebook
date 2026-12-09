@@ -1,0 +1,12 @@
+d=2: CZ 2 (d = 2); CZ layers 2; mid-circuit measurements 1 (d - 1 = 1); gates on a helper after its measurement: none; za_bits [1], zb_bits [], X-read [1]
+  with corrections:    ++ <XZ> +1.000 (CZ +1), ++ <ZX> +1.000 (CZ +1), +0 <XI> +1.000 (CZ +1), +1 <XI> -1.000 (CZ -1), 0+ <IX> +1.000 (CZ +1), 1+ <IX> -1.000 (CZ -1): SAME AS CZ
+  without corrections: ++ <XZ> +0.010, ++ <ZX> +1.000, +0 <XI> +0.016, +1 <XI> -0.016, 0+ <IX> +1.000, 1+ <IX> -1.000: NOT CZ
+  my search over 4 assignments: passing 1: Z on a from [1], Z on b from []; equal to teleport_cz's: True
+d=3: CZ 3 (d = 3); CZ layers 2; mid-circuit measurements 2 (d - 1 = 2); gates on a helper after its measurement: none; za_bits [2], zb_bits [1], X-read [2]
+  with corrections:    ++ <XZ> +1.000 (CZ +1), ++ <ZX> +1.000 (CZ +1), +0 <XI> +1.000 (CZ +1), +1 <XI> -1.000 (CZ -1), 0+ <IX> +1.000 (CZ +1), 1+ <IX> -1.000 (CZ -1): SAME AS CZ
+  without corrections: ++ <XZ> +0.010, ++ <ZX> -0.010, +0 <XI> +0.016, +1 <XI> -0.016, 0+ <IX> +0.016, 1+ <IX> +0.016: NOT CZ
+  my search over 16 assignments: passing 1: Z on a from [2], Z on b from [1]; equal to teleport_cz's: True
+d=4: CZ 4 (d = 4); CZ layers 2; mid-circuit measurements 3 (d - 1 = 3); gates on a helper after its measurement: none; za_bits [1, 3], zb_bits [2], X-read [1, 3]
+  with corrections:    ++ <XZ> +1.000 (CZ +1), ++ <ZX> +1.000 (CZ +1), +0 <XI> +1.000 (CZ +1), +1 <XI> -1.000 (CZ -1), 0+ <IX> +1.000 (CZ +1), 1+ <IX> -1.000 (CZ -1): SAME AS CZ
+  without corrections: ++ <XZ> +0.030, ++ <ZX> -0.010, +0 <XI> -0.024, +1 <XI> +0.024, 0+ <IX> +0.016, 1+ <IX> +0.016: NOT CZ
+  my search over 64 assignments: passing 1: Z on a from [1, 3], Z on b from [2]; equal to teleport_cz's: True
