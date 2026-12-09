@@ -1,0 +1,932 @@
+{
+ "total": {
+  "jobs": 93,
+  "circuits": 6199,
+  "fit": 5572,
+  "same": 5572,
+  "dev_checked": 4775,
+  "dev_pass": 4358
+ },
+ "not_fitting": {
+  "if_else": 2631
+ },
+ "jobs": [
+  {
+   "job": "balanced-night-2026-11-17",
+   "circuits": 34,
+   "fit": 14,
+   "same": 14,
+   "dev": "results/balanced-night-2026-11-17/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 14,
+   "not_fitting": {
+    "if_else": 60
+   }
+  },
+  {
+   "job": "balanced-repeat-2026-11-18",
+   "circuits": 34,
+   "fit": 14,
+   "same": 14,
+   "dev": "results/balanced-repeat-2026-11-18/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 14,
+   "not_fitting": {
+    "if_else": 60
+   }
+  },
+  {
+   "job": "corr-2026-11-04/V",
+   "circuits": 44,
+   "fit": 44,
+   "same": 44,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {}
+  },
+  {
+   "job": "corr-marrakesh-2026-11-04/V",
+   "circuits": 44,
+   "fit": 44,
+   "same": 44,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {}
+  },
+  {
+   "job": "ctrl-diag-2026-11-16",
+   "circuits": 22,
+   "fit": 22,
+   "same": 22,
+   "dev": "results/ctrl-diag-2026-11-16/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 22,
+   "not_fitting": {}
+  },
+  {
+   "job": "dd-night-2026-12-03b/base",
+   "circuits": 175,
+   "fit": 175,
+   "same": 175,
+   "dev": "results/dd-night-2026-12-03b/fetch_in/ibm_fez/dev",
+   "dev_pass": 175,
+   "not_fitting": {}
+  },
+  {
+   "job": "dd-night-2026-12-03b/dd",
+   "circuits": 350,
+   "fit": 350,
+   "same": 350,
+   "dev": "results/dd-night-2026-12-03b/fetch_in/ibm_fez/dev",
+   "dev_pass": 350,
+   "not_fitting": {}
+  },
+  {
+   "job": "decoy-night-2026-11-20",
+   "circuits": 22,
+   "fit": 10,
+   "same": 10,
+   "dev": "results/decoy-night-2026-11-20/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 10,
+   "not_fitting": {
+    "if_else": 36
+   }
+  },
+  {
+   "job": "device-d1-2026-10-26",
+   "circuits": 64,
+   "fit": 64,
+   "same": 64,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {}
+  },
+  {
+   "job": "device-d2-2026-10-26",
+   "circuits": 64,
+   "fit": 64,
+   "same": 64,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {}
+  },
+  {
+   "job": "device-d3-2026-10-28/d3",
+   "circuits": 64,
+   "fit": 64,
+   "same": 64,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {}
+  },
+  {
+   "job": "device-d4-2026-10-28/d4",
+   "circuits": 64,
+   "fit": 64,
+   "same": 64,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {}
+  },
+  {
+   "job": "edge-scan-2026-12-07/edges",
+   "circuits": 15,
+   "fit": 15,
+   "same": 15,
+   "dev": "results/edge-scan-2026-12-07/fetch_in/ibm_fez/dev",
+   "dev_pass": 15,
+   "not_fitting": {}
+  },
+  {
+   "job": "feedforward-2026-11-16",
+   "circuits": 13,
+   "fit": 7,
+   "same": 7,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {
+    "if_else": 14
+   }
+  },
+  {
+   "job": "ff-night-2026-11-17/apps",
+   "circuits": 46,
+   "fit": 6,
+   "same": 6,
+   "dev": "results/ff-night-2026-11-17/fetch_in/ibm_fez/dev",
+   "dev_pass": 6,
+   "not_fitting": {
+    "if_else": 140
+   }
+  },
+  {
+   "job": "ff-night-2026-11-17/coh",
+   "circuits": 10,
+   "fit": 8,
+   "same": 8,
+   "dev": "results/ff-night-2026-11-17/fetch_in/ibm_fez/dev",
+   "dev_pass": 8,
+   "not_fitting": {
+    "if_else": 2
+   }
+  },
+  {
+   "job": "ff-night-2026-11-17/compound",
+   "circuits": 19,
+   "fit": 9,
+   "same": 9,
+   "dev": "results/ff-night-2026-11-17/fetch_in/ibm_fez/dev",
+   "dev_pass": 9,
+   "not_fitting": {
+    "if_else": 30
+   }
+  },
+  {
+   "job": "ff-night-2026-11-17/early",
+   "circuits": 19,
+   "fit": 9,
+   "same": 9,
+   "dev": "results/ff-night-2026-11-17/fetch_in/ibm_fez/dev",
+   "dev_pass": 9,
+   "not_fitting": {
+    "if_else": 50
+   }
+  },
+  {
+   "job": "ff-night2-2026-11-17/apps2",
+   "circuits": 52,
+   "fit": 4,
+   "same": 4,
+   "dev": "results/ff-night2-2026-11-17/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 4,
+   "not_fitting": {
+    "if_else": 336
+   }
+  },
+  {
+   "job": "ff-night2-2026-11-17/coh2",
+   "circuits": 16,
+   "fit": 12,
+   "same": 12,
+   "dev": "results/ff-night2-2026-11-17/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 12,
+   "not_fitting": {
+    "if_else": 10
+   }
+  },
+  {
+   "job": "ff-night2-2026-11-17/early2",
+   "circuits": 25,
+   "fit": 11,
+   "same": 11,
+   "dev": "results/ff-night2-2026-11-17/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 11,
+   "not_fitting": {
+    "if_else": 98
+   }
+  },
+  {
+   "job": "full-floor-2026-11-13/ibm_marrakesh_floor",
+   "circuits": 2,
+   "fit": 2,
+   "same": 2,
+   "dev": "results/full-floor-2026-11-13/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 2,
+   "not_fitting": {}
+  },
+  {
+   "job": "full-floor-2026-11-14/ibm_marrakesh_floor",
+   "circuits": 2,
+   "fit": 2,
+   "same": 2,
+   "dev": "results/full-floor-2026-11-14/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 2,
+   "not_fitting": {}
+  },
+  {
+   "job": "full-floor-2026-11-15/ibm_marrakesh_floor",
+   "circuits": 2,
+   "fit": 2,
+   "same": 2,
+   "dev": "results/full-floor-2026-11-15/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 2,
+   "not_fitting": {}
+  },
+  {
+   "job": "full-floor-2026-11-16/ibm_marrakesh_floor",
+   "circuits": 2,
+   "fit": 2,
+   "same": 2,
+   "dev": "results/full-floor-2026-11-16/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 2,
+   "not_fitting": {}
+  },
+  {
+   "job": "hub-dt-2026-11-12/ibm_fez",
+   "circuits": 16,
+   "fit": 16,
+   "same": 16,
+   "dev": "results/hub-dt-2026-11-12/fetch_in/ibm_fez/dev",
+   "dev_pass": 16,
+   "not_fitting": {}
+  },
+  {
+   "job": "hubbard-2026-11-11/ibm_fez",
+   "circuits": 40,
+   "fit": 40,
+   "same": 40,
+   "dev": "results/hubbard-2026-11-11/fetch_in/ibm_fez/dev",
+   "dev_pass": 40,
+   "not_fitting": {}
+  },
+  {
+   "job": "hubbard-big-2026-11-11/ibm_fez",
+   "circuits": 28,
+   "fit": 28,
+   "same": 28,
+   "dev": "results/hubbard-big-2026-11-11/fetch_in/ibm_fez/dev",
+   "dev_pass": 28,
+   "not_fitting": {}
+  },
+  {
+   "job": "interfere-night-2026-11-19",
+   "circuits": 22,
+   "fit": 10,
+   "same": 10,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {
+    "if_else": 32
+   }
+  },
+  {
+   "job": "lc3d-2026-11-09/ibm_marrakesh",
+   "circuits": 148,
+   "fit": 148,
+   "same": 148,
+   "dev": "results/lc3d-2026-11-09/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 148,
+   "not_fitting": {}
+  },
+  {
+   "job": "loop-night-2026-11-19/dc",
+   "circuits": 22,
+   "fit": 22,
+   "same": 22,
+   "dev": "results/loop-night-2026-11-19/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 22,
+   "not_fitting": {}
+  },
+  {
+   "job": "loop-night-2026-11-19/dw",
+   "circuits": 22,
+   "fit": 14,
+   "same": 14,
+   "dev": "results/loop-night-2026-11-19/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 14,
+   "not_fitting": {
+    "if_else": 16
+   }
+  },
+  {
+   "job": "loop-night-2026-11-19/r1",
+   "circuits": 25,
+   "fit": 13,
+   "same": 13,
+   "dev": "results/loop-night-2026-11-19/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 13,
+   "not_fitting": {
+    "if_else": 36
+   }
+  },
+  {
+   "job": "loop-night-2026-11-19/r2",
+   "circuits": 25,
+   "fit": 13,
+   "same": 13,
+   "dev": "results/loop-night-2026-11-19/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 13,
+   "not_fitting": {
+    "if_else": 36
+   }
+  },
+  {
+   "job": "loop-night-2026-11-19/r3",
+   "circuits": 19,
+   "fit": 11,
+   "same": 11,
+   "dev": "results/loop-night-2026-11-19/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 11,
+   "not_fitting": {
+    "if_else": 28
+   }
+  },
+  {
+   "job": "loop-paired-night-2026-11-20/dc",
+   "circuits": 22,
+   "fit": 22,
+   "same": 22,
+   "dev": "results/loop-paired-night-2026-11-20/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 22,
+   "not_fitting": {}
+  },
+  {
+   "job": "loop-paired-night-2026-11-20/dw",
+   "circuits": 22,
+   "fit": 14,
+   "same": 14,
+   "dev": "results/loop-paired-night-2026-11-20/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 14,
+   "not_fitting": {
+    "if_else": 16
+   }
+  },
+  {
+   "job": "loop-paired-night-2026-11-20/r1",
+   "circuits": 25,
+   "fit": 13,
+   "same": 13,
+   "dev": "results/loop-paired-night-2026-11-20/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 13,
+   "not_fitting": {
+    "if_else": 36
+   }
+  },
+  {
+   "job": "loop-paired-night-2026-11-20/r2",
+   "circuits": 23,
+   "fit": 12,
+   "same": 12,
+   "dev": "results/loop-paired-night-2026-11-20/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 12,
+   "not_fitting": {
+    "if_else": 43
+   }
+  },
+  {
+   "job": "loopvar-night-2026-11-20/V1",
+   "circuits": 40,
+   "fit": 16,
+   "same": 16,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {
+    "if_else": 72
+   }
+  },
+  {
+   "job": "loopvar-night-2026-11-20/V2",
+   "circuits": 40,
+   "fit": 16,
+   "same": 16,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {
+    "if_else": 72
+   }
+  },
+  {
+   "job": "loopvar-night-2026-11-20/V3",
+   "circuits": 40,
+   "fit": 16,
+   "same": 16,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {
+    "if_else": 72
+   }
+  },
+  {
+   "job": "ohm-2026-11-12/ibm_fez",
+   "circuits": 508,
+   "fit": 508,
+   "same": 508,
+   "dev": "results/ohm-2026-11-12/fetch_in/ibm_fez/dev",
+   "dev_pass": 508,
+   "not_fitting": {}
+  },
+  {
+   "job": "ohm-kingston-2026-11-12/ibm_kingston",
+   "circuits": 508,
+   "fit": 508,
+   "same": 508,
+   "dev": "results/ohm-kingston-2026-11-12/fetch_in/ibm_kingston/dev",
+   "dev_pass": 508,
+   "not_fitting": {}
+  },
+  {
+   "job": "ohm-ruler-night-2026-11-24/or",
+   "circuits": 139,
+   "fit": 139,
+   "same": 139,
+   "dev": "results/ohm-ruler-night-2026-11-24/fetch_in/ibm_fez/dev",
+   "dev_pass": 139,
+   "not_fitting": {}
+  },
+  {
+   "job": "ohm-ruler3-night-2026-11-25/or3",
+   "circuits": 169,
+   "fit": 169,
+   "same": 169,
+   "dev": "results/ohm-ruler3-night-2026-11-25/fetch_in/ibm_fez/dev",
+   "dev_pass": 169,
+   "not_fitting": {}
+  },
+  {
+   "job": "ohm-ruler4-night-2026-11-26/or4",
+   "circuits": 173,
+   "fit": 173,
+   "same": 173,
+   "dev": "results/ohm-ruler4-night-2026-11-26/fetch_in/ibm_fez/dev",
+   "dev_pass": 173,
+   "not_fitting": {}
+  },
+  {
+   "job": "ohm-ruler5-night-2026-11-27/or5",
+   "circuits": 175,
+   "fit": 175,
+   "same": 175,
+   "dev": "results/ohm-ruler5-night-2026-11-27/fetch_in/ibm_kingston/dev",
+   "dev_pass": 175,
+   "not_fitting": {}
+  },
+  {
+   "job": "ohm-ruler6-night-2026-12-01/or6",
+   "circuits": 175,
+   "fit": 175,
+   "same": 175,
+   "dev": "results/ohm-ruler6-night-2026-12-01/fetch_in/ibm_fez/dev",
+   "dev_pass": 175,
+   "not_fitting": {}
+  },
+  {
+   "job": "ohm-ruler7-night-2026-11-30/or7",
+   "circuits": 175,
+   "fit": 175,
+   "same": 175,
+   "dev": "results/ohm-ruler7-night-2026-11-30/fetch_in/ibm_kingston/dev",
+   "dev_pass": 175,
+   "not_fitting": {}
+  },
+  {
+   "job": "ohm-window-night-2026-11-23/ow",
+   "circuits": 180,
+   "fit": 180,
+   "same": 180,
+   "dev": "results/ohm-window-night-2026-11-23/fetch_in/ibm_kingston/dev",
+   "dev_pass": 180,
+   "not_fitting": {}
+  },
+  {
+   "job": "os-night-2026-11-17/dc",
+   "circuits": 22,
+   "fit": 22,
+   "same": 22,
+   "dev": "results/os-night-2026-11-17/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 22,
+   "not_fitting": {}
+  },
+  {
+   "job": "os-night-2026-11-17/dw",
+   "circuits": 22,
+   "fit": 14,
+   "same": 14,
+   "dev": "results/os-night-2026-11-17/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 14,
+   "not_fitting": {
+    "if_else": 16
+   }
+  },
+  {
+   "job": "os-night-2026-11-17/main",
+   "circuits": 22,
+   "fit": 10,
+   "same": 10,
+   "dev": "results/os-night-2026-11-17/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 10,
+   "not_fitting": {
+    "if_else": 36
+   }
+  },
+  {
+   "job": "os2-night-2026-11-18/dc",
+   "circuits": 22,
+   "fit": 22,
+   "same": 22,
+   "dev": "results/os2-night-2026-11-18/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 22,
+   "not_fitting": {}
+  },
+  {
+   "job": "os2-night-2026-11-18/dw",
+   "circuits": 22,
+   "fit": 14,
+   "same": 14,
+   "dev": "results/os2-night-2026-11-18/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 14,
+   "not_fitting": {
+    "if_else": 16
+   }
+  },
+  {
+   "job": "os2-night-2026-11-18/r1",
+   "circuits": 25,
+   "fit": 13,
+   "same": 13,
+   "dev": "results/os2-night-2026-11-18/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 13,
+   "not_fitting": {
+    "if_else": 36
+   }
+  },
+  {
+   "job": "os3d-heisB-2026-11-08/fez",
+   "circuits": 52,
+   "fit": 52,
+   "same": 52,
+   "dev": "results/os3d-heisB-2026-11-08/fetch_in/ibm_fez/dev",
+   "dev_pass": 52,
+   "not_fitting": {}
+  },
+  {
+   "job": "os3d-heisE-2026-11-08/marrakesh",
+   "circuits": 148,
+   "fit": 148,
+   "same": 148,
+   "dev": "results/os3d-heisE-2026-11-08/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 148,
+   "not_fitting": {}
+  },
+  {
+   "job": "os3d-heisE-kingston-2026-11-08/kingston",
+   "circuits": 148,
+   "fit": 148,
+   "same": 148,
+   "dev": "results/os3d-heisE-kingston-2026-11-08/fetch_in/ibm_kingston/dev",
+   "dev_pass": 148,
+   "not_fitting": {}
+  },
+  {
+   "job": "os3d-kingston-top-2026-11-07/big_4x6x3",
+   "circuits": 25,
+   "fit": 25,
+   "same": 25,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {}
+  },
+  {
+   "job": "os3d-kingston-top-2026-11-07/mid_4x4x3",
+   "circuits": 73,
+   "fit": 73,
+   "same": 73,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {}
+  },
+  {
+   "job": "os3d-physA-2026-11-07/j1_4x4x3",
+   "circuits": 181,
+   "fit": 181,
+   "same": 181,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {}
+  },
+  {
+   "job": "os3d-physA-2026-11-07/j2_4x2x2",
+   "circuits": 286,
+   "fit": 286,
+   "same": 286,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {}
+  },
+  {
+   "job": "os3d-probe-2026-11-06/probe",
+   "circuits": 4,
+   "fit": 4,
+   "same": 4,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {}
+  },
+  {
+   "job": "packing-night-2026-11-17/packed",
+   "circuits": 7,
+   "fit": 5,
+   "same": 5,
+   "dev": "results/packing-night-2026-11-17/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 5,
+   "not_fitting": {
+    "if_else": 80
+   }
+  },
+  {
+   "job": "packing-night-2026-11-17/single1",
+   "circuits": 34,
+   "fit": 14,
+   "same": 14,
+   "dev": "results/packing-night-2026-11-17/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 14,
+   "not_fitting": {
+    "if_else": 80
+   }
+  },
+  {
+   "job": "parallel-night-2026-11-18/pa",
+   "circuits": 37,
+   "fit": 17,
+   "same": 17,
+   "dev": "results/parallel-night-2026-11-18/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 17,
+   "not_fitting": {
+    "if_else": 80
+   }
+  },
+  {
+   "job": "parallel-night-2026-11-18/pb",
+   "circuits": 19,
+   "fit": 9,
+   "same": 9,
+   "dev": "results/parallel-night-2026-11-18/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 9,
+   "not_fitting": {
+    "if_else": 28
+   }
+  },
+  {
+   "job": "practice-2026-11-04/run",
+   "circuits": 70,
+   "fit": 70,
+   "same": 70,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {}
+  },
+  {
+   "job": "practice-fez-2026-11-04/run",
+   "circuits": 70,
+   "fit": 70,
+   "same": 70,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {}
+  },
+  {
+   "job": "qpe-repro-night-2026-11-19/qA",
+   "circuits": 76,
+   "fit": 40,
+   "same": 40,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {
+    "if_else": 116
+   }
+  },
+  {
+   "job": "qpe-repro-night-2026-11-19/qB",
+   "circuits": 100,
+   "fit": 52,
+   "same": 52,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {
+    "if_else": 336
+   }
+  },
+  {
+   "job": "repcode-night-2026-11-19",
+   "circuits": 40,
+   "fit": 4,
+   "same": 4,
+   "dev": null,
+   "dev_pass": null,
+   "not_fitting": {
+    "if_else": 144
+   }
+  },
+  {
+   "job": "rus-neuron-2026-11-16",
+   "circuits": 13,
+   "fit": 7,
+   "same": 7,
+   "dev": "results/rus-neuron-2026-11-16/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 7,
+   "not_fitting": {
+    "if_else": 24
+   }
+  },
+  {
+   "job": "rus-neuron2-2026-11-16",
+   "circuits": 22,
+   "fit": 10,
+   "same": 10,
+   "dev": "results/rus-neuron2-2026-11-16/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 10,
+   "not_fitting": {
+    "if_else": 24
+   }
+  },
+  {
+   "job": "rus-neuron3-2026-11-16",
+   "circuits": 22,
+   "fit": 10,
+   "same": 10,
+   "dev": "results/rus-neuron3-2026-11-16/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 10,
+   "not_fitting": {
+    "if_else": 24
+   }
+  },
+  {
+   "job": "rus-neuron3-kingston-2026-11-16",
+   "circuits": 22,
+   "fit": 10,
+   "same": 10,
+   "dev": "results/rus-neuron3-kingston-2026-11-16/fetch_in/ibm_kingston/dev",
+   "dev_pass": 10,
+   "not_fitting": {
+    "if_else": 24
+   }
+  },
+  {
+   "job": "split-2026-12-04/split",
+   "circuits": 35,
+   "fit": 35,
+   "same": 35,
+   "dev": "results/split-2026-12-04/fetch_in/ibm_fez/dev",
+   "dev_pass": 35,
+   "not_fitting": {}
+  },
+  {
+   "job": "timing-night-2026-11-18/tmA",
+   "circuits": 43,
+   "fit": 29,
+   "same": 29,
+   "dev": "results/timing-night-2026-11-18/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 29,
+   "not_fitting": {
+    "if_else": 152
+   }
+  },
+  {
+   "job": "timing-night-2026-11-18/tmB",
+   "circuits": 37,
+   "fit": 27,
+   "same": 27,
+   "dev": "results/timing-night-2026-11-18/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 27,
+   "not_fitting": {
+    "if_else": 104
+   }
+  },
+  {
+   "job": "twin-2026-11-13/ibm_marrakesh_hub",
+   "circuits": 16,
+   "fit": 16,
+   "same": 16,
+   "dev": "results/twin-2026-11-13/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 16,
+   "not_fitting": {}
+  },
+  {
+   "job": "twin-2026-11-13/ibm_marrakesh_xx",
+   "circuits": 16,
+   "fit": 16,
+   "same": 16,
+   "dev": "results/twin-2026-11-13/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 16,
+   "not_fitting": {}
+  },
+  {
+   "job": "utility-2026-11-10/ibm_fez",
+   "circuits": 80,
+   "fit": 80,
+   "same": 80,
+   "dev": "results/utility-2026-11-10/fetch_in/ibm_fez/dev",
+   "dev_pass": 80,
+   "not_fitting": {}
+  },
+  {
+   "job": "utility-depth-2026-11-11/ibm_fez",
+   "circuits": 137,
+   "fit": 137,
+   "same": 137,
+   "dev": "results/utility-depth-2026-11-11/fetch_in/ibm_fez/dev",
+   "dev_pass": 137,
+   "not_fitting": {}
+  },
+  {
+   "job": "wait-diag-2026-11-16",
+   "circuits": 22,
+   "fit": 14,
+   "same": 14,
+   "dev": "results/wait-diag-2026-11-16/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 14,
+   "not_fitting": {
+    "if_else": 16
+   }
+  },
+  {
+   "job": "xx91-2026-11-12/ibm_fez",
+   "circuits": 40,
+   "fit": 40,
+   "same": 40,
+   "dev": "results/xx91-2026-11-12/fetch_in/ibm_fez/dev",
+   "dev_pass": 40,
+   "not_fitting": {}
+  },
+  {
+   "job": "xxcone-2026-11-14/ibm_marrakesh_n33",
+   "circuits": 34,
+   "fit": 34,
+   "same": 34,
+   "dev": "results/xxcone-2026-11-14/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 34,
+   "not_fitting": {}
+  },
+  {
+   "job": "xxcone-2026-11-14/ibm_marrakesh_n81",
+   "circuits": 34,
+   "fit": 34,
+   "same": 34,
+   "dev": "results/xxcone-2026-11-14/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 34,
+   "not_fitting": {}
+  },
+  {
+   "job": "xxsize-2026-11-14-fez/ibm_fez_n33",
+   "circuits": 34,
+   "fit": 34,
+   "same": 34,
+   "dev": "results/xxsize-2026-11-14-fez/fetch_in/ibm_fez/dev",
+   "dev_pass": 34,
+   "not_fitting": {}
+  },
+  {
+   "job": "xxsize-2026-11-14-fez/ibm_fez_n81",
+   "circuits": 34,
+   "fit": 34,
+   "same": 34,
+   "dev": "results/xxsize-2026-11-14-fez/fetch_in/ibm_fez/dev",
+   "dev_pass": 34,
+   "not_fitting": {}
+  },
+  {
+   "job": "xxsize-2026-11-14-marrakesh/ibm_marrakesh_n33",
+   "circuits": 34,
+   "fit": 34,
+   "same": 34,
+   "dev": "results/xxsize-2026-11-14-marrakesh/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 34,
+   "not_fitting": {}
+  },
+  {
+   "job": "xxsize-2026-11-14-marrakesh/ibm_marrakesh_n81",
+   "circuits": 34,
+   "fit": 34,
+   "same": 34,
+   "dev": "results/xxsize-2026-11-14-marrakesh/fetch_in/ibm_marrakesh/dev",
+   "dev_pass": 34,
+   "not_fitting": {}
+  }
+ ]
+}

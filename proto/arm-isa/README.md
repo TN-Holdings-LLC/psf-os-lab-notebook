@@ -40,9 +40,13 @@ own <Z>, the three questions read whole-chain probabilities. A single threshold 
 of them; `cost.py` sets none.
 
 **B**: every circuit of the edge scan and of the three questions' try-builds fits the form, is rebuilt with the same
-operations on every wire, and passes the check (with the avoid list for the three questions). The sweep of all 88
-recorded jobs is in `sweep_2026-12-09.txt` (and `.json`); what does not fit there is the feed-forward nights'
-conditionals (`if_else`), which the form leaves out on purpose (the form has no classical control).
+operations on every wire, and passes the check (with the avoid list for the three questions). The sweep of every
+recorded job (`sweep_2026-12-09.txt`, `.json`): 93 jobs, 6 199 circuits; 5 572 fit the form and every one of them is
+rebuilt with the same operations on every wire; where the night's own device record is beside (4 775 circuits), every
+fitting circuit passes the check. The 627 that do not fit all hold conditionals (`if_else`, 2 631 of them), from the
+feed-forward nights of 2026-11-16 to 11-20; the form has no classical control, on purpose. No other operation was
+found outside the form (no two-qubit gate other than CZ). The sweep took about 25 minutes on the workplace's cloud
+workspace.
 
 **C**: `verify` n = 2..10: the network read with the renumbering equals the product of all rzz to 1e-14, every pair
 meets once, CZ = 3 n(n-1)/2, the order ends reversed; for n = 3, 5, 6 also the operator with an explicit reversal
