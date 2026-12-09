@@ -111,6 +111,54 @@ def main(out):
     n, ln = line_of(rel, "all 173 edges agree")
     add("edge scan", "second hand (home VS, own code): agreement", ln[ln.index("all 173"):][:60], f"{rel}, line {n}")
 
+    # 4. Question 3, the arrow night (results/arrow-night-2026-12-09); added 2026-12-10
+    rel = "results/arrow-night-2026-12-09/arrow/score.json"
+    ar = load(rel)
+    for k in ("A_s1", "A_s2", "A_s4", "B_s1", "B_s2", "B_s4"):
+        r = ar[k]
+        add("arrow night (question 3)", f"{r['place']}, s = {r['steps']}: P_F, P_B, D = P_F - P_B (SE), word",
+            f"{r['p_F']:.4f}, {r['p_B']:.4f}, {f(r['D'])} ({r['se']:.3f}), {r['word']}", f"{rel}, {k}")
+    add("arrow night (question 3)", "beside (declared, no word): sign of D at A and B, s = 1, 2, 4",
+        ", ".join(ar[f"sign_s{s_}"] for s_ in (1, 2, 4)), f"{rel}, sign_s1, sign_s2, sign_s4")
+    rel = "results/arrow-night-2026-12-09/arrow/job/raw_counts.json"
+    m = load(rel)["metrics"]["usage"]
+    add("arrow night (question 3)", "charged seconds", f"{m['qpu_charge_time_seconds']} s",
+        f"{rel}, metrics.usage.qpu_charge_time_seconds")
+    rel = "notes/arrow_night_2026-12-09/model_check_out.txt"
+    for needle in ("relaxation only ", "Z turn only ", "relaxation + Z turn  ", "relaxation + Z turn, other sign"):
+        n, ln = line_of(rel, needle)
+        add("arrow night (question 3)", f"beside, model (home, no device, 6 qubits): {needle.strip()}",
+            ln[len(needle.strip()):].strip(), f"{rel}, line {n}")
+
+    # 5. The first ibm_kingston scan (results/edge-repeat-K-2026-12-09); added 2026-12-10
+    rel = "results/edge-repeat-K-2026-12-09/edges_kingston/score.json"
+    ks = load(rel)
+    add("kingston scan", "scored edges; FALLS WITH CZ", f"{ks['edges']}; {ks['falls']}", f"{rel}, edges, falls")
+    add("kingston scan", "NEGATIVE AT K", ", ".join(ks["negative_at_kmax"]), f"{rel}, negative_at_kmax")
+    rk = {r["edge"]: r for r in ks["rows"]}
+    for e in ks["negative_at_kmax"]:
+        r = rk[e]
+        add("kingston scan", f"{e}: d (SE), word, mean at k = 16",
+            f"{f(r['d'])} ({r['se']:.3f}), {r['word']}, {f(r['mean_z_at_kmax'], 4)}", f"{rel}, rows[edge={e}]")
+    ds = sorted(x["d"] for x in ks["rows"])
+    q = lambda p: ds[int(p * (len(ds) - 1))]  # noqa: E731
+    add("kingston scan", "d over the edges: lowest, quarter, median, three quarters, highest (computed from the d column "
+        "at positions int(p x (n - 1)); with 167 edges the methods part at three quarters: the night's README gives "
+        "0.181 (position int(p x n)), linear interpolation 0.180)",
+        ", ".join(f"{v:.3f}" for v in (ds[0], q(0.25), q(0.5), q(0.75), ds[-1])), f"{rel}, rows[].d")
+    neg = [x for x in ks["rows"] if x["d"] < -2 * x["se"]]
+    add("kingston scan", "beside: edges with d below 0 by more than 2 SE (computed from the rows)",
+        ", ".join(f"{x['edge']} {x['d']:+.3f}" for x in sorted(neg, key=lambda x: x["d"])), f"{rel}, rows[].d, se")
+    rel = "results/edge-repeat-K-2026-12-09/edges_kingston/job/raw_counts.json"
+    m = load(rel)["metrics"]["usage"]
+    add("kingston scan", "charged seconds", f"{m['qpu_charge_time_seconds']} s",
+        f"{rel}, metrics.usage.qpu_charge_time_seconds")
+    rel = "results/edge-repeat-K-2026-12-09/edges_kingston/avoid_edges.json"
+    av = load(rel)
+    c = av["counts"]
+    add("kingston scan", "avoid list: edges (a, b, c); low qubits (c, added after the data)",
+        f"{c['edges']} ({c['a']}, {c['b']}, {c['c']}); {av['low_qubits']}", f"{rel}, counts, low_qubits")
+
     lines = ["# Paper 13: the numbers the text quotes (made by `extract_numbers.py`; do not edit by hand)", "",
              "Each value is read from the committed record named beside it. \"Beside\" rows are not declared words.",
              "Values are rounded to 3 decimals here; a page that rounds 0.0315 up (the split night's README: +0.032 for SQ-A'",

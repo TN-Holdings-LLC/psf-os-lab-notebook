@@ -63,7 +63,7 @@ Where the Loss Sits: A User-Side Diagnosis on IBM Heron Without the Calibration 
   the edge's mean does not fall (the workplace VS, return 30). 20, 49, 149 low at k = 0 and falling further.
 - The avoid list (`avoid_edges.json`): 49 edges, (a) 3, (b) 43, (c) 10; (c) added after the data, for placement only.
 
-## 6. The three questions (declared 2026-12-07; not run yet) [results pending]
+## 6. The three questions (declared 2026-12-07; question 3 run 2026-12-09, the other two pending)
 
 Placement avoids reasons (a) and (b) of the 2026-12-07 list only; chains may bend (`newq_common.path_scan`). Order of
 nights: arrow, then return, then size.
@@ -74,9 +74,32 @@ nights: arrow, then return, then size.
   ABOVE THE EXACT** (the existing theory's model gives 0.087 to 0.133 against P_exact 0.157).
 - Size (`prereg/size_night_2026-12-07.md`): **S-1: at n = 16, MORE LOSS AT LARGER n in both arrangements, and SAME PER
   QUBIT for the blocks circuit in both arrangements.**
-- [results: words, numbers, and whether R-1 and S-1 held]
+- **Question 3, the arrow night (2026-12-09, ibm_fez, 12 circuits, charged 15 s; `results/arrow-night-2026-12-09`).**
+  All six read BACKWARD FIRST RETURNS MORE: D = P_F - P_B from -0.030 (A, s = 1) to -0.199 (B, s = 2), SE 0.008 to
+  0.011; the sign the same at A and B at s = 1, 2 and 4 (beside, declared, no word). The existing theory's SAME BOTH
+  WAYS did not come out at any s or place; the six words have the shape the declaration gave the new idea. The
+  declaration's limit is quoted with it: a device-wide error with a fixed sign would also give the same sign at both
+  places, and a second device is its control. In each pair F and B take the same CZ count, one-qubit gate counts and
+  length (the second hand), so the difference comes from the order of the gates, not their amount.
+- Beside, a model check at home (no device; `notes/arrow_night_2026-12-09/`; numbers in `numbers.md`): backward-first
+  is forward-first with every angle negated, the complex conjugate gate by gate. D stays 0 with relaxation alone, a
+  fixed Z turn alone, a fixed ZZ alone, an sx over-rotation alone or an sx axis error alone; relaxation and a fixed Z
+  turn together give D different from 0, its sign set by the turn's (6 qubits: about +0.002 at s = 2 and +0.031 at s = 4, the
+  opposite with the turn reversed). Read so: the device's noise breaks the circuits' time-reversal symmetry, an
+  irreversible process together with a phase that turns one way (guess, not measured). The text does not say that
+  time itself has a direction. The model's sizes are not fitted to the night.
+- Return and size: [results pending; the return night is planned for 2026-12-10 on ibm_fez].
 
-## 7. Two follow-up tests (drafts of 2026-12-08 b; not declared yet) [results pending]
+### For users of mirror circuits (a lesson paragraph, draft)
+
+A mirror circuit runs U and then its inverse and reads how often the start comes back. On ibm_fez the two orders,
+U then U-dagger and U-dagger then U, took the same CZ count, gate counts and length, yet P(all 0) differed by up to
+0.20 (B, s = 2: 0.33 against 0.53). A reading made with one order alone carries this difference inside it. If a
+mirror is used to measure a device, both orders can be run side by side in one job, and the difference read beside
+the mean. This touches mirror-circuit benchmarks (Proctor et al.) and the rulers of paper 12; it is cited as a
+reason to run both orders, not as a claim about those works' results.
+
+## 7. Two follow-up tests (the repeat scan declared 2026-12-09, part K run 2026-12-09; part F and "does avoiding pay" pending)
 
 Order: after the three questions; the repeat scan first, "does avoiding pay" after it (it is placed from that night's
 fez list and does not run if that scan did not).
@@ -87,14 +110,23 @@ fez list and does not run if that scan did not).
   named at the declaration). Kingston: no prediction; its avoid list.
 - Does avoiding pay (`prereg/drafts-2026-12-08b/avoid_pays.md`): G (avoiding reasons a, b, c) against W (through at
   least 2 listed edges), three 12-qubit chains each, one job. **AP-1: G KEEPS MORE**; the model's D beside.
-- [results]
+- **Part K, ibm_kingston's first scan (2026-12-09, 15 circuits, charged 18 s; `results/edge-repeat-K-2026-12-09`; no
+  prediction).** FALLS WITH CZ on 148 of 167 edges; NEGATIVE AT K on one, 37-45 (d +1.236, SE 0.010; mean at k = 16
+  -0.28). d from -0.027 to 1.236, median 0.044. The avoid list: 44 edges, (a) 1, (b) 42, (c) 2 (qubit 79, <Z> 0.29
+  and 0.23 at k = 0). Beside: three edges below 0 by more than 2 SE, all small (-0.017 to -0.027); nothing like
+  ibm_fez's 81-82 (-0.491) on 2026-12-07.
+- Part F (ibm_fez, ER-1 and ER-2) and "does avoiding pay": [results pending].
 
 ## 8. Limits
 
 - One device (ibm_fez) for the three nights; one night each; the qubits 101 to 104 and their couplers in the first two.
 - d mixes an edge's two ends (82-83); the scan reads an edge's own CZ on an idle background, not in a user's circuit.
 - Quartiles of d are the values at positions int(p x (173 - 1)) of the sorted d; with 173 edges, linear interpolation
-  and the nearest rank give the same values (the workplace VS, return 31), but another edge count need not.
+  and the nearest rank give the same values (the workplace VS, return 31), but another edge count need not: with
+  kingston's 167 edges the three-quarter point is 0.179, 0.180 or 0.181 by method (`numbers.md`); the text names
+  its method.
+- Question 3 ran on one device on one night; its own declaration names a second device as the control for a
+  device-wide error with a fixed sign.
 - No calibration number was read, so nothing is compared with IBM's columns here.
 
 ## Tables and figures (what each shows, and from where)
@@ -108,3 +140,6 @@ fez list and does not run if that scan did not).
 | Figure 2 | Edge scan: d of the 173 edges, sorted, with 2 SE bars; the three NEGATIVE AT K marked | `edges/score.json` rows |
 | Figure 3 | Edge scan: the heavy-hex graph of ibm_fez with each edge shaded by d (couplers from the record only) | `edges/score.json`, `fetch_in/ibm_fez/dev` (couplers) |
 | Figure 4 | 82-83: each end's own <Z> at k = 0, 4, 16 (beside, not declared) | `edges/job/raw_counts.json` via the second hand (`notes/workplace_vs_2026-12-08/vs_30/`) |
+| Table 4 | Question 3: P_F, P_B, D (SE), word at A and B, s = 1, 2, 4 | `results/arrow-night-2026-12-09/arrow/score.json` |
+| Figure 5 | Question 3: D against s at A and B with 2 SE bars; beside, the model's D for relaxation + Z turn (not fitted) | `arrow/score.json`; `notes/arrow_night_2026-12-09/model_check_out.txt` |
+| Table 5 | Kingston scan: counts of words, NEGATIVE AT K, d quartiles (method named), the avoid list's counts | `results/edge-repeat-K-2026-12-09/edges_kingston/score.json`, `avoid_edges.json` |
