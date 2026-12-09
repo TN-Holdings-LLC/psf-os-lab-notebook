@@ -1,0 +1,79 @@
+diff --git a/edge_scan_repeat.md b/edge_scan_repeat_per_device.md
+index 3dccf97..e95a231 100644
+--- a/edge_scan_repeat.md
++++ b/edge_scan_repeat_per_device.md
+@@ -1,8 +1,10 @@
+-# DRAFT (not declared): the edge scan again on ibm_fez, and a first scan of ibm_kingston
++# DRAFT (not declared): the edge scan again on ibm_fez, and a first scan of ibm_kingston, each device on its own first open night
+ 
+-Workplace Claude, 2026-12-08; author The Architect. Home's instructions b and c of 2026-12-08, item B; the owner's
+-decisions of 2026-12-08 01:26 CET (`notes/psfos_0.4_plan/workplace_order_from_2026-12-08.md`, last section) are
+-written in. **Not declared.** Tool: `gpu/edge_scan.py` unchanged (the build of the declaration 4d660f04:
++Workplace Claude, 2026-12-09; author The Architect. A second form of `edge_scan_repeat.md` (same folder; that draft
++is kept unchanged), for home's instruction of 2026-12-09, item 0b: in case ibm_fez stays busy, the kingston scan can
++run first. The only change from `edge_scan_repeat.md` is when each device runs (the section "Nights" below); the
++tool, the build, the predictions and the reading are the same words. **Not declared; which form to declare is the
++owner's choice.** Tool: `gpu/edge_scan.py` unchanged (the build of the declaration 4d660f04:
+ k = 0, 4, 16, spacing 1, 4 000 shots). New, for the reading only: `tools/edge_repeat.py score` (an earlier scan
+ against a later one). psf-os 0.3.3.
+ 
+@@ -18,9 +20,23 @@ ibm_kingston needs its own list before the three questions run there.
+ | ibm_fez | 2026-12-07 fetch | 173 in 5 groups | 15 x 4 000 | 18.7 s | 18.8 s | 19.8 s |
+ | ibm_kingston | 2026-12-07 fetch | 167 in 5 groups | 15 x 4 000 | 18.7 s | 18.8 s | 19.8 s |
+ 
+-Both devices on one night, as two jobs (the owner's decision). The queue rule is read per device (at most 3 pending);
+-a device over the limit is not run, and only the device that ran is recorded. The order of nights: after the three
+-questions (arrow, return, size), before "does avoiding pay".
++## Nights (the change from `edge_scan_repeat.md`)
++
++Each device runs on its own first night with at most 3 pending jobs on that device (the queue rule, read per device),
++as one job. The two parts are:
++
++- **Part F, ibm_fez**: on the first night, at or after its place in the order (after the three questions: arrow,
++  return, size; before "does avoiding pay"), on which ibm_fez has at most 3 pending. ER-1 and ER-2 are read on the fez
++  night, against the 2026-12-07 scan, and on nothing else.
++- **Part K, ibm_kingston**: on the first night, from the declaration on, on which ibm_kingston has at most 3 pending.
++  It may be a night on which a fez night could not be sent (more than 3 pending on fez). [OWNER: kingston's place.
++  This draft frees it from the order; the owner's decision of 2026-12-07 puts the three questions on kingston after
++  the three on fez, and those need their own declaration, which this draft does not make.]
++
++If both devices pass their queue lines on the same night and both parts are still to run, both run that night, as two
++jobs (as in `edge_scan_repeat.md`). A part that has run is not run again. A night on which a device is over the limit
++is not a result for that device; nothing of it is recorded but the queue line. Each night's `results/` folder holds
++the part(s) that ran (`edges/` for fez, `edges_kingston/` for kingston, the same names as in `edge_scan_repeat.md`).
+ 
+ ## Predictions for ibm_fez (numbers before the data; the owner's choices)
+ 
+@@ -43,8 +59,8 @@ questions (arrow, return, size), before "does avoiding pay".
+ 
+ A first scan: no prediction. After the scan its avoid list is made by the same rule as ibm_fez's
+ (`tools/avoid_edges.py`, the line in the procedure below), and kept in the night's `results/` folder as
+-`edges_kingston/avoid_edges.json`. Rule (c) on kingston is again "after the data, for placement only". The fez scan of
+-the same night also gets its list (`edges/avoid_edges.json`): "does avoiding pay" is placed from it.
++`edges_kingston/avoid_edges.json`. Rule (c) on kingston is again "after the data, for placement only". The fez scan
++(part F) also gets its list (`edges/avoid_edges.json`): "does avoiding pay" is placed from it.
+ 
+ ## Dry runs (made-up counts, never a result; `notes/drafts_2026-12-08c/try_build.txt`)
+ 
+@@ -54,9 +70,11 @@ the same night also gets its list (`edges/avoid_edges.json`): "does avoiding pay
+   in both readings.
+ - kingston: `fake`, `score`, then `avoid_edges.py` on the made-up scan: the list is made.
+ 
+-## Device procedure (draft; rule 6 run on the 2026-12-07 record, `notes/drafts_2026-12-08c/procedure_dry_workplace.txt`)
++## Device procedure (draft; rule 6 run on the 2026-12-07 record, `notes/drafts_2026-12-09/procedure_dry_workplace.txt`)
+ 
+-The run script runs a device's lines only when that device's queue line passes; the other device is then still run.
++The lines from `DEV=ibm_fez` to the second `DEV=` are part F; the lines from `DEV=ibm_kingston` on are part K. A night
++runs the part of each device that has not yet run, and only when that device's queue line passes; the other part is
++then still run if it is due. The fetch line runs every night.
+ 
+ ```
+ python gpu/daily_fetch.py OUT/fetch_in
+@@ -79,5 +97,7 @@ python tools/avoid_edges.py score OUT/edges_kingston OUT/edges_kingston/avoid_ed
+ 
+ ## Limits
+ 
++- Part F and part K on different nights read different days; the kingston list and the fez list are not compared as
++  one night's.
+ - Two nights make a pair, not a series; "stays" over two nights says nothing yet about a week.
+ - The scan reads each edge's own CZ on an idle background; d mixes the two ends (82-83 on 2026-12-07).

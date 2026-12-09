@@ -33,7 +33,8 @@
 #   BUILD_ARGS="--k 0,4,16 --spacing 1 --shots 4000" NAME=edge_scan bash ~/run_declared_night.sh
 set -euo pipefail
 
-stop() { echo "STOP: $*"; exit 1; }
+STOPPED=0
+stop() { echo "STOP: $*"; STOPPED=1; exit 1; }
 for v in NB PSFOS OUT_ROOT DECL DEV TOOL SUB NAME; do
   [ -n "${!v:-}" ] || stop "$v is not set (see the head of this script)"
 done
@@ -43,7 +44,10 @@ EXPECT_PSFOS=${EXPECT_PSFOS:-e652257}
 EXPECT_QISKIT=${EXPECT_QISKIT:-2.5.2}
 CONFIRM=${CONFIRM:-1}
 DRY_FETCH_IN=${DRY_FETCH_IN:-}
-if [ -n "$DRY_FETCH_IN" ]; then DRY_FETCH_IN=$(cd "$DRY_FETCH_IN" && pwd); fi
+if [ -n "$DRY_FETCH_IN" ]; then
+  DRY_FETCH_IN=$(cd "$DRY_FETCH_IN" 2>/dev/null && pwd) || stop "DRY_FETCH_IN is not a folder"; fi
+NB=$(cd "$NB" 2>/dev/null && pwd) || stop "NB is not a folder"
+PSFOS=$(cd "$PSFOS" 2>/dev/null && pwd) || stop "PSFOS is not a folder"
 
 # --- the machine, before anything changes
 command -v git >/dev/null || stop "git is not installed"
@@ -62,18 +66,30 @@ QV=$(python -c "import qiskit; print(qiskit.__version__)" 2>/dev/null) || stop "
 test "$QV" = "$EXPECT_QISKIT" || stop "qiskit is $QV, the declaration's nights used $EXPECT_QISKIT (install it, or set EXPECT_QISKIT to say otherwise)"
 python -c "import qiskit_ibm_runtime" 2>/dev/null || [ -n "$DRY_FETCH_IN" ] || stop "qiskit-ibm-runtime is not installed"
 
+mkdir -p "$OUT_ROOT" && OUT_ROOT=$(cd "$OUT_ROOT" && pwd) || stop "OUT_ROOT cannot be made"
 OUT="$OUT_ROOT/${NAME}_$(TZ=Europe/Zurich date +%F)"
-test ! -e "$OUT" || stop "$OUT exists"
+if [ -e "$OUT" ]; then n=2; while [ -e "${OUT}_$n" ]; do n=$((n + 1)); done; OUT="${OUT}_$n"; fi
+mkdir "$OUT"
+# A recorded fetch_in is copied before the notebook moves: the declaration's commit may not hold it yet.
+if [ -n "$DRY_FETCH_IN" ]; then
+  cp -r "$DRY_FETCH_IN" "$OUT/fetch_in" || stop "the recorded fetch_in could not be copied"; fi
 
-# --- the declaration's commit
+# --- the declaration's commit; the notebook is put back where it was on every exit
+BACK=$(git -C "$NB" symbolic-ref -q --short HEAD || git -C "$NB" rev-parse HEAD)
+SENT=0
+on_exit() {
+  rc=$?
+  if [ "$rc" != 0 ] && [ "$STOPPED" = 0 ] && [ "$SENT" = 0 ]; then echo "STOP: a line above failed (exit $rc): nothing was sent"; fi
+  if [ "$rc" != 0 ] && [ "$STOPPED" = 0 ] && [ "$SENT" = 1 ]; then echo "STOP: a line above failed (exit $rc) after the send: the job is in $OUT/$SUB/job"; fi
+  git -C "$NB" checkout -q "$BACK" && echo "notebook back at $BACK"
+}
+trap on_exit EXIT
 cd "$NB"
 git checkout -q "$DECL"
 echo "notebook at $(git rev-parse --short=8 HEAD) (declaration $DECL); psf-os $EXPECT_PSFOS; qiskit $QV; device $DEV"
-mkdir -p "$OUT"
 
 # --- the declaration's device procedure, line by line
 if [ -n "$DRY_FETCH_IN" ]; then
-  cp -r "$DRY_FETCH_IN" "$OUT/fetch_in"
   echo "DRY RUN: the recorded fetch_in was copied from $DRY_FETCH_IN (daily_fetch not run)"
 else
   python gpu/daily_fetch.py "$OUT/fetch_in"
@@ -101,6 +117,7 @@ if [ -n "$DRY_FETCH_IN" ]; then
 if [ "$CONFIRM" = "1" ]; then
   read -r -p "Read the build line above. Enter sends the job; Ctrl-C stops: " _
 fi
+SENT=1
 python -m psf_os submit --job "$OUT/$SUB/job"
 python -m psf_os collect --job "$OUT/$SUB/job" --wait-min 20
 python "gpu/$TOOL" score "$OUT/$SUB" 2>&1 | tee "$OUT/score.txt"
@@ -108,3 +125,5 @@ pip list 2>/dev/null | grep -i -E "^(qiskit|qiskit-aer|qiskit-ibm-runtime|numpy)
 python --version >> "$OUT/versions.txt"
 echo "psf-os $EXPECT_PSFOS; notebook $DECL" >> "$OUT/versions.txt"
 echo "DONE: $OUT"
+echo "Lines the declaration writes after the score (for example tools/edge_repeat.py, tools/avoid_edges.py) are not run"
+echo "by this template: run them by hand, as the declaration writes them, at the declaration's commit."
