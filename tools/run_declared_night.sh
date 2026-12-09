@@ -80,7 +80,7 @@ SENT=0
 on_exit() {
   rc=$?
   if [ "$rc" != 0 ] && [ "$STOPPED" = 0 ] && [ "$SENT" = 0 ]; then echo "STOP: a line above failed (exit $rc): nothing was sent"; fi
-  if [ "$rc" != 0 ] && [ "$STOPPED" = 0 ] && [ "$SENT" = 1 ]; then echo "STOP: a line above failed (exit $rc) after the send: the job is in $OUT/$SUB/job"; fi
+  if [ "$rc" != 0 ] && [ "$STOPPED" = 0 ] && [ "$SENT" = 1 ]; then echo "STOP: a line above failed (exit $rc) after the send was started: see $OUT/$SUB/job for whether a job was made"; fi
   git -C "$NB" checkout -q "$BACK" && echo "notebook back at $BACK"
 }
 trap on_exit EXIT

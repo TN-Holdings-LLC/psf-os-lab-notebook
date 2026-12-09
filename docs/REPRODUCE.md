@@ -83,7 +83,7 @@ or a newer qiskit:
 git clone https://github.com/TN-Holdings-LLC/psf-os
 git -C psf-os checkout e652257          # psf-os 0.3.3 as the nights used it
 git clone https://github.com/TN-Holdings-LLC/psf-os-lab-notebook
-python -m venv venv-night && source venv-night/bin/activate     # Windows: venv-night\Scripts\activate
+python -m venv venv-night && source venv-night/bin/activate     # Windows: venv-night\Scripts\activate (cmd), source venv-night/Scripts/activate (Git Bash)
 pip install "qiskit==2.5.2" "qiskit-aer==0.17.2" "qiskit-ibm-runtime==0.49.0" numpy   # as in results/edge-scan-2026-12-07/versions.txt
 ```
 
@@ -107,11 +107,15 @@ check's last line must say `ALL PASS`), sends, collects, scores and writes the v
 comes from the environment; the head of the script lists every variable. Before anything changes it stops, with the
 reason, when an input is missing, when the notebook checkout has uncommitted or untracked files, when the notebook
 does not hold the declaration's commit, or when psf-os or qiskit is another version. It makes no git network step.
-On every exit, also after a stop, it puts the notebook back on the branch (or commit) it was on. A second run on the
-same day writes to `NAME_<date>_2`, and so on, so a folder of an earlier try is never written over. Lines the
-declaration writes after the score (for example `tools/edge_repeat.py` and `tools/avoid_edges.py` in the repeat scan's
-draft) are not run by the template: run them by hand afterwards, as the declaration writes them, with the notebook at
-the declaration's commit (`git checkout DECL`, and back afterwards).
+The stops on the machine come before the notebook moves, so the notebook stays where it was. Once it has moved, every
+exit (a stop, a failure, the dry run's end, the night's end) puts it back on the branch (or commit) it was on, and says
+`notebook back at ...`. A second run on the same day writes to `NAME_<date>_2`, and so on, so a folder of an earlier
+try is never written over; a stopped run keeps its folder (with `fetch_in` and `queue.txt` when it stopped at the queue
+line) and so uses its number, and the next run takes the one after it. Lines a declaration writes after the score are
+not run by the template: run them by hand afterwards, as that declaration writes them, with the notebook at that
+declaration's commit (`git checkout DECL`, and back afterwards). The edge scan of 2026-12-07 has no such lines; the
+repeat scan's draft has two (`tools/edge_repeat.py`, `tools/avoid_edges.py`), which are in the notebook only from
+later commits, so they are run at the repeat scan's own declaration once it is declared.
 
 Copy the script out of the notebook first (it moves the notebook to an older commit while it runs), and give it the
 declaration's own values. The edge scan of 2026-12-07 (`prereg/edge_scan_2026-12-07.md`, declared at 4d660f04):
