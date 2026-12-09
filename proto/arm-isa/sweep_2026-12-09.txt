@@ -1,0 +1,94 @@
+balanced-night-2026-11-17: fit 14 of 34, same wires 14; device check 14 of 34; not fitting {'if_else': 60}
+balanced-repeat-2026-11-18: fit 14 of 34, same wires 14; device check 14 of 34; not fitting {'if_else': 60}
+corr-2026-11-04/V: fit 44 of 44, same wires 44; no device record beside
+corr-marrakesh-2026-11-04/V: fit 44 of 44, same wires 44; no device record beside
+ctrl-diag-2026-11-16: fit 22 of 22, same wires 22; device check 22 of 22
+dd-night-2026-12-03b/base: fit 175 of 175, same wires 175; device check 175 of 175
+dd-night-2026-12-03b/dd: fit 350 of 350, same wires 350; device check 350 of 350
+decoy-night-2026-11-20: fit 10 of 22, same wires 10; device check 10 of 22; not fitting {'if_else': 36}
+device-d1-2026-10-26: fit 64 of 64, same wires 64; no device record beside
+device-d2-2026-10-26: fit 64 of 64, same wires 64; no device record beside
+device-d3-2026-10-28/d3: fit 64 of 64, same wires 64; no device record beside
+device-d4-2026-10-28/d4: fit 64 of 64, same wires 64; no device record beside
+edge-scan-2026-12-07/edges: fit 15 of 15, same wires 15; device check 15 of 15
+feedforward-2026-11-16: fit 7 of 13, same wires 7; no device record beside; not fitting {'if_else': 14}
+ff-night-2026-11-17/apps: fit 6 of 46, same wires 6; device check 6 of 46; not fitting {'if_else': 140}
+ff-night-2026-11-17/coh: fit 8 of 10, same wires 8; device check 8 of 10; not fitting {'if_else': 2}
+ff-night-2026-11-17/compound: fit 9 of 19, same wires 9; device check 9 of 19; not fitting {'if_else': 30}
+ff-night-2026-11-17/early: fit 9 of 19, same wires 9; device check 9 of 19; not fitting {'if_else': 50}
+ff-night2-2026-11-17/apps2: fit 4 of 52, same wires 4; device check 4 of 52; not fitting {'if_else': 336}
+ff-night2-2026-11-17/coh2: fit 12 of 16, same wires 12; device check 12 of 16; not fitting {'if_else': 10}
+ff-night2-2026-11-17/early2: fit 11 of 25, same wires 11; device check 11 of 25; not fitting {'if_else': 98}
+full-floor-2026-11-13/ibm_marrakesh_floor: fit 2 of 2, same wires 2; device check 2 of 2
+full-floor-2026-11-14/ibm_marrakesh_floor: fit 2 of 2, same wires 2; device check 2 of 2
+full-floor-2026-11-15/ibm_marrakesh_floor: fit 2 of 2, same wires 2; device check 2 of 2
+full-floor-2026-11-16/ibm_marrakesh_floor: fit 2 of 2, same wires 2; device check 2 of 2
+hub-dt-2026-11-12/ibm_fez: fit 16 of 16, same wires 16; device check 16 of 16
+hubbard-2026-11-11/ibm_fez: fit 40 of 40, same wires 40; device check 40 of 40
+hubbard-big-2026-11-11/ibm_fez: fit 28 of 28, same wires 28; device check 28 of 28
+interfere-night-2026-11-19: fit 10 of 22, same wires 10; no device record beside; not fitting {'if_else': 32}
+lc3d-2026-11-09/ibm_marrakesh: fit 148 of 148, same wires 148; device check 148 of 148
+loop-night-2026-11-19/dc: fit 22 of 22, same wires 22; device check 22 of 22
+loop-night-2026-11-19/dw: fit 14 of 22, same wires 14; device check 14 of 22; not fitting {'if_else': 16}
+loop-night-2026-11-19/r1: fit 13 of 25, same wires 13; device check 13 of 25; not fitting {'if_else': 36}
+loop-night-2026-11-19/r2: fit 13 of 25, same wires 13; device check 13 of 25; not fitting {'if_else': 36}
+loop-night-2026-11-19/r3: fit 11 of 19, same wires 11; device check 11 of 19; not fitting {'if_else': 28}
+loop-paired-night-2026-11-20/dc: fit 22 of 22, same wires 22; device check 22 of 22
+loop-paired-night-2026-11-20/dw: fit 14 of 22, same wires 14; device check 14 of 22; not fitting {'if_else': 16}
+loop-paired-night-2026-11-20/r1: fit 13 of 25, same wires 13; device check 13 of 25; not fitting {'if_else': 36}
+loop-paired-night-2026-11-20/r2: fit 12 of 23, same wires 12; device check 12 of 23; not fitting {'if_else': 43}
+loopvar-night-2026-11-20/V1: fit 16 of 40, same wires 16; no device record beside; not fitting {'if_else': 72}
+loopvar-night-2026-11-20/V2: fit 16 of 40, same wires 16; no device record beside; not fitting {'if_else': 72}
+loopvar-night-2026-11-20/V3: fit 16 of 40, same wires 16; no device record beside; not fitting {'if_else': 72}
+ohm-2026-11-12/ibm_fez: fit 508 of 508, same wires 508; device check 508 of 508
+ohm-kingston-2026-11-12/ibm_kingston: fit 508 of 508, same wires 508; device check 508 of 508
+ohm-ruler-night-2026-11-24/or: fit 139 of 139, same wires 139; device check 139 of 139
+ohm-ruler3-night-2026-11-25/or3: fit 169 of 169, same wires 169; device check 169 of 169
+ohm-ruler4-night-2026-11-26/or4: fit 173 of 173, same wires 173; device check 173 of 173
+ohm-ruler5-night-2026-11-27/or5: fit 175 of 175, same wires 175; device check 175 of 175
+ohm-ruler6-night-2026-12-01/or6: fit 175 of 175, same wires 175; device check 175 of 175
+ohm-ruler7-night-2026-11-30/or7: fit 175 of 175, same wires 175; device check 175 of 175
+ohm-window-night-2026-11-23/ow: fit 180 of 180, same wires 180; device check 180 of 180
+os-night-2026-11-17/dc: fit 22 of 22, same wires 22; device check 22 of 22
+os-night-2026-11-17/dw: fit 14 of 22, same wires 14; device check 14 of 22; not fitting {'if_else': 16}
+os-night-2026-11-17/main: fit 10 of 22, same wires 10; device check 10 of 22; not fitting {'if_else': 36}
+os2-night-2026-11-18/dc: fit 22 of 22, same wires 22; device check 22 of 22
+os2-night-2026-11-18/dw: fit 14 of 22, same wires 14; device check 14 of 22; not fitting {'if_else': 16}
+os2-night-2026-11-18/r1: fit 13 of 25, same wires 13; device check 13 of 25; not fitting {'if_else': 36}
+os3d-heisB-2026-11-08/fez: fit 52 of 52, same wires 52; device check 52 of 52
+os3d-heisE-2026-11-08/marrakesh: fit 148 of 148, same wires 148; device check 148 of 148
+os3d-heisE-kingston-2026-11-08/kingston: fit 148 of 148, same wires 148; device check 148 of 148
+os3d-kingston-top-2026-11-07/big_4x6x3: fit 25 of 25, same wires 25; no device record beside
+os3d-kingston-top-2026-11-07/mid_4x4x3: fit 73 of 73, same wires 73; no device record beside
+os3d-physA-2026-11-07/j1_4x4x3: fit 181 of 181, same wires 181; no device record beside
+os3d-physA-2026-11-07/j2_4x2x2: fit 286 of 286, same wires 286; no device record beside
+os3d-probe-2026-11-06/probe: fit 4 of 4, same wires 4; no device record beside
+packing-night-2026-11-17/packed: fit 5 of 7, same wires 5; device check 5 of 7; not fitting {'if_else': 80}
+packing-night-2026-11-17/single1: fit 14 of 34, same wires 14; device check 14 of 34; not fitting {'if_else': 80}
+parallel-night-2026-11-18/pa: fit 17 of 37, same wires 17; device check 17 of 37; not fitting {'if_else': 80}
+parallel-night-2026-11-18/pb: fit 9 of 19, same wires 9; device check 9 of 19; not fitting {'if_else': 28}
+practice-2026-11-04/run: fit 70 of 70, same wires 70; no device record beside
+practice-fez-2026-11-04/run: fit 70 of 70, same wires 70; no device record beside
+qpe-repro-night-2026-11-19/qA: fit 40 of 76, same wires 40; no device record beside; not fitting {'if_else': 116}
+qpe-repro-night-2026-11-19/qB: fit 52 of 100, same wires 52; no device record beside; not fitting {'if_else': 336}
+repcode-night-2026-11-19: fit 4 of 40, same wires 4; no device record beside; not fitting {'if_else': 144}
+rus-neuron-2026-11-16: fit 7 of 13, same wires 7; device check 7 of 13; not fitting {'if_else': 24}
+rus-neuron2-2026-11-16: fit 10 of 22, same wires 10; device check 10 of 22; not fitting {'if_else': 24}
+rus-neuron3-2026-11-16: fit 10 of 22, same wires 10; device check 10 of 22; not fitting {'if_else': 24}
+rus-neuron3-kingston-2026-11-16: fit 10 of 22, same wires 10; device check 10 of 22; not fitting {'if_else': 24}
+split-2026-12-04/split: fit 35 of 35, same wires 35; device check 35 of 35
+timing-night-2026-11-18/tmA: fit 29 of 43, same wires 29; device check 29 of 43; not fitting {'if_else': 152}
+timing-night-2026-11-18/tmB: fit 27 of 37, same wires 27; device check 27 of 37; not fitting {'if_else': 104}
+twin-2026-11-13/ibm_marrakesh_hub: fit 16 of 16, same wires 16; device check 16 of 16
+twin-2026-11-13/ibm_marrakesh_xx: fit 16 of 16, same wires 16; device check 16 of 16
+utility-2026-11-10/ibm_fez: fit 80 of 80, same wires 80; device check 80 of 80
+utility-depth-2026-11-11/ibm_fez: fit 137 of 137, same wires 137; device check 137 of 137
+wait-diag-2026-11-16: fit 14 of 22, same wires 14; device check 14 of 22; not fitting {'if_else': 16}
+xx91-2026-11-12/ibm_fez: fit 40 of 40, same wires 40; device check 40 of 40
+xxcone-2026-11-14/ibm_marrakesh_n33: fit 34 of 34, same wires 34; device check 34 of 34
+xxcone-2026-11-14/ibm_marrakesh_n81: fit 34 of 34, same wires 34; device check 34 of 34
+xxsize-2026-11-14-fez/ibm_fez_n33: fit 34 of 34, same wires 34; device check 34 of 34
+xxsize-2026-11-14-fez/ibm_fez_n81: fit 34 of 34, same wires 34; device check 34 of 34
+xxsize-2026-11-14-marrakesh/ibm_marrakesh_n33: fit 34 of 34, same wires 34; device check 34 of 34
+xxsize-2026-11-14-marrakesh/ibm_marrakesh_n81: fit 34 of 34, same wires 34; device check 34 of 34
+sweep: 93 jobs, 6199 circuits; fit 5572; same wires 5572; device check 4358 of 4775; not fitting {'if_else': 2631}
