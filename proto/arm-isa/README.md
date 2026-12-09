@@ -27,11 +27,11 @@ before it is sent.
 declared, into a scratch folder):
 
 ```
-edge scan 12-07 (record): 15 circuits; CZ 0..736 per circuit (3460 in all) on 173 edges; length 699..779 dt;
+edge scan 12-07 (record): 15 circuits; CZ 0..736 per circuit (3 460 in all) on 173 edges; length 699..779 dt;
   L of the circuit with the most CZ 0.00..0.06; one qubit: at most 16 CZ, r^that 0.90..0.97; 15 x 4000 shots: 18.7 s
-arrow (try-build):  12 circuits; CZ 44..176; 22 edges; 1619..2387 dt; L 0.09..0.52; one qubit 32 CZ, 0.80..0.94; 15.5 s
-return (try-build): 18 circuits; CZ 0..176; 11 edges; 415..1919 dt; L 0.09..0.52; one qubit 32 CZ, 0.80..0.94; 22.0 s
-size (try-build):   26 circuits; CZ 0..120; 30 edges; 415..2291 dt; L 0.20..0.64; one qubit 16 CZ, 0.90..0.97; 30.6 s
+arrow (try-build):  12 circuits; CZ 44..176; 22 edges; 1 619..2 387 dt; L 0.09..0.52; one qubit 32 CZ, 0.80..0.94; 15.5 s
+return (try-build): 18 circuits; CZ 0..176; 11 edges; 415..1 919 dt; L 0.09..0.52; one qubit 32 CZ, 0.80..0.94; 22.0 s
+size (try-build):   26 circuits; CZ 0..120; 30 edges; 415..2 291 dt; L 0.20..0.64; one qubit 16 CZ, 0.90..0.97; 30.6 s
 ```
 
 The whole-register L and the one-qubit r^that differ by a lot when many CZ run in parallel (the edge scan: 0.00..0.06
