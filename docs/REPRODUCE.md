@@ -54,6 +54,12 @@ Added on 2026-12-09: `edge-scan-2026-12-07` (the edge scan's declared tool, `gpu
 `edges/`); no earlier entry changed. On the workplace's cloud workspace (Python 3.13, qiskit 2.6.2, qiskit-aer 0.18.4,
 psf-os 0.3.3, this notebook at bac3b5fb): **103 of 103 reproduced**, in 9 minutes.
 
+Added on 2026-12-10: `arrow-night-2026-12-09` (question 3, `gpu/arrow_night.py score`), `edge-repeat-K-2026-12-09`
+(ibm_kingston's first scan, `gpu/edge_scan.py score`) and `edge-repeat-K-2026-12-09-avoid` (its avoid list, through
+`tools/rescore_avoid_edges.py`, which runs `tools/avoid_edges.py` unchanged and puts back the record's `source`, the
+path of the folder the list was made from); no earlier entry changed. On the workplace's cloud workspace (Python 3.13,
+qiskit 2.6.2, psf-os 0.3.3): **106 of 106 reproduced**.
+
 ## 3. Tell us what came out
 
 Please open an issue with the **Reproduction report** template (`.github/ISSUE_TEMPLATE/reproduction.md`), or send the

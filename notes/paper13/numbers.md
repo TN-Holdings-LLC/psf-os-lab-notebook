@@ -52,3 +52,32 @@ q101) can differ in the last digit.
 | beside: own <Z> of 82 and 83 on 82-83, k= 0 (second hand) | 82 -0.414, 83 +0.707 | `notes/workplace_vs_2026-12-08/vs_30/out_q83.txt, line 1` |
 | beside: own <Z> of 82 and 83 on 82-83, k=16 (second hand) | 82 +0.794, 83 -0.323 | `notes/workplace_vs_2026-12-08/vs_30/out_q83.txt, line 2` |
 | second hand (home VS, own code): agreement | all 173 edges agree with `edges/score.json` (d, SE, | `results/edge-scan-2026-12-07/README.md, line 67` |
+
+## arrow night (question 3)
+
+| number | value | read from |
+|---|---|---|
+| A, s = 1: P_F, P_B, D = P_F - P_B (SE), word | 0.4880, 0.5180, -0.030 (0.011), BACKWARD FIRST RETURNS MORE | `results/arrow-night-2026-12-09/arrow/score.json, A_s1` |
+| A, s = 2: P_F, P_B, D = P_F - P_B (SE), word | 0.3922, 0.4910, -0.099 (0.011), BACKWARD FIRST RETURNS MORE | `results/arrow-night-2026-12-09/arrow/score.json, A_s2` |
+| A, s = 4: P_F, P_B, D = P_F - P_B (SE), word | 0.2735, 0.3580, -0.084 (0.010), BACKWARD FIRST RETURNS MORE | `results/arrow-night-2026-12-09/arrow/score.json, A_s4` |
+| B, s = 1: P_F, P_B, D = P_F - P_B (SE), word | 0.5178, 0.5875, -0.070 (0.011), BACKWARD FIRST RETURNS MORE | `results/arrow-night-2026-12-09/arrow/score.json, B_s1` |
+| B, s = 2: P_F, P_B, D = P_F - P_B (SE), word | 0.3305, 0.5295, -0.199 (0.011), BACKWARD FIRST RETURNS MORE | `results/arrow-night-2026-12-09/arrow/score.json, B_s2` |
+| B, s = 4: P_F, P_B, D = P_F - P_B (SE), word | 0.1062, 0.2542, -0.148 (0.008), BACKWARD FIRST RETURNS MORE | `results/arrow-night-2026-12-09/arrow/score.json, B_s4` |
+| beside (declared, no word): sign of D at A and B, s = 1, 2, 4 | same, same, same | `results/arrow-night-2026-12-09/arrow/score.json, sign_s1, sign_s2, sign_s4` |
+| charged seconds | 15 s | `results/arrow-night-2026-12-09/arrow/job/raw_counts.json, metrics.usage.qpu_charge_time_seconds` |
+| beside, model (home, no device, 6 qubits): relaxation only | s1 D=+0.0000 s2 D=+0.0000 s4 D=+0.0000 | `notes/arrow_night_2026-12-09/model_check_out.txt, line 16` |
+| beside, model (home, no device, 6 qubits): Z turn only | s1 D=+0.0000 s2 D=-0.0000 s4 D=-0.0000 | `notes/arrow_night_2026-12-09/model_check_out.txt, line 17` |
+| beside, model (home, no device, 6 qubits): relaxation + Z turn | s1 D=+0.0000 s2 D=+0.0023 s4 D=+0.0305 | `notes/arrow_night_2026-12-09/model_check_out.txt, line 18` |
+| beside, model (home, no device, 6 qubits): relaxation + Z turn, other sign | s1 D=-0.0000 s2 D=-0.0023 s4 D=-0.0305 | `notes/arrow_night_2026-12-09/model_check_out.txt, line 19` |
+
+## kingston scan
+
+| number | value | read from |
+|---|---|---|
+| scored edges; FALLS WITH CZ | 167; 148 | `results/edge-repeat-K-2026-12-09/edges_kingston/score.json, edges, falls` |
+| NEGATIVE AT K | 37-45 | `results/edge-repeat-K-2026-12-09/edges_kingston/score.json, negative_at_kmax` |
+| 37-45: d (SE), word, mean at k = 16 | +1.236 (0.010), FALLS WITH CZ, -0.2835 | `results/edge-repeat-K-2026-12-09/edges_kingston/score.json, rows[edge=37-45]` |
+| d over the edges: lowest, quarter, median, three quarters, highest (computed from the d column at positions int(p x (n - 1)); with 167 edges the methods part at three quarters: the night's README gives 0.181 (position int(p x n)), linear interpolation 0.180) | -0.027, 0.020, 0.044, 0.179, 1.236 | `results/edge-repeat-K-2026-12-09/edges_kingston/score.json, rows[].d` |
+| beside: edges with d below 0 by more than 2 SE (computed from the rows) | 148-149 -0.027, 25-26 -0.024, 24-25 -0.017 | `results/edge-repeat-K-2026-12-09/edges_kingston/score.json, rows[].d, se` |
+| charged seconds | 18 s | `results/edge-repeat-K-2026-12-09/edges_kingston/job/raw_counts.json, metrics.usage.qpu_charge_time_seconds` |
+| avoid list: edges (a, b, c); low qubits (c, added after the data) | 44 (1, 42, 2); [79] | `results/edge-repeat-K-2026-12-09/edges_kingston/avoid_edges.json, counts, low_qubits` |

@@ -1,0 +1,15 @@
+home's lines again (phi = 0), s 1 / 2 / 4:
+  relaxation only                  s1 D=+0.000 s2 D=+0.000 s4 D=+0.000
+  Z turn only                      s1 D=+0.000 s2 D=-0.000 s4 D=+0.000
+  relaxation + Z turn              s1 D=+0.000 s2 D=+0.002 s4 D=+0.031
+  relaxation + Z turn, other sign  s1 D=-0.000 s2 D=-0.002 s4 D=-0.031
+g 0.02, eps +0.1, s 2:
+  phi -0.2: D -0.002  (x1000: -2.31)
+  phi -0.1: D +0.000  (x1000: +0.00)
+  phi +0.0: D +0.002  (x1000: +2.31)
+odd about phi = -eps? D(-eps + x) + D(-eps - x), g 0.02, eps +0.1, s 2:
+  x 0.05: D(-eps+x) +1.219e-3, D(-eps-x) -1.219e-3, sum 0.0e+00
+  x 0.10: D(-eps+x) +2.313e-3, D(-eps-x) -2.313e-3, sum 0.0e+00
+  x 0.20: D(-eps+x) +3.738e-3, D(-eps-x) -3.738e-3, sum 1.1e-16
+  x 0.30: D(-eps+x) +3.858e-3, D(-eps-x) -3.858e-3, sum -1.1e-16
+noise-free (g 0), eps +0.1, s 2: phi -0.2 D 1.1e-16, phi -0.1 D 0.0e+00, phi +0.0 D -1.1e-16

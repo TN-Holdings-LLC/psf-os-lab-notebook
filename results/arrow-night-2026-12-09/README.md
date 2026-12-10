@@ -58,3 +58,18 @@ SE and words agree with `arrow/score.json` (difference 0). In every pair F and B
 one-qubit gate counts and the same length (from the instruction lengths), so the difference comes from the order of
 the gates, not their amount. Beside, per qubit (no word): most qubits return to 0 more often in B (largest: qubit 155
 at B, s = 4, -0.18); qubit 93 at A, s = 4, returns more in F (+0.07). `second_hand/report_ja.md`, `SHA256SUMS`.
+
+## Reproduce
+
+Added 2026-12-10 at the workplace (home's instruction of 2026-12-10); nothing above is changed.
+
+- **Re-score from the raw counts.** From the notebook's root, with psf-os 0.3.3 on the path:
+  `python reproduce.py arrow-night-2026-12-09`. It copies `arrow/` to a temporary folder, runs the declared
+  `gpu/arrow_night.py score` on the copy (the run script's line) and compares the new `arrow/score.json` with this one.
+  By hand: copy `arrow/`, delete the copy's `score.json` and `score.txt`, run `python gpu/arrow_night.py score COPY/arrow`,
+  compare.
+- **Versions.** The night: `versions.txt` and psf-os 0.3.3 (e652257). The re-score of 2026-12-10 (workplace cloud
+  workspace: Python 3.13.18, qiskit 2.6.2, numpy 2.5.3, psf-os 0.3.3): `reproduce.py` SAME; by hand, `arrow/score.json`
+  and `arrow/score.txt` byte for byte the same (home found the same on 2026-12-09).
+- **Second hand without the tool.** `second_hand/` (home VS, above).
+- **Run it again on a device.** `docs/REPRODUCE.md`, "Run a declared night again on a device".
