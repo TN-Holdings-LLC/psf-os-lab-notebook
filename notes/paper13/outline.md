@@ -85,7 +85,7 @@ Where the Loss Sits: A User-Side Diagnosis on IBM Heron Without the Calibration 
 - Choosing qubits by a forward-and-back circuit is prior work [1]; the text claims only the declared, one-job,
   calibration-free way of doing it here.
 
-## 6. The three questions (declared 2026-12-07; question 3 run 2026-12-09, the other two pending)
+## 6. The three questions (declared 2026-12-07; question 3 run 2026-12-09, question 1 run 2026-12-10, question 2 pending)
 
 Placement avoids reasons (a) and (b) of the 2026-12-07 list only; chains may bend (`newq_common.path_scan`). Order of
 nights: arrow, then return, then size.
@@ -110,7 +110,20 @@ nights: arrow, then return, then size.
   opposite with the turn reversed). Read so: the device's noise breaks the circuits' time-reversal symmetry, an
   irreversible process together with a phase that turns one way (guess, not measured). The text does not say that
   time itself has a direction. The model's sizes are not fitted to the night.
-- Return and size: [results pending; the return night is planned for 2026-12-10 on ibm_fez].
+- **Question 1, the return night (2026-12-10, ibm_fez, 18 circuits, charged 21 s; `results/return-night-2026-12-10`).**
+  All fifteen words read BELOW THE EXACT (three starts, s = 1, 2, 4, 6, 8). **R-1 did not hold:** at s = 2 the
+  alternating starts read 0.086 (0101...) and 0.113 (1010...) against the exact 0.157, inside or under the model's
+  0.087 to 0.133. The existing theory's side said BELOW; the words are that side's. The text says only what the record
+  says: at the s the new idea named, the alternating starts did not come out above the exact.
+- Beside (declared, no word): |00...0> returns more than either alternating start at every s (the direction relaxation
+  toward |0> gives); from s = 4 on the returns fall more slowly than the one-global-mix model, and at s = 6 and 8 two
+  starts sit above the model's high end while staying below the exact (a noise that does not mix all the way, such as
+  relaxation, would give this shape; guess, not measured); 0101... returns less than 1010... at every s, mostly through
+  qubits 50 and 79, which start in 1 in 0101... (home's VS).
+- **The two questions read apart.** The existing theory's plain prediction failed in question 3 only (SAME BOTH WAYS:
+  six of six read BACKWARD FIRST RETURNS MORE). In question 1 the words are the existing theory's (BELOW THE EXACT
+  everywhere; R-1 did not hold). The text does not join the two into one reading.
+- Size: [results pending; the size night is planned for 2026-12-11 on ibm_fez].
 - Discussion, one sentence: how P_F and P_B themselves fall from s = 1 to s = 4 can be set beside the theory of [4]
   (in proportion to the rounds for an incoherent error, first as their square for a coherent one); that theory is for
   an all-to-all model, and whether it holds on Heron's sparse couplers is not known. Not applied to D.
@@ -168,6 +181,7 @@ fez list and does not run if that scan did not).
 | Figure 4 | 82-83: each end's own <Z> at k = 0, 4, 16 (beside, not declared) | `edges/job/raw_counts.json` via the second hand (`notes/workplace_vs_2026-12-08/vs_30/`) |
 | Table 4 | Question 3: P_F, P_B, D (SE), word at A and B, s = 1, 2, 4 | `results/arrow-night-2026-12-09/arrow/score.json` |
 | Figure 5 | Question 3: D against s at A and B with 2 SE bars; beside, the model's D for relaxation + Z turn (not fitted) | `arrow/score.json`; `notes/arrow_night_2026-12-09/model_check_out.txt` |
+| Table 6 | Question 1: P (SE), P_exact, the model's range and the word for three starts at s = 1, 2, 4, 6, 8; readout circuits | `results/return-night-2026-12-10/ret/score.json` |
 | Table 5 | Kingston scan: counts of words, NEGATIVE AT K, d quartiles (method named), the avoid list's counts | `results/edge-repeat-K-2026-12-09/edges_kingston/score.json`, `avoid_edges.json` |
 
 ## References (bibliographic form; each checked to exist and to say what is quoted, 2026-12-10)

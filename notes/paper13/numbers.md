@@ -82,6 +82,31 @@ q101) can differ in the last digit.
 | charged seconds | 18 s | `results/edge-repeat-K-2026-12-09/edges_kingston/job/raw_counts.json, metrics.usage.qpu_charge_time_seconds` |
 | avoid list: edges (a, b, c); low qubits (c, added after the data) | 44 (1, 42, 2); [79] | `results/edge-repeat-K-2026-12-09/edges_kingston/avoid_edges.json, counts, low_qubits` |
 
+## return night (question 1)
+
+| number | value | read from |
+|---|---|---|
+| 0101..., s = 1: P (SE), P_exact, model low..high, word | 0.301 (0.007), 0.551, 0.409..0.507, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt01_s1` |
+| 0101..., s = 2: P (SE), P_exact, model low..high, word | 0.086 (0.004), 0.157, 0.087..0.133, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt01_s2` |
+| 0101..., s = 4: P (SE), P_exact, model low..high, word | 0.021 (0.002), 0.052, 0.016..0.037, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt01_s4` |
+| 0101..., s = 6: P (SE), P_exact, model low..high, word | 0.012 (0.002), 0.030, 0.005..0.019, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt01_s6` |
+| 0101..., s = 8: P (SE), P_exact, model low..high, word | 0.013 (0.002), 0.026, 0.003..0.014, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt01_s8` |
+| 0101..., readout circuit (s = 0): P (SE) | 0.776 (0.007) | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt01_readout` |
+| 1010..., s = 1: P (SE), P_exact, model low..high, word | 0.334 (0.007), 0.551, 0.409..0.507, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt10_s1` |
+| 1010..., s = 2: P (SE), P_exact, model low..high, word | 0.113 (0.005), 0.157, 0.087..0.133, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt10_s2` |
+| 1010..., s = 4: P (SE), P_exact, model low..high, word | 0.035 (0.003), 0.052, 0.016..0.037, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt10_s4` |
+| 1010..., s = 6: P (SE), P_exact, model low..high, word | 0.020 (0.002), 0.030, 0.005..0.019, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt10_s6` |
+| 1010..., s = 8: P (SE), P_exact, model low..high, word | 0.017 (0.002), 0.026, 0.003..0.014, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt10_s8` |
+| 1010..., readout circuit (s = 0): P (SE) | 0.746 (0.007) | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt10_readout` |
+| 00...0, s = 1: P (SE), P_exact, model low..high, word | 0.402 (0.008), 0.551, 0.409..0.507, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_zeros_s1` |
+| 00...0, s = 2: P (SE), P_exact, model low..high, word | 0.117 (0.005), 0.157, 0.087..0.133, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_zeros_s2` |
+| 00...0, s = 4: P (SE), P_exact, model low..high, word | 0.036 (0.003), 0.052, 0.016..0.037, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_zeros_s4` |
+| 00...0, s = 6: P (SE), P_exact, model low..high, word | 0.024 (0.002), 0.030, 0.005..0.019, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_zeros_s6` |
+| 00...0, s = 8: P (SE), P_exact, model low..high, word | 0.021 (0.002), 0.026, 0.003..0.014, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_zeros_s8` |
+| 00...0, readout circuit (s = 0): P (SE) | 0.821 (0.006) | `results/return-night-2026-12-10/ret/score.json, rows.ret_zeros_readout` |
+| charged seconds | 21 s | `results/return-night-2026-12-10/ret/job/raw_counts.json, metrics.usage.qpu_charge_time_seconds` |
+| R-1 (declared): the record's sentence | R-1 (at s = 2, \|0101...> or \|1010...> reads ABOVE THE EXACT): fails. Both alternating starts read BE | `results/return-night-2026-12-10/README.md, line 28` |
+
 ## works cited (not from the records)
 
 | number | value | read from |

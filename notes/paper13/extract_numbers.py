@@ -159,6 +159,30 @@ def main(out):
     add("kingston scan", "avoid list: edges (a, b, c); low qubits (c, added after the data)",
         f"{c['edges']} ({c['a']}, {c['b']}, {c['c']}); {av['low_qubits']}", f"{rel}, counts, low_qubits")
 
+    # 4b. Question 1, the return night (results/return-night-2026-12-10); added 2026-12-11
+    rel = "results/return-night-2026-12-10/ret/score.json"
+    rt = load(rel)["rows"]
+    for st, lab in (("alt01", "0101..."), ("alt10", "1010..."), ("zeros", "00...0")):
+        for s_ in (1, 2, 4, 6, 8):
+            k = f"ret_{st}_s{s_}"
+            if k not in rt:
+                continue
+            r = rt[k]
+            add("return night (question 1)", f"{lab}, s = {s_}: P (SE), P_exact, model low..high, word",
+                f"{r['p']:.3f} ({r['se']:.3f}), {r['p_exact']:.3f}, {r['model_low']:.3f}..{r['model_high']:.3f}, {r.get('word', '-')}",
+                f"{rel}, rows.{k}")
+        k = f"ret_{st}_readout"
+        if k in rt:
+            add("return night (question 1)", f"{lab}, readout circuit (s = 0): P (SE)",
+                f"{rt[k]['p']:.3f} ({rt[k]['se']:.3f})", f"{rel}, rows.{k}")
+    rel = "results/return-night-2026-12-10/ret/job/raw_counts.json"
+    m = load(rel)["metrics"]["usage"]
+    add("return night (question 1)", "charged seconds", f"{m['qpu_charge_time_seconds']} s",
+        f"{rel}, metrics.usage.qpu_charge_time_seconds")
+    rel = "results/return-night-2026-12-10/README.md"
+    n, ln = line_of(rel, "R-1 (at s = 2")
+    add("return night (question 1)", "R-1 (declared): the record's sentence", ln.replace("**", "")[:100], f"{rel}, line {n}")
+
     # 6. Works cited and where (outside the records: written here, not read from a file); added 2026-12-10 b
     for key, where, what, ref in (
             ("[1] Peters et al. 2022", "introduction (related work); section 5",
@@ -180,7 +204,7 @@ def main(out):
         if s != sec:
             lines += ["", f"## {s}", "", "| number | value | read from |", "|---|---|---|"]
             sec = s
-        lines.append(f"| {label.replace('|', chr(92) + '|')} | {value} | `{src}` |")
+        lines.append(f"| {label.replace('|', chr(92) + '|')} | {str(value).replace('|', chr(92) + '|')} | `{src}` |")
     with open(out, "w", encoding="utf-8", newline="\n") as fh:
         fh.write("\n".join(lines) + "\n")
     print(f"extract_numbers: {len(rows)} numbers written to {os.path.relpath(out, ROOT)}")
