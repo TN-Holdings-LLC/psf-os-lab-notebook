@@ -320,3 +320,11 @@ ruler that runs one order alone carries that difference inside its reading. Cand
 orders (U then U-dagger, and U-dagger then U) in the same job and reports them side by side, with their mean and
 their difference (2 SE) beside the mirror's usual reading. Cost: twice the mirror circuits. Not designed yet; for the
 0.2 plan.
+
+## F. Decision (owner, 2026-12-10 13:55 CET)
+
+The nights move to psf-os 0.4.1 with qiskit 2.6.x from the next group of new declarations (the wall, the echo and the
+demon, or the swap-network check, whichever is declared first). The group now under way (the size question, the
+arrow-phase test, the edge scan again on ibm_fez, avoid-pays) stays on psf-os 0.3.3 (e652257) with qiskit 2.5.2, as
+declared. Before the first 0.4.1 night: a home try-build and rule 6 in a fresh environment with psf-os 0.4.1 and
+psf-verify 0.1.0, the run script's version checks changed to 0.4.1, and the versions written into the declaration.
