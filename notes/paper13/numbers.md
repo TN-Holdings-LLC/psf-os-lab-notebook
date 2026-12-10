@@ -81,3 +81,12 @@ q101) can differ in the last digit.
 | beside: edges with d below 0 by more than 2 SE (computed from the rows) | 148-149 -0.027, 25-26 -0.024, 24-25 -0.017 | `results/edge-repeat-K-2026-12-09/edges_kingston/score.json, rows[].d, se` |
 | charged seconds | 18 s | `results/edge-repeat-K-2026-12-09/edges_kingston/job/raw_counts.json, metrics.usage.qpu_charge_time_seconds` |
 | avoid list: edges (a, b, c); low qubits (c, added after the data) | 44 (1, 42, 2); [79] | `results/edge-repeat-K-2026-12-09/edges_kingston/avoid_edges.json, counts, low_qubits` |
+
+## works cited (not from the records)
+
+| number | value | read from |
+|---|---|---|
+| [1] Peters et al. 2022: forward-and-back circuits to choose qubits: prior work of the edge scan | introduction (related work); section 5 | `PRX Quantum 3, 040333; arXiv:2201.00445` |
+| [2] Harris et al. 2026: mirror-shaped folding (U U-dagger)^((r-1)/2) U, one order, ibm_fez, 100 qubits | introduction (related work); the paragraph for users of mirror circuits | `arXiv:2603.10224` |
+| [3] Martiel et al. 2026: fidelity from the circuit's structure and code syndromes, no classical simulation | introduction (related work), one sentence | `arXiv:2607.25941 (v3)` |
+| [4] Liu and Zhang 2026: incoherent error grows with the rounds, coherent first as their square (theory) | section 6, discussion, one sentence (P_F and P_B against s, not D) | `arXiv:2601.04856` |
