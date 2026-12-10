@@ -24,7 +24,7 @@ so the added turn carries no error of its own.
 - Noise-free, P_F(all 0) = P_B(all 0) for every phi (every factor is a symmetric matrix and the rz layer is diagonal;
   state vector at build: largest difference 8.9e-16). The added turn alone lowers both returns alike: noise-free
   P(all 0) = 1.000, 0.980, 0.923, 0.731 at |phi| = 0, 0.05, 0.1, 0.2.
-- [OWNER] s = 2 (the largest |D| at both places on 2026-12-09); phi = -0.2, -0.1, -0.05, 0, +0.05, +0.1, +0.2 rad
+- s = 2 (the largest |D| at both places on 2026-12-09; owner, 2026-12-10 01:21 CET: the main shape); phi = -0.2, -0.1, -0.05, 0, +0.05, +0.1, +0.2 rad
   (three steps of each sign); both places A and B. 28 circuits x 3 000 shots: 2.6 + 2.69e-4 x 28 x 3 000 = 25.2 s
   (with the delays' term 25.2 s; psf-os model 26.7 s). Other shapes within 30 s: one place at 4 000 shots (14
   circuits, 17.7 s); both places with phi = 0, +-0.1, +-0.2 at 4 000 shots (20 circuits, 24.1 s).
@@ -54,7 +54,7 @@ phi = 0 it prints home's lines again). With relaxation g = 0.02 per step and a d
   turn may differ from qubit to qubit or carry parts other than Z; then D may cross 0 at different phi at A and B, or
   not cross 0 in the range, and still be within the phase account (guess, not measured).
 
-## The reading (draft; [OWNER] names the words and any bet before a declaration; binomial SEs, 2 SE)
+## The reading (draft; the words below, owner 2026-12-10 01:21 CET; binomial SEs, 2 SE)
 
 - Per place, at each phi: D(phi) = P_F(all 0) - P_B(all 0) and its SE.
 - Per place: the slope of D against phi over |phi| <= 0.1 (weighted least squares, weights 1 / SE^2) and its SE;
@@ -65,7 +65,13 @@ phi = 0 it prints home's lines again). With relaxation g = 0.02 per step and a d
 - With 3 000 shots the slope's SE is about 0.08 per radian (dry runs below): a move of D by 0.016 over 0.1 rad is
   2 SE.
 
-## What each side says (draft, [OWNER])
+## The prediction (owner, 2026-12-10 01:21 CET)
+
+**AP-1: D MOVES WITH THE PHASE at both places** (the phase account's side). It holds when both places read D MOVES
+WITH THE PHASE; it fails otherwise. A failure is read as "no move seen at this sensitivity" (the slope's SE is about
+0.08 per radian at 3 000 shots), not as evidence against the phase account by itself. No prediction on THE SIGN TURNS.
+
+## What each side says (draft)
 
 - **The phase account (standard physics).** D MOVES WITH THE PHASE at both places; if the device's one-way turn is
   within reach (|eps| up to about 0.2 per step, guess), THE SIGN TURNS at one end of the phi range, the same end at A
