@@ -1,0 +1,36 @@
+# arrow_phase, workplace 2026-12-11, on the latest ibm_fez record (results/return-night-2026-12-10/fetch_in, fetched 2026-12-10 13:18 CET); OUT = a scratch folder
+## try-build
+arrow_phase build: places A [50, 51, 52, 53, 54, 55, 59, 75, 74, 73, 79, 93] and B [155, 139, 135, 134, 133, 119, 113, 114, 115, 99, 95, 94] (12 qubits), steps [2], phis [-0.2, -0.1, -0.05, 0.0, 0.05, 0.1, 0.2]; noise-free |P_F - P_B| at most 8.9e-16; 28 circuits x 3000 shots; formula 25.2 s, with the delays' term 25.2 s; psf-os model 26.7 s
+arrow_phase check 28 of 28 PASS
+arrow_phase check ALL PASS
+## planted fault: rz_only_in_F
+FAIL phase_A_s2_m0200_F: pair_gates FAIL {'rz': 732, 'sx': 368, 'cz': 88} against {'rz': 684, 'sx': 368, 'cz': 88}, pair_ideal FAIL noise-free P(all 0) 0.7305741787414112 against 0.9999999999999933
+arrow_phase check 4 of 28 PASS
+arrow_phase check FAILED
+## planted fault: phi_negated_in_B_second_half
+FAIL phase_A_s2_m0200_F: pair_ideal FAIL noise-free P(all 0) 0.7305741787414112 against 0.9307461802325502
+arrow_phase check 4 of 28 PASS
+arrow_phase check FAILED
+## phi = 0 against question 3's declared tool at s = 2 on the same record (gate lists)
+place A, F: the same gate list as arrow_night.py: True (1154 operations)
+place A, B: the same gate list as arrow_night.py: True (1154 operations)
+place B, F: the same gate list as arrow_night.py: True (1154 operations)
+place B, B: the same gate list as arrow_night.py: True (1154 operations)
+## score on made-up counts (never a result): d0 -0.10, slope -1.0
+arrow_phase fake: made-up counts written (d0 -0.1, slope -1.0; 28 circuits)
+  A s2: slope -1.0949 (0.0802) over |phi| <= 0.1: D MOVES WITH THE PHASE; THE SIGN TURNS; beside, the line crosses 0 at phi -0.095
+  B s2: slope -0.9671 (0.0806) over |phi| <= 0.1: D MOVES WITH THE PHASE; THE SIGN TURNS; beside, the line crosses 0 at phi -0.089
+  AP-1 (D MOVES WITH THE PHASE at both places): HOLDS
+## score on made-up counts (never a result): d0 -0.10, slope 0.0
+arrow_phase fake: made-up counts written (d0 -0.1, slope 0.0; 28 circuits)
+  A s2: slope -0.1137 (0.0806) over |phi| <= 0.1: D DOES NOT MOVE WITH THE PHASE; THE SIGN DOES NOT TURN; beside, the line crosses 0 at phi -0.890
+  B s2: slope -0.0147 (0.0809) over |phi| <= 0.1: D DOES NOT MOVE WITH THE PHASE; THE SIGN DOES NOT TURN; beside, the line crosses 0 at phi -5.890
+  AP-1 (D MOVES WITH THE PHASE at both places): DOES NOT HOLD
+## score on made-up counts (never a result): d0 0.0, slope 0.0
+arrow_phase fake: made-up counts written (d0 0.0, slope 0.0; 28 circuits)
+  A s2: slope -0.0746 (0.0812) over |phi| <= 0.1: D DOES NOT MOVE WITH THE PHASE; NO SIGN AT 0; beside, the line crosses 0 at phi -0.056
+  B s2: slope +0.0294 (0.0813) over |phi| <= 0.1: D DOES NOT MOVE WITH THE PHASE; NO SIGN AT 0; beside, the line crosses 0 at phi -0.497
+  AP-1 (D MOVES WITH THE PHASE at both places): DOES NOT HOLD
+## the same try-build with qiskit 2.5.2 (the nights' version; workplace venv, psf-os 0.3.3)
+arrow_phase check 28 of 28 PASS
+arrow_phase check ALL PASS

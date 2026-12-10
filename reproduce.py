@@ -310,6 +310,10 @@ RESULTS = {
     "edge-repeat-K-2026-12-09-avoid": ("results/edge-repeat-K-2026-12-09", ["edges_kingston"],
                                        ["tools/rescore_avoid_edges.py", "{T}", "edges_kingston"],
                                        "edges_kingston/avoid_edges.json"),
+    # added 2026-12-11 at the workplace (home's instruction of 2026-12-11): question 1, the return night; through
+    # tools/rescore_return_night.py, which checks the answers' seal (answers.sha256) and then runs the declared score
+    "return-night-2026-12-10": ("results/return-night-2026-12-10", ["ret"], ["tools/rescore_return_night.py", "{T}"],
+                                "ret/score.json"),
 }
 
 

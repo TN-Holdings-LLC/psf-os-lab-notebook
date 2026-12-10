@@ -31,6 +31,8 @@ The reading (draft; the owner names the words and any bet before a declaration; 
   - per place and s: THE SIGN TURNS when some phi has D(phi) beyond 2 SE on the side opposite to D(0) (itself beyond
     2 SE), THE SIGN DOES NOT TURN otherwise (and NO SIGN AT 0 when |D(0)| <= 2 SE);
   - beside, no word: the phi where a straight line through the |phi| <= 0.1 points crosses 0.
+  - the prediction AP-1 (owner, 2026-12-10 01:21 CET): D MOVES WITH THE PHASE at both places (s = 2); score prints
+    HOLDS or DOES NOT HOLD. A failure is read as no move seen at this sensitivity.
 """
 import argparse
 import json
@@ -236,6 +238,11 @@ def cmd_score(a):
         lines.append(f"  {place} s{s}: " + ", ".join(f"phi {x['phi']:+.2f} D {x['D']:+.4f} ({x['se']:.4f})" for x in pts))
         lines.append(f"  {place} s{s}: slope {slope:+.4f} ({sse:.4f}) over |phi| <= {FIT_RANGE}: {moves}; {turns}"
                      + (f"; beside, the line crosses 0 at phi {cross:+.3f}" if cross is not None else ""))
+    places = [v for v in out.values() if v.get("steps") == 2]
+    if len(places) == 2:   # the prediction AP-1 (owner, 2026-12-10): D MOVES WITH THE PHASE at both places (s = 2)
+        holds = all(v["word_moves"] == "D MOVES WITH THE PHASE" for v in places)
+        out["AP_1"] = "HOLDS" if holds else "DOES NOT HOLD"
+        lines.append(f"  AP-1 (D MOVES WITH THE PHASE at both places): {out['AP_1']}")
     json.dump(out, open(os.path.join(a.out, "score.json"), "w"), indent=1)
     open(os.path.join(a.out, "score.txt"), "w").write("\n".join(lines) + "\n")
     print("\n".join(lines))

@@ -53,3 +53,21 @@ give this shape; guess, not measured). `second_hand/report_ja.md`, `SHA256SUMS`.
 Which qubits hold 1: the start's bit string is read with its rightmost character on the chain's first qubit, so in
 0101... the first qubit of the chain (50) starts in 1. The home instruction to the second hand said "start_bits in chain
 order", which was wrong; the second hand read the starts from the circuits and agreed with home's numbers.
+
+## Reproduce
+
+Added 2026-12-11 at the workplace (home's instruction of 2026-12-11); nothing above is changed.
+
+- **Re-score from the raw counts.** From the notebook's root, with psf-os 0.3.3 on the path:
+  `python reproduce.py return-night-2026-12-10`. It copies `ret/` to a temporary folder and runs
+  `tools/rescore_return_night.py` on the copy, which first checks that the sha256 of `ret/answers.json` is the one sealed
+  in `ret/answers.sha256` at build (it stops if not), then runs the declared `gpu/return_night.py score` (the run
+  script's line); `reproduce.py` compares the new `ret/score.json` with this one. By hand: copy `ret/`, check
+  `sha256sum ret/answers.json` against `ret/answers.sha256`, delete the copy's `score.json` and `score.txt`, run
+  `python gpu/return_night.py score COPY/ret`, compare.
+- **Versions.** The night: `versions.txt` and psf-os 0.3.3 (e652257). The re-score of 2026-12-11 (workplace cloud
+  workspace: Python 3.13.18, qiskit 2.6.2, numpy 2.5.3, psf-os 0.3.3): the seal the same; `reproduce.py` SAME; by hand,
+  `ret/score.json` and `ret/score.txt` byte for byte the same. With one byte added to a copy's `answers.json`, the
+  wrapper stops before scoring.
+- **Second hand without the tool.** `second_hand/` (home VS, above).
+- **Run it again on a device.** `docs/REPRODUCE.md`, "Run a declared night again on a device".
