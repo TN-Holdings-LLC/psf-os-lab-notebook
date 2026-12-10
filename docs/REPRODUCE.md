@@ -60,6 +60,10 @@ Added on 2026-12-10: `arrow-night-2026-12-09` (question 3, `gpu/arrow_night.py s
 path of the folder the list was made from); no earlier entry changed. On the workplace's cloud workspace (Python 3.13,
 qiskit 2.6.2, psf-os 0.3.3): **106 of 106 reproduced**.
 
+Added on 2026-12-11: `return-night-2026-12-10` (question 1, through `tools/rescore_return_night.py`, which checks the
+answers' seal `ret/answers.sha256` and then runs `gpu/return_night.py score` unchanged); no earlier entry changed. On
+the workplace's cloud workspace (Python 3.13, qiskit 2.6.2, psf-os 0.3.3): **107 of 107 reproduced**.
+
 ## 3. Tell us what came out
 
 Please open an issue with the **Reproduction report** template (`.github/ISSUE_TEMPLATE/reproduction.md`), or send the
