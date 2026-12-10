@@ -31,3 +31,6 @@ arrow_phase fake: made-up counts written (d0 0.0, slope 0.0; 28 circuits)
   A s2: slope -0.0746 (0.0812) over |phi| <= 0.1: D DOES NOT MOVE WITH THE PHASE; NO SIGN AT 0; beside, the line crosses 0 at phi -0.056
   B s2: slope +0.0294 (0.0813) over |phi| <= 0.1: D DOES NOT MOVE WITH THE PHASE; NO SIGN AT 0; beside, the line crosses 0 at phi -0.497
   AP-1 (D MOVES WITH THE PHASE at both places): DOES NOT HOLD
+## the same try-build with qiskit 2.5.2 (the nights' version; workplace venv, psf-os 0.3.3)
+arrow_phase check 28 of 28 PASS
+arrow_phase check ALL PASS

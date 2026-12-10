@@ -95,7 +95,7 @@ WITH THE PHASE; it fails otherwise. A failure is read as "no move seen at this s
   CET; `notes/drafts_2026-12-11/try_build_arrow_phase.txt`): try-build 28 of 28 PASS; places A =
   50-51-52-53-54-55-59-75-74-73-79-93 and B = 155-139-135-134-133-119-113-114-115-99-95-94, the chains question 3 and
   question 1 ran on; phi = 0 the same gate lists as `arrow_night.py` at s = 2 (1 154 operations each); noise-free
-  |P_F - P_B| at most 8.9e-16. The same on the 2026-12-07 record (`notes/drafts_2026-12-10/try_build.txt`).
+  |P_F - P_B| at most 8.9e-16; with qiskit 2.5.2 (the nights' version) also 28 of 28 PASS. The same on the 2026-12-07 record (`notes/drafts_2026-12-10/try_build.txt`).
 - Planted faults (`--fault`, for this test only): rz only in F: 4 of 28 PASS, the pair check sees the gate counts and
   the noise-free returns differ; the added turn negated in B's second half: 4 of 28 PASS, the pair check sees the
   noise-free returns differ (0.731 against 0.931 at phi = -0.2). The 4 that pass are the phi = 0 pairs.
