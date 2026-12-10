@@ -19,6 +19,26 @@ Where the Loss Sits: A User-Side Diagnosis on IBM Heron Without the Calibration 
 - Records: `results/dd-night-2026-12-03`, `results/dd-night-2026-12-03b`, `results/split-2026-12-04`,
   `results/edge-scan-2026-12-07`.
 
+### Related work (placed in the introduction; references [1] to [4] below)
+
+- **Choosing qubits by a forward-and-back circuit.** Peters et al. [1] choose the physical qubits for a circuit by how
+  well a forward-and-back (Loschmidt echo) circuit returns, scored on the device, rather than from fidelity estimates.
+  The edge scan of section 5 and its avoid list belong to this family and are not presented as a new idea. What this
+  paper adds is the way it was done: each scan declared (hash and time locked) before its data, every working coupler
+  of the device in one job, and no calibration number read.
+- **Mirror-shaped folding on the same device.** Harris et al. [2] fold two-qubit gates as (U U-dagger)^((r-1)/2) U,
+  one order only, on ibm_fez (100 qubits, kicked Ising and Heisenberg circuits), and check their benchmark circuits
+  classically. Whether a difference between the two orders, as question 3 saw, enters such folding has not been
+  measured here (guess, not measured); it is cited as a reason for the paragraph "For users of mirror circuits", not
+  as a claim about that work.
+- **Checking a run from its own record.** Martiel et al. [3] certify the fidelity of sampled circuits from the circuit
+  structure and the measured syndromes of a code (post-selecting on the zero syndrome), with no classical simulation
+  of the experiment. Background for this paper's practice of reading a night from its executed record; one sentence.
+- **How errors grow when forward-and-back is repeated (theory).** Liu and Zhang [4] find, in an all-to-all chaotic model
+  with no experiment, that an incoherent error grows in proportion to the number of rounds, and a coherent one first
+  as its square. Used once, in the discussion, on how P_F and P_B themselves fall with s (not on D); whether it holds
+  on Heron's sparse couplers is not known.
+
 ## 2. Method (what is shared by the three nights)
 
 - Declared in git before the data (the declaration files and their commits); answers sealed where there are answers.
@@ -62,6 +82,8 @@ Where the Loss Sits: A User-Side Diagnosis on IBM Heron Without the Calibration 
   hand's reading; guess, not measured). On 82-83, 83 falls (+0.707 to -0.323) while 82 rises (-0.414 to +0.794), so
   the edge's mean does not fall (the workplace VS, return 30). 20, 49, 149 low at k = 0 and falling further.
 - The avoid list (`avoid_edges.json`): 49 edges, (a) 3, (b) 43, (c) 10; (c) added after the data, for placement only.
+- Choosing qubits by a forward-and-back circuit is prior work [1]; the text claims only the declared, one-job,
+  calibration-free way of doing it here.
 
 ## 6. The three questions (declared 2026-12-07; question 3 run 2026-12-09, the other two pending)
 
@@ -89,6 +111,9 @@ nights: arrow, then return, then size.
   irreversible process together with a phase that turns one way (guess, not measured). The text does not say that
   time itself has a direction. The model's sizes are not fitted to the night.
 - Return and size: [results pending; the return night is planned for 2026-12-10 on ibm_fez].
+- Discussion, one sentence: how P_F and P_B themselves fall from s = 1 to s = 4 can be set beside the theory of [4]
+  (in proportion to the rounds for an incoherent error, first as their square for a coherent one); that theory is for
+  an all-to-all model, and whether it holds on Heron's sparse couplers is not known. Not applied to D.
 
 ### For users of mirror circuits (a lesson paragraph, draft)
 
@@ -96,8 +121,9 @@ A mirror circuit runs U and then its inverse and reads how often the start comes
 U then U-dagger and U-dagger then U, took the same CZ count, gate counts and length, yet P(all 0) differed by up to
 0.20 (B, s = 2: 0.33 against 0.53). A reading made with one order alone carries this difference inside it. If a
 mirror is used to measure a device, both orders can be run side by side in one job, and the difference read beside
-the mean. This touches mirror-circuit benchmarks (Proctor et al.) and the rulers of paper 12; it is cited as a
-reason to run both orders, not as a claim about those works' results.
+the mean. This touches mirror-circuit benchmarks (Proctor et al.), mirror-shaped folding run in one order on the same
+device [2], and the rulers of paper 12; they are cited as reasons to run both orders, not as claims about those
+works' results. Whether the order difference enters such folding is a guess, not measured.
 
 ## 7. Two follow-up tests (the repeat scan declared 2026-12-09, part K run 2026-12-09; part F and "does avoiding pay" pending)
 
@@ -143,3 +169,20 @@ fez list and does not run if that scan did not).
 | Table 4 | Question 3: P_F, P_B, D (SE), word at A and B, s = 1, 2, 4 | `results/arrow-night-2026-12-09/arrow/score.json` |
 | Figure 5 | Question 3: D against s at A and B with 2 SE bars; beside, the model's D for relaxation + Z turn (not fitted) | `arrow/score.json`; `notes/arrow_night_2026-12-09/model_check_out.txt` |
 | Table 5 | Kingston scan: counts of words, NEGATIVE AT K, d quartiles (method named), the avoid list's counts | `results/edge-repeat-K-2026-12-09/edges_kingston/score.json`, `avoid_edges.json` |
+
+## References (bibliographic form; each checked to exist and to say what is quoted, 2026-12-10)
+
+1. E. Peters, P. Shyamsundar, A. C. Y. Li, G. Perdue, "Qubit assignment using time reversal", PRX Quantum 3, 040333
+   (2022); arXiv:2201.00445.
+2. J. Harris, K. Lively, P. K. Schuhmacher, "Reducing Quantum Error Mitigation Bias Using Verifiable Benchmark
+   Circuits", arXiv:2603.10224 (2026).
+3. S. Martiel, J.-U. Chung, A. Seif, I. Hincks, A. Deshpande, J. M. Gambetta, A. Javadi-Abhari, S. Ghosh,
+   B. Fefferman, H. Manabe, F. Pan, H. Gu, "Sampling hard circuits with verifiably high fidelity", arXiv:2607.25941
+   (v1 2026-07-28, v3 2026-09-02). The paper's numbers are used, not the press's: a 64-qubit circuit on 64 data and
+   12 ancilla qubits of IBM's Boston processor (a university news story of 2026-07-30 gives 70 logical qubits, which
+   the paper does not).
+4. Z. Liu, P. Zhang, "Distinguishing Coherent and Incoherent Errors in Multi-Round Time-Reversed Dynamics via
+   Scramblons", arXiv:2601.04856 (2026); theory and classical numerics only.
+
+Not cited until a primary source is read: IBM's announcement of 2026-11 of tools that estimate cost and noise before a
+job is sent (seen only in a secondary report).

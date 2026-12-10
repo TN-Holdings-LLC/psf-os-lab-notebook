@@ -159,6 +159,18 @@ def main(out):
     add("kingston scan", "avoid list: edges (a, b, c); low qubits (c, added after the data)",
         f"{c['edges']} ({c['a']}, {c['b']}, {c['c']}); {av['low_qubits']}", f"{rel}, counts, low_qubits")
 
+    # 6. Works cited and where (outside the records: written here, not read from a file); added 2026-12-10 b
+    for key, where, what, ref in (
+            ("[1] Peters et al. 2022", "introduction (related work); section 5",
+             "forward-and-back circuits to choose qubits: prior work of the edge scan", "PRX Quantum 3, 040333; arXiv:2201.00445"),
+            ("[2] Harris et al. 2026", "introduction (related work); the paragraph for users of mirror circuits",
+             "mirror-shaped folding (U U-dagger)^((r-1)/2) U, one order, ibm_fez, 100 qubits", "arXiv:2603.10224"),
+            ("[3] Martiel et al. 2026", "introduction (related work), one sentence",
+             "fidelity from the circuit's structure and code syndromes, no classical simulation", "arXiv:2607.25941 (v3)"),
+            ("[4] Liu and Zhang 2026", "section 6, discussion, one sentence (P_F and P_B against s, not D)",
+             "incoherent error grows with the rounds, coherent first as their square (theory)", "arXiv:2601.04856")):
+        add("works cited (not from the records)", f"{key}: {what}", where, ref)
+
     lines = ["# Paper 13: the numbers the text quotes (made by `extract_numbers.py`; do not edit by hand)", "",
              "Each value is read from the committed record named beside it. \"Beside\" rows are not declared words.",
              "Values are rounded to 3 decimals here; a page that rounds 0.0315 up (the split night's README: +0.032 for SQ-A'",
