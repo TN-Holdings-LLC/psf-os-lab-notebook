@@ -1,0 +1,182 @@
+{
+ "ret_alt01_readout": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "measured": "PASS",
+  "ok": true
+ },
+ "ret_alt01_s1": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "measured": "PASS",
+  "ok": true
+ },
+ "ret_alt01_s2": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "measured": "PASS",
+  "ok": true
+ },
+ "ret_alt01_s4": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "measured": "PASS",
+  "ok": true
+ },
+ "ret_alt01_s6": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "measured": "PASS",
+  "ok": true
+ },
+ "ret_alt01_s8": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "measured": "PASS",
+  "ok": true
+ },
+ "ret_alt10_readout": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "measured": "PASS",
+  "ok": true
+ },
+ "ret_alt10_s1": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "measured": "PASS",
+  "ok": true
+ },
+ "ret_alt10_s2": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "measured": "PASS",
+  "ok": true
+ },
+ "ret_alt10_s4": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "measured": "PASS",
+  "ok": true
+ },
+ "ret_alt10_s6": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "measured": "PASS",
+  "ok": true
+ },
+ "ret_alt10_s8": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "measured": "PASS",
+  "ok": true
+ },
+ "ret_zeros_readout": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "measured": "PASS",
+  "ok": true
+ },
+ "ret_zeros_s1": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "measured": "PASS",
+  "ok": true
+ },
+ "ret_zeros_s2": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "measured": "PASS",
+  "ok": true
+ },
+ "ret_zeros_s4": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "measured": "PASS",
+  "ok": true
+ },
+ "ret_zeros_s6": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "measured": "PASS",
+  "ok": true
+ },
+ "ret_zeros_s8": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "measured": "PASS",
+  "ok": true
+ }
+}

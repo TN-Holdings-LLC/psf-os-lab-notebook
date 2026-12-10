@@ -1,0 +1,54 @@
+psf-os 0.3.3
+qiskit_runtime_service.__init__:WARNING:2026-12-10 13:18:34,562: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-10 13:18:34,562: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-10 13:18:35,023: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-10 13:18:35,493: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-10 13:18:40,464: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-10 13:18:40,464: Using instance: open-instance, plan: open
+/mnt/c/Users/Administrator/Desktop/psf_zero_project/return_night_2026-12-10/fetch_in/ibm_marrakesh/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-10 13:18:41,965: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-10 13:18:42,864: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-10 13:18:47,227: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-10 13:18:47,228: Using instance: open-instance, plan: open
+/mnt/c/Users/Administrator/Desktop/psf_zero_project/return_night_2026-12-10/fetch_in/ibm_fez/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-10 13:18:48,636: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-10 13:18:49,516: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-10 13:18:53,832: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-10 13:18:53,833: Using instance: open-instance, plan: open
+/mnt/c/Users/Administrator/Desktop/psf_zero_project/return_night_2026-12-10/fetch_in/ibm_kingston/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-10 13:18:55,163: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-10 13:18:55,942: Using instance: open-instance, plan: open
+queue {'ibm_marrakesh': 6, 'ibm_fez': 3, 'ibm_kingston': 2} -> chosen ['ibm_marrakesh', 'ibm_fez', 'ibm_kingston']
+fetched: ibm_marrakesh, ibm_fez, ibm_kingston
+queue: ibm_fez 3 pending (read 2026-12-10T12:18:35.907210+00:00); at most 3: run
+return_night build: chain [50, 51, 52, 53, 54, 55, 59, 75, 74, 73, 79, 93] (12 qubits; edges results/edge-scan-2026-12-07/edges/score.json drop_top 0.25 dropped 43), steps [1, 2, 4, 6, 8], 18 circuits x 4000 shots; formula 22.0 s, with the delays' term 22.0 s; psf-os model 23.1 s
+return_night check 18 of 18 PASS
+return_night check ALL PASS
+return_night check 18 of 18 PASS
+return_night check ALL PASS
+watch-list qubits (57, 82, 20, 49, 149, 83) on a chain: none
+Read the chains above (build line). Enter sends the job; Ctrl-C stops: qiskit_runtime_service.__init__:WARNING:2026-12-10 13:19:11,501: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-10 13:19:11,591: Using instance: open-instance, plan: open
+submitted job dcd9hg8290vc7396p6hg (stay); results: psf-os collect --job /mnt/c/Users/Administrator/Desktop/psf_zero_project/return_night_2026-12-10/ret/job
+qiskit_runtime_service.__init__:WARNING:2026-12-10 13:19:17,475: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+status DONE; raw_counts.json written
+return_night score: the return P against P_exact (2 SE), where P_exact >= 10 / 2^n
+  alt01 readout: P 0.7765 (0.0066)
+  alt01 s1: P 0.3013 (0.0073), exact 0.5510, model 0.4089-0.5073: BELOW THE EXACT
+  alt01 s2: P 0.0860 (0.0044), exact 0.1572, model 0.0866-0.1333: BELOW THE EXACT
+  alt01 s4: P 0.0215 (0.0023), exact 0.0516, model 0.0158-0.0372: BELOW THE EXACT
+  alt01 s6: P 0.0123 (0.0017), exact 0.0303, model 0.0053-0.0186: BELOW THE EXACT
+  alt01 s8: P 0.0125 (0.0018), exact 0.0262, model 0.0026-0.0137: BELOW THE EXACT
+  alt10 readout: P 0.7458 (0.0069)
+  alt10 s1: P 0.3342 (0.0075), exact 0.5510, model 0.4089-0.5073: BELOW THE EXACT
+  alt10 s2: P 0.1125 (0.0050), exact 0.1572, model 0.0866-0.1333: BELOW THE EXACT
+  alt10 s4: P 0.0355 (0.0029), exact 0.0516, model 0.0158-0.0372: BELOW THE EXACT
+  alt10 s6: P 0.0203 (0.0022), exact 0.0303, model 0.0053-0.0186: BELOW THE EXACT
+  alt10 s8: P 0.0170 (0.0020), exact 0.0262, model 0.0026-0.0137: BELOW THE EXACT
+  zeros readout: P 0.8205 (0.0061)
+  zeros s1: P 0.4020 (0.0078), exact 0.5510, model 0.4089-0.5073: BELOW THE EXACT
+  zeros s2: P 0.1175 (0.0051), exact 0.1572, model 0.0866-0.1333: BELOW THE EXACT
+  zeros s4: P 0.0365 (0.0030), exact 0.0516, model 0.0158-0.0372: BELOW THE EXACT
+  zeros s6: P 0.0240 (0.0024), exact 0.0303, model 0.0053-0.0186: BELOW THE EXACT
+  zeros s8: P 0.0210 (0.0023), exact 0.0262, model 0.0026-0.0137: BELOW THE EXACT
+DONE: /mnt/c/Users/Administrator/Desktop/psf_zero_project/return_night_2026-12-10

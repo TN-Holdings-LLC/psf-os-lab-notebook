@@ -1,0 +1,3 @@
+return_night build: chain [50, 51, 52, 53, 54, 55, 59, 75, 74, 73, 79, 93] (12 qubits; edges results/edge-scan-2026-12-07/edges/score.json drop_top 0.25 dropped 43), steps [1, 2, 4, 6, 8], 18 circuits x 4000 shots; formula 22.0 s, with the delays' term 22.0 s; psf-os model 23.1 s
+return_night check 18 of 18 PASS
+return_night check ALL PASS

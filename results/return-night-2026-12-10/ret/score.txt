@@ -1,0 +1,19 @@
+return_night score: the return P against P_exact (2 SE), where P_exact >= 10 / 2^n
+  alt01 readout: P 0.7765 (0.0066)
+  alt01 s1: P 0.3013 (0.0073), exact 0.5510, model 0.4089-0.5073: BELOW THE EXACT
+  alt01 s2: P 0.0860 (0.0044), exact 0.1572, model 0.0866-0.1333: BELOW THE EXACT
+  alt01 s4: P 0.0215 (0.0023), exact 0.0516, model 0.0158-0.0372: BELOW THE EXACT
+  alt01 s6: P 0.0123 (0.0017), exact 0.0303, model 0.0053-0.0186: BELOW THE EXACT
+  alt01 s8: P 0.0125 (0.0018), exact 0.0262, model 0.0026-0.0137: BELOW THE EXACT
+  alt10 readout: P 0.7458 (0.0069)
+  alt10 s1: P 0.3342 (0.0075), exact 0.5510, model 0.4089-0.5073: BELOW THE EXACT
+  alt10 s2: P 0.1125 (0.0050), exact 0.1572, model 0.0866-0.1333: BELOW THE EXACT
+  alt10 s4: P 0.0355 (0.0029), exact 0.0516, model 0.0158-0.0372: BELOW THE EXACT
+  alt10 s6: P 0.0203 (0.0022), exact 0.0303, model 0.0053-0.0186: BELOW THE EXACT
+  alt10 s8: P 0.0170 (0.0020), exact 0.0262, model 0.0026-0.0137: BELOW THE EXACT
+  zeros readout: P 0.8205 (0.0061)
+  zeros s1: P 0.4020 (0.0078), exact 0.5510, model 0.4089-0.5073: BELOW THE EXACT
+  zeros s2: P 0.1175 (0.0051), exact 0.1572, model 0.0866-0.1333: BELOW THE EXACT
+  zeros s4: P 0.0365 (0.0030), exact 0.0516, model 0.0158-0.0372: BELOW THE EXACT
+  zeros s6: P 0.0240 (0.0024), exact 0.0303, model 0.0053-0.0186: BELOW THE EXACT
+  zeros s8: P 0.0210 (0.0023), exact 0.0262, model 0.0026-0.0137: BELOW THE EXACT
