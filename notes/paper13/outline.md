@@ -121,7 +121,7 @@ A mirror circuit runs U and then its inverse and reads how often the start comes
 U then U-dagger and U-dagger then U, took the same CZ count, gate counts and length, yet P(all 0) differed by up to
 0.20 (B, s = 2: 0.33 against 0.53). A reading made with one order alone carries this difference inside it. If a
 mirror is used to measure a device, both orders can be run side by side in one job, and the difference read beside
-the mean. This touches mirror-circuit benchmarks (Proctor et al.), mirror-shaped folding run in one order on the same
+the mean. This touches mirror-circuit benchmarks (Proctor et al. [5]), mirror-shaped folding run in one order on the same
 device [2], and the rulers of paper 12; they are cited as reasons to run both orders, not as claims about those
 works' results. Whether the order difference enters such folding is a guess, not measured.
 
@@ -183,6 +183,9 @@ fez list and does not run if that scan did not).
    the paper does not).
 4. Z. Liu, P. Zhang, "Distinguishing Coherent and Incoherent Errors in Multi-Round Time-Reversed Dynamics via
    Scramblons", arXiv:2601.04856 (2026); theory and classical numerics only.
+5. T. Proctor, S. Seritan, K. Rudinger, E. Nielsen, R. Blume-Kohout, K. Young, "Scalable randomized benchmarking of
+   quantum computers using mirror circuits", Phys. Rev. Lett. 129, 150502 (2022); arXiv:2112.09853 (cited the same way
+   in the synthesis paper, doi:10.5281/zenodo.24641066).
 
 Not cited until a primary source is read: IBM's announcement of 2026-11 of tools that estimate cost and noise before a
 job is sent (seen only in a secondary report).
