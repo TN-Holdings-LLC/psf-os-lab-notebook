@@ -1,0 +1,591 @@
+{
+ "answers_sha256": "e42b81e81457359da6b8bc4783ef826d4638bde6730fc489120e4315bb03bb9d",
+ "answers_sha256_file": "e42b81e81457359da6b8bc4783ef826d4638bde6730fc489120e4315bb03bb9d",
+ "answers_sha_ok": true,
+ "p_exact_vs_answers_worst": 2.220446049250313e-16,
+ "threshold": 0.00244140625,
+ "rows": {
+  "ret_alt01_readout": {
+   "start": "alt01",
+   "start_bits_record": "010101010101",
+   "start_as_sent_chain_order": "101010101010",
+   "start_bits_order": "start_bits reversed (rightmost = chain position 0)",
+   "steps": 0,
+   "p": 0.7765,
+   "se": 0.0065868761564189145,
+   "p_exact": 1.0,
+   "p_exact_answers": 1.0,
+   "per_qubit_returned": {
+    "50": 0.9935,
+    "51": 0.97025,
+    "52": 0.96525,
+    "53": 0.957,
+    "54": 0.9855,
+    "55": 0.947,
+    "59": 0.99175,
+    "75": 0.9925,
+    "74": 0.978,
+    "73": 0.99,
+    "79": 0.99075,
+    "93": 0.99375
+   }
+  },
+  "ret_alt01_s1": {
+   "start": "alt01",
+   "start_bits_record": "010101010101",
+   "start_as_sent_chain_order": "101010101010",
+   "start_bits_order": "start_bits reversed (rightmost = chain position 0)",
+   "steps": 1,
+   "p": 0.30125,
+   "se": 0.007254282140570492,
+   "p_exact": 0.550981582904923,
+   "p_exact_answers": 0.5509815829049229,
+   "per_qubit_returned": {
+    "50": 0.87625,
+    "51": 0.9005,
+    "52": 0.8785,
+    "53": 0.901,
+    "54": 0.913,
+    "55": 0.90625,
+    "59": 0.89225,
+    "75": 0.94575,
+    "74": 0.8845,
+    "73": 0.906,
+    "79": 0.86325,
+    "93": 0.92325
+   },
+   "word": "BELOW THE EXACT"
+  },
+  "ret_alt01_s2": {
+   "start": "alt01",
+   "start_bits_record": "010101010101",
+   "start_as_sent_chain_order": "101010101010",
+   "start_bits_order": "start_bits reversed (rightmost = chain position 0)",
+   "steps": 2,
+   "p": 0.086,
+   "se": 0.004432944845133988,
+   "p_exact": 0.1571569322831505,
+   "p_exact_answers": 0.1571569322831505,
+   "per_qubit_returned": {
+    "50": 0.7215,
+    "51": 0.84375,
+    "52": 0.79075,
+    "53": 0.839,
+    "54": 0.804,
+    "55": 0.8395,
+    "59": 0.787,
+    "75": 0.83625,
+    "74": 0.77325,
+    "73": 0.82425,
+    "79": 0.749,
+    "93": 0.826
+   },
+   "word": "BELOW THE EXACT"
+  },
+  "ret_alt01_s4": {
+   "start": "alt01",
+   "start_bits_record": "010101010101",
+   "start_as_sent_chain_order": "101010101010",
+   "start_bits_order": "start_bits reversed (rightmost = chain position 0)",
+   "steps": 4,
+   "p": 0.0215,
+   "se": 0.0022933463541297025,
+   "p_exact": 0.05164125576491069,
+   "p_exact_answers": 0.05164125576491069,
+   "per_qubit_returned": {
+    "50": 0.44275,
+    "51": 0.68825,
+    "52": 0.6345,
+    "53": 0.65925,
+    "54": 0.633,
+    "55": 0.67825,
+    "59": 0.63425,
+    "75": 0.7025,
+    "74": 0.633,
+    "73": 0.6565,
+    "79": 0.61325,
+    "93": 0.566
+   },
+   "word": "BELOW THE EXACT"
+  },
+  "ret_alt01_s6": {
+   "start": "alt01",
+   "start_bits_record": "010101010101",
+   "start_as_sent_chain_order": "101010101010",
+   "start_bits_order": "start_bits reversed (rightmost = chain position 0)",
+   "steps": 6,
+   "p": 0.01225,
+   "se": 0.0017392482212151318,
+   "p_exact": 0.03034293772998729,
+   "p_exact_answers": 0.03034293772998729,
+   "per_qubit_returned": {
+    "50": 0.44,
+    "51": 0.587,
+    "52": 0.54625,
+    "53": 0.5665,
+    "54": 0.5395,
+    "55": 0.5855,
+    "59": 0.559,
+    "75": 0.623,
+    "74": 0.56875,
+    "73": 0.562,
+    "79": 0.518,
+    "93": 0.481
+   },
+   "word": "BELOW THE EXACT"
+  },
+  "ret_alt01_s8": {
+   "start": "alt01",
+   "start_bits_record": "010101010101",
+   "start_as_sent_chain_order": "101010101010",
+   "start_bits_order": "start_bits reversed (rightmost = chain position 0)",
+   "steps": 8,
+   "p": 0.0125,
+   "se": 0.0017566836653193996,
+   "p_exact": 0.02619548018460882,
+   "p_exact_answers": 0.02619548018460882,
+   "per_qubit_returned": {
+    "50": 0.505,
+    "51": 0.52175,
+    "52": 0.4925,
+    "53": 0.52025,
+    "54": 0.5005,
+    "55": 0.56925,
+    "59": 0.52725,
+    "75": 0.5955,
+    "74": 0.5175,
+    "73": 0.53475,
+    "79": 0.4715,
+    "93": 0.48075
+   },
+   "word": "BELOW THE EXACT"
+  },
+  "ret_alt10_readout": {
+   "start": "alt10",
+   "start_bits_record": "101010101010",
+   "start_as_sent_chain_order": "010101010101",
+   "start_bits_order": "start_bits reversed (rightmost = chain position 0)",
+   "steps": 0,
+   "p": 0.74575,
+   "se": 0.006884891747514989,
+   "p_exact": 1.0,
+   "p_exact_answers": 1.0,
+   "per_qubit_returned": {
+    "50": 1.0,
+    "51": 0.958,
+    "52": 0.981,
+    "53": 0.931,
+    "54": 0.99825,
+    "55": 0.918,
+    "59": 0.99875,
+    "75": 0.98525,
+    "74": 0.995,
+    "73": 0.9745,
+    "79": 0.99425,
+    "93": 0.98275
+   }
+  },
+  "ret_alt10_s1": {
+   "start": "alt10",
+   "start_bits_record": "101010101010",
+   "start_as_sent_chain_order": "010101010101",
+   "start_bits_order": "start_bits reversed (rightmost = chain position 0)",
+   "steps": 1,
+   "p": 0.33425,
+   "se": 0.007458668404950042,
+   "p_exact": 0.550981582904923,
+   "p_exact_answers": 0.5509815829049229,
+   "per_qubit_returned": {
+    "50": 0.949,
+    "51": 0.844,
+    "52": 0.9105,
+    "53": 0.866,
+    "54": 0.95525,
+    "55": 0.852,
+    "59": 0.948,
+    "75": 0.92225,
+    "74": 0.93025,
+    "73": 0.88525,
+    "79": 0.92775,
+    "93": 0.91325
+   },
+   "word": "BELOW THE EXACT"
+  },
+  "ret_alt10_s2": {
+   "start": "alt10",
+   "start_bits_record": "101010101010",
+   "start_as_sent_chain_order": "010101010101",
+   "start_bits_order": "start_bits reversed (rightmost = chain position 0)",
+   "steps": 2,
+   "p": 0.1125,
+   "se": 0.004996092222927836,
+   "p_exact": 0.1571569322831505,
+   "p_exact_answers": 0.1571569322831505,
+   "per_qubit_returned": {
+    "50": 0.83475,
+    "51": 0.7685,
+    "52": 0.833,
+    "53": 0.75875,
+    "54": 0.8735,
+    "55": 0.7455,
+    "59": 0.84375,
+    "75": 0.825,
+    "74": 0.8295,
+    "73": 0.788,
+    "79": 0.83625,
+    "93": 0.798
+   },
+   "word": "BELOW THE EXACT"
+  },
+  "ret_alt10_s4": {
+   "start": "alt10",
+   "start_bits_record": "101010101010",
+   "start_as_sent_chain_order": "010101010101",
+   "start_bits_order": "start_bits reversed (rightmost = chain position 0)",
+   "steps": 4,
+   "p": 0.0355,
+   "se": 0.002925737086615952,
+   "p_exact": 0.05164125576491068,
+   "p_exact_answers": 0.05164125576491068,
+   "per_qubit_returned": {
+    "50": 0.5835,
+    "51": 0.628,
+    "52": 0.69875,
+    "53": 0.62,
+    "54": 0.68925,
+    "55": 0.626,
+    "59": 0.694,
+    "75": 0.68375,
+    "74": 0.6715,
+    "73": 0.61725,
+    "79": 0.66225,
+    "93": 0.54875
+   },
+   "word": "BELOW THE EXACT"
+  },
+  "ret_alt10_s6": {
+   "start": "alt10",
+   "start_bits_record": "101010101010",
+   "start_as_sent_chain_order": "010101010101",
+   "start_bits_order": "start_bits reversed (rightmost = chain position 0)",
+   "steps": 6,
+   "p": 0.02025,
+   "se": 0.002227102237213191,
+   "p_exact": 0.03034293772998727,
+   "p_exact_answers": 0.03034293772998726,
+   "per_qubit_returned": {
+    "50": 0.54975,
+    "51": 0.51125,
+    "52": 0.60875,
+    "53": 0.58225,
+    "54": 0.6135,
+    "55": 0.551,
+    "59": 0.6265,
+    "75": 0.616,
+    "74": 0.60075,
+    "73": 0.5545,
+    "79": 0.556,
+    "93": 0.458
+   },
+   "word": "BELOW THE EXACT"
+  },
+  "ret_alt10_s8": {
+   "start": "alt10",
+   "start_bits_record": "101010101010",
+   "start_as_sent_chain_order": "010101010101",
+   "start_bits_order": "start_bits reversed (rightmost = chain position 0)",
+   "steps": 8,
+   "p": 0.017,
+   "se": 0.002043954500472063,
+   "p_exact": 0.02619548018460885,
+   "p_exact_answers": 0.02619548018460885,
+   "per_qubit_returned": {
+    "50": 0.5965,
+    "51": 0.47425,
+    "52": 0.56225,
+    "53": 0.57075,
+    "54": 0.595,
+    "55": 0.52475,
+    "59": 0.586,
+    "75": 0.58825,
+    "74": 0.5755,
+    "73": 0.5005,
+    "79": 0.5105,
+    "93": 0.48275
+   },
+   "word": "BELOW THE EXACT"
+  },
+  "ret_zeros_readout": {
+   "start": "zeros",
+   "start_bits_record": "000000000000",
+   "start_as_sent_chain_order": "000000000000",
+   "start_bits_order": "start_bits in chain order",
+   "steps": 0,
+   "p": 0.8205,
+   "se": 0.006067943432498361,
+   "p_exact": 1.0,
+   "p_exact_answers": 1.0,
+   "per_qubit_returned": {
+    "50": 0.999,
+    "51": 0.96375,
+    "52": 0.97925,
+    "53": 0.95275,
+    "54": 0.9985,
+    "55": 0.9515,
+    "59": 0.99925,
+    "75": 0.99,
+    "74": 0.99475,
+    "73": 0.99125,
+    "79": 0.9935,
+    "93": 0.99275
+   }
+  },
+  "ret_zeros_s1": {
+   "start": "zeros",
+   "start_bits_record": "000000000000",
+   "start_as_sent_chain_order": "000000000000",
+   "start_bits_order": "start_bits in chain order",
+   "steps": 1,
+   "p": 0.402,
+   "se": 0.0077523544810592865,
+   "p_exact": 0.5509815829049233,
+   "p_exact_answers": 0.550981582904923,
+   "per_qubit_returned": {
+    "50": 0.942,
+    "51": 0.9095,
+    "52": 0.90325,
+    "53": 0.89275,
+    "54": 0.93975,
+    "55": 0.89675,
+    "59": 0.93775,
+    "75": 0.95275,
+    "74": 0.938,
+    "73": 0.91,
+    "79": 0.92975,
+    "93": 0.922
+   },
+   "word": "BELOW THE EXACT"
+  },
+  "ret_zeros_s2": {
+   "start": "zeros",
+   "start_bits_record": "000000000000",
+   "start_as_sent_chain_order": "000000000000",
+   "start_bits_order": "start_bits in chain order",
+   "steps": 2,
+   "p": 0.1175,
+   "se": 0.005091506407734355,
+   "p_exact": 0.15715693228315047,
+   "p_exact_answers": 0.15715693228315047,
+   "per_qubit_returned": {
+    "50": 0.7985,
+    "51": 0.8455,
+    "52": 0.822,
+    "53": 0.795,
+    "54": 0.8275,
+    "55": 0.79825,
+    "59": 0.844,
+    "75": 0.85775,
+    "74": 0.83225,
+    "73": 0.815,
+    "79": 0.829,
+    "93": 0.808
+   },
+   "word": "BELOW THE EXACT"
+  },
+  "ret_zeros_s4": {
+   "start": "zeros",
+   "start_bits_record": "000000000000",
+   "start_as_sent_chain_order": "000000000000",
+   "start_bits_order": "start_bits in chain order",
+   "steps": 4,
+   "p": 0.0365,
+   "se": 0.0029651201493362794,
+   "p_exact": 0.05164125576491069,
+   "p_exact_answers": 0.05164125576491069,
+   "per_qubit_returned": {
+    "50": 0.514,
+    "51": 0.709,
+    "52": 0.677,
+    "53": 0.66825,
+    "54": 0.65025,
+    "55": 0.654,
+    "59": 0.696,
+    "75": 0.75325,
+    "74": 0.69925,
+    "73": 0.66275,
+    "79": 0.6615,
+    "93": 0.53825
+   },
+   "word": "BELOW THE EXACT"
+  },
+  "ret_zeros_s6": {
+   "start": "zeros",
+   "start_bits_record": "000000000000",
+   "start_as_sent_chain_order": "000000000000",
+   "start_bits_order": "start_bits in chain order",
+   "steps": 6,
+   "p": 0.024,
+   "se": 0.002419917353960668,
+   "p_exact": 0.03034293772998728,
+   "p_exact_answers": 0.03034293772998728,
+   "per_qubit_returned": {
+    "50": 0.47075,
+    "51": 0.56625,
+    "52": 0.609,
+    "53": 0.6275,
+    "54": 0.5875,
+    "55": 0.59475,
+    "59": 0.6115,
+    "75": 0.674,
+    "74": 0.63175,
+    "73": 0.61325,
+    "79": 0.557,
+    "93": 0.47675
+   },
+   "word": "BELOW THE EXACT"
+  },
+  "ret_zeros_s8": {
+   "start": "zeros",
+   "start_bits_record": "000000000000",
+   "start_as_sent_chain_order": "000000000000",
+   "start_bits_order": "start_bits in chain order",
+   "steps": 8,
+   "p": 0.021,
+   "se": 0.002267101673944069,
+   "p_exact": 0.026195480184608867,
+   "p_exact_answers": 0.026195480184608867,
+   "per_qubit_returned": {
+    "50": 0.55775,
+    "51": 0.53525,
+    "52": 0.54175,
+    "53": 0.594,
+    "54": 0.5645,
+    "55": 0.554,
+    "59": 0.57325,
+    "75": 0.64125,
+    "74": 0.5955,
+    "73": 0.525,
+    "79": 0.49025,
+    "93": 0.5035
+   },
+   "word": "BELOW THE EXACT"
+  }
+ },
+ "R_1": "NOT HELD",
+ "vs_record": {
+  "worst_p": 0.0,
+  "worst_se": 0.0,
+  "worst_p_exact": 2.220446049250313e-16,
+  "words_equal": true,
+  "per_row": {
+   "ret_alt01_readout": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_alt01_s1": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 1.1102230246251565e-16,
+    "word_equal": true
+   },
+   "ret_alt01_s2": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_alt01_s4": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_alt01_s6": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_alt01_s8": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_alt10_readout": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_alt10_s1": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 1.1102230246251565e-16,
+    "word_equal": true
+   },
+   "ret_alt10_s2": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_alt10_s4": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_alt10_s6": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 1.0408340855860843e-17,
+    "word_equal": true
+   },
+   "ret_alt10_s8": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_zeros_readout": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_zeros_s1": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 2.220446049250313e-16,
+    "word_equal": true
+   },
+   "ret_zeros_s2": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_zeros_s4": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_zeros_s6": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_zeros_s8": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   }
+  }
+ }
+}

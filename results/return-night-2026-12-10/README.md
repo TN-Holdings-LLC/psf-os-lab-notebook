@@ -43,5 +43,13 @@ s = 2 (0.0860 and 0.1125 against 0.1572). All fifteen words are BELOW THE EXACT,
 
 ## Second hand
 
-Pending: an independent rescore from `ret/job/raw_counts.json`, `ret/runs/*.json` and `ret/answers.json` with the second
-hand's own code (home's VS).
+Home's VS, 2026-12-10, with its own code (`second_hand/return_second_hand.py`; no tool of this notebook): the fifteen
+P, SE and words and the three readout returns agree with `ret/score.json` (difference 0); R-1 fails by its numbers too.
+Its own 12-qubit state vector gives `ret/answers.json` again to 2e-16, and the sha256 matches `ret/answers.sha256`.
+Beside, per qubit (no word): every qubit returns less when it starts in 1; 0101... is below 1010... mostly through
+qubits 50 and 79, which start in 1 in 0101... and return 0.72 and 0.75 at s = 2 (relaxation or a 1-readout error would
+give this shape; guess, not measured). `second_hand/report_ja.md`, `SHA256SUMS`.
+
+Which qubits hold 1: the start's bit string is read with its rightmost character on the chain's first qubit, so in
+0101... the first qubit of the chain (50) starts in 1. The home instruction to the second hand said "start_bits in chain
+order", which was wrong; the second hand read the starts from the circuits and agreed with home's numbers.

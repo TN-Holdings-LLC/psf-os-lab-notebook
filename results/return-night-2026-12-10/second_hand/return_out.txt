@@ -1,0 +1,142 @@
+{
+ "answers_sha256": "e42b81e81457359da6b8bc4783ef826d4638bde6730fc489120e4315bb03bb9d",
+ "answers_sha256_file": "e42b81e81457359da6b8bc4783ef826d4638bde6730fc489120e4315bb03bb9d",
+ "answers_sha_ok": true,
+ "p_exact_vs_answers_worst": 2.220446049250313e-16,
+ "threshold": 0.00244140625,
+ "R_1": "NOT HELD",
+ "vs_record": {
+  "worst_p": 0.0,
+  "worst_se": 0.0,
+  "worst_p_exact": 2.220446049250313e-16,
+  "words_equal": true,
+  "per_row": {
+   "ret_alt01_readout": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_alt01_s1": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 1.1102230246251565e-16,
+    "word_equal": true
+   },
+   "ret_alt01_s2": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_alt01_s4": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_alt01_s6": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_alt01_s8": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_alt10_readout": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_alt10_s1": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 1.1102230246251565e-16,
+    "word_equal": true
+   },
+   "ret_alt10_s2": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_alt10_s4": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_alt10_s6": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 1.0408340855860843e-17,
+    "word_equal": true
+   },
+   "ret_alt10_s8": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_zeros_readout": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_zeros_s1": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 2.220446049250313e-16,
+    "word_equal": true
+   },
+   "ret_zeros_s2": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_zeros_s4": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_zeros_s6": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   },
+   "ret_zeros_s8": {
+    "p": 0.0,
+    "se": 0.0,
+    "p_exact_vs_record": 0.0,
+    "word_equal": true
+   }
+  }
+ }
+}
+ret_alt01_readout    P 0.77650 SE 0.00659 P_exact 1.00000 (readout)
+ret_alt01_s1         P 0.30125 SE 0.00725 P_exact 0.55098 BELOW THE EXACT
+ret_alt01_s2         P 0.08600 SE 0.00443 P_exact 0.15716 BELOW THE EXACT
+ret_alt01_s4         P 0.02150 SE 0.00229 P_exact 0.05164 BELOW THE EXACT
+ret_alt01_s6         P 0.01225 SE 0.00174 P_exact 0.03034 BELOW THE EXACT
+ret_alt01_s8         P 0.01250 SE 0.00176 P_exact 0.02620 BELOW THE EXACT
+ret_alt10_readout    P 0.74575 SE 0.00688 P_exact 1.00000 (readout)
+ret_alt10_s1         P 0.33425 SE 0.00746 P_exact 0.55098 BELOW THE EXACT
+ret_alt10_s2         P 0.11250 SE 0.00500 P_exact 0.15716 BELOW THE EXACT
+ret_alt10_s4         P 0.03550 SE 0.00293 P_exact 0.05164 BELOW THE EXACT
+ret_alt10_s6         P 0.02025 SE 0.00223 P_exact 0.03034 BELOW THE EXACT
+ret_alt10_s8         P 0.01700 SE 0.00204 P_exact 0.02620 BELOW THE EXACT
+ret_zeros_readout    P 0.82050 SE 0.00607 P_exact 1.00000 (readout)
+ret_zeros_s1         P 0.40200 SE 0.00775 P_exact 0.55098 BELOW THE EXACT
+ret_zeros_s2         P 0.11750 SE 0.00509 P_exact 0.15716 BELOW THE EXACT
+ret_zeros_s4         P 0.03650 SE 0.00297 P_exact 0.05164 BELOW THE EXACT
+ret_zeros_s6         P 0.02400 SE 0.00242 P_exact 0.03034 BELOW THE EXACT
+ret_zeros_s8         P 0.02100 SE 0.00227 P_exact 0.02620 BELOW THE EXACT
