@@ -1,0 +1,7 @@
+# arrow_phase, home 2026-12-11, on the latest ibm_fez record (results/size-night-2026-12-11/fetch_in, fetched 2026-12-11 12:01 CET); OUT = a scratch folder; psf-os 0.3.3 (e652257), qiskit 2.5.2
+## try-build
+arrow_phase build: places A [50, 51, 52, 53, 54, 55, 59, 75, 74, 73, 79, 93] and B [155, 139, 135, 134, 133, 119, 113, 114, 115, 99, 95, 94] (12 qubits), steps [2], phis [-0.2, -0.1, -0.05, 0.0, 0.05, 0.1, 0.2]; noise-free |P_F - P_B| at most 8.9e-16; 28 circuits x 3000 shots; formula 25.2 s, with the delays' term 25.2 s; psf-os model 26.7 s
+arrow_phase check 28 of 28 PASS
+arrow_phase check ALL PASS
+arrow_phase check 28 of 28 PASS
+arrow_phase check ALL PASS
