@@ -1,0 +1,236 @@
+{
+ "size_A_n12_mirror": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_A_n12_ro0": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_A_n12_ro1": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_A_n16_blocks4": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_A_n16_mirror": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_A_n16_ro0": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_A_n16_ro1": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_A_n4_mirror": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_A_n4_ro0": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_A_n4_ro1": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_A_n8_mirror": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_A_n8_ro0": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_A_n8_ro1": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_B_n12_mirror": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_B_n12_ro0": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_B_n12_ro1": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_B_n16_blocks4": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_B_n16_mirror": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_B_n16_ro0": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_B_n16_ro1": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_B_n4_mirror": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_B_n4_ro0": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_B_n4_ro1": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_B_n8_mirror": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_B_n8_ro0": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ },
+ "size_B_n8_ro1": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "ideal": "PASS",
+  "ok": true
+ }
+}

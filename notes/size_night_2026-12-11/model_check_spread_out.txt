@@ -1,0 +1,10 @@
+p2 0.01  p1 0.0005   (SE of a two-qubit mean about 0.002)
+  same qubits k = 1, 2:  n4 0.9193  n8 0.9128  n12 0.9123  n16 0.9134  (blocks = n4)
+  declared interior mean: n4 0.9193  n8 0.9174  n12 0.9160  n16 0.9140
+  block interiors, whole n16 minus blocks: -0.0047
+  cz in n4 / n16 mirror: (24, 120)
+p2 0.005  p1 0.0003   (SE of a two-qubit mean about 0.002)
+  same qubits k = 1, 2:  n4 0.9561  n8 0.9549  n12 0.9533  n16 0.9540  (blocks = n4)
+  declared interior mean: n4 0.9561  n8 0.9560  n12 0.9554  n16 0.9530
+  block interiors, whole n16 minus blocks: -0.0027
+  cz in n4 / n16 mirror: (24, 120)
