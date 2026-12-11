@@ -1,0 +1,41 @@
+psf-os 0.3.3
+qiskit_runtime_service.__init__:WARNING:2026-12-11 12:53:11,837: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:53:11,837: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:53:12,350: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:53:12,796: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-11 12:53:16,574: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:53:16,574: Using instance: open-instance, plan: open
+/mnt/c/Users/Administrator/Desktop/psf_zero_project/phase_night_2026-12-11/fetch_in/ibm_marrakesh/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:53:17,885: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:53:18,729: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-11 12:53:22,930: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:53:22,930: Using instance: open-instance, plan: open
+/mnt/c/Users/Administrator/Desktop/psf_zero_project/phase_night_2026-12-11/fetch_in/ibm_fez/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:53:24,319: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:53:25,140: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-11 12:53:29,305: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:53:29,305: Using instance: open-instance, plan: open
+/mnt/c/Users/Administrator/Desktop/psf_zero_project/phase_night_2026-12-11/fetch_in/ibm_kingston/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:53:30,713: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:53:31,545: Using instance: open-instance, plan: open
+queue {'ibm_marrakesh': 0, 'ibm_fez': 1, 'ibm_kingston': 0} -> chosen ['ibm_marrakesh', 'ibm_fez', 'ibm_kingston']
+fetched: ibm_marrakesh, ibm_fez, ibm_kingston
+queue: ibm_fez 1 pending (read 2026-12-11T11:53:13.186807+00:00); at most 3: run
+arrow_phase build: places A [50, 51, 52, 53, 54, 55, 59, 75, 74, 73, 79, 93] and B [155, 139, 135, 134, 133, 119, 113, 114, 115, 99, 95, 94] (12 qubits), steps [2], phis [-0.2, -0.1, -0.05, 0.0, 0.05, 0.1, 0.2]; noise-free |P_F - P_B| at most 6.7e-16; 28 circuits x 3000 shots; formula 25.2 s, with the delays' term 25.2 s; psf-os model 26.7 s
+arrow_phase check 28 of 28 PASS
+arrow_phase check ALL PASS
+arrow_phase check 28 of 28 PASS
+arrow_phase check ALL PASS
+watch-list qubits (57, 82, 20, 49, 149, 83, 90) on a chain: none
+Read the chains above (build line). Enter sends the job; Ctrl-C stops: qiskit_runtime_service.__init__:WARNING:2026-12-11 12:53:45,797: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:53:45,967: Using instance: open-instance, plan: open
+submitted job dcdu8j0m0k8s738lnvn0 (stay); results: psf-os collect --job /mnt/c/Users/Administrator/Desktop/psf_zero_project/phase_night_2026-12-11/phase/job
+qiskit_runtime_service.__init__:WARNING:2026-12-11 12:53:52,421: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+status DONE; raw_counts.json written
+arrow_phase score: D(phi) = P_F(all 0) - P_B(all 0) (2 SE)
+  A s2: phi -0.20 D -0.0380 (0.0119), phi -0.10 D -0.0627 (0.0126), phi -0.05 D -0.0737 (0.0128), phi +0.00 D -0.0773 (0.0128), phi +0.05 D -0.0870 (0.0128), phi +0.10 D -0.1197 (0.0127), phi +0.20 D -0.0913 (0.0124)
+  A s2: slope -0.2546 (0.0803) over |phi| <= 0.1: D MOVES WITH THE PHASE; THE SIGN DOES NOT TURN; beside, the line crosses 0 at phi -0.330
+  B s2: phi -0.20 D -0.1517 (0.0114), phi -0.10 D -0.1543 (0.0123), phi -0.05 D -0.1543 (0.0125), phi +0.00 D -0.1677 (0.0125), phi +0.05 D -0.2113 (0.0125), phi +0.10 D -0.1643 (0.0126), phi +0.20 D -0.1497 (0.0124)
+  B s2: slope -0.1554 (0.0788) over |phi| <= 0.1: D DOES NOT MOVE WITH THE PHASE; THE SIGN DOES NOT TURN; beside, the line crosses 0 at phi -1.097
+  AP-1 (D MOVES WITH THE PHASE at both places): DOES NOT HOLD
+DONE: /mnt/c/Users/Administrator/Desktop/psf_zero_project/phase_night_2026-12-11

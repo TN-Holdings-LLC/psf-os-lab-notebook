@@ -1,0 +1,6 @@
+arrow_phase score: D(phi) = P_F(all 0) - P_B(all 0) (2 SE)
+  A s2: phi -0.20 D -0.0380 (0.0119), phi -0.10 D -0.0627 (0.0126), phi -0.05 D -0.0737 (0.0128), phi +0.00 D -0.0773 (0.0128), phi +0.05 D -0.0870 (0.0128), phi +0.10 D -0.1197 (0.0127), phi +0.20 D -0.0913 (0.0124)
+  A s2: slope -0.2546 (0.0803) over |phi| <= 0.1: D MOVES WITH THE PHASE; THE SIGN DOES NOT TURN; beside, the line crosses 0 at phi -0.330
+  B s2: phi -0.20 D -0.1517 (0.0114), phi -0.10 D -0.1543 (0.0123), phi -0.05 D -0.1543 (0.0125), phi +0.00 D -0.1677 (0.0125), phi +0.05 D -0.2113 (0.0125), phi +0.10 D -0.1643 (0.0126), phi +0.20 D -0.1497 (0.0124)
+  B s2: slope -0.1554 (0.0788) over |phi| <= 0.1: D DOES NOT MOVE WITH THE PHASE; THE SIGN DOES NOT TURN; beside, the line crosses 0 at phi -1.097
+  AP-1 (D MOVES WITH THE PHASE at both places): DOES NOT HOLD

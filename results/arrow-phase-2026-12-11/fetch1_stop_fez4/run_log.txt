@@ -1,0 +1,24 @@
+psf-os 0.3.3
+qiskit_runtime_service.__init__:WARNING:2026-12-11 12:40:41,539: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:40:41,539: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:40:42,007: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:40:42,499: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-11 12:40:47,571: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:40:47,571: Using instance: open-instance, plan: open
+/mnt/c/Users/Administrator/Desktop/psf_zero_project/phase_night_2026-12-11/fetch_in/ibm_marrakesh/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:40:49,163: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:40:50,074: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-11 12:40:55,005: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:40:55,005: Using instance: open-instance, plan: open
+/mnt/c/Users/Administrator/Desktop/psf_zero_project/phase_night_2026-12-11/fetch_in/ibm_fez/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:40:56,361: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:40:57,210: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-11 12:41:01,823: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:41:01,823: Using instance: open-instance, plan: open
+/mnt/c/Users/Administrator/Desktop/psf_zero_project/phase_night_2026-12-11/fetch_in/ibm_kingston/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:41:03,211: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-11 12:41:03,992: Using instance: open-instance, plan: open
+queue {'ibm_marrakesh': 0, 'ibm_fez': 4, 'ibm_kingston': 0} -> chosen ['ibm_marrakesh', 'ibm_fez', 'ibm_kingston']
+fetched: ibm_marrakesh, ibm_fez, ibm_kingston
+queue: ibm_fez 4 pending (read 2026-12-11T11:40:42.944439+00:00); at most 3: no run
+STOP: 4 or more pending jobs on ibm_fez at this fetch: not sent (as declared)
