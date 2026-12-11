@@ -52,4 +52,9 @@ Read after the data (not declared; they change no word):
 
 ## Second hand
 
-To come (home's VS, own code).
+Home's VS, 2026-12-11, with its own code (`second_hand/phase_second_hand.py`; no tool of this notebook): every D, SE,
+slope, word, crossing and AP-1 agree with `phase/score.json` (no difference; largest numerical difference 9e-16); A
+-3.17 SE, B -1.97 SE; AP-1 does not hold by its numbers too. Its beside items agree with home's: the four returns are
+concave with their tops at phi = +0.02 to +0.07; the weighted mean of the two slopes -0.204 (0.056), which the
+declaration does not read. It checked that the PC folder it read is byte for byte this record. `second_hand/report_ja.md`,
+`SHA256SUMS`.

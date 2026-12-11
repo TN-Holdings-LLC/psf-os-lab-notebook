@@ -1,0 +1,22 @@
+A_s2: slope -0.2546 (SE 0.0803, -3.17 SE) D MOVES WITH THE PHASE; THE SIGN DOES NOT TURN; zero crossing -0.330
+   phi -0.20  P_F 0.2863  P_B 0.3243  D -0.0380  SE 0.0119
+   phi -0.10  P_F 0.3693  P_B 0.4320  D -0.0627  SE 0.0126
+   phi -0.05  P_F 0.4017  P_B 0.4753  D -0.0737  SE 0.0128
+   phi +0.00  P_F 0.4003  P_B 0.4777  D -0.0773  SE 0.0128
+   phi +0.05  P_F 0.4060  P_B 0.4930  D -0.0870  SE 0.0128
+   phi +0.10  P_F 0.3830  P_B 0.5027  D -0.1197  SE 0.0127
+   phi +0.20  P_F 0.3213  P_B 0.4127  D -0.0913  SE 0.0124
+   parabola P_F: highest at phi 0.01617981862104946
+   parabola P_B: highest at phi 0.04049319437537188
+B_s2: slope -0.1554 (SE 0.0788, -1.97 SE) D DOES NOT MOVE WITH THE PHASE; THE SIGN DOES NOT TURN; zero crossing -1.097
+   phi -0.20  P_F 0.1987  P_B 0.3503  D -0.1517  SE 0.0114
+   phi -0.10  P_F 0.2883  P_B 0.4427  D -0.1543  SE 0.0123
+   phi -0.05  P_F 0.3330  P_B 0.4873  D -0.1543  SE 0.0125
+   phi +0.00  P_F 0.3293  P_B 0.4970  D -0.1677  SE 0.0125
+   phi +0.05  P_F 0.3260  P_B 0.5373  D -0.2113  SE 0.0125
+   phi +0.10  P_F 0.3470  P_B 0.5113  D -0.1643  SE 0.0126
+   phi +0.20  P_F 0.3090  P_B 0.4587  D -0.1497  SE 0.0124
+   parabola P_F: highest at phi 0.06599355713411251
+   parabola P_B: highest at phi 0.056443652758256246
+AP-1 DOES NOT HOLD | weighted mean slope -0.2041 (SE 0.0562, -3.63 SE)
+vs record: differences 0 [] worst 8.881784197001252e-16
