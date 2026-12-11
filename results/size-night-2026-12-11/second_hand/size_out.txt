@@ -1,0 +1,11 @@
+size_A_n4_mirror       m 0.94200 se 0.00261
+size_A_n8_mirror       m 0.92646 se 0.00168 delta -0.01554 (0.00311) MORE LOSS AT LARGER n
+size_A_n12_mirror      m 0.91672 se 0.00136 delta -0.02528 (0.00295) MORE LOSS AT LARGER n
+size_A_n16_mirror      m 0.87436 se 0.00132 delta -0.06764 (0.00293) MORE LOSS AT LARGER n
+size_A_n16_blocks4     m 0.88403 se 0.00161 delta -0.05797 (0.00307) MORE LOSS AT LARGER n
+size_B_n4_mirror       m 0.96075 se 0.00217
+size_B_n8_mirror       m 0.91917 se 0.00172 delta -0.04158 (0.00277) MORE LOSS AT LARGER n
+size_B_n12_mirror      m 0.91378 se 0.00137 delta -0.04697 (0.00257) MORE LOSS AT LARGER n
+size_B_n16_mirror      m 0.89411 se 0.00127 delta -0.06664 (0.00251) MORE LOSS AT LARGER n
+size_B_n16_blocks4     m 0.93912 se 0.00132 delta -0.02163 (0.00254) MORE LOSS AT LARGER n
+S-1 FAILS | differences vs record: 0 [] worst 2.168404344971009e-19

@@ -73,4 +73,11 @@ Read after the data (not declared; they change no word):
 
 ## Second hand
 
-To come (home's VS, own code).
+Home's VS, 2026-12-11, with its own code (`second_hand/size_second_hand.py`, standard library only; no tool of this
+notebook): the ten items' interior means, SEs, ends, C, P(all 0), readout means, Deltas and words agree with
+`size/score.json` (no difference; largest numerical difference 2e-19); S-1 fails by its numbers too. Its beside items
+agree with home's: qubit 90 P(0) 0.529 in the readout circuit, 0.503 in the mirror, 0.516 in the blocks; positions 1-2
+across n; the block interiors, whole minus blocks, one by one: in B all eight lower in the whole chain (beyond 2 SE;
+the largest, qubit 113, -0.159 (0.009)); in A four clearly lower (59, 73, 79, 91). Its guess (not measured): in B the
+loss comes from being connected, or from the quality of the edges between the blocks. `second_hand/report_ja.md`,
+`SHA256SUMS`.
