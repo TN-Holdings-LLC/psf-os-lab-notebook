@@ -1,0 +1,1 @@
+avoid_edges: 51 of 173 scored edges avoided; (a) 3, (b) 43, (c) 15 (an edge may carry more than one reason); low qubits [41, 49, 82, 96, 148, 149, 154]

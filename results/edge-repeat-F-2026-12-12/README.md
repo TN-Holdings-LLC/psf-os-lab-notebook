@@ -1,0 +1,49 @@
+# The health check of every coupler of ibm_fez again, 2026-12-12: 15 circuits in one job (part F)
+
+Declaration: `prereg/edge_scan_repeat_2026-12-09.md` (declared in 047d9055), part F: ibm_fez on the first open night
+after the three questions (arrow 2026-12-09, return 2026-12-10, size 2026-12-11) and the arrow-phase test
+(2026-12-11), before "does avoiding pay". Run script: home's `run_repeat_part.sh F` (the declaration's device procedure
+for part F); log: `run_log.txt`; words: `score.txt` and `edges/score.txt`, `edges/score.json`; ER-1 and ER-2:
+`repeat.txt`, `edges/repeat.json`; the list of edges to avoid: `edges/avoid_edges.json`, `avoid.txt`.
+
+- A first try at about 12:31 CET stopped before the fetch and left an empty folder (`fetch1_empty/`; nothing fetched,
+  built or sent; renamed on the PC so the script could run again).
+- Fetch 12:33:17 CET: pending ibm_marrakesh 0, **ibm_fez 0**, ibm_kingston 1 (`queue.txt`; at most 3: run).
+- Build: 173 edges in 5 groups (spacing 1), k = 0, 4, 16; check 15 of 15 PASS, every working edge once per k.
+- Job dcej26gm0k8s738mlm9g on ibm_fez, created 12:33:46 CET, finished 12:34:09 CET; 15 circuits x 4 000 shots.
+  **Charged 18 s** (`edges/job/raw_counts.json`, metrics; formula 18.7 s, with the delays' term 18.8 s; psf-os model
+  19.8 s).
+- psf-os 0.3.3 (e652257), qiskit 2.5.2, qiskit-ibm-runtime 0.49.0 (`versions.txt`). Home reran the three declared lines
+  (`edge_scan.py score`, `edge_repeat.py score` against `results/edge-scan-2026-12-07/edges`, `avoid_edges.py score`)
+  on a copy of `edges/`: the same `score.json`, `score.txt` and `repeat.json` byte for byte, and the same
+  `avoid_edges.json` but for its `source` path. The `.qpy` files under `edges/runs/` are stored gzipped (`gzip -n`).
+
+## The words
+
+- The scan (as the edge scan's declaration, 4d660f04): FALLS WITH CZ on 146 of 173; beside, NEGATIVE AT K on 3:
+  63-64 (d +1.177, mean at k = 16 -0.264), 102-103 (+1.105, -0.196), 0-1 (+1.071, -0.287).
+- **ER-1 (27-28, 63-64 and 102-103 all in the new top quarter by d): holds.** 63-64 d +1.177, 102-103 +1.105, 27-28
+  +0.775, all FALLS WITH CZ and in the top quarter. 102-103 has d above 1.1 on three nights (+1.163 on 2026-12-04, +1.112 on 2026-12-07, +1.105 now).
+- **ER-2 (p >= 0.5): holds.** 37 of the 43 edges of the 2026-12-07 top quarter are in the new top quarter: p = 0.860
+  (SE 0.053). Beside, as declared: with 2 SE (p - 2 SE >= 0.5) holds; STAYS at the thresholds 0.4 and 0.6 and against
+  chance 0.25.
+- Beside, as declared: qubits below 0.5 at k = 0: 2026-12-07 20, 49, 57, 82, 149; 2026-12-12 41, 49, 82, 96, 148, 149,
+  154; on both 49, 82, 149.
+- The list of edges to avoid (`tools/avoid_edges.py`, unchanged): 51 of 173; (a) NEGATIVE AT K 3, (b) the top quarter
+  by d 43, (c) touching a qubit below 0.5 at k = 0 15. "Does avoiding pay" is placed from this list (declaration,
+  part F).
+
+## Beside, not declared (read after the data)
+
+- 27-28 is no longer NEGATIVE AT K (mean at k = 16 -0.121 on 2026-12-07, +0.153 now) but still in the top quarter; 0-1
+  became NEGATIVE AT K (d +0.753 then, +1.071 now).
+- 81-82, the edge whose d was -0.491 on 2026-12-07, is at -0.167. d over all edges: quarter, median, three quarters
+  0.017, 0.035, 0.115 then; 0.020, 0.036, 0.151 now. Rank correlation of d between the two nights over the 173 edges:
+  0.73 (Spearman).
+- The two avoid lists share 44 edges. Only on 2026-12-07: 103-104, 131-132, 20-21, 47-57, 57-67. Only now: 1-2,
+  136-143, 145-146, 36-41, 5-6, 83-96, 96-103. Most of the change comes through rule (c), whose low qubits moved
+  (20 and 57 out; 41, 96, 148, 154 in).
+
+## Second hand
+
+To come (home's VS, own code).

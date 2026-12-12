@@ -1,0 +1,2 @@
+edge_scan check: 15 of 15 PASS; every working edge once per k: True
+edge_scan check ALL PASS

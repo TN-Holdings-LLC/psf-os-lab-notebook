@@ -1,0 +1,8 @@
+edge_repeat: 173 edges scored on both nights (173 earlier, 173 later)
+  ER-1 63-64: later FALLS WITH CZ, d +1.177
+  ER-1 102-103: later FALLS WITH CZ, d +1.105
+  ER-1 27-28: later FALLS WITH CZ, d +0.775
+  ER-1 (c, all in the later top share): 63-64 in, 102-103 in, 27-28 in: HOLDS
+  ER-2: 37 of the earlier top 43 are in the later top 43: p 0.860 (SE 0.053); t 0.4: STAYS; t 0.5: STAYS; t 0.6: STAYS; beside, against chance 0.25: STAYS
+  ER-2 at the owner's threshold 0.5: plain (p >= 0.5) HOLDS; with 2 SE (p - 2 SE >= 0.5) HOLDS
+  beside: qubits below 0.5 at k = 0: earlier [20, 49, 57, 82, 149], later [41, 49, 82, 96, 148, 149, 154], both [49, 82, 149]

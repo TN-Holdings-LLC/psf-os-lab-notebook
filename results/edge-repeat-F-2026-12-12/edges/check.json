@@ -1,0 +1,172 @@
+{
+ "results": {
+  "edges_g00_k00": {
+   "gates": "PASS",
+   "edges_apart": "PASS",
+   "cz_count": "PASS",
+   "placement": "PASS",
+   "grid": "PASS",
+   "ideal": "PASS",
+   "same_length": "PASS",
+   "ok": true
+  },
+  "edges_g00_k04": {
+   "gates": "PASS",
+   "edges_apart": "PASS",
+   "cz_count": "PASS",
+   "placement": "PASS",
+   "grid": "PASS",
+   "ideal": "PASS",
+   "same_length": "PASS",
+   "ok": true
+  },
+  "edges_g00_k16": {
+   "gates": "PASS",
+   "edges_apart": "PASS",
+   "cz_count": "PASS",
+   "placement": "PASS",
+   "grid": "PASS",
+   "ideal": "PASS",
+   "same_length": "PASS",
+   "ok": true
+  },
+  "edges_g01_k00": {
+   "gates": "PASS",
+   "edges_apart": "PASS",
+   "cz_count": "PASS",
+   "placement": "PASS",
+   "grid": "PASS",
+   "ideal": "PASS",
+   "same_length": "PASS",
+   "ok": true
+  },
+  "edges_g01_k04": {
+   "gates": "PASS",
+   "edges_apart": "PASS",
+   "cz_count": "PASS",
+   "placement": "PASS",
+   "grid": "PASS",
+   "ideal": "PASS",
+   "same_length": "PASS",
+   "ok": true
+  },
+  "edges_g01_k16": {
+   "gates": "PASS",
+   "edges_apart": "PASS",
+   "cz_count": "PASS",
+   "placement": "PASS",
+   "grid": "PASS",
+   "ideal": "PASS",
+   "same_length": "PASS",
+   "ok": true
+  },
+  "edges_g02_k00": {
+   "gates": "PASS",
+   "edges_apart": "PASS",
+   "cz_count": "PASS",
+   "placement": "PASS",
+   "grid": "PASS",
+   "ideal": "PASS",
+   "same_length": "PASS",
+   "ok": true
+  },
+  "edges_g02_k04": {
+   "gates": "PASS",
+   "edges_apart": "PASS",
+   "cz_count": "PASS",
+   "placement": "PASS",
+   "grid": "PASS",
+   "ideal": "PASS",
+   "same_length": "PASS",
+   "ok": true
+  },
+  "edges_g02_k16": {
+   "gates": "PASS",
+   "edges_apart": "PASS",
+   "cz_count": "PASS",
+   "placement": "PASS",
+   "grid": "PASS",
+   "ideal": "PASS",
+   "same_length": "PASS",
+   "ok": true
+  },
+  "edges_g03_k00": {
+   "gates": "PASS",
+   "edges_apart": "PASS",
+   "cz_count": "PASS",
+   "placement": "PASS",
+   "grid": "PASS",
+   "ideal": "PASS",
+   "same_length": "PASS",
+   "ok": true
+  },
+  "edges_g03_k04": {
+   "gates": "PASS",
+   "edges_apart": "PASS",
+   "cz_count": "PASS",
+   "placement": "PASS",
+   "grid": "PASS",
+   "ideal": "PASS",
+   "same_length": "PASS",
+   "ok": true
+  },
+  "edges_g03_k16": {
+   "gates": "PASS",
+   "edges_apart": "PASS",
+   "cz_count": "PASS",
+   "placement": "PASS",
+   "grid": "PASS",
+   "ideal": "PASS",
+   "same_length": "PASS",
+   "ok": true
+  },
+  "edges_g04_k00": {
+   "gates": "PASS",
+   "edges_apart": "PASS",
+   "cz_count": "PASS",
+   "placement": "PASS",
+   "grid": "PASS",
+   "ideal": "PASS",
+   "same_length": "PASS",
+   "ok": true
+  },
+  "edges_g04_k04": {
+   "gates": "PASS",
+   "edges_apart": "PASS",
+   "cz_count": "PASS",
+   "placement": "PASS",
+   "grid": "PASS",
+   "ideal": "PASS",
+   "same_length": "PASS",
+   "ok": true
+  },
+  "edges_g04_k16": {
+   "gates": "PASS",
+   "edges_apart": "PASS",
+   "cz_count": "PASS",
+   "placement": "PASS",
+   "grid": "PASS",
+   "ideal": "PASS",
+   "same_length": "PASS",
+   "ok": true
+  }
+ },
+ "lengths_dt": {
+  "edges_g00_k00": 699,
+  "edges_g00_k04": 699,
+  "edges_g00_k16": 699,
+  "edges_g01_k00": 699,
+  "edges_g01_k04": 699,
+  "edges_g01_k16": 699,
+  "edges_g02_k00": 699,
+  "edges_g02_k04": 699,
+  "edges_g02_k16": 699,
+  "edges_g03_k00": 779,
+  "edges_g03_k04": 779,
+  "edges_g03_k16": 779,
+  "edges_g04_k00": 779,
+  "edges_g04_k04": 779,
+  "edges_g04_k16": 779
+ },
+ "covers_every_working_edge": true
+}
