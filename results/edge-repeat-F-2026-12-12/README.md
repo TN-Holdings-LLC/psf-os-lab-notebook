@@ -46,4 +46,9 @@ for part F); log: `run_log.txt`; words: `score.txt` and `edges/score.txt`, `edge
 
 ## Second hand
 
-To come (home's VS, own code).
+Home's VS, 2026-12-12, with its own code (`second_hand/repeat_second_hand.py`; no tool of this notebook): all 173 edges
+agree with `edges/score.json` (d, SE, word, NEGATIVE AT K); ER-1 and ER-2 agree with `edges/repeat.json` (37 of 43,
+p 0.86); the avoid list is the same 51 edges with the same reasons and the same low qubits. It checked that the PC
+folder it read is byte for byte this record. Its beside notes (no word): 102-103 and 63-64 read nearly the same on both
+nights; the qubits low at k = 0 change from night to night (57 no longer low; 82 from -0.41 to 0.46), which would
+favour making the avoid list on the night itself (guess, not measured). `second_hand/report_ja.md`, `SHA256SUMS`.

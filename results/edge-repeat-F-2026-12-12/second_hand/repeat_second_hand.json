@@ -1,0 +1,1489 @@
+{
+ "circuits": 15,
+ "edges": 173,
+ "falls": 146,
+ "negative_at_kmax": [
+  "0-1",
+  "63-64",
+  "102-103"
+ ],
+ "ER1": {
+  "in_new_top": {
+   "27-28": true,
+   "63-64": true,
+   "102-103": true
+  },
+  "word": "HOLDS",
+  "rows": {
+   "27-28": {
+    "word": "FALLS WITH CZ",
+    "d": 0.7755000000000001
+   },
+   "63-64": {
+    "word": "FALLS WITH CZ",
+    "d": 1.177
+   },
+   "102-103": {
+    "word": "FALLS WITH CZ",
+    "d": 1.1047500000000001
+   }
+  }
+ },
+ "ER2": {
+  "top": 43,
+  "kept": 37,
+  "p": 0.8604651162790697,
+  "se": 0.05284133775261973,
+  "words": {
+   "0.4": "STAYS",
+   "0.5": "STAYS",
+   "0.6": "STAYS"
+  },
+  "against_chance": "STAYS",
+  "at_0_5": {
+   "plain": "HOLDS",
+   "two_se": "HOLDS"
+  },
+  "kept_edges": [
+   "0-1",
+   "102-103",
+   "104-105",
+   "11-12",
+   "11-18",
+   "116-121",
+   "12-13",
+   "123-124",
+   "126-127",
+   "127-128",
+   "13-14",
+   "147-148",
+   "17-27",
+   "18-31",
+   "21-36",
+   "23-24",
+   "26-27",
+   "27-28",
+   "31-32",
+   "33-39",
+   "34-35",
+   "38-49",
+   "39-53",
+   "40-41",
+   "41-42",
+   "43-44",
+   "43-56",
+   "44-45",
+   "48-49",
+   "56-63",
+   "6-7",
+   "63-64",
+   "66-67",
+   "67-68",
+   "68-69",
+   "69-70",
+   "87-97"
+  ]
+ },
+ "low_qubits": [
+  41,
+  49,
+  82,
+  96,
+  148,
+  149,
+  154
+ ],
+ "low_qubits_earlier": null,
+ "avoid": {
+  "counts": {
+   "a": 3,
+   "b": 43,
+   "c": 15,
+   "edges": 51,
+   "scored": 173
+  },
+  "edges": {
+   "0-1": [
+    "a",
+    "b"
+   ],
+   "1-2": [
+    "b"
+   ],
+   "5-6": [
+    "b"
+   ],
+   "6-7": [
+    "b"
+   ],
+   "11-12": [
+    "b"
+   ],
+   "11-18": [
+    "b"
+   ],
+   "12-13": [
+    "b"
+   ],
+   "13-14": [
+    "b"
+   ],
+   "17-27": [
+    "b"
+   ],
+   "18-31": [
+    "b"
+   ],
+   "21-36": [
+    "b"
+   ],
+   "23-24": [
+    "b"
+   ],
+   "26-27": [
+    "b"
+   ],
+   "27-28": [
+    "b"
+   ],
+   "31-32": [
+    "b"
+   ],
+   "33-39": [
+    "b"
+   ],
+   "34-35": [
+    "b"
+   ],
+   "36-41": [
+    "c"
+   ],
+   "38-49": [
+    "b",
+    "c"
+   ],
+   "39-53": [
+    "b"
+   ],
+   "40-41": [
+    "b",
+    "c"
+   ],
+   "41-42": [
+    "b",
+    "c"
+   ],
+   "43-44": [
+    "b"
+   ],
+   "43-56": [
+    "b"
+   ],
+   "44-45": [
+    "b"
+   ],
+   "48-49": [
+    "b",
+    "c"
+   ],
+   "49-50": [
+    "c"
+   ],
+   "56-63": [
+    "b"
+   ],
+   "63-64": [
+    "a",
+    "b"
+   ],
+   "66-67": [
+    "b"
+   ],
+   "67-68": [
+    "b"
+   ],
+   "68-69": [
+    "b"
+   ],
+   "69-70": [
+    "b"
+   ],
+   "81-82": [
+    "c"
+   ],
+   "82-83": [
+    "b",
+    "c"
+   ],
+   "83-96": [
+    "c"
+   ],
+   "87-97": [
+    "b"
+   ],
+   "96-103": [
+    "b",
+    "c"
+   ],
+   "102-103": [
+    "a",
+    "b"
+   ],
+   "104-105": [
+    "b"
+   ],
+   "116-121": [
+    "b"
+   ],
+   "123-124": [
+    "b"
+   ],
+   "126-127": [
+    "b"
+   ],
+   "127-128": [
+    "b"
+   ],
+   "136-143": [
+    "b"
+   ],
+   "145-146": [
+    "b"
+   ],
+   "147-148": [
+    "b",
+    "c"
+   ],
+   "148-149": [
+    "c"
+   ],
+   "149-150": [
+    "c"
+   ],
+   "153-154": [
+    "c"
+   ],
+   "154-155": [
+    "c"
+   ]
+  }
+ },
+ "vs_record": {
+  "score_differences": [],
+  "repeat_differences": [],
+  "avoid_differences": []
+ },
+ "rows": {
+  "0-1": {
+   "d": 1.07075,
+   "se": 0.011962117940607342,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": -0.28725,
+   "negative_at_kmax": true
+  },
+  "3-4": {
+   "d": 0.027250000000000107,
+   "se": 0.007245383228304766,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.874,
+   "negative_at_kmax": false
+  },
+  "6-7": {
+   "d": 0.8785,
+   "se": 0.007954515227215296,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.04949999999999999,
+   "negative_at_kmax": false
+  },
+  "9-10": {
+   "d": 0.0,
+   "se": 0.0060675983716788635,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.923,
+   "negative_at_kmax": false
+  },
+  "12-13": {
+   "d": 0.85775,
+   "se": 0.00936565784528775,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.044249999999999956,
+   "negative_at_kmax": false
+  },
+  "15-19": {
+   "d": 0.024249999999999883,
+   "se": 0.00567994965866776,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.921,
+   "negative_at_kmax": false
+  },
+  "18-31": {
+   "d": 0.20950000000000002,
+   "se": 0.008617487670429242,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7262500000000001,
+   "negative_at_kmax": false
+  },
+  "20-21": {
+   "d": 0.08749999999999991,
+   "se": 0.008504316918483225,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.79725,
+   "negative_at_kmax": false
+  },
+  "23-24": {
+   "d": 0.3579999999999999,
+   "se": 0.009174059897340981,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.5965,
+   "negative_at_kmax": false
+  },
+  "26-27": {
+   "d": 0.9215000000000001,
+   "se": 0.011423133053151398,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.0044999999999999485,
+   "negative_at_kmax": false
+  },
+  "29-38": {
+   "d": 0.0495000000000001,
+   "se": 0.00683526928876983,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.87625,
+   "negative_at_kmax": false
+  },
+  "33-34": {
+   "d": 0.017249999999999988,
+   "se": 0.006860476705375509,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.892,
+   "negative_at_kmax": false
+  },
+  "37-45": {
+   "d": 0.02124999999999999,
+   "se": 0.006113786929964111,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9115,
+   "negative_at_kmax": false
+  },
+  "40-41": {
+   "d": 0.17999999999999994,
+   "se": 0.011565153749518421,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.49475,
+   "negative_at_kmax": false
+  },
+  "43-56": {
+   "d": 0.847,
+   "se": 0.010384265441041075,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.06099999999999994,
+   "negative_at_kmax": false
+  },
+  "47-48": {
+   "d": 0.007499999999999951,
+   "se": 0.007314226291960073,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8825000000000001,
+   "negative_at_kmax": false
+  },
+  "50-51": {
+   "d": 0.012249999999999872,
+   "se": 0.006020443038099438,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9177500000000001,
+   "negative_at_kmax": false
+  },
+  "53-54": {
+   "d": 0.012750000000000039,
+   "se": 0.007830793582070722,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8594999999999999,
+   "negative_at_kmax": false
+  },
+  "59-75": {
+   "d": 0.02299999999999991,
+   "se": 0.008711000588336567,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.81325,
+   "negative_at_kmax": false
+  },
+  "60-61": {
+   "d": 0.007749999999999924,
+   "se": 0.007743250084751236,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.86575,
+   "negative_at_kmax": false
+  },
+  "64-65": {
+   "d": 0.0202500000000001,
+   "se": 0.008709797823428511,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.819,
+   "negative_at_kmax": false
+  },
+  "67-68": {
+   "d": 0.24975000000000014,
+   "se": 0.009877438781131473,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.6247499999999999,
+   "negative_at_kmax": false
+  },
+  "70-71": {
+   "d": 0.025000000000000022,
+   "se": 0.006464757826090626,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9,
+   "negative_at_kmax": false
+  },
+  "73-79": {
+   "d": 0.0505000000000001,
+   "se": 0.006794710718639904,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.87725,
+   "negative_at_kmax": false
+  },
+  "78-89": {
+   "d": 0.027000000000000024,
+   "se": 0.007334645952600575,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.87225,
+   "negative_at_kmax": false
+  },
+  "80-81": {
+   "d": 0.020999999999999908,
+   "se": 0.007038403583199815,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8845000000000001,
+   "negative_at_kmax": false
+  },
+  "83-84": {
+   "d": 0.025249999999999995,
+   "se": 0.00884522911659161,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.806,
+   "negative_at_kmax": false
+  },
+  "86-87": {
+   "d": 0.03299999999999992,
+   "se": 0.005894971373976297,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9105000000000001,
+   "negative_at_kmax": false
+  },
+  "91-92": {
+   "d": 0.03025,
+   "se": 0.00715322807374405,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.876,
+   "negative_at_kmax": false
+  },
+  "94-95": {
+   "d": 0.021500000000000075,
+   "se": 0.004659932268821083,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.94475,
+   "negative_at_kmax": false
+  },
+  "100-101": {
+   "d": 0.04249999999999998,
+   "se": 0.007625045081833944,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8534999999999999,
+   "negative_at_kmax": false
+  },
+  "103-104": {
+   "d": 0.13424999999999998,
+   "se": 0.007426551815950657,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.81175,
+   "negative_at_kmax": false
+  },
+  "106-107": {
+   "d": 0.01824999999999999,
+   "se": 0.005402587632329531,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9305,
+   "negative_at_kmax": false
+  },
+  "109-110": {
+   "d": 0.02300000000000002,
+   "se": 0.006358456475434899,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.904,
+   "negative_at_kmax": false
+  },
+  "112-113": {
+   "d": 0.043749999999999956,
+   "se": 0.009608525673848201,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7615000000000001,
+   "negative_at_kmax": false
+  },
+  "117-125": {
+   "d": 0.008000000000000007,
+   "se": 0.0058783899794076265,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.92425,
+   "negative_at_kmax": false
+  },
+  "120-121": {
+   "d": 0.010249999999999981,
+   "se": 0.005765559112089649,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.926,
+   "negative_at_kmax": false
+  },
+  "123-136": {
+   "d": 0.04874999999999996,
+   "se": 0.005559601773058931,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.911,
+   "negative_at_kmax": false
+  },
+  "127-128": {
+   "d": 0.3447500000000001,
+   "se": 0.0095936461720766,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.5994999999999999,
+   "negative_at_kmax": false
+  },
+  "130-131": {
+   "d": 0.02100000000000013,
+   "se": 0.007399417206780546,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8694999999999999,
+   "negative_at_kmax": false
+  },
+  "133-134": {
+   "d": 0.024249999999999994,
+   "se": 0.005359671456815241,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9285,
+   "negative_at_kmax": false
+  },
+  "139-155": {
+   "d": 0.09324999999999994,
+   "se": 0.008010636483763323,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8140000000000001,
+   "negative_at_kmax": false
+  },
+  "140-141": {
+   "d": 0.015249999999999986,
+   "se": 0.005406727580061715,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9319999999999999,
+   "negative_at_kmax": false
+  },
+  "144-145": {
+   "d": 0.01849999999999996,
+   "se": 0.004854447059140721,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.94225,
+   "negative_at_kmax": false
+  },
+  "147-148": {
+   "d": 0.3572499999999999,
+   "se": 0.01298251889561498,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.32275000000000004,
+   "negative_at_kmax": false
+  },
+  "150-151": {
+   "d": 0.02650000000000008,
+   "se": 0.008555281628912049,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8195,
+   "negative_at_kmax": false
+  },
+  "1-2": {
+   "d": 0.19499999999999995,
+   "se": 0.008020230280359784,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7482500000000001,
+   "negative_at_kmax": false
+  },
+  "4-5": {
+   "d": 0.05325000000000002,
+   "se": 0.006350458890899145,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8887499999999999,
+   "negative_at_kmax": false
+  },
+  "7-8": {
+   "d": 0.0202500000000001,
+   "se": 0.007547531674329032,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.86825,
+   "negative_at_kmax": false
+  },
+  "10-11": {
+   "d": 0.12324999999999997,
+   "se": 0.007898509550858314,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8015,
+   "negative_at_kmax": false
+  },
+  "13-14": {
+   "d": 0.6697500000000001,
+   "se": 0.00981821250915868,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.23425,
+   "negative_at_kmax": false
+  },
+  "16-23": {
+   "d": 0.0004999999999999449,
+   "se": 0.005213561043087535,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.9437500000000001,
+   "negative_at_kmax": false
+  },
+  "19-35": {
+   "d": 0.14100000000000001,
+   "se": 0.007606167316723976,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.80325,
+   "negative_at_kmax": false
+  },
+  "21-36": {
+   "d": 0.19624999999999992,
+   "se": 0.008975820819011484,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7145,
+   "negative_at_kmax": false
+  },
+  "25-26": {
+   "d": 0.03700000000000003,
+   "se": 0.009197086834971169,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.79025,
+   "negative_at_kmax": false
+  },
+  "28-29": {
+   "d": 0.018750000000000044,
+   "se": 0.006327698288082327,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.90675,
+   "negative_at_kmax": false
+  },
+  "31-32": {
+   "d": 0.5082499999999999,
+   "se": 0.010659547510330821,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.4045,
+   "negative_at_kmax": false
+  },
+  "39-53": {
+   "d": 0.4724999999999999,
+   "se": 0.010567824101961576,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.38375000000000004,
+   "negative_at_kmax": false
+  },
+  "42-43": {
+   "d": 0.08250000000000002,
+   "se": 0.007999587880009821,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.81725,
+   "negative_at_kmax": false
+  },
+  "45-46": {
+   "d": 0.019000000000000128,
+   "se": 0.007630520542531813,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.86625,
+   "negative_at_kmax": false
+  },
+  "48-49": {
+   "d": 0.35575,
+   "se": 0.011741800995801284,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.20074999999999998,
+   "negative_at_kmax": false
+  },
+  "51-58": {
+   "d": 0.03499999999999992,
+   "se": 0.006811105361833716,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8845000000000001,
+   "negative_at_kmax": false
+  },
+  "55-59": {
+   "d": 0.03025000000000011,
+   "se": 0.006643247276370194,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8907499999999999,
+   "negative_at_kmax": false
+  },
+  "57-67": {
+   "d": 0.05249999999999988,
+   "se": 0.008627023313403065,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.81025,
+   "negative_at_kmax": false
+  },
+  "61-62": {
+   "d": 0.02100000000000013,
+   "se": 0.009238261132377672,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.79975,
+   "negative_at_kmax": false
+  },
+  "65-77": {
+   "d": 0.04425000000000001,
+   "se": 0.010456594061882674,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7272500000000001,
+   "negative_at_kmax": false
+  },
+  "69-70": {
+   "d": 0.3537500000000001,
+   "se": 0.00947711470464508,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.5774999999999999,
+   "negative_at_kmax": false
+  },
+  "73-74": {
+   "d": 0.0804999999999999,
+   "se": 0.006933043613738486,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8572500000000001,
+   "negative_at_kmax": false
+  },
+  "81-82": {
+   "d": -0.16649999999999998,
+   "se": 0.009650098768924595,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.85375,
+   "negative_at_kmax": false
+  },
+  "87-88": {
+   "d": 0.009500000000000064,
+   "se": 0.005606831770260278,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.9299999999999999,
+   "negative_at_kmax": false
+  },
+  "90-91": {
+   "d": 0.03774999999999995,
+   "se": 0.005548782242528536,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.917,
+   "negative_at_kmax": false
+  },
+  "93-94": {
+   "d": 0.020999999999999908,
+   "se": 0.005868962323102782,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9177500000000001,
+   "negative_at_kmax": false
+  },
+  "96-103": {
+   "d": 0.1730000000000001,
+   "se": 0.011740627911232005,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.43024999999999997,
+   "negative_at_kmax": false
+  },
+  "99-115": {
+   "d": 0.007000000000000006,
+   "se": 0.006630787566345344,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.90425,
+   "negative_at_kmax": false
+  },
+  "101-116": {
+   "d": 0.025249999999999995,
+   "se": 0.007438553496816435,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8685,
+   "negative_at_kmax": false
+  },
+  "105-106": {
+   "d": 0.03324999999999989,
+   "se": 0.005360298207655987,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.924,
+   "negative_at_kmax": false
+  },
+  "108-109": {
+   "d": 0.019750000000000156,
+   "se": 0.006341619716208155,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9059999999999999,
+   "negative_at_kmax": false
+  },
+  "111-112": {
+   "d": 0.0202500000000001,
+   "se": 0.006658869789611448,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8967499999999999,
+   "negative_at_kmax": false
+  },
+  "119-133": {
+   "d": 0.05325000000000002,
+   "se": 0.005738909140681702,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9047499999999999,
+   "negative_at_kmax": false
+  },
+  "122-123": {
+   "d": 0.005750000000000144,
+   "se": 0.005638659803091512,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.9312499999999999,
+   "negative_at_kmax": false
+  },
+  "125-126": {
+   "d": 0.026249999999999996,
+   "se": 0.007581518441249088,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.864,
+   "negative_at_kmax": false
+  },
+  "128-129": {
+   "d": 0.119,
+   "se": 0.009558796668514296,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.73075,
+   "negative_at_kmax": false
+  },
+  "131-138": {
+   "d": 0.02475000000000005,
+   "se": 0.00855811110146392,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8274999999999999,
+   "negative_at_kmax": false
+  },
+  "135-139": {
+   "d": 0.07075000000000009,
+   "se": 0.007471013778263294,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.845,
+   "negative_at_kmax": false
+  },
+  "137-147": {
+   "d": 0.04975000000000007,
+   "se": 0.006292998341410872,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.892,
+   "negative_at_kmax": false
+  },
+  "141-142": {
+   "d": 0.014999999999999902,
+   "se": 0.005809743970262372,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9225000000000001,
+   "negative_at_kmax": false
+  },
+  "149-150": {
+   "d": 0.00924999999999998,
+   "se": 0.012610197386440865,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.027000000000000024,
+   "negative_at_kmax": false
+  },
+  "152-153": {
+   "d": 0.03975000000000006,
+   "se": 0.006988035534039592,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8767499999999999,
+   "negative_at_kmax": false
+  },
+  "2-3": {
+   "d": 0.026000000000000023,
+   "se": 0.00673676944091157,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8905000000000001,
+   "negative_at_kmax": false
+  },
+  "5-6": {
+   "d": 0.373,
+   "se": 0.00964485776204087,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.5785,
+   "negative_at_kmax": false
+  },
+  "8-9": {
+   "d": -0.016250000000000098,
+   "se": 0.0073020084993787844,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.895,
+   "negative_at_kmax": false
+  },
+  "11-12": {
+   "d": 0.5832499999999999,
+   "se": 0.010718337820063333,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.3035,
+   "negative_at_kmax": false
+  },
+  "14-15": {
+   "d": -0.0014999999999999458,
+   "se": 0.00602253839755298,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.9252499999999999,
+   "negative_at_kmax": false
+  },
+  "17-27": {
+   "d": 0.757,
+   "se": 0.011208499843868493,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.17974999999999997,
+   "negative_at_kmax": false
+  },
+  "21-22": {
+   "d": 0.050000000000000044,
+   "se": 0.007193708188410202,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.865,
+   "negative_at_kmax": false
+  },
+  "24-25": {
+   "d": 0.014000000000000012,
+   "se": 0.008373613691232717,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8342499999999999,
+   "negative_at_kmax": false
+  },
+  "29-30": {
+   "d": 0.019999999999999907,
+   "se": 0.006155470128268027,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9105000000000001,
+   "negative_at_kmax": false
+  },
+  "33-39": {
+   "d": 0.3965000000000001,
+   "se": 0.009995128500924839,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.5255,
+   "negative_at_kmax": false
+  },
+  "41-42": {
+   "d": 0.29,
+   "se": 0.012338313043118982,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.40599999999999997,
+   "negative_at_kmax": false
+  },
+  "44-45": {
+   "d": 0.16175000000000006,
+   "se": 0.008621927894908423,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.746,
+   "negative_at_kmax": false
+  },
+  "47-57": {
+   "d": 0.052750000000000075,
+   "se": 0.007309491902656435,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.85975,
+   "negative_at_kmax": false
+  },
+  "49-50": {
+   "d": -0.015000000000000013,
+   "se": 0.011268133995919643,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.631,
+   "negative_at_kmax": false
+  },
+  "54-55": {
+   "d": 0.010499999999999954,
+   "se": 0.006879241873200854,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8935,
+   "negative_at_kmax": false
+  },
+  "56-63": {
+   "d": 0.5785,
+   "se": 0.009993008493441802,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.33349999999999996,
+   "negative_at_kmax": false
+  },
+  "58-71": {
+   "d": 0.026499999999999968,
+   "se": 0.006002273006953282,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9117500000000001,
+   "negative_at_kmax": false
+  },
+  "61-76": {
+   "d": 0.12050000000000005,
+   "se": 0.010764111377628904,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.6659999999999999,
+   "negative_at_kmax": false
+  },
+  "65-66": {
+   "d": 0.03149999999999997,
+   "se": 0.008928005446346905,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.80725,
+   "negative_at_kmax": false
+  },
+  "68-69": {
+   "d": 0.1955,
+   "se": 0.008721229486144715,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.73025,
+   "negative_at_kmax": false
+  },
+  "74-75": {
+   "d": 0.03425,
+   "se": 0.009239567596754731,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.78525,
+   "negative_at_kmax": false
+  },
+  "79-93": {
+   "d": 0.029749999999999943,
+   "se": 0.006587543880309262,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.894,
+   "negative_at_kmax": false
+  },
+  "82-83": {
+   "d": 0.35150000000000003,
+   "se": 0.012398937706513409,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.25450000000000006,
+   "negative_at_kmax": false
+  },
+  "85-86": {
+   "d": 0.02200000000000002,
+   "se": 0.0068199477637295725,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8895,
+   "negative_at_kmax": false
+  },
+  "88-89": {
+   "d": 0.022249999999999992,
+   "se": 0.005615843937023178,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.92325,
+   "negative_at_kmax": false
+  },
+  "91-98": {
+   "d": 0.02575000000000005,
+   "se": 0.00615441279692872,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.908,
+   "negative_at_kmax": false
+  },
+  "95-99": {
+   "d": 0.028750000000000053,
+   "se": 0.005920413572969375,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.91225,
+   "negative_at_kmax": false
+  },
+  "97-107": {
+   "d": 0.013499999999999956,
+   "se": 0.005918725580731039,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9205000000000001,
+   "negative_at_kmax": false
+  },
+  "101-102": {
+   "d": 0.10125000000000006,
+   "se": 0.009008689381647034,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.76925,
+   "negative_at_kmax": false
+  },
+  "104-105": {
+   "d": 0.20825000000000005,
+   "se": 0.007850134353945796,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.74925,
+   "negative_at_kmax": false
+  },
+  "109-118": {
+   "d": 0.03649999999999998,
+   "se": 0.005930748793364965,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9085000000000001,
+   "negative_at_kmax": false
+  },
+  "113-114": {
+   "d": 0.023249999999999993,
+   "se": 0.01004038641562166,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.753,
+   "negative_at_kmax": false
+  },
+  "121-122": {
+   "d": 0.010750000000000037,
+   "se": 0.0063174943114339245,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.91125,
+   "negative_at_kmax": false
+  },
+  "124-125": {
+   "d": 0.02674999999999994,
+   "se": 0.006263189832265983,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9045000000000001,
+   "negative_at_kmax": false
+  },
+  "127-137": {
+   "d": 0.05625000000000002,
+   "se": 0.005896978834538921,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.89925,
+   "negative_at_kmax": false
+  },
+  "131-132": {
+   "d": 0.07024999999999992,
+   "se": 0.008051219822176017,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8180000000000001,
+   "negative_at_kmax": false
+  },
+  "134-135": {
+   "d": 0.09325000000000006,
+   "se": 0.0072458705912402275,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.83775,
+   "negative_at_kmax": false
+  },
+  "136-143": {
+   "d": 0.70975,
+   "se": 0.011332339647001408,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.239,
+   "negative_at_kmax": false
+  },
+  "145-146": {
+   "d": 0.21950000000000003,
+   "se": 0.008551282798504561,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.72,
+   "negative_at_kmax": false
+  },
+  "148-149": {
+   "d": -0.21425,
+   "se": 0.014074880661128178,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.058250000000000024,
+   "negative_at_kmax": false
+  },
+  "151-152": {
+   "d": 0.009000000000000008,
+   "se": 0.005002474387740533,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.944,
+   "negative_at_kmax": false
+  },
+  "154-155": {
+   "d": 0.09799999999999992,
+   "se": 0.012116328084448687,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.17025,
+   "negative_at_kmax": false
+  },
+  "3-16": {
+   "d": 0.05700000000000005,
+   "se": 0.006952169175875972,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.86825,
+   "negative_at_kmax": false
+  },
+  "7-17": {
+   "d": 0.07574999999999998,
+   "se": 0.007177213291034342,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8512500000000001,
+   "negative_at_kmax": false
+  },
+  "11-18": {
+   "d": 0.50475,
+   "se": 0.011180916358912628,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.40775,
+   "negative_at_kmax": false
+  },
+  "25-37": {
+   "d": 0.020500000000000074,
+   "se": 0.008471523992175196,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.82975,
+   "negative_at_kmax": false
+  },
+  "34-35": {
+   "d": 0.81325,
+   "se": 0.008585601136495917,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.09375,
+   "negative_at_kmax": false
+  },
+  "36-41": {
+   "d": 0.09499999999999997,
+   "se": 0.011518221976503144,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.5835,
+   "negative_at_kmax": false
+  },
+  "38-49": {
+   "d": 0.35200000000000004,
+   "se": 0.01135782357012117,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.26175,
+   "negative_at_kmax": false
+  },
+  "43-44": {
+   "d": 0.76,
+   "se": 0.009917413662341609,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.12600000000000006,
+   "negative_at_kmax": false
+  },
+  "46-47": {
+   "d": 0.01750000000000007,
+   "se": 0.0071022729636363606,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.88425,
+   "negative_at_kmax": false
+  },
+  "51-52": {
+   "d": -0.042750000000000066,
+   "se": 0.007207334588806044,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.911,
+   "negative_at_kmax": false
+  },
+  "62-63": {
+   "d": 0.03875000000000006,
+   "se": 0.008326145754489289,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8305,
+   "negative_at_kmax": false
+  },
+  "66-67": {
+   "d": 0.4740000000000001,
+   "se": 0.01089688745697596,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.39049999999999996,
+   "negative_at_kmax": false
+  },
+  "69-78": {
+   "d": 0.07299999999999995,
+   "se": 0.008113125938872144,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.821,
+   "negative_at_kmax": false
+  },
+  "76-81": {
+   "d": 0.09099999999999997,
+   "se": 0.009773850635752522,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.73775,
+   "negative_at_kmax": false
+  },
+  "77-85": {
+   "d": 0.0412499999999999,
+   "se": 0.008328281072646384,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8280000000000001,
+   "negative_at_kmax": false
+  },
+  "83-96": {
+   "d": -0.04349999999999998,
+   "se": 0.012954856714761457,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.5565,
+   "negative_at_kmax": false
+  },
+  "87-97": {
+   "d": 0.34625000000000006,
+   "se": 0.008932658653782758,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.60025,
+   "negative_at_kmax": false
+  },
+  "92-93": {
+   "d": 0.03575000000000006,
+   "se": 0.0073778310244271665,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.86625,
+   "negative_at_kmax": false
+  },
+  "98-111": {
+   "d": -0.026000000000000134,
+   "se": 0.006003340216079711,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.9380000000000001,
+   "negative_at_kmax": false
+  },
+  "105-117": {
+   "d": 0.027249999999999996,
+   "se": 0.0054381134711405195,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.92525,
+   "negative_at_kmax": false
+  },
+  "113-119": {
+   "d": 0.014500000000000068,
+   "se": 0.008720803073685359,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8175,
+   "negative_at_kmax": false
+  },
+  "116-121": {
+   "d": 0.48525000000000007,
+   "se": 0.010132806404200171,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.45399999999999996,
+   "negative_at_kmax": false
+  },
+  "118-129": {
+   "d": 0.03874999999999984,
+   "se": 0.007670298845221091,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8520000000000001,
+   "negative_at_kmax": false
+  },
+  "123-124": {
+   "d": 0.71275,
+   "se": 0.00830511984410821,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.24724999999999997,
+   "negative_at_kmax": false
+  },
+  "126-127": {
+   "d": 0.17825000000000002,
+   "se": 0.008647961284314356,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7424999999999999,
+   "negative_at_kmax": false
+  },
+  "138-151": {
+   "d": 0.035499999999999976,
+   "se": 0.006431285835663036,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.895,
+   "negative_at_kmax": false
+  },
+  "142-143": {
+   "d": 0.03574999999999995,
+   "se": 0.006162179251287649,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.90225,
+   "negative_at_kmax": false
+  },
+  "146-147": {
+   "d": 0.050999999999999934,
+   "se": 0.008121701253432067,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.83175,
+   "negative_at_kmax": false
+  },
+  "153-154": {
+   "d": 0.09150000000000003,
+   "se": 0.011617157300734118,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.19624999999999998,
+   "negative_at_kmax": false
+  },
+  "22-23": {
+   "d": 0.020499999999999963,
+   "se": 0.005399348919082744,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9295,
+   "negative_at_kmax": false
+  },
+  "27-28": {
+   "d": 0.7755000000000001,
+   "se": 0.011791131466063807,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.15275,
+   "negative_at_kmax": false
+  },
+  "30-31": {
+   "d": 0.07699999999999996,
+   "se": 0.00675776636544946,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.86425,
+   "negative_at_kmax": false
+  },
+  "52-53": {
+   "d": 0.023749999999999938,
+   "se": 0.009129451825000228,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.804,
+   "negative_at_kmax": false
+  },
+  "63-64": {
+   "d": 1.177,
+   "se": 0.01133136272696272,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": -0.26425,
+   "negative_at_kmax": true
+  },
+  "84-85": {
+   "d": 0.019749999999999934,
+   "se": 0.005786064886863956,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.92025,
+   "negative_at_kmax": false
+  },
+  "89-90": {
+   "d": 0.02475000000000005,
+   "se": 0.005879148801059554,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9155,
+   "negative_at_kmax": false
+  },
+  "102-103": {
+   "d": 1.1047500000000001,
+   "se": 0.011744250588053713,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": -0.19574999999999998,
+   "negative_at_kmax": true
+  },
+  "107-108": {
+   "d": 0.07774999999999999,
+   "se": 0.007253836269519735,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8485,
+   "negative_at_kmax": false
+  },
+  "110-111": {
+   "d": -0.018500000000000072,
+   "se": 0.006119449015230047,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.93125,
+   "negative_at_kmax": false
+  },
+  "114-115": {
+   "d": 0.0017500000000000293,
+   "se": 0.0063836375308283285,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.9135,
+   "negative_at_kmax": false
+  },
+  "129-130": {
+   "d": 0.007000000000000117,
+   "se": 0.00720722944341305,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8835,
+   "negative_at_kmax": false
+  },
+  "132-133": {
+   "d": 0.036250000000000004,
+   "se": 0.005397729557415785,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9215,
+   "negative_at_kmax": false
+  },
+  "143-144": {
+   "d": 0.023250000000000104,
+   "se": 0.005103566461309188,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9345,
+   "negative_at_kmax": false
+  }
+ }
+}

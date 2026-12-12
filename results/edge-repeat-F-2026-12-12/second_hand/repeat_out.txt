@@ -1,0 +1,5 @@
+173 edges, FALLS 146, NEGATIVE AT K ['0-1', '63-64', '102-103']
+ER-1 HOLDS {'27-28': True, '63-64': True, '102-103': True} {'27-28': 0.7755, '63-64': 1.177, '102-103': 1.1048}
+ER-2 kept 37 of 43, p 0.8605 SE 0.0528; {'plain': 'HOLDS', 'two_se': 'HOLDS'}; words {'0.4': 'STAYS', '0.5': 'STAYS', '0.6': 'STAYS'}; against chance STAYS
+low qubits [41, 49, 82, 96, 148, 149, 154] | avoid counts {'a': 3, 'b': 43, 'c': 15, 'edges': 51, 'scored': 173}
+differences: score 0 repeat 0 avoid 0
