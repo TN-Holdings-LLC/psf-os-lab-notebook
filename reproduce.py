@@ -314,6 +314,17 @@ RESULTS = {
     # tools/rescore_return_night.py, which checks the answers' seal (answers.sha256) and then runs the declared score
     "return-night-2026-12-10": ("results/return-night-2026-12-10", ["ret"], ["tools/rescore_return_night.py", "{T}"],
                                 "ret/score.json"),
+    # added 2026-12-14 at the workplace (home's instruction of 2026-12-14, item 2): question 2 (the size night), the
+    # arrow-phase night and the fez scan again (part F) by their declared tools; part F's avoid list through
+    # tools/rescore_avoid_edges.py, as part K's
+    "size-night-2026-12-11": ("results/size-night-2026-12-11", ["size"], ["gpu/size_night.py", "score", "{T}/size"],
+                              "size/score.json"),
+    "arrow-phase-2026-12-11": ("results/arrow-phase-2026-12-11", ["phase"], ["gpu/arrow_phase.py", "score", "{T}/phase"],
+                               "phase/score.json"),
+    "edge-repeat-F-2026-12-12": ("results/edge-repeat-F-2026-12-12", ["edges"], ["gpu/edge_scan.py", "score", "{T}/edges"],
+                                 "edges/score.json"),
+    "edge-repeat-F-2026-12-12-avoid": ("results/edge-repeat-F-2026-12-12", ["edges"],
+                                       ["tools/rescore_avoid_edges.py", "{T}", "edges"], "edges/avoid_edges.json"),
 }
 
 

@@ -52,3 +52,22 @@ p 0.86); the avoid list is the same 51 edges with the same reasons and the same 
 folder it read is byte for byte this record. Its beside notes (no word): 102-103 and 63-64 read nearly the same on both
 nights; the qubits low at k = 0 change from night to night (57 no longer low; 82 from -0.41 to 0.46), which would
 favour making the avoid list on the night itself (guess, not measured). `second_hand/report_ja.md`, `SHA256SUMS`.
+
+## Reproduce
+
+Added 2026-12-14 at the workplace (home's instruction of 2026-12-14, item 2); nothing above is changed.
+
+- **Re-score from the raw counts.** From the notebook's root, with psf-os 0.3.3 on the path:
+  `python reproduce.py edge-repeat-F-2026-12-12 edge-repeat-F-2026-12-12-avoid`. The first copies `edges/` to a
+  temporary folder, runs the declared `gpu/edge_scan.py score` on the copy and compares the new `edges/score.json`
+  with this one. The second runs `tools/rescore_avoid_edges.py` on a copy: it runs the declared `tools/avoid_edges.py`
+  unchanged and puts back the record's `source` field (the folder the list was made from on the night, which a copy
+  cannot give), and `reproduce.py` compares every field of `edges/avoid_edges.json`. By hand: copy `edges/`, delete
+  the copy's `score.json`, `score.txt` and `avoid_edges.json`, run `python gpu/edge_scan.py score COPY/edges` and
+  `python tools/avoid_edges.py COPY/edges COPY/edges/avoid_edges.json`, compare (`source` aside).
+- **Versions.** The night: `versions.txt` and psf-os 0.3.3 (e652257). The re-score of 2026-12-14 (workplace cloud workspace: Python 3.13.18, qiskit 2.6.2, numpy 2.5.3, psf-os 0.3.3):
+  both SAME; by hand, `edges/score.json` and `edges/score.txt` byte for byte the same, and `edges/avoid_edges.json`
+  the same in every field but `source`. `edges/repeat.json` is not in `reproduce.py` (it reads a second night's
+  record); the night's own check above re-made it.
+- **Second hand without the tool.** `second_hand/` (above).
+- **Run it again on a device.** `docs/REPRODUCE.md`, "Run a declared night again on a device".
