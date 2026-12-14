@@ -1,0 +1,2 @@
+avoid_pays check 18 of 18 PASS
+avoid_pays check ALL PASS

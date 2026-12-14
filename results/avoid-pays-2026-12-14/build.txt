@@ -1,0 +1,4 @@
+avoid_pays build: G [50, 64, 97].., W [40, 144, 3].. (listed bonds per W chain [6, 6, 5]; low qubits per chain {'W0': [41, 49], 'W1': [148, 149, 154]}; readout-rule qubits per chain {'W1': [148]}); G by a,b,c,e, W by a,b,c; 18 circuits x 4000 shots; formula 22.0 s, with the delays' term 22.0 s; psf-os model 23.1 s
+avoid_pays model (from results/edge-repeat-F-2026-12-12/edges/score.json): m(G) [0.987, 0.987, 0.981], m(W) [0.911, 0.962, 0.839], D +0.081
+avoid_pays check 18 of 18 PASS
+avoid_pays check ALL PASS

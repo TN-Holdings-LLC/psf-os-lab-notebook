@@ -1,0 +1,71 @@
+{
+ "kind": "avoid_pays",
+ "draft": "prereg/drafts-2026-12-14/avoid_pays.md",
+ "psfos_role": "user",
+ "device": "ibm_fez",
+ "valid": true,
+ "shots": 4000,
+ "export": {
+  "qpy": "pays_W2_mirror.qpy",
+  "circuits": 1,
+  "sha256": "25ece0cd8d038e01d26f9d933bc0575a6d65ccf8cb07865c4ea0fa55e4d60a2f"
+ },
+ "arm": "W",
+ "index": 2,
+ "n": 12,
+ "steps": 2,
+ "chain": [
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "measured": [
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "listed_bonds": [
+  [
+   5,
+   6
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   13,
+   14
+  ]
+ ],
+ "listed": [],
+ "min_listed": 2,
+ "role": "mirror",
+ "cz_planned": 88
+}
