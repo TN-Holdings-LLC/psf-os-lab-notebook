@@ -1,0 +1,43 @@
+# Made-up counts (never a result), workplace 2026-12-14
+$ avoid_pays fake (same return everywhere), score
+avoid_pays fake: made-up counts written (W loss 0.0)
+avoid_pays score: interior qubits' return on the mirror, G against W (2 SE)
+  G0 50..: m 0.9707 (0.0008), P(all 0) 0.7005, listed bonds 0, low qubits [], readout-rule qubits []
+  G1 91..: m 0.9699 (0.0009), P(all 0) 0.6883, listed bonds 0, low qubits [], readout-rule qubits []
+  G2 94..: m 0.9688 (0.0009), P(all 0) 0.6877, listed bonds 0, low qubits [], readout-rule qubits []
+  W0 40..: m 0.9710 (0.0008), P(all 0) 0.7010, listed bonds 6, low qubits [41, 49], readout-rule qubits []
+  W1 144..: m 0.9707 (0.0008), P(all 0) 0.6930, listed bonds 6, low qubits [148, 149, 154], readout-rule qubits []
+  W2 3..: m 0.9709 (0.0008), P(all 0) 0.7065, listed bonds 5, low qubits [], readout-rule qubits []
+  D = m(G) - m(W) = 0.9698 - 0.9709 = -0.0011 (SE 0.0007): NO DIFFERENCE SEEN; beside, the model's D +0.0834
+  AV-1 (G KEEPS MORE): DOES NOT HOLD
+$ avoid_pays fake --w-loss 0.03, score
+avoid_pays fake: made-up counts written (W loss 0.03)
+avoid_pays score: interior qubits' return on the mirror, G against W (2 SE)
+  G0 50..: m 0.9707 (0.0008), P(all 0) 0.7005, listed bonds 0, low qubits [], readout-rule qubits []
+  G1 91..: m 0.9699 (0.0009), P(all 0) 0.6883, listed bonds 0, low qubits [], readout-rule qubits []
+  G2 94..: m 0.9688 (0.0009), P(all 0) 0.6877, listed bonds 0, low qubits [], readout-rule qubits []
+  W0 40..: m 0.9419 (0.0012), P(all 0) 0.4855, listed bonds 6, low qubits [41, 49], readout-rule qubits []
+  W1 144..: m 0.9398 (0.0012), P(all 0) 0.4695, listed bonds 6, low qubits [148, 149, 154], readout-rule qubits []
+  W2 3..: m 0.9422 (0.0012), P(all 0) 0.4888, listed bonds 5, low qubits [], readout-rule qubits []
+  D = m(G) - m(W) = 0.9698 - 0.9413 = +0.0285 (SE 0.0008): G KEEPS MORE; beside, the model's D +0.0834
+  AV-1 (G KEEPS MORE): HOLDS
+$ readout_pre fake (0.98 / 0.96 everywhere), score
+readout_pre fake: made-up counts written (named qubits [])
+readout_pre score: 155 qubits; the smaller share P(0 | |0>), P(1 | |1>) per qubit: lowest 0.952, median 0.960, highest 0.969
+  below 0.9: none
+$ readout_pre fake --bad 90:0.53:0.91,13:0.95:0.88, score; then the list and both W choices
+readout_pre fake: made-up counts written (named qubits [13, 90])
+readout_pre score: 155 qubits; the smaller share P(0 | |0>), P(1 | |1>) per qubit: lowest 0.544, median 0.960, highest 0.969
+  below 0.9: [13, 90]
+  qubit 13: P(0 | |0>) 0.951 (0.003), P(1 | |1>) 0.880 (0.005)
+  qubit 90: P(0 | |0>) 0.544 (0.008), P(1 | |1>) 0.916 (0.004)
+avoid_edges_e: 53 edges avoided ((a) 3, (b) 43, (c) 15, (e) 4, of them 2 by (e) alone); readout below 0.9: qubits [13, 90] (of 155 judged)
+avoid_pays model (from results/edge-repeat-F-2026-12-12/edges/score.json): m(G) [0.987, 0.989, 0.986], m(W) [0.911, 0.962, 0.839], D +0.083
+avoid_pays check 18 of 18 PASS
+avoid_pays check ALL PASS
+avoid_pays model (from results/edge-repeat-F-2026-12-12/edges/score.json): m(G) [0.987, 0.989, 0.986], m(W) [0.911, 0.962, 0.839], D +0.083
+avoid_pays check 18 of 18 PASS
+avoid_pays check ALL PASS
+  (first lines of the two builds above)
+avoid_pays build: G [50, 91, 94].., W [40, 144, 3].. (listed bonds per W chain [6, 6, 5]; low qubits per chain {'W0': [41, 49], 'W1': [148, 149, 154]}; readout-rule qubits per chain {'W2': [13]}); G by a,b,c,e, W by a,b,c; 18 circuits x 4000 shots; formula 22.0 s, with the delays' term 22.0 s; psf-os model 23.1 s
+avoid_pays build: G [50, 91, 94].., W [40, 144, 3].. (listed bonds per W chain [6, 6, 5]; low qubits per chain {'W0': [41, 49], 'W1': [148, 149, 154]}; readout-rule qubits per chain {'W2': [13]}); G by a,b,c,e, W by a,b,c,e; 18 circuits x 4000 shots; formula 22.0 s, with the delays' term 22.0 s; psf-os model 23.1 s

@@ -1,0 +1,30 @@
+# Planted faults (test only; the circuits of a try-build edited by plant14.py, kept beside), workplace 2026-12-14
+== readout_pre planted faults
+-- an x in readout0: exit 1
+   FAIL readout_pre_ro0: prepared FAIL x on 1 qubits
+   readout_pre check 1 of 2 PASS
+-- one x missing in readout1: exit 1
+   FAIL readout_pre_ro1: prepared FAIL x on 154 qubits, 155 working
+   readout_pre check 1 of 2 PASS
+-- one measurement missing in readout0: exit 1
+   FAIL readout_pre_ro0: measured FAIL 154 measured, 155 working
+   readout_pre check 1 of 2 PASS
+-- a cz in readout0: exit 1
+   FAIL readout_pre_ro0: gates FAIL ['cz']
+   readout_pre check 1 of 2 PASS
+-- two x on failed qubit 72 in readout1: exit 1
+   FAIL readout_pre_ro1: prepared FAIL x on 156 qubits, 155 working, failed_qubits FAIL [72]
+   readout_pre check 1 of 2 PASS
+-- an x moved after the measurements in readout1: exit 1
+   FAIL readout_pre_ro1: prepared FAIL x on 155 qubits, 155 working
+   readout_pre check 1 of 2 PASS
+== avoid_pays planted faults (G by a,b,c,e; W by a,b,c)
+-- a CZ pair on the (e) edge 90-91 in G1: exit 1
+   FAIL pays_G1_mirror: cz_count FAIL 90 CZ, planned 88, qubits FAIL [90], ideal FAIL an operation off the chain, listed FAIL CZ on avoided edges [(90, 91)]
+   avoid_pays check 17 of 18 PASS
+-- a CZ removed in W1: exit 1
+   FAIL pays_W1_mirror: cz_count FAIL 87 CZ, planned 88, ideal FAIL P(ideal) 0.969154
+   avoid_pays check 17 of 18 PASS
+-- an extra x in G0's readout0: exit 1
+   FAIL pays_G0_ro0: ideal FAIL P(ideal) 0.000000
+   avoid_pays check 17 of 18 PASS

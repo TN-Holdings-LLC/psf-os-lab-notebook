@@ -64,6 +64,11 @@ Added on 2026-12-11: `return-night-2026-12-10` (question 1, through `tools/resco
 answers' seal `ret/answers.sha256` and then runs `gpu/return_night.py score` unchanged); no earlier entry changed. On
 the workplace's cloud workspace (Python 3.13, qiskit 2.6.2, psf-os 0.3.3): **107 of 107 reproduced**.
 
+Added on 2026-12-14: `size-night-2026-12-11` (question 2, `gpu/size_night.py score`), `arrow-phase-2026-12-11`
+(`gpu/arrow_phase.py score`), `edge-repeat-F-2026-12-12` (ibm_fez's scan again, `gpu/edge_scan.py score`) and
+`edge-repeat-F-2026-12-12-avoid` (its avoid list, through `tools/rescore_avoid_edges.py`); no earlier entry changed.
+On the workplace's cloud workspace (Python 3.13, qiskit 2.6.2, psf-os 0.3.3): **111 of 111 reproduced**, in 9 minutes.
+
 ## 3. Tell us what came out
 
 Please open an issue with the **Reproduction report** template (`.github/ISSUE_TEMPLATE/reproduction.md`), or send the

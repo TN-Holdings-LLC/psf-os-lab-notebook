@@ -1,7 +1,11 @@
-"""DRAFT of 2026-12-08 b (not declared): does avoiding the listed edges pay? The same circuit on chains that avoid an
-earlier night's avoid list (G) and on chains that run through it (W), in one job.
+"""DRAFT of 2026-12-08 b, in declaration form 2026-12-14 (not declared): does avoiding the listed edges pay? The same
+circuit on chains that avoid an earlier night's avoid list (G) and on chains that run through it (W), in one job.
 
-Workplace Claude, 2026-12-08; author The Architect. Home's instruction b of 2026-12-08, item C.
+Workplace Claude, 2026-12-08; author The Architect. Home's instruction b of 2026-12-08, item C; 2026-12-14 (home's
+instruction of 2026-12-14, item 1): --w-reasons (W's listed bonds counted by their own reasons; default G's), --scan
+(the scan the list was made from, when the list is not next to it), the readout rule's qubits (reason e, from
+tools/avoid_edges_e.py) beside each chain, and the prediction's name AV-1 in score. With no new option the build is
+the 2026-12-08 one, gate for gate.
 
 The circuit is size_night's mirror on a chain of n qubits: s symmetric Trotter steps of the transverse-field Ising chain
 and the same steps written backwards (gpu/newq_common); noise-free every qubit returns to |0>. Each chain also gets
@@ -16,11 +20,13 @@ output; the same job's own scan cannot place it), never by hand:
     taken, and only if it has at least --min-listed listed bonds.
   - A qubit may be in a G chain and in a W chain (they are separate circuits); within one arm no qubit is shared.
 
-  build   DEV OUT --list AVOID.json [--reasons a,b,c] [--n 12] [--steps 2] [--per-arm 3] [--min-listed 2]
-          [--shots 4000] [--max-seconds S]
+  build   DEV OUT --list AVOID.json [--reasons a,b,c] [--w-reasons R] [--scan SCORE.json|EDGES_DIR] [--n 12]
+          [--steps 2] [--per-arm 3] [--min-listed 2] [--shots 4000] [--max-seconds S]
+          a reason e asked for and a list without the readout rule (no low_qubits_e: the small readout job,
+          gpu/readout_pre.py, did not run) is a STOP
   check   OUT DEV        also: no CZ of a G circuit on a listed edge; every W circuit has at least --min-listed CZ
                          bonds on listed edges
-  score   OUT
+  score   OUT            also AV-1 (G KEEPS MORE): HOLDS / DOES NOT HOLD
   fake    OUT [--seed N] [--w-loss X]   made-up counts (never a result); --w-loss lowers every W qubit's return by X
 
 The reading (fixed before the data; binomial SEs, 2 SE):
@@ -47,7 +53,7 @@ import hyp_common as H  # noqa: E402
 import newq_common as N  # noqa: E402
 import split1014 as S  # noqa: E402  (read only)
 
-DRAFT = "prereg/drafts-2026-12-08b/avoid_pays.md"
+DRAFT = "prereg/drafts-2026-12-14/avoid_pays.md"
 
 
 def mirror(dev, chain, steps):
@@ -124,28 +130,48 @@ def model_m(chain, steps, d_of):
     return sum(vals) / len(vals)
 
 
+def _where(p):
+    """A path for the record: relative to the notebook when inside it, else the last two parts only (OUT/<name>), so
+    no machine's folder is written into a record (2026-12-14)."""
+    ap, root = os.path.abspath(p), os.path.dirname(HERE)
+    if ap.startswith(root + os.sep):
+        return os.path.relpath(ap, root)
+    return "OUT/" + os.path.basename(ap)
+
+
 def cmd_build(a):
     dev = S.load_dev(a.dev)
     if os.path.exists(a.out):
         raise SystemExit(f"STOP: {a.out} exists")
     lst = json.load(open(a.list))
     want = set(a.reasons.split(","))
+    want_w = set(a.w_reasons.split(",")) if a.w_reasons else want
+    if "e" in (want | want_w) and "low_qubits_e" not in lst:
+        raise SystemExit("STOP: reason e asked for, and the list has no readout rule (no low_qubits_e): run the small "
+                         "readout job (gpu/readout_pre.py) and tools/avoid_edges_e.py first; no main job without it")
     listed = {tuple(sorted(e["qubits"])) for e in lst["edges"] if want & set(e["reasons"])}
-    # the scan the list was made from: score.json next to the list (a night's edges/avoid_edges.json), else in edges/
-    # beside it (results/edge-scan-2026-12-07/avoid_edges.json)
+    listed_w = {tuple(sorted(e["qubits"])) for e in lst["edges"] if want_w & set(e["reasons"])}
+    # the scan the list was made from: --scan, else score.json next to the list (a night's edges/avoid_edges.json),
+    # else in edges/ beside it (results/edge-scan-2026-12-07/avoid_edges.json)
     here = os.path.dirname(os.path.abspath(a.list))
-    scan = next((p for p in (os.path.join(here, "score.json"), os.path.join(here, "edges", "score.json"))
-                 if os.path.exists(p)), os.path.join(here, "score.json"))
+    if a.scan:
+        scan = os.path.abspath(os.path.join(a.scan, "score.json") if os.path.isdir(a.scan) else a.scan)
+        if not os.path.exists(scan):
+            raise SystemExit(f"STOP: no scan at {a.scan}")
+    else:
+        scan = next((p for p in (os.path.join(here, "score.json"), os.path.join(here, "edges", "score.json"))
+                     if os.path.exists(p)), os.path.join(here, "score.json"))
     d_of = {}
     if os.path.exists(scan):
         d_of = {tuple(sorted(int(x) for x in r["edge"].split("-"))): r["d"] for r in json.load(open(scan))["rows"]}
     G = g_chains(dev, a.n, listed, a.per_arm)
-    W = w_chains(dev, a.n, listed, a.per_arm, a.min_listed)
+    W = w_chains(dev, a.n, listed_w, a.per_arm, a.min_listed)
     items, info = [], {}
     for arm, chains in (("G", G), ("W", W)):
         for i, ch in enumerate(chains):
-            lb = sorted([list(b) for b in bonds(ch) if b in listed])
+            lb = sorted([list(b) for b in bonds(ch) if b in (listed if arm == "G" else listed_w)])
             lowq = sorted(set(ch) & set(lst.get("low_qubits", [])))
+            lowe = sorted(set(ch) & set(lst.get("low_qubits_e", [])))
             base = dict(arm=arm, index=i, n=a.n, steps=a.steps, chain=ch, measured=ch, listed_bonds=lb,
                         listed=sorted([list(e) for e in listed]) if arm == "G" else [], min_listed=a.min_listed)
             items.append((f"pays_{arm}{i}_mirror", H.to_device(mirror(dev, ch, a.steps)),
@@ -153,11 +179,12 @@ def cmd_build(a):
             for ones in (0, 1):
                 items.append((f"pays_{arm}{i}_ro{ones}", H.to_device(readout(dev, ch, ones)),
                               dict(base, role=f"readout{ones}", cz_planned=0)))
-            info[f"{arm}{i}"] = dict(chain=ch, listed_bonds=lb, low_qubits=lowq,
+            info[f"{arm}{i}"] = dict(chain=ch, listed_bonds=lb, low_qubits=lowq, low_qubits_e=lowe,
                                      model_m=model_m(ch, a.steps, d_of) if d_of else None)
     H.write_records(dev, a.out, items, "avoid_pays", DRAFT, a.shots)
-    src = dict(list=os.path.relpath(os.path.abspath(a.list), os.path.dirname(HERE)), reasons=sorted(want),
-               scan=os.path.relpath(scan, os.path.dirname(HERE)) if d_of else None)
+    src = dict(list=_where(a.list), reasons=sorted(want),
+               w_reasons=sorted(want_w), low_qubits_e=lst.get("low_qubits_e"),
+               scan=_where(scan) if d_of else None)
     est = H.assemble(dev, a.out, a.shots, len(items), dict(avoid_pays=dict(source=src, chains=info)), a.max_seconds)
     mg = [info[f"G{i}"]["model_m"] for i in range(a.per_arm)]
     mw = [info[f"W{i}"]["model_m"] for i in range(a.per_arm)]
@@ -165,7 +192,9 @@ def cmd_build(a):
     json.dump(dict(source=src, chains=info, model=model), open(os.path.join(a.out, "placement.json"), "w"), indent=1)
     print(f"avoid_pays build: G {[c[0] for c in G]}.., W {[c[0] for c in W]}.. (listed bonds per W chain "
           f"{[len(info[f'W{i}']['listed_bonds']) for i in range(a.per_arm)]}; low qubits per chain "
-          f"{ {k: v['low_qubits'] for k, v in info.items() if v['low_qubits']} }); {len(items)} circuits x {a.shots} shots; "
+          f"{ {k: v['low_qubits'] for k, v in info.items() if v['low_qubits']} }; readout-rule qubits per chain "
+          f"{ {k: v['low_qubits_e'] for k, v in info.items() if v['low_qubits_e']} }); G by {','.join(sorted(want))}, "
+          f"W by {','.join(sorted(want_w))}; {len(items)} circuits x {a.shots} shots; "
           f"formula {est['seconds_formula']} s, with the delays' term {est['seconds_formula_plus_delays']} s; "
           f"psf-os model {est['psf_os_model']} s")
     if d_of:
@@ -238,10 +267,11 @@ def cmd_score(a):
             rn = f"pays_{r['arm']}{r['index']}_ro{ones}"
             ro[ones] = sum(_p_bit(cnt[rn], k, "1" if ones else "0")[0] for k in k_in) / len(ps)
         lowq = place["chains"][f"{r['arm']}{r['index']}"].get("low_qubits", [])
+        lowe = place["chains"][f"{r['arm']}{r['index']}"].get("low_qubits_e", [])
         per[f"{r['arm']}{r['index']}"] = dict(arm=r["arm"], m=m, se=se, p_all=p_all, readout_interior=ro,
-                                              listed_bonds=r["listed_bonds"], low_qubits=lowq)
+                                              listed_bonds=r["listed_bonds"], low_qubits=lowq, low_qubits_e=lowe)
         lines.append(f"  {r['arm']}{r['index']} {r['chain'][0]}..: m {m:.4f} ({se:.4f}), P(all 0) {p_all:.4f}, "
-                     f"listed bonds {len(r['listed_bonds'])}, low qubits {lowq}")
+                     f"listed bonds {len(r['listed_bonds'])}, low qubits {lowq}, readout-rule qubits {lowe}")
     arm = {}
     for x in ("G", "W"):
         v = [p for p in per.values() if p["arm"] == x]
@@ -251,7 +281,9 @@ def cmd_score(a):
     w = "G KEEPS MORE" if d > 2 * se else "W KEEPS MORE" if d < -2 * se else "NO DIFFERENCE SEEN"
     lines.append(f"  D = m(G) - m(W) = {arm['G'][0]:.4f} - {arm['W'][0]:.4f} = {d:+.4f} (SE {se:.4f}): {w}"
                  + (f"; beside, the model's D {place['model']['D']:+.4f}" if place["model"]["D"] is not None else ""))
-    json.dump(dict(chains=per, G=arm["G"], W=arm["W"], D=d, se=se, word=w, model=place["model"]),
+    av1 = "HOLDS" if w == "G KEEPS MORE" else "DOES NOT HOLD"
+    lines.append(f"  AV-1 (G KEEPS MORE): {av1}")
+    json.dump(dict(chains=per, G=arm["G"], W=arm["W"], D=d, se=se, word=w, av1=av1, model=place["model"]),
               open(os.path.join(a.out, "score.json"), "w"), indent=1)
     open(os.path.join(a.out, "score.txt"), "w").write("\n".join(lines) + "\n")
     print("\n".join(lines))
@@ -281,6 +313,8 @@ def main():
     b.add_argument("out")
     b.add_argument("--list", required=True)
     b.add_argument("--reasons", default="a,b,c")  # the owner's decision of 2026-12-08: G and W by a, b and c
+    b.add_argument("--w-reasons", default=None)  # W's listed bonds by these reasons; default the same as G's
+    b.add_argument("--scan", default=None)  # the scan's score.json (or its edges/ folder) when not next to the list
     b.add_argument("--n", type=int, default=12)
     b.add_argument("--steps", type=int, default=2)
     b.add_argument("--per-arm", type=int, default=3)

@@ -58,3 +58,17 @@ slope, word, crossing and AP-1 agree with `phase/score.json` (no difference; lar
 concave with their tops at phi = +0.02 to +0.07; the weighted mean of the two slopes -0.204 (0.056), which the
 declaration does not read. It checked that the PC folder it read is byte for byte this record. `second_hand/report_ja.md`,
 `SHA256SUMS`.
+
+## Reproduce
+
+Added 2026-12-14 at the workplace (home's instruction of 2026-12-14, item 2); nothing above is changed.
+
+- **Re-score from the raw counts.** From the notebook's root, with psf-os 0.3.3 on the path:
+  `python reproduce.py arrow-phase-2026-12-11`. It copies `phase/` to a temporary folder, runs the declared
+  `gpu/arrow_phase.py score` on the copy (the run script's line) and compares the new `phase/score.json` with this one.
+  By hand: copy `phase/`, delete the copy's `score.json` and `score.txt`, run `python gpu/arrow_phase.py score
+  COPY/phase`, compare.
+- **Versions.** The night: `versions.txt` and psf-os 0.3.3 (e652257). The re-score of 2026-12-14 (workplace cloud workspace: Python 3.13.18, qiskit 2.6.2, numpy 2.5.3, psf-os 0.3.3):
+  `reproduce.py` SAME; by hand, `phase/score.json` and `phase/score.txt` byte for byte the same.
+- **Second hand without the tool.** `second_hand/` (above).
+- **Run it again on a device.** `docs/REPRODUCE.md`, "Run a declared night again on a device".
