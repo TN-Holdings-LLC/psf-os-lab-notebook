@@ -64,4 +64,13 @@ Model D at build +0.081 (recorded in `build.txt` before the job was sent).
 
 ## Second hand
 
-Not yet (home's VS, instruction of 2026-12-14).
+Home's VS, 2026-12-14, with its own code (`second_hand/avoid_pays_second_hand.py`; no tool of this notebook): rule (e)'s
+low qubits (25, 81, 83, 102, 113, 148) and the 61-edge list with its reasons agree with `pre/readout.json` and
+`avoid_edges_e.json`; the six chains' m, SE and P(all 0), D, SE, the word and AV-1 agree with `pays/score.json` (no
+difference); "interior" is the 10 qubits between the chain's ends; no G chain uses an edge listed by a, b, c or e; W's
+listed bonds by a, b, c are 6, 6, 5. It checked that the PC folder is this record (the 20 `.qpy.gz` here unzip to the
+PC's files). Its note on the SE: the declaration's "the chains' SEs in quadrature" taken literally (the six SEs without
+the thirds of the arm means) gives 0.0036; the 0.0012 recorded is the SE of the difference of the two arm means. D is
+above 2 SE either way, so the word is the same. Beside (no word): the loss in W sits mostly on 149, 49 and 150, whose
+readout0 is 0.96 to 1.00; their drops add to about 0.031 on W's mean, about three quarters of D. `second_hand/report_ja.md`,
+`SHA256SUMS`.

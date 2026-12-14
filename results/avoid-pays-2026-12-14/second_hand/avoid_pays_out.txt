@@ -1,0 +1,11 @@
+rule e low: [25, 81, 83, 102, 113, 148] | record: [25, 81, 83, 102, 113, 148] | worst share diff 1.1102230246251565e-16
+61-edge list: 61 {'a': 3, 'b': 43, 'c': 15, 'e': 16} e only 10 same: True
+G0 50..93 m 0.9068 se 0.0014 P(all 0) 0.3693 listed(a,b,c) 0 with-reason bonds {}
+G1 64..111 m 0.9192 se 0.0013 P(all 0) 0.4190 listed(a,b,c) 0 with-reason bonds {}
+G2 97..135 m 0.9170 se 0.0014 P(all 0) 0.4017 listed(a,b,c) 0 with-reason bonds {}
+W0 40..51 m 0.8789 se 0.0016 P(all 0) 0.2690 listed(a,b,c) 6 with-reason bonds {'40-41': ['b', 'c'], '41-42': ['b', 'c'], '43-44': ['b'], '44-45': ['b'], '48-49': ['b', 'c'], '49-50': ['c']}
+W1 144..155 m 0.8356 se 0.0017 P(all 0) 0.1022 listed(a,b,c) 6 with-reason bonds {'145-146': ['b'], '147-148': ['b', 'c', 'e'], '148-149': ['c', 'e'], '149-150': ['c'], '153-154': ['c'], '154-155': ['c']}
+W2 3..14 m 0.9051 se 0.0015 P(all 0) 0.3415 listed(a,b,c) 5 with-reason bonds {'5-6': ['b'], '6-7': ['b'], '11-12': ['b'], '12-13': ['b'], '13-14': ['b']}
+G 0.9143 W 0.8732 D +0.0411 SE 0.0012 -> G KEEPS MORE; AV-1 HOLDS; (six SEs in quadrature without the thirds: 0.0036)
+score differences: 0 []
+W loss largest: [(149, 'W1', 0.503), (49, 'W0', 0.251), (150, 'W1', 0.19), (148, 'W1', 0.117), (13, 'W2', 0.092), (41, 'W0', 0.066), (147, 'W1', 0.064), (146, 'W1', 0.047)]
