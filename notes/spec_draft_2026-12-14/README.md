@@ -78,3 +78,18 @@ and not written into the spec:
 - Size numbers: counted from `results/edge-repeat-F-2026-12-12/` (fetch_in, edges/score.json, edges/avoid_edges.json,
   edges/job), `notes/drafts_2026-12-14/try_build.txt`, and `psf-os cost` on the 2026-12-14 try-build jobs (rebuilt in
   a scratch folder by the commands in that file). No speed was measured.
+
+## Decisions (owner, 2026-12-14 01:33 CET; to be written into spec.md on its next revision)
+
+1. Delays inside conditional blocks: the specification states the current behaviour (not counted against the 100 us
+   limit or the cost, not checked against the dt grid) as a known gap; a later small psf-os version counts them. Fixing
+   this is not a new idea and may be published.
+2. Time: the rule is the charge formula, 2.6 + 0.000269 x circuits x shots (charged 18, 24, 29 s against 18.7, 25.2,
+   30.6 s on the nights of 2026-12-11 and -12). `qpu_seconds_model` stays as a beside estimate.
+3. `psf-os cost --avoid`: the specification says one avoid list per job; a per-circuit list later.
+4. The count of rule (b) rounds half to even, and count keys are read with spaces removed, as the implementation does
+   now, so that every past record re-scores the same.
+5. R5 stays beside R1 to R4, marked as the part that needs a noiseless simulation.
+
+Held back until the AV-1 result (new ideas, behind the gate before publication): a circuit format not tied to Qiskit,
+and a generalisation beyond CZ and beyond devices with a dt.
