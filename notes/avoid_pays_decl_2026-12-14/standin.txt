@@ -1,0 +1,1 @@
+avoid_edges_e: 53 edges avoided ((a) 3, (b) 43, (c) 15, (e) 2, of them 2 by (e) alone); readout below 0.9: qubits [90] (of 32 judged)

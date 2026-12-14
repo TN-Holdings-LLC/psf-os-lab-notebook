@@ -1,0 +1,25 @@
+SKIPPED     python gpu/daily_fetch.py OUT/fetch_in   (reads IBM: the recorded device folder is copied instead)
+PASS        DEV=ibm_fez
+PASS        python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
+PASS        python gpu/readout_pre.py build OUT/fetch_in/$DEV/dev OUT/pre
+PASS        python gpu/readout_pre.py check OUT/pre OUT/fetch_in/$DEV/dev
+SKIPPED     python -m psf_os submit --job OUT/pre/job ; python -m psf_os collect --job OUT/pre/job --wait-min 20   (reaches IBM: not run)
+SKIPPED     python gpu/readout_pre.py score OUT/pre   (needs the device's counts: not run)
+SKIPPED     python tools/avoid_edges_e.py score results/edge-repeat-F-2026-12-12/edges/avoid_edges.json results/edge-repeat-F-2026-12-12/edges OUT/pre OUT/avoid_edges_e.json   (needs the device's counts: not run)
+SKIPPED     python gpu/daily_fetch.py OUT/fetch_in_main   (reads IBM: the recorded device folder is copied instead)
+PASS        python gpu/ohm_ruler_dd.py queue OUT/fetch_in_main/queue.json $DEV --max-pending 3
+FAIL        python gpu/avoid_pays.py build OUT/fetch_in/$DEV/dev OUT/pays --list OUT/avoid_edges_e.json --scan results/edge-repeat-F-2026-12-12/edges --reasons a,b,c,e --w-reasons a,b,c   (exit 1)
+   /gpu/avoid_pays.py", line 338, in <module>
+       sys.exit(main())
+                ~~~~^^
+     File "/tmp/claude-0/work/toqb/gpu/avoid_pays.py", line 334, in main
+       return {"build": cmd_build, "check": cmd_check, "score": cmd_score, "fake": cmd_fake}[a.cmd](a)
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+     File "/tmp/claude-0/work/toqb/gpu/avoid_pays.py", line 146, in cmd_build
+       lst = json.load(open(a.list))
+                       ~~~~^^^^^^^^
+   FileNotFoundError: [Errno 2] No such file or directory: '/tmp/procedure_dry_5qd283sn/avoid_edges_e.json'
+NOT REACHED python gpu/avoid_pays.py check OUT/pays OUT/fetch_in/$DEV/dev
+SKIPPED     python -m psf_os submit --job OUT/pays/job ; python -m psf_os collect --job OUT/pays/job --wait-min 20   (reaches IBM: not run)
+SKIPPED     python gpu/avoid_pays.py score OUT/pays   (needs the device's counts: not run)
+procedure_dry: 14 lines, PASS 5, FAIL 1, SKIPPED 7, NOT REACHED 1
