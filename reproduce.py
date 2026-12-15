@@ -325,6 +325,15 @@ RESULTS = {
                                  "edges/score.json"),
     "edge-repeat-F-2026-12-12-avoid": ("results/edge-repeat-F-2026-12-12", ["edges"],
                                        ["tools/rescore_avoid_edges.py", "{T}", "edges"], "edges/avoid_edges.json"),
+    # added 2026-12-15 at the workplace (home's instruction of 2026-12-15, item 1): avoid-pays, by the declaration's
+    # three score lines through tools/rescore_avoid_pays.py (the copy's outputs deleted first; the list's "source"
+    # field put back, so it is left out of the comparison)
+    "avoid-pays-2026-12-14-pre": ("results/avoid-pays-2026-12-14", ["pre"],
+                                  ["tools/rescore_avoid_pays.py", "{T}", "pre"], "pre/readout.json"),
+    "avoid-pays-2026-12-14-list": ("results/avoid-pays-2026-12-14", ["pre"],
+                                   ["tools/rescore_avoid_pays.py", "{T}", "list"], "avoid_edges_e.json"),
+    "avoid-pays-2026-12-14": ("results/avoid-pays-2026-12-14", ["pays"],
+                              ["tools/rescore_avoid_pays.py", "{T}", "pays"], "pays/score.json"),
 }
 
 
