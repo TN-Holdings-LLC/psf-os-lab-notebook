@@ -1,0 +1,32 @@
+# Try-build of prereg/drafts-2026-12-15/wall_night.md (workplace 2026-12-15; OUT = a scratch folder)
+Python 3.13.18 qiskit 2.6.2 psf-os 0.4.1 (e617126) psf-verify 0.1.0
+
+$ python gpu/wall_night.py build results/avoid-pays-2026-12-14/fetch_in/ibm_fez/dev OUT/wall --avoid results/edge-scan-2026-12-07/avoid_edges.json --start-at 84
+wall_night build: chain 84..95 (12 qubits), steps [1, 2, 3], J dt 0.7854, Delta 1.0; 6 circuits x 4000 shots; CZ {'wall_xx_t1': 44, 'wall_xxz_t1': 66, 'wall_xx_t2': 88, 'wall_xxz_t2': 132, 'wall_xx_t3': 132, 'wall_xxz_t3': 198}; formula 9.1 s, with the delays' term 9.1 s; psf-os model 9.7 s
+wall_night check 6 of 6 PASS
+wall_night check ALL PASS
+answers.json sha256 754ec3432b96480f6102571c09018daf44147e7c51dde822635ac42b713276f0
+
+$ python -m psf_os cost --job OUT/wall/job --avoid results/edge-repeat-F-2026-12-12/edges/avoid_edges.json
+  0 circuit-41: CZ 44 on 11 edges, 8 CZ layers; 695 dt; one qubit at most 8 CZ; layers PASS
+  1 circuit-51: CZ 88 on 11 edges, 16 CZ layers; 963 dt; one qubit at most 16 CZ; layers PASS
+  2 circuit-61: CZ 132 on 11 edges, 24 CZ layers; 1231 dt; one qubit at most 24 CZ; layers PASS
+  3 circuit-46: CZ 66 on 11 edges, 12 CZ layers; 811 dt; one qubit at most 12 CZ; layers PASS
+  4 circuit-56: CZ 132 on 11 edges, 24 CZ layers; 1195 dt; one qubit at most 24 CZ; layers PASS
+  5 circuit-66: CZ 198 on 11 edges, 36 CZ layers; 1579 dt; one qubit at most 36 CZ; layers PASS
+cost: 6 circuits; CZ 44..198 per circuit (660 in all) on 11 edges; length 695..1579 dt; one qubit at most 36 CZ; 6 x 4000 shots: 9.1 s by the formula, 9.1 s with the delays; edge layers: PASS 6, outside the form 0, FAIL 0
+cost: a reading, not a rule: it does not decide whether the job is sent
+
+the same build with psf-os 0.3.3 (e652257), qiskit 2.6.2: gate hash
+0.4.1 7f58615b24a51417 | 0.3.3 7f58615b24a51417 | same
+
+planted fault: one CZ removed in wall_xxz_t2
+FAIL wall_xxz_t2: cz_count FAIL 131 CZ, planned 132
+wall_night check 5 of 6 PASS
+wall_night check FAILED
+
+made-up counts (exact <Z> x 0.9^steps; never a result)
+wall_night score: WQ-1, M of the XX chain minus M of the XXZ chain, per step
+  t 1: M xx 0.746 xxz 0.750, difference -0.004 (SE 0.016) exact -0.000: NO DIFFERENCE SEEN; reads xx True xxz True
+  t 2: M xx 1.371 xxz 1.164, difference +0.207 (SE 0.020) exact +0.250: CHAINS DIFFER; reads xx True xxz True
+  t 3: M xx 1.902 xxz 1.615, difference +0.286 (SE 0.023) exact +0.422: CHAINS DIFFER; reads xx True xxz True
