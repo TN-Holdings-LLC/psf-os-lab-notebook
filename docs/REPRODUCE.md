@@ -69,6 +69,11 @@ Added on 2026-12-14: `size-night-2026-12-11` (question 2, `gpu/size_night.py sco
 `edge-repeat-F-2026-12-12-avoid` (its avoid list, through `tools/rescore_avoid_edges.py`); no earlier entry changed.
 On the workplace's cloud workspace (Python 3.13, qiskit 2.6.2, psf-os 0.3.3): **111 of 111 reproduced**, in 9 minutes.
 
+Added on 2026-12-15: `avoid-pays-2026-12-14-pre`, `avoid-pays-2026-12-14-list` and `avoid-pays-2026-12-14` (the
+declaration's three score lines, through `tools/rescore_avoid_pays.py`); no earlier entry changed. On the workplace's
+cloud workspace (Python 3.13, qiskit 2.6.2): **114 of 114 reproduced** and the four run2d rebuilds the same gates, with
+psf-os 0.3.3 and with psf-os 0.4.1 alike (`notes/reproduce_0.4.1_2026-12-15/`).
+
 ## 3. Tell us what came out
 
 Please open an issue with the **Reproduction report** template (`.github/ISSUE_TEMPLATE/reproduction.md`), or send the

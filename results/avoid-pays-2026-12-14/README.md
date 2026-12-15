@@ -74,3 +74,19 @@ the thirds of the arm means) gives 0.0036; the 0.0012 recorded is the SE of the 
 above 2 SE either way, so the word is the same. Beside (no word): the loss in W sits mostly on 149, 49 and 150, whose
 readout0 is 0.96 to 1.00; their drops add to about 0.031 on W's mean, about three quarters of D. `second_hand/report_ja.md`,
 `SHA256SUMS`.
+
+## Reproduce
+
+Added 2026-12-15 at the workplace (home's instruction of 2026-12-15, item 1); nothing above is changed.
+
+- **Re-score from the raw counts.** From the notebook's root: `python reproduce.py avoid-pays-2026-12-14-pre
+  avoid-pays-2026-12-14-list avoid-pays-2026-12-14`. Each copies the record's `pre/` or `pays/` to a temporary folder
+  and runs `tools/rescore_avoid_pays.py`, which deletes the copy's outputs and runs the declaration's score line
+  unchanged: `gpu/readout_pre.py score`, `tools/avoid_edges_e.py score` (on the 2026-12-12 list and scan, with the
+  copy's `pre/`), `gpu/avoid_pays.py score`. For the list, the record's `source` field (a folder path carried over
+  from the 2026-12-12 list) is put back, so the comparison leaves that one field out.
+- **Versions.** The night: `versions.txt` and psf-os 0.3.3 (e652257). The re-score of 2026-12-15 (workplace cloud
+  workspace: Python 3.13.18, qiskit 2.6.2): all three SAME with psf-os 0.3.3 and with psf-os 0.4.1
+  (`notes/reproduce_0.4.1_2026-12-15/`).
+- **Second hand without the tool.** `second_hand/` (above).
+- **Run it again on a device.** `docs/REPRODUCE.md`, "Run a declared night again on a device".
