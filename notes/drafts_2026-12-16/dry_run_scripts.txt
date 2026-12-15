@@ -1,0 +1,46 @@
+# Dry runs of notes/drafts_2026-12-16/run_wall_A.sh and run_wall_B.sh (workplace 2026-12-16; nothing sent)
+NB = a clone of this notebook at 851c2343; PSFOS = psf-os at e617126; psf-verify 0.1.0 installed; qiskit 2.6.2; DRY_FETCH_IN = results/avoid-pays-2026-12-14/fetch_in
+
+== form A
+notebook at 851c2343 (declaration 851c2343); psf-os 0.4.1; qiskit 2.6.2; device ibm_fez
+DRY RUN: the recorded fetch_in was copied (daily_fetch not run)
+wall_night check ALL PASS
+wall_night check ALL PASS
+754ec3432b96480f6102571c09018daf44147e7c51dde822635ac42b713276f0  SCRATCH/nights2/wall_night_2026-12-16/wall/answers.json
+DRY RUN: stopped before sending. Built and checked in SCRATCH/nights2/wall_night_2026-12-16
+notebook back at work-2026-12-16
+
+== form B
+notebook at 851c2343 (declaration 851c2343); psf-os 0.4.1; qiskit 2.6.2; device ibm_fez
+DRY RUN: the recorded fetch_in was copied (daily_fetch not run)
+readout_pre check ALL PASS
+readout_pre check ALL PASS
+wall_night check ALL PASS
+wall_night check ALL PASS
+DRY RUN: stopped before sending. Both jobs built and checked in SCRATCH/nights2/wall_night_2026-12-16_2
+notebook back at work-2026-12-16
+
+== stops (form A)
+-- psf-os not a 0.4.1 checkout (the 0.3.3 folder):
+STOP: psf-os is not at 0.4.1 (e617126 or 5343b0f)
+-- the declaring commit not in the notebook:
+STOP: the notebook does not hold the declaration's commit deadbeef
+-- psf-verify not installed (the qiskit 2.5.2 environment, no PSFVERIFY):
+STOP: psf-verify 0.1.0 is not importable (psf-os 0.4.1 needs psf_verify.assent)
+-- qiskit not 2.6.x: not tested here (the only qiskit 2.5.2 environment here has no psf-verify, and giving it one
+   brings qiskit 2.6.2 onto the path with it); the line is the same form as the psf-os check above
+
+== form B's beside lines on the try-build's wall and the 2026-12-14 readout record
+beside, no word: the chain's readout shares from the small readout job (P(0 | |0>), P(1 | |1>))
+  84: 0.996  0.988
+  85: 0.997  0.993
+  86: 0.999  0.994
+  87: 0.975  0.964
+  88: 0.999  0.993
+  89: 0.990  0.983
+  90: 0.996  0.978
+  91: 0.984  0.973
+  92: 0.988  0.981
+  93: 0.982  0.978
+  94: 0.997  0.993
+  95: 0.992  0.988
