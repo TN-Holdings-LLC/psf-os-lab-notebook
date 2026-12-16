@@ -103,14 +103,16 @@ nights: arrow, then return, then size.
   declaration's limit is quoted with it: a device-wide error with a fixed sign would also give the same sign at both
   places, and a second device is its control. In each pair F and B take the same CZ count, one-qubit gate counts and
   length (the second hand), so the difference comes from the order of the gates, not their amount.
-- Beside, a model check at home (no device; `notes/arrow_night_2026-12-09/`; numbers in `numbers.md`): backward-first
+- **(i)** Beside, a model check at home (no device; `notes/arrow_night_2026-12-09/`; numbers in `numbers.md`): backward-first
   is forward-first with every angle negated, the complex conjugate gate by gate. D stays 0 with relaxation alone, a
   fixed Z turn alone, a fixed ZZ alone, an sx over-rotation alone or an sx axis error alone; relaxation and a fixed Z
   turn together give D different from 0, its sign set by the turn's (6 qubits: about +0.002 at s = 2 and +0.031 at s = 4, the
-  opposite with the turn reversed). Read so: the device's noise breaks the circuits' time-reversal symmetry, an
-  irreversible process together with a phase that turns one way (guess, not measured). The text does not say that
-  time itself has a direction. The model's sizes are not fitted to the night.
-- **Added 2026-12-16 (home's instruction 12-16d): a second explanation, beside the first; neither is chosen.** A fixed
+  opposite with the turn reversed). Read so (changed 2026-12-17 by the owner's decision 9: (i) and (ii) side by side;
+  the earlier sentence, "an irreversible process together with a phase that turns one way", was the step-wise model's
+  only): either explanation, (i) here or (ii) below, breaks the circuits' symmetry under time reversal; which one, if
+  either, acts on the device is not settled here (guess, not measured). The text does not say that time itself has a
+  direction. The model's sizes are not fitted to the night.
+- **(ii), added 2026-12-16 (home's instruction 12-16d): a second explanation, beside the first; neither is chosen.** A fixed
   Z turn on both qubits right after every CZ, with no relaxation, in question 3's own circuits (12 qubits, exact state
   vectors; reproduced in the notebook, `notes/coherent_cz_2026-12-17/`; numbers in `numbers.md`, "question 3: the
   CZ-wise turn"): D is below 0 at every s, largest at s = 2, and the same for either sign of the turn (0.05: -0.0206,

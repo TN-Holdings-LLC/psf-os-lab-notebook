@@ -1,7 +1,9 @@
 # DRAFT (not declared): question 3's mirrors with and without twirling, alternating in one job, on ibm_fez
 
-Workplace Claude, 2026-12-16; author The Architect. Home's instruction of 2026-12-16d, item 4-2. **Not declared**;
-[DATE] and [COMMIT] are left open, [OWNER] marks the open choices. Tool: `gpu/twirl_arrow.py` (new) with
+Workplace Claude, 2026-12-16; author The Architect. Home's instruction of 2026-12-16d, item 4-2; completed 2026-12-17
+by home's instruction of 2026-12-16e, item 2, after the owner's decision 4 (2026-12-16 03:27 CET: run it after the wall
+night and before the echo night, at the arrow night's places A and B, s = 2, K = 8 as drafted). **Not declared**;
+[DATE] and [COMMIT] are left open. Tool: `gpu/twirl_arrow.py` (new) with
 `gpu/arrow_night.pair` (unchanged), `gpu/hyp_common.py` and `gpu/newq_common.py`. psf-os 0.4.1, psf-verify 0.1.0,
 qiskit 2.6.x (plan F). The record is physics only: "with these circuits, these numbers".
 
@@ -23,15 +25,19 @@ This night puts the plain and the twirled circuits in one job, alternating, so t
 - The twirled copy: a random Pauli pair before every CZ and its image after (X on one qubit becomes X on it and Z on
   the other), the same pairs by CZ index in F and B, then one-qubit gates merged to rz, sx and x. Noise free it is the
   same operation as the plain circuit (check, below).
-- [OWNER] s = 2 only (the largest D in the computation and at both places of question 3); K = 8 twirls; 1 000 shots
-  per circuit; seed 20261217 (the twirls are fixed by the seed and written in each record).
+- s = 2 only (the largest D in the computation and at both places of question 3); K = 8 twirls; 1 000 shots per
+  circuit; seed 20261217 (the twirls are fixed by the seed and written in each record). (The owner, 2026-12-16.)
 - Per place and per k = 1..8, four circuits in this order: F plain, B plain, F twirled k, B twirled k. The plain
   circuits repeat 8 times, so plain and twirled alternate through the job.
-- Places A and B as the arrow night: `newq_common.path_scan`, A from the bottom of the qubit numbers, B from the top,
-  sharing no qubit. [OWNER] the avoided edges: by default the arrow night's (edge scan of 2026-12-07, NEGATIVE AT K and
-  the top quarter by d, `--drop-top 0.25`). On the 2026-12-14 fez record: A = 50-51-52-53-54-55-59-75-74-73-79-93,
-  B = 155-139-135-134-133-119-113-114-115-99-95-94 (the arrow night's chains).
-- 64 circuits x 1 000 shots: 2.6 + 0.000269 x 64 x 1 000 = 19.8 s (psf-os model 22.6 s).
+- **Places A and B are the arrow night's chains, as recorded** (`--chains-from
+  results/arrow-night-2026-12-09/arrow/job/manifest.json`; the owner, 2026-12-16): A = 50-51-52-53-54-55-59-75-74-73-
+  79-93, B = 155-139-135-134-133-119-113-114-115-99-95-94. They are not chosen again. The build stops if a qubit of
+  either chain is marked failed, or a bond is not a working coupler, in the night's device record.
+- Beside, the place not changed: which bonds and qubits of the chains today's lists name (`--beside-list`). On the
+  2026-12-14 record: the 2026-12-12 list (51 edges) names none on A or B; the 2026-12-14 list names, on B, bonds
+  113-114 and 113-119 by reason (e) alone, through qubit 113 (readout below 0.90 that night); nothing on A.
+- 64 circuits x 1 000 shots: 2.6 + 0.000269 x 64 x 1 000 = 19.8 s (psf-os model 22.6 s). With the limit's margin of
+  the owner's decision 2 (11 s by the workplace's rule of 2026-12-17; `proto/delays-time/README.md` section 5): 30.8 s.
 
 ## Check
 
@@ -78,14 +84,16 @@ block values / sqrt(8); SE of the difference = the two SEs added in quadrature.
 python gpu/daily_fetch.py OUT/fetch_in
 DEV=ibm_fez
 python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
-python gpu/twirl_arrow.py build OUT/fetch_in/$DEV/dev OUT/twirl --edges results/edge-scan-2026-12-07/edges/score.json --drop-top 0.25 --steps 2 --k 8 --shots 1000 --seed 20261217
+python gpu/twirl_arrow.py build OUT/fetch_in/$DEV/dev OUT/twirl --chains-from results/arrow-night-2026-12-09/arrow/job/manifest.json --beside-list results/edge-repeat-F-2026-12-12/edges/avoid_edges.json --beside-list results/avoid-pays-2026-12-14/avoid_edges_e.json --steps 2 --k 8 --shots 1000 --seed 20261217
 python gpu/twirl_arrow.py check OUT/twirl OUT/fetch_in/$DEV/dev
 python -m psf_os submit --job OUT/twirl/job ; python -m psf_os collect --job OUT/twirl/job --wait-min 20
 python gpu/twirl_arrow.py score OUT/twirl
 ```
 
 No run when ibm_fez shows 4 or more pending jobs at the fetch (at most 3: run). Run script draft:
-`notes/drafts_2026-12-17/run_twirl_arrow.sh`.
+`notes/drafts_2026-12-17/run_twirl_arrow.sh`. Rule 6 (this block run word for word without the device):
+`notes/drafts_2026-12-17/procedure_dry_twirl.txt`. Score also writes `score_exact.json` beside `score.json` (the
+owner's decision 3; the same numbers unrounded, with the word rule).
 
 ## Limits
 

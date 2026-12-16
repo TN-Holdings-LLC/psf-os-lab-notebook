@@ -102,7 +102,6 @@ draft corrected). Words of declarations are checked separately (the list below t
 
 ## Declared words quoted in the draft (to check against each declaration and score file)
 
-- AUTHOR LINE
 - BACKWARD FIRST RETURNS MORE
 - BELOW THE
 - D DOES NOT MOVE WITH THE PHASE

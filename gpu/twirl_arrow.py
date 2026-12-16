@@ -14,7 +14,12 @@ Per place (A from the bottom of the qubit numbers, B from the top, as the arrow 
 in this order: F plain, B plain, F twirled k, B twirled k. The plain circuits repeat K times (the same circuit), so
 plain and twirled alternate through the job.
 
-  build  DEV OUT [--edges SCORE.json --drop-top 0.25] [--steps 2] [--k 8] [--shots 1000] [--seed 20261217]
+  build  DEV OUT [--edges SCORE.json --drop-top 0.25 | --chains-from MANIFEST.json] [--beside-list LIST.json ...]
+         [--steps 2] [--k 8] [--shots 1000] [--seed 20261217]
+         --chains-from (2026-12-17, the owner's decision 4 of 2026-12-16): places A and B are the chains recorded in
+         that manifest (the arrow night of 2026-12-09: results/arrow-night-2026-12-09/arrow/job/manifest.json), not
+         chosen again; --beside-list prints, beside only, which bonds and qubits of the chains a list names (the
+         place is not changed by it)
   check  OUT DEV
   score  OUT
   fake   OUT [--seed N] [--tilt T] [--tilt-twirled T2]
@@ -38,6 +43,12 @@ import newq_common as N  # noqa: E402
 import split1014 as S  # noqa: E402  (read only)
 
 DRAFT = "prereg/drafts-2026-12-17/twirl_arrow.md"
+EXACT_RULES = dict(  # score_exact.json (the owner's decision 3 of 2026-12-16): the words from these unrounded numbers
+    TW1="PLAIN D NEGATIVE when plain.D < -2 x plain.se, else PLAIN D NOT NEGATIVE",
+    TW2=("read only when TW1 is PLAIN D NEGATIVE: TWIRL SHRINKS D TO NEAR 0 when diff > 2 x se_diff and "
+         "|twirled.D| <= 2 x twirled.se; TWIRL SHRINKS D, NOT TO 0 when diff > 2 x se_diff otherwise; "
+         "TWIRL DOES NOT SHRINK D when diff <= 2 x se_diff"),
+    se="the spread of the K block values (ddof 1) / sqrt(K); se_diff = the two SEs in quadrature")
 PAULIS = "IXYZ"
 
 
@@ -86,12 +97,30 @@ def cmd_build(a):
     dev = S.load_dev(a.dev)
     if os.path.exists(a.out):
         raise SystemExit(f"STOP: {a.out} exists")
-    bad, src = N.bad_edges_from(a.edges, a.drop_top)
+    if a.chains_from:
+        rec_chains = None
+        for v in json.load(open(a.chains_from)).values():
+            if isinstance(v, dict) and isinstance(v.get("chains"), dict):
+                rec_chains = v["chains"]
+        if not rec_chains or set(rec_chains) != {"A", "B"}:
+            raise SystemExit(f"STOP: no chains A and B in {a.chains_from}")
+        bad, src = set(), dict(source=None, chains_from=os.path.relpath(os.path.abspath(a.chains_from), os.path.dirname(HERE)))
+        fail = set(dev.failed_qubits)
+        work = {tuple(sorted(e)) for e in dev.working_couplers()}
+        for pl, ch in rec_chains.items():
+            off = [q for q in ch if q in fail] + [b for b in zip(ch, ch[1:]) if tuple(sorted(b)) not in work]
+            if off:
+                raise SystemExit(f"STOP: place {pl} from {a.chains_from} is not usable on this record: {off}")
+    else:
+        bad, src = N.bad_edges_from(a.edges, a.drop_top)
     steps = [int(x) for x in a.steps.split(",")]
     rng = np.random.default_rng(a.seed)
     items, chains, i = [], {}, 0
     for place, top in (("A", False), ("B", True)):
-        ch = N.path_scan(dev, a.n, bad, from_top=top, avoid_qubits=set(chains.get("A", [])) if top else ())
+        if a.chains_from:
+            ch = list(rec_chains[place])
+        else:
+            ch = N.path_scan(dev, a.n, bad, from_top=top, avoid_qubits=set(chains.get("A", [])) if top else ())
         if ch is None:
             raise SystemExit(f"STOP: no chain of {a.n} for place {place} (B shares no qubit with A)")
         chains[place] = ch
@@ -111,6 +140,15 @@ def cmd_build(a):
     H.write_records(dev, a.out, items, "twirl_arrow", DRAFT, a.shots)
     est = H.assemble(dev, a.out, a.shots, len(items),
                      dict(twirl_arrow=dict(steps=steps, k=a.k, seed=a.seed, chains=chains, edges=src)), a.max_seconds)
+    for lp in a.beside_list or []:
+        lst = json.load(open(lp))
+        for pl, ch in chains.items():
+            bonds = {tuple(sorted(b)) for b in zip(ch, ch[1:])}
+            hit = [(e["edge"], e["reasons"]) for e in lst.get("edges", []) if tuple(sorted(e["qubits"])) in bonds]
+            lows = {k: sorted(set(ch) & set(lst.get(k, []))) for k in ("low_qubits", "low_qubits_e") if k in lst}
+            print(f"beside (place not changed): {os.path.basename(os.path.dirname(os.path.abspath(lp)))}/"
+                  f"{os.path.basename(lp)} on place {pl}: listed bonds {hit or 'none'}; "
+                  + "; ".join(f"{k} on the chain {v or 'none'}" for k, v in lows.items()))
     print(f"twirl_arrow build: places A {chains['A']} and B {chains['B']} ({a.n} qubits), steps {steps}, K {a.k}, "
           f"seed {a.seed}; {len(items)} circuits x {a.shots} shots; formula {est['seconds_formula']} s, with the "
           f"delays' term {est['seconds_formula_plus_delays']} s; psf-os model {est['psf_os_model']} s")
@@ -235,6 +273,7 @@ def cmd_score(a):
         lines.append(f"    beside: plain P_F {row['plain']['p_F']:.4f}, P_B {row['plain']['p_B']:.4f}; twirled P_F "
                      f"{row['twirled']['p_F']:.4f}, P_B {row['twirled']['p_B']:.4f}")
     json.dump(out, open(os.path.join(a.out, "score.json"), "w"), indent=1)
+    json.dump(dict(rules=EXACT_RULES, places=out), open(os.path.join(a.out, "score_exact.json"), "w"), indent=1)
     open(os.path.join(a.out, "score.txt"), "w").write("\n".join(lines) + "\n")
     print("\n".join(lines))
     return 0
@@ -269,6 +308,8 @@ def main():
     b.add_argument("--seed", type=int, default=20261217)
     b.add_argument("--edges", default=None)
     b.add_argument("--drop-top", type=float, default=0.25)
+    b.add_argument("--chains-from", default=None)
+    b.add_argument("--beside-list", action="append")
     b.add_argument("--shots", type=int, default=1000)
     b.add_argument("--max-seconds", type=float, default=120)
     c = sub.add_parser("check")

@@ -1,7 +1,11 @@
-# run_twirl_arrow.sh run dry: DRY_FETCH_IN = results/avoid-pays-2026-12-14/fetch_in, DECL = dd810bcc, psf-os 0.4.1 (e617126), qiskit 2.6.2 (paths shortened: NB, SCRATCH)
-notebook at dd810bcc (declaration dd810bcc); psf-os 0.4.1; qiskit 2.6.2; device ibm_fez
+# run_twirl_arrow.sh run dry (2026-12-17): DRY_FETCH_IN = results/avoid-pays-2026-12-14/fetch_in, DECL = d7906484, psf-os 0.4.1 (e617126), qiskit 2.6.2 (paths shortened: NB, SCRATCH)
+notebook at d7906484 (declaration d7906484); psf-os 0.4.1; qiskit 2.6.2; device ibm_fez
 DRY RUN: the recorded fetch_in was copied (daily_fetch not run)
 queue: ibm_fez 1 pending (read 2026-12-14T11:28:11.989108+00:00); at most 3: run
+beside (place not changed): edges/avoid_edges.json on place A: listed bonds none; low_qubits on the chain none
+beside (place not changed): edges/avoid_edges.json on place B: listed bonds none; low_qubits on the chain none
+beside (place not changed): avoid-pays-2026-12-14/avoid_edges_e.json on place A: listed bonds none; low_qubits on the chain none; low_qubits_e on the chain none
+beside (place not changed): avoid-pays-2026-12-14/avoid_edges_e.json on place B: listed bonds [('113-114', ['e']), ('113-119', ['e'])]; low_qubits on the chain none; low_qubits_e on the chain [113]
 twirl_arrow build: places A [50, 51, 52, 53, 54, 55, 59, 75, 74, 73, 79, 93] and B [155, 139, 135, 134, 133, 119, 113, 114, 115, 99, 95, 94] (12 qubits), steps [2], K 8, seed 20261217; 64 circuits x 1000 shots; formula 19.8 s, with the delays' term 19.8 s; psf-os model 22.6 s
 beside: twirled length minus plain length -72 .. -72 dt over 32 circuits
 twirl_arrow check 64 of 64 PASS
@@ -10,4 +14,4 @@ beside: twirled length minus plain length -72 .. -72 dt over 32 circuits
 twirl_arrow check 64 of 64 PASS
 twirl_arrow check ALL PASS
 DRY RUN: stopped before sending. Built and checked in SCRATCH/dryout/twirl_arrow_2026-12-16
-notebook back at work-2026-12-16c
+notebook back at work-2026-12-17

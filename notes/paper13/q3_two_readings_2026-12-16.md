@@ -41,3 +41,9 @@ s = 4's size does not fit the device (-0.085 and -0.148). Twirling the turn take
 
 `notes/paper13/outline.md` now carries (ii) beside the original bullet (marked "added 2026-12-16"), with the original
 sentence left as it was; the draft (`draft.md`) is written in the proposed form, so the owner can compare.
+
+## Applied 2026-12-17 (the owner's decision 9 of 2026-12-16)
+
+The outline's "Read so" sentence now names both explanations (the earlier wording is quoted in place as the step-wise
+model's); (i) and (ii) are labelled side by side; the draft already had that form. The records' READMEs (items 2 and 3
+above) are not changed.

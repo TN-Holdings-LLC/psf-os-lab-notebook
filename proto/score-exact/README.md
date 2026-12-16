@@ -54,3 +54,11 @@ to go further.
 
 Whether a later notebook tool writes `score_exact.json` beside every score (and which scorers), keeping `score.json`
 as it is (decision 4 of 2026-12-14).
+
+## 4. Going forward (2026-12-17; the owner's decision 3 of 2026-12-16)
+
+`score_exact.json` (the score's numbers unrounded, with the word's rule) is now written beside `score.json` by the
+tools of the coming nights that are not yet declared: `gpu/wall_night.py` (the wall's answers are unchanged: sha256
+754ec3432b96480f... on the 2026-12-14 record), `gpu/twirl_arrow.py`, `gpu/qubit_first.py`. Not changed, listed only:
+`gpu/readout_pre.py` (declared with the avoid-pays night, `prereg/avoid_pays_2026-12-14.md`); its `readout.json`
+already holds the shares unrounded, so nothing is lost there. Past records are not written again.
