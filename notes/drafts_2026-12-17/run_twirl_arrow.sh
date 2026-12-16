@@ -66,8 +66,7 @@ if [ -n "$DRY_FETCH_IN" ]; then echo "DRY RUN: the recorded fetch_in was copied 
 else python gpu/daily_fetch.py "$OUT/fetch_in"; fi
 if ! python gpu/ohm_ruler_dd.py queue "$OUT/fetch_in/queue.json" $DEV --max-pending $MAX_PENDING 2>&1 | tee "$OUT/queue.txt"; then
   stop "4 or more pending jobs on $DEV: not sent (as declared)"; fi
-EDGES=results/edge-scan-2026-12-07/edges/score.json   # [OWNER] the avoid source; the arrow night's by default
-if ! python gpu/twirl_arrow.py build "$OUT/fetch_in/$DEV/dev" "$OUT/twirl" --edges $EDGES --drop-top 0.25 --steps 2 --k 8 --shots 1000 --seed 20261217 2>&1 | tee "$OUT/build.txt"; then
+if ! python gpu/twirl_arrow.py build "$OUT/fetch_in/$DEV/dev" "$OUT/twirl" --chains-from results/arrow-night-2026-12-09/arrow/job/manifest.json --beside-list results/edge-repeat-F-2026-12-12/edges/avoid_edges.json --beside-list results/avoid-pays-2026-12-14/avoid_edges_e.json --steps 2 --k 8 --shots 1000 --seed 20261217 2>&1 | tee "$OUT/build.txt"; then
   stop "the build stopped: not sent"; fi
 python gpu/twirl_arrow.py check "$OUT/twirl" "$OUT/fetch_in/$DEV/dev" 2>&1 | tee "$OUT/check.txt" || true
 tail -n 1 "$OUT/check.txt" | grep -q "check ALL PASS$" || stop "check did not pass: not sent"
