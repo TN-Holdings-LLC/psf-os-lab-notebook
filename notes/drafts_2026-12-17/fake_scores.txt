@@ -1,39 +1,40 @@
 ## made-up counts (never a result): fake --tilt 0.6 --tilt-twirled 0.0
 twirl_arrow score: D = P_F(all 0) - P_B(all 0), mean over the K blocks, SE = spread / sqrt(K)
-  A s2: plain D -0.3860 (0.0089): PLAIN D NEGATIVE; twirled D -0.0034 (0.0064); twirled - plain +0.3826 (0.0109): TWIRL SHRINKS D TO NEAR 0
-    beside: plain P_F 0.4585, P_B 0.8445; twirled P_F 0.8473, P_B 0.8506
-  B s2: plain D -0.3921 (0.0100): PLAIN D NEGATIVE; twirled D +0.0014 (0.0032); twirled - plain +0.3935 (0.0105): TWIRL SHRINKS D TO NEAR 0
-    beside: plain P_F 0.4587, P_B 0.8509; twirled P_F 0.8475, P_B 0.8461
+  A s2: plain D -0.4007 (0.0062): PLAIN D NEGATIVE; twirled D +0.0056 (0.0065); twirled - plain +0.4064 (0.0090): TWIRL SHRINKS D TO NEAR 0
+    beside: plain P_F 0.4520, P_B 0.8527; twirled P_F 0.8504, P_B 0.8448
+  B s2: plain D -0.3937 (0.0086): PLAIN D NEGATIVE; twirled D +0.0072 (0.0052); twirled - plain +0.4010 (0.0100): TWIRL SHRINKS D TO NEAR 0
+    beside: plain P_F 0.4539, P_B 0.8476; twirled P_F 0.8521, P_B 0.8449
+  beside, no word: each place's readout shares from the small readout job (P(0 | |0>), P(1 | |1>))
+    A: below 0.90 on the chain: none
+    B: below 0.90 on the chain: none
 
 ## made-up counts (never a result): fake --tilt 0.6 --tilt-twirled 0.4
 twirl_arrow score: D = P_F(all 0) - P_B(all 0), mean over the K blocks, SE = spread / sqrt(K)
-  A s2: plain D -0.3860 (0.0089): PLAIN D NEGATIVE; twirled D -0.2863 (0.0079); twirled - plain +0.0998 (0.0118): TWIRL SHRINKS D, NOT TO 0
-    beside: plain P_F 0.4585, P_B 0.8445; twirled P_F 0.5644, P_B 0.8506
-  B s2: plain D -0.3921 (0.0100): PLAIN D NEGATIVE; twirled D -0.2891 (0.0079); twirled - plain +0.1030 (0.0128): TWIRL SHRINKS D, NOT TO 0
-    beside: plain P_F 0.4587, P_B 0.8509; twirled P_F 0.5570, P_B 0.8461
+  A s2: plain D -0.4007 (0.0062): PLAIN D NEGATIVE; twirled D -0.2870 (0.0054); twirled - plain +0.1138 (0.0082): TWIRL SHRINKS D, NOT TO 0
+    beside: plain P_F 0.4520, P_B 0.8527; twirled P_F 0.5577, P_B 0.8448
+  B s2: plain D -0.3937 (0.0086): PLAIN D NEGATIVE; twirled D -0.2844 (0.0081); twirled - plain +0.1094 (0.0118): TWIRL SHRINKS D, NOT TO 0
+    beside: plain P_F 0.4539, P_B 0.8476; twirled P_F 0.5605, P_B 0.8449
+  beside, no word: each place's readout shares from the small readout job (P(0 | |0>), P(1 | |1>))
+    A: below 0.90 on the chain: none
+    B: below 0.90 on the chain: none
 
 ## made-up counts (never a result): fake --tilt 0.6 --tilt-twirled 0.6
 twirl_arrow score: D = P_F(all 0) - P_B(all 0), mean over the K blocks, SE = spread / sqrt(K)
-  A s2: plain D -0.3860 (0.0089): PLAIN D NEGATIVE; twirled D -0.3981 (0.0061); twirled - plain -0.0121 (0.0107): TWIRL DOES NOT SHRINK D
-    beside: plain P_F 0.4585, P_B 0.8445; twirled P_F 0.4525, P_B 0.8506
-  B s2: plain D -0.3921 (0.0100): PLAIN D NEGATIVE; twirled D -0.3955 (0.0062); twirled - plain -0.0034 (0.0118): TWIRL DOES NOT SHRINK D
-    beside: plain P_F 0.4587, P_B 0.8509; twirled P_F 0.4506, P_B 0.8461
+  A s2: plain D -0.4007 (0.0062): PLAIN D NEGATIVE; twirled D -0.3921 (0.0054); twirled - plain +0.0086 (0.0082): TWIRL DOES NOT SHRINK D
+    beside: plain P_F 0.4520, P_B 0.8527; twirled P_F 0.4526, P_B 0.8448
+  B s2: plain D -0.3937 (0.0086): PLAIN D NEGATIVE; twirled D -0.3942 (0.0086); twirled - plain -0.0005 (0.0121): TWIRL DOES NOT SHRINK D
+    beside: plain P_F 0.4539, P_B 0.8476; twirled P_F 0.4506, P_B 0.8449
+  beside, no word: each place's readout shares from the small readout job (P(0 | |0>), P(1 | |1>))
+    A: below 0.90 on the chain: none
+    B: below 0.90 on the chain: none
 
 ## made-up counts (never a result): fake 
 twirl_arrow score: D = P_F(all 0) - P_B(all 0), mean over the K blocks, SE = spread / sqrt(K)
-  A s2: plain D +0.0053 (0.0073): PLAIN D NOT NEGATIVE; twirled D -0.0034 (0.0064); twirled - plain -0.0086 (0.0097): NOT READ (plain D not negative)
-    beside: plain P_F 0.8498, P_B 0.8445; twirled P_F 0.8473, P_B 0.8506
-  B s2: plain D -0.0041 (0.0049): PLAIN D NOT NEGATIVE; twirled D +0.0014 (0.0032); twirled - plain +0.0055 (0.0059): NOT READ (plain D not negative)
-    beside: plain P_F 0.8467, P_B 0.8509; twirled P_F 0.8475, P_B 0.8461
-
-## made-up readout job and made-up main counts (never a result): score with --readout
-twirl_arrow score: D = P_F(all 0) - P_B(all 0), mean over the K blocks, SE = spread / sqrt(K)
-  A s2: plain D -0.3860 (0.0089): PLAIN D NEGATIVE; twirled D -0.0034 (0.0064); twirled - plain +0.3826 (0.0109): TWIRL SHRINKS D TO NEAR 0
-    beside: plain P_F 0.4585, P_B 0.8445; twirled P_F 0.8473, P_B 0.8506
-  B s2: plain D -0.3921 (0.0100): PLAIN D NEGATIVE; twirled D +0.0014 (0.0032); twirled - plain +0.3935 (0.0105): TWIRL SHRINKS D TO NEAR 0
-    beside: plain P_F 0.4587, P_B 0.8509; twirled P_F 0.8475, P_B 0.8461
+  A s2: plain D -0.0085 (0.0055): PLAIN D NOT NEGATIVE; twirled D +0.0056 (0.0065); twirled - plain +0.0141 (0.0085): NOT READ (plain D not negative)
+    beside: plain P_F 0.8442, P_B 0.8527; twirled P_F 0.8504, P_B 0.8448
+  B s2: plain D -0.0010 (0.0059): PLAIN D NOT NEGATIVE; twirled D +0.0072 (0.0052); twirled - plain +0.0083 (0.0079): NOT READ (plain D not negative)
+    beside: plain P_F 0.8466, P_B 0.8476; twirled P_F 0.8521, P_B 0.8449
   beside, no word: each place's readout shares from the small readout job (P(0 | |0>), P(1 | |1>))
-    A: 50 0.980/0.958, 51 0.978/0.962, 52 0.977/0.969, 53 0.983/0.956, 54 0.978/0.962, 55 0.980/0.961, 59 0.983/0.958, 75 0.979/0.961, 74 0.982/0.958, 73 0.979/0.958, 79 0.978/0.962, 93 0.979/0.963
     A: below 0.90 on the chain: none
-    B: 155 0.982/0.957, 139 0.980/0.954, 135 0.984/0.959, 134 0.979/0.962, 133 0.976/0.955, 119 0.982/0.959, 113 0.977/0.956, 114 0.982/0.960, 115 0.983/0.958, 99 0.977/0.958, 95 0.979/0.960, 94 0.979/0.963
     B: below 0.90 on the chain: none
+

@@ -15,7 +15,7 @@ in this order: F plain, B plain, F twirled k, B twirled k. The plain circuits re
 plain and twirled alternate through the job.
 
   build  DEV OUT [--edges SCORE.json --drop-top 0.25 | --chains-from MANIFEST.json] [--beside-list LIST.json ...]
-         [--steps 2] [--k 8] [--shots 1000] [--seed 20261217]
+         [--steps 2] [--k 16] [--shots 500] [--seed 20261217]
          --chains-from (2026-12-17, the owner's decision 4 of 2026-12-16): places A and B are the chains recorded in
          that manifest (the arrow night of 2026-12-09: results/arrow-night-2026-12-09/arrow/job/manifest.json), not
          chosen again; --beside-list prints, beside only, which bonds and qubits of the chains a list names (the
@@ -316,13 +316,13 @@ def main():
     b.add_argument("out")
     b.add_argument("--n", type=int, default=12)
     b.add_argument("--steps", default="2")
-    b.add_argument("--k", type=int, default=8)
+    b.add_argument("--k", type=int, default=16)   # 2026-12-17 d (the owner): K = 16 x 500 shots
     b.add_argument("--seed", type=int, default=20261217)
     b.add_argument("--edges", default=None)
     b.add_argument("--drop-top", type=float, default=0.25)
     b.add_argument("--chains-from", default=None)
     b.add_argument("--beside-list", action="append")
-    b.add_argument("--shots", type=int, default=1000)
+    b.add_argument("--shots", type=int, default=500)
     b.add_argument("--max-seconds", type=float, default=120)
     c = sub.add_parser("check")
     c.add_argument("out")

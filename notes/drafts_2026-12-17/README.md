@@ -5,7 +5,7 @@ and its tool `gpu/twirl_arrow.py` (new; `gpu/arrow_night.py` unchanged). Nothing
 
 | file | what it is |
 |---|---|
-| `try_build.txt` | (2026-12-17, the arrow night's chains) build and check on the 2026-12-14 fez record: 64 circuits x 1 000 shots, 19.8 s by the formula (model 22.6 s); 64 / 64 PASS; the twirled circuits are 72 dt shorter; beside: the 2026-12-14 list names bonds 113-114 and 113-119 (reason e) on B |
+| `try_build.txt` | (2026-12-17 d, K = 16 x 500 shots, the arrow night's chains) build and check on the 2026-12-14 fez record: 128 circuits x 500 shots, 19.8 s by the formula (model 24.9 s); 128 / 128 PASS; the twirled circuits are 72 dt shorter; beside: the 2026-12-14 list names bonds 113-114 and 113-119 (reason e) on B |
 | `fake_scores.txt` | made-up counts (never a result) reaching every word: SHRINKS TO NEAR 0, SHRINKS NOT TO 0, DOES NOT SHRINK, NOT READ |
 | `planted_fault.txt` | the image after the CZ made wrong on purpose: the check fails every twirled circuit (ideal return and same operation), 8 of 16 PASS |
 | `run_twirl_arrow.sh` | the twirl run script draft, form B since 2026-12-17 b (readout job first, second fetch, no main job unless the readout job was collected) |
