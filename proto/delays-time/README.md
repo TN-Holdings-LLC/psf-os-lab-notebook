@@ -106,3 +106,12 @@ Pass conditions:
   translation moves or drops one, the item stops and that is reported.
 - psf-os 0.4.1's column is reported as it comes; it has no condition.
 If D1, D2 or D3 fails, the item stops there and the failure is reported, not fixed afterwards.
+
+### Result (run after the conditions above were committed)
+
+`compare_demon_2026-12-16c.txt`: **D1, D2 and D3 PASS** in all five cases. V0 is the very circuit
+`demon_night.logical` builds (operations and qubits in order). What psf-os 0.4.1 gives for the same circuits:
+V1 holds 2 dt (8 ns) in the job file instead of 500 dt (2 us); V2 and V3 pass the 100 us limit unseen and are priced
+0 s (the prototype: V2 130 us under "all", V3 120 us under both, refused); V4's 1 us inside the block becomes 1 dt and
+psf-os's grid check refuses it only because 1 is below min_length 2. Under "max" V2 is 70 us and is not refused; the
+rule decides it.
