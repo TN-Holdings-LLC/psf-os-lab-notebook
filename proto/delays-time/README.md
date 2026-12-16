@@ -115,3 +115,25 @@ V1 holds 2 dt (8 ns) in the job file instead of 500 dt (2 us); V2 and V3 pass th
 0 s (the prototype: V2 130 us under "all", V3 120 us under both, refused); V4's 1 us inside the block becomes 1 dt and
 psf-os's grid check refuses it only because 1 is below min_length 2. Under "max" V2 is 70 us and is not refused; the
 rule decides it.
+
+## 4. The charge formula as the rule (2026-12-16c): pass conditions, written before the comparison
+
+Home's instruction of 2026-12-16c, item 2, against the owner's decision 2 of 2026-12-14 ("the rule is the charge
+formula, 2.6 + 0.000269 x circuits x shots"; `qpu_seconds_model` stays beside). Tool: `refusal_edges.py` (new), on the
+126 recorded jobs of section 2 (`compare_records_2026-12-16.json`, read only).
+
+The limit a job was built against (`max_seconds`) is not written in the manifests; the builders' defaults are 60 s
+(`psf_os.job.assemble`, `feedforward`, `grid3d`), 120 s (`gpu/hyp_common.assemble`) and 160 s (`psf_os.entrance`).
+So the edges are listed at each of 60, 120 and 160 s.
+
+Expected before looking: model - formula = 0.4 + 0.036 x circuits + 1e-6 x circuits x shots (the delays' term is the
+same in both), which is above 0 for every job; so with the formula as the rule **no job is refused that the model let
+through**, and a job can only move from refused to let through.
+
+Pass conditions:
+- **E1** for every one of the 126 jobs, model - formula equals 0.4 + 0.036 x circuits + 1e-6 x circuits x shots within
+  1e-9 s (the reason for every change is then the formula itself);
+- **E2** no job with formula > its model;
+- listed, no condition: per limit, the jobs with formula <= limit < model (would be let through only under the formula),
+  and the jobs with formula <= limit < charged (the formula lets through a job whose charged seconds were over the limit).
+If E1 or E2 fails, the item stops and that is reported.
