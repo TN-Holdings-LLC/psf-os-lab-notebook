@@ -235,7 +235,8 @@ fez list and does not run if that scan did not).
 | Figure 8 | Question 2: interior mean against n, A and B, the blocks marked (added 2026-12-16) | `size/score.json` |
 | Figure 9 | Does avoiding pay: m per chain with 2 SE bars, G and W (added 2026-12-16) | `pays/score.json` |
 
-Figures are made by `make_figures.py` (matplotlib, from the records only; added 2026-12-16).
+Figures are made by `make_figures.py` (matplotlib, from the records only; added 2026-12-16); tables 7 to 10 by
+`make_tables.py` into `tables.md` (2026-12-17). Both give the same files when run twice.
 
 ## References (bibliographic form; each checked to exist and to say what is quoted, 2026-12-10)
 
