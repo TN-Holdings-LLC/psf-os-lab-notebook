@@ -7,7 +7,8 @@ A, without one, is `wall_night_A.md` beside this file; the owner chooses one). T
 08:08 CET. **Not declared:** the date and the commit are left blank ([DATE], [COMMIT]) for home. The owner's decisions written in:
 2026-12-07 (depth 3 first), 2026-12-08 (the chain is 84..95), 2026-12-10 13:55 CET (plan F: the first group of new
 declarations moves to psf-os 0.4.1 and qiskit 2.6.x). Tool: `gpu/wall_night.py` (with `gpu/hyp_common.py`),
-unchanged since 2026-12-08. **Versions: psf-os 0.4.1 (e617126; the release 5343b0f differs only in .zenodo.json,
+unchanged since 2026-12-08 but for one addition on 2026-12-17: score also writes `score_exact.json` beside `score.json`
+(the owner's decision 3 of 2026-12-16; the circuits, answers and words are unchanged). **Versions: psf-os 0.4.1 (e617126; the release 5343b0f differs only in .zenodo.json,
 CHANGELOG and CITATION), psf-verify 0.1.0, qiskit 2.6.x.** The small readout job is `gpu/readout_pre.py`, the tool
 of avoid-pays (declared 12c7e902), unchanged. Device: ibm_fez. Declared at [COMMIT]. The record is
 physics only: "with this circuit, this number".
