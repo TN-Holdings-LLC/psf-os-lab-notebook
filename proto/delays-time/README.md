@@ -171,3 +171,18 @@ Fixed before computing:
   between "formula + margin" and "formula" alone.
 - **F1** check: every priced job has formula + margin >= charged (by construction; a failure means the computation is
   wrong and stops the item).
+
+### Result (run after the conditions above were committed; `margin_2026-12-17.txt`, `.json`)
+
+- 126 jobs: priced 122, unpriced 4 (`ipe-branch-cost-night-2026-11-22` +55.44 s with 4 644 000 dt of delays unpriced;
+  `timing-night-2026-11-18` tmA +3.13 s and tmB +2.59 s; `parallel-night-2026-11-18` +0.96 s).
+- Largest charged - formula over the priced jobs: **+10.15 s** (`lc3d-2026-11-09`, ibm_marrakesh, 148 x 4 000); then
+  +8.15 s (`os3d-heisE-2026-11-08`, marrakesh), +3.15 s (kingston), +1.82 s and +1.82 s (the balanced nights).
+  **Margin proposed: 11 s. F1 PASS.**
+- With formula + 11 s as the limit's test: at 60 s, 10 recorded jobs would be refused that the formula alone lets
+  through (7 of them the model lets through too); among them four Ohm ruler nights charged 48 or 49 s. At 120 s
+  nothing changes; at 160 s one (`utility-depth-2026-11-11`, charged 146 s, formula + 11 = 161.01).
+- Beside (after the computation, by the device name in each manifest; `margin_by_device_2026-12-17.txt`): the largest
+  excess is +1.34 s on ibm_fez (39 priced jobs), +3.15 s on ibm_kingston (14), +10.15 s on ibm_marrakesh (64). The
+  11 s comes from marrakesh's 148-circuit jobs; the coming nights are on ibm_fez. Whether the margin is one number for
+  every device or per device is the owner's choice.
