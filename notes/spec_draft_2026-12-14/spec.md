@@ -27,6 +27,11 @@ classical bits; a **conditional** is a block of operations run only when classic
      Steps 3 and 4 need the record's dt; without it the delays (already in dt) are recorded in dt only, neither
      limited nor priced.
   4. The delays are priced: the job's seconds include shots x (the sum over circuits of each circuit's delay in s).
+- **Known gap (the owner's decision 1 of 2026-12-14; written in 2026-12-16):** delays inside conditional blocks are
+  not rewritten in dt, not held to the limit, not priced, and checked against the grid only inside if_else blocks and
+  only when already in dt; qiskit's QPY then keeps such a delay's number and drops its unit. A later small psf-os
+  version counts them (prototype: the notebook's `proto/delays-time/`, both counting rules "max" and "all" kept for
+  the owner).
 - **Ties:** none (every test is a comparison of integers, or of one number with the limit).
 - **Refusals:** a delay in a unit of time when the record has no dt; a delay that is not a whole number of dt; a delay
   off the grid (the first one is named); a circuit over the limit (the longest is named). Every refusal happens before
@@ -45,7 +50,12 @@ classical bits; a **conditional** is a block of operations run only when classic
   delay in dt, the number of CZ layers and the R3 result; in all: the same summed or ranged, and the seconds.
 - **Rule.**
   1. Every CZ is counted, inside conditionals too, as if every branch ran. A circuit holding a conditional has its
-     count marked "upper bound (every branch counted)".
+     count marked "upper bound (every branch counted)". **The CZ are counted as written in the circuit as sent**, not
+     the least number another circuit for the same operation would need (written in 2026-12-16; proposal, item 13).
+     Proposal, beside only: the least CZ of a two-qubit block can be given next to it by KAK (Qiskit's Weyl
+     decomposition, `TwoQubitBasisDecomposer(CZGate()).num_basis_gates`): two CZ in a row need 0, rzz(pi/2) as
+     compiled is written with 2 and needs 1, the TFIM step's rzz(0.5) is written with 2 and needs 2
+     (the notebook's `proto/spec-p3/`).
   2. The most CZ on one qubit = the largest, over qubits, of the number of counted CZ that touch it.
   3. Seconds = 2.6 + 2.69e-4 x circuits x shots, plus shots x the sum of the circuits' delays in seconds.
   4. With r: the whole circuit's retention r^(2 N_cz) and one qubit's retention r^(the most CZ on one qubit), each at
@@ -81,6 +91,11 @@ classical bits; a **conditional** is a block of operations run only when classic
   4. A circuit with a conditional is not in the form. It is "outside the form" (never a failure) unless a problem of
      step 3 is found in the operations outside its conditionals, which is a FAIL.
 - **Ties:** none; the placement is fixed by the walk.
+- **One avoid list per job (the owner's decision 3 of 2026-12-14; written in 2026-12-16):** `psf-os cost --avoid`
+  holds every circuit of the job to the one list, whatever reason put an edge on it. A job that crosses listed edges on
+  purpose in some circuits (the avoid-pays W arm) fails there (3 circuits on 2026-12-14). A per-circuit list comes
+  later (prototype: each circuit against its own record's `listed`; on 2026-12-14 no circuit fails, and a CZ planted
+  on a G chain's listed edge does; the notebook's `proto/spec-p3/`).
 - **Refusals:** none in `check` itself; `psf-os cost` exits 1 when any circuit fails.
 - **Reference implementation:** `psf_os/layers.py` (`from_circuit`, `check`, `to_circuit`, `same_wires`,
   `avoid_pairs`).
@@ -110,6 +125,14 @@ R4 runs after a device job: its inputs are counts. It writes the list that R3 re
      its readout1 readings of (1 - <Z>) / 2. A qubit is low when the smaller of the two (the one present, if only
      one was measured) is below 0.90; every scored edge touching a low qubit is avoided for (e). (e) was written after
      data were seen: for placing only.
+  5. **Count keys (the owner's decision 4 of 2026-12-14; written in 2026-12-16):** a key is read with its spaces
+     removed, its rightmost character being classical bit 0. With one classical register (every record so far) that
+     is the whole rule. **Proposal for two or more registers (item 10; the owner chooses):** the same, over the
+     circuit's classical bits in order (`qc.clbits`), which is how `join_data().get_counts()` writes keys ("1001" for
+     a[0] = 1, a[1] = 0, b[0] = 0, b[1] = 1) and how the older spaced form ("10 01", the last register first) reads
+     once its spaces are removed. The other reading, the spaced words taken left to right as the registers in order,
+     gives a's bits to b and is not used.
+  6. The count of (b) rounds halves to even (decision 4, as now): 0.25 x 170 = 42.5 gives 42; 0.25 x 174 = 43.5 gives 44.
 - **Ties:** (b) ranks by d (4 decimals) from the largest, ties broken by the edge's qubit numbers (smaller first).
 - **Refusals:** none in the rules; the tools stop on missing files.
 - **Reference implementation:** the notebook's `gpu/edge_scan.py` (`cmd_score`), `gpu/split1014.py` (`_z`),
@@ -136,6 +159,11 @@ R4 runs after a device job: its inputs are counts. It writes the list that R3 re
   5. Both checked: the noiseless distribution of the classical bits is the same as before (to 1e-9), else not built;
      on the device the compiled CZ count must not change, and the compiled circuit must keep the parking
      (`check_parked`).
+- **Two kinds of stop (proposal, item 11; written in 2026-12-16):** psf-os tells "over the bound" (left unparked) from
+  "cannot take this circuit" by the words of one ValueError. Proposed: two types, `BoundExceeded` and `Unsupported`,
+  both ValueError so that callers that catch ValueError keep working (the notebook's `proto/spec-p3/p3.py`). Beside:
+  a matrix product state simulation gives the same branches up to 14 qubits and runs on chains of 30
+  (`proto/r5-mps/`), which would move the bound from qubits to branches.
 - **Ties:** the likely rule parks only above 0.5 (0.5 itself is not parked).
 - **Refusals:** a changed distribution; a compiled circuit that did not keep the parking; a changed compiled CZ count.
   Above the simulation's bounds (14 active qubits, 2^20 branch-amplitudes held at once) the circuit is left unparked

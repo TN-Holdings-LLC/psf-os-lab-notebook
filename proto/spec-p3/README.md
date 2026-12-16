@@ -30,3 +30,18 @@ belong and the proposals marked as proposals; new test vectors go in `vectors_p3
   pi/2 ... (whatever KAK says; printed beside), and 3 for a random two-qubit unitary.
 - **P14** `where` never returns an absolute path (tests).
 If a condition fails, that item stops and is reported; the others go on.
+
+## Result (run after the conditions above were committed; `out_2026-12-16.txt`)
+
+All six PASS. P9: 174 edges give 44, 170 give 42. P10: `join_data` writes "1001" for a[0] = 1, a[1] = 0, b[0] = 0,
+b[1] = 1; the proposed rule reads it and the spaced form "10 01" right, the other reading gives a's bits to b.
+P11: 15 qubits and 128 branches on 14 qubits raise `BoundExceeded`, a measurement inside a conditional `Unsupported`.
+P12: `psf-os cost --avoid` on the avoid-pays job exits 1 with FAIL on the three W mirrors (40-41, 145-146, 5-6); each
+circuit against its own record's `listed`: no FAIL of 18; a CZ planted on G0's listed edge 0-1: FAIL. P13: two CZ in a
+row least 0; one CZ 1; rzz(pi/2) as compiled written 2, least 1; the TFIM step's rzz(0.5) written 2, least 2; a random
+unitary 3 (the README's line for rzz said "2 ... whatever KAK says": KAK says 1 at pi/2). P14: as wanted.
+
+The spec draft (`notes/spec_draft_2026-12-14/spec.md`, a draft note) now carries the owner's decisions 1, 3 and 4 of
+2026-12-14 where they apply, and items 10, 11, 12 and 13 marked as proposals. Decision 2 (the charge formula) was
+already its R2 rule 3. Decisions for the owner: item 10's rule; whether R2 shows the least CZ beside; item 11's two
+types; the per-circuit avoid list (item 12) in a later psf-os.
