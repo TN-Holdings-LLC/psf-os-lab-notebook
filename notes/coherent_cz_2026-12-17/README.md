@@ -37,3 +37,25 @@ D goes from -0.077 to -0.001 (error about 0.015) and both returns go to about 0.
 - **C4** the device rows: the record `results/arrow-night-2026-12-09/arrow/score.json` gives the reference's six D
   values within 0.0006 (they are rounded to three places).
 If no reading meets C1, that is the result and it is reported as it is; no fourth reading is added afterwards.
+
+## Result (run after the conditions above were committed; `out_2026-12-16.txt`, `out_2026-12-16.json`)
+
+- The simulator gives qiskit's Statevector again (largest difference 3.1e-15); without error D is 0 (below 2e-15).
+  CZ per circuit: 44, 88, 176 at s = 1, 2, 4, the same in F and B.
+- **C1: the reading "both" (rz(eps) on both qubits right after every CZ) meets all nine numbers** (0.05: -0.0206,
+  -0.0775, -0.0193; -0.05: the same; 0.1: -0.0558, -0.1128, -0.0010). "first" gives D = 0 at every s; "second"
+  gives about a third of the reference (0.05, s = 2: -0.0291). Both fail C1.
+- **C2 PASS**: at 0.1, s = 2, F 0.274 and B 0.386 (s = 1: 0.684, 0.740; s = 4: 0.042, 0.043).
+- **C3 FAIL** as written: twirled, at 0.05 s = 2, D is -0.0050 with SE 0.0015 over the 200 twirls, so not within
+  2 SE of 0; at 0.1 s = 2 the returns are F 0.773 and B 0.784 (met). The twirl takes D from -0.0775 to -0.0050, about
+  a fifteenth; the reference's "-0.001 (error about 0.015)" covers -0.0050, but the condition fixed here was 2 SE of
+  this computation's own spread. Not changed afterwards. Beside: a twirled Z turn acts as a random Z flip with
+  probability sin^2(eps / 2) on each qubit after each CZ; whether such a random error alone can leave a small D is
+  not computed here (guess, not measured).
+- **C4 PASS**: the record gives the reference's device rows (A -0.030, -0.09875, -0.0845; B -0.06975, -0.199, -0.148;
+  -0.0845 is written -0.085 in the reference).
+
+What this does and does not say: the reference's numbers come out of question 3's own circuits with a fixed Z turn on
+both qubits of every CZ, and twirling removes most of that D. It does not say the device has such a turn; it is one
+candidate, as the reference itself says (s = 4's size does not fit: the model gives -0.019 and -0.001, the device
+-0.085 and -0.148).
