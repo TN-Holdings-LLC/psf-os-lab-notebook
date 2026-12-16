@@ -1,0 +1,14 @@
+psf-os 0.4.1, qiskit 2.6.2
+
+M1 psf-os's R5 tests: 27 passed in 30.44s; _simulate calls 189, compared 185, raised (above psf-os's bounds, not compared) 4; mismatches 0 []; seconds state vector 0.44, MPS 0.43 (31.6 s in all): PASS
+M2 the spec's vectors with footprint's deciding functions on the MPS simulation: exit 0; vectors: 31 of 31 agree: PASS
+    PASS  R5  q0 in |1> in every branch while q1 is read: parked (X before the wait, X after): spec [[0]], reference [[0]]
+    PASS  R5  q0 with P(|1>) 0.7: not parked by the |1>-in-every-branch rule: spec [], reference []
+    PASS  R5  q0 with P(|1>) 0.7: parked by the likely-value rule (threshold 0.5): spec [[0]], reference [[0]]
+M3 200 made-up circuits on 2 to 14 qubits (seed 1217; 42 with 12 or more): compared 200, above psf-os's bounds (not compared) 0; problems 0 []: PASS
+M4 chain of 14: 4 final branches, total probability 1.000000000000, largest bond 16, 0.05 s; waits 1, always-rule qubits [[]], likely-rule [[0, 2, 4, 6, 10, 12]]; against _simulate: same (0.1 s)
+M4 chain of 20: 4 final branches, total probability 1.000000000000, largest bond 16, 0.08 s; waits 1, always-rule qubits [[]], likely-rule [[0, 2, 4, 6, 8, 12, 14, 16, 18]]
+M4 chain of 24: 4 final branches, total probability 1.000000000000, largest bond 16, 0.11 s; waits 1, always-rule qubits [[]], likely-rule [[0, 2, 4, 6, 8, 10, 14, 16, 18, 20, 22]]
+M4 chain of 30: 4 final branches, total probability 1.000000000000, largest bond 16, 0.14 s; waits 1, always-rule qubits [[]], likely-rule [[0, 2, 4, 6, 8, 10, 12, 14, 18, 20, 22, 24, 26, 28]]
+    beside: psf-os's _simulate on the chain of 20: 20 active qubits: above 14
+M1 to M4: PASS
