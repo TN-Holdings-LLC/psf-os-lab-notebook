@@ -153,3 +153,21 @@ formula as the rule no recorded job would be refused that the model let through.
   seconds; the model above it). The largest gaps after the ipe job are the 148-circuit jobs of 2026-11-08/09 on
   ibm_marrakesh and ibm_kingston (formula 161.85 s, charged 165 to 172 s). As a limit the formula leaves no margin;
   whether the rule needs one is the owner's choice.
+
+## 5. The margin for the limit (2026-12-17): conditions, written before the computation
+
+Home's instruction of 2026-12-16e, item 1, after the owner's decision 2 (2026-12-16 03:27 CET): the estimate stays
+the formula; the limit adds the largest amount by which a recorded job's charged seconds exceeded the formula. Tool:
+`margin.py` (new), on the 126 jobs of `compare_records_2026-12-16.json` (read only).
+
+Fixed before computing:
+- Two groups. **Priced**: the record has a dt, or the job holds no delay (the formula, with psf-os's delays' term,
+  covers everything the job holds). **Unpriced**: the record has no dt and the job holds delays (psf-os before 0.3.2
+  neither limited nor priced them; `ipe-branch-cost-night-2026-11-22` is one). They are counted apart; the margin comes
+  from the priced group only.
+- The margin proposed: the largest (charged - formula) over the priced group, rounded up to the next whole second.
+- Listed: the five largest (charged - formula) in each group, with circuits, shots, charged, formula; and, at limits
+  60, 120 and 160 s, the jobs whose verdict differs between "formula + margin <= limit" and "model <= limit", and
+  between "formula + margin" and "formula" alone.
+- **F1** check: every priced job has formula + margin >= charged (by construction; a failure means the computation is
+  wrong and stops the item).
