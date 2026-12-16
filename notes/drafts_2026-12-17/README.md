@@ -11,3 +11,7 @@ and its tool `gpu/twirl_arrow.py` (new; `gpu/arrow_night.py` unchanged). Nothing
 | `run_twirl_arrow.sh` | the run script draft, in the form of the wall's (the declaring commit and versions checked, the queue, a stop before sending, the notebook put back) |
 | `dry_run_script.txt` | the run script run dry on the 2026-12-14 fez fetch_in (stops before sending) |
 | `procedure_dry_twirl.txt` | rule 6 (2026-12-17): the twirl draft's device procedure word for word on the 2026-12-14 fetch_in: PASS 4, FAIL 0, SKIPPED 3 |
+| `try_build_qubit_first.txt` | (2026-12-17) the G and Q main job on the 2026-12-14 first fetch's record: 18 / 18 PASS, 22.0 s |
+| `procedure_dry_qubit_first.txt` | rule 6 (2026-12-17) for the G and Q draft in form B: PASS 7, FAIL 0, SKIPPED 6 (no --put needed; why in its first line) |
+| `run_qubit_first.sh` | the G and Q run script draft, in the form of the wall's B (readout job first, second fetch, no main job unless the readout job was collected) |
+| `dry_run_qubit_first.txt` | that script run dry (both jobs built and checked, stops before sending) |

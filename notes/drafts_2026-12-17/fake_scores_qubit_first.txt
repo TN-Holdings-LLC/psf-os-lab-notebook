@@ -4,3 +4,19 @@
   D = m(Q) - m(G) = 0.9205 - 0.9699 = -0.0495 (SE 0.0009): G KEEPS MORE
 ## made-up counts (never a result): fake --q-loss -0.05
   D = m(Q) - m(G) = 1.0000 - 0.9699 = +0.0301 (SE 0.0005): Q KEEPS MORE
+## made-up readout job (never a result) and made-up main counts: score with --readout
+qubit_first score: interior qubits' return on the mirror, Q against G (2 SE)
+  G0 50..: m 0.9704 (0.0008), P(all 0) 0.7025
+  G1 64..: m 0.9693 (0.0009), P(all 0) 0.6885
+  G2 97..: m 0.9701 (0.0009), P(all 0) 0.6970
+  Q0 0..: m 0.9695 (0.0009), P(all 0) 0.6935
+  Q1 12..: m 0.9710 (0.0008), P(all 0) 0.7003
+  Q2 16..: m 0.9702 (0.0009), P(all 0) 0.6933
+  D = m(Q) - m(G) = 0.9702 - 0.9699 = +0.0003 (SE 0.0007): NO DIFFERENCE SEEN
+  beside, no word: each chain's readout shares from the small readout job (P(0 | |0>), P(1 | |1>))
+    G0: below 0.90 on the chain: none
+    G1: below 0.90 on the chain: none
+    G2: below 0.90 on the chain: none
+    Q0: below 0.90 on the chain: none
+    Q1: below 0.90 on the chain: none
+    Q2: below 0.90 on the chain: none

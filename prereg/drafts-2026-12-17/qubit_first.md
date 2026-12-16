@@ -1,7 +1,8 @@
 # DRAFT (not declared): does avoiding only the qubits low over several nights keep as much as avoiding the listed edges? (G against Q), ibm_fez
 
-Workplace Claude, 2026-12-16; author The Architect. Home's instruction of 2026-12-16d, item 7. **Not declared**;
-[DATE] and [COMMIT] are left open, [OWNER] marks the open choices. Tool: `gpu/qubit_first.py` (new; `gpu/avoid_pays.py`
+Workplace Claude, 2026-12-16; author The Architect. Home's instruction of 2026-12-16d, item 7; put in form B on
+2026-12-17 by home's instruction of 2026-12-16e, item 3, after the owner's decision 6 (2026-12-16 03:27 CET: run it
+after the twirl night; as in form B, the small readout job first). **Not declared**; [DATE] and [COMMIT] are left open. Tool: `gpu/qubit_first.py` (new; `gpu/avoid_pays.py`
 imported unchanged) and the list maker `proto/avoid-qubit-first/qubit_first.py`. psf-os 0.4.1, psf-verify 0.1.0,
 qiskit 2.6.x (plan F). The record is physics only: "with these chains, these numbers".
 
@@ -16,12 +17,15 @@ much as avoiding a long list of edges, and leave far more of the device usable. 
 
 ## The lists (made after data were seen: for placing circuits only, never a word)
 
-- **G**: the avoid-pays G arm's rule and list: `avoid_pays.g_chains` avoiding the edges of the night's own list (made
-  the same way as `results/avoid-pays-2026-12-14/avoid_edges_e.json`: reasons a, b, c, e; [OWNER] which scan and
-  readout job the list is made from on the night).
+- **G**: the avoid-pays G arm's rule and list: `avoid_pays.g_chains` avoiding the edges of
+  `results/avoid-pays-2026-12-14/avoid_edges_e.json` as recorded (reasons a, b, c, e; 61 edges). Both lists are fixed
+  before the night; neither is made from the night's own data.
 - **Q**: the same rule avoiding only the edges touching a qubit low in at least 2 of the nightly sets (2026-12-07 c,
   2026-12-12 c, 2026-12-14 e; `proto/avoid-qubit-first/q_list_2026-12-16.json`): qubits 49, 82, 148, 149; 8 edges.
-  [OWNER] whether the night's own readout set is added as a fourth set before the job.
+- **The small readout job (form B; beside only).** `gpu/readout_pre.py` (2 circuits on every working qubit) runs first;
+  its shares are printed beside each chain's mirror and are used for no word, no chain and no circuit. No main job
+  when the readout job did not run or was not collected; a second fetch reads the queue again before the main job,
+  which is built on the first fetch's record.
 - Three chains of 12 per arm; within an arm no qubit is shared; a qubit may be in a G chain and a Q chain.
 - On the 2026-12-14 fez record: G = the avoid-pays G chains (50.., 64.., 97..); Q = 0..11, 12-13-14-15-19-35-34-33-
   39-53-52-51, 16-23-22-21-36-41-42-43-44-45-37-25. The Q chains run through 4, 5 and 6 bonds of G's list and hold no
@@ -30,8 +34,10 @@ much as avoiding a long list of edges, and leave far more of the device usable. 
 ## Circuits
 
 The avoid-pays circuits: size_night's mirror (s = 2 symmetric Trotter steps of the transverse-field Ising chain, then
-the same steps backwards; noise free every qubit returns to |0>) on each chain, and each chain's readout pair. 18
-circuits x 4 000 shots: 2.6 + 0.000269 x 18 x 4 000 = 22.0 s (psf-os model 23.1 s).
+the same steps backwards; noise free every qubit returns to |0>) on each chain, and each chain's readout pair. The
+readout job: 2 circuits x 4 000 shots, 2.6 + 0.000269 x 2 x 4 000 = 4.8 s (psf-os model 5.2 s). The main job: 18
+circuits x 4 000 shots, 2.6 + 0.000269 x 18 x 4 000 = 22.0 s (psf-os model 23.1 s). Together 26.8 s; with the limit's
+margin (11 s per job by the workplace's rule of 2026-12-17) 15.8 s and 33.0 s.
 
 ## Check
 
@@ -58,18 +64,30 @@ named low without its edges listed) fails it (`planted_fault_qubit_first.txt`).
   chain runs through; the model's D.
 - Made-up counts (never a result) reach every word: `notes/drafts_2026-12-17/fake_scores_qubit_first.txt`.
 
-## Device procedure (draft)
+## Device procedure
+
+The lines up to the small readout job's score are part 1; the second fetch reads the queue again before the main job
+(part 2). The main job is built on the first fetch's device record, the one the readout job ran on.
 
 ```
 python gpu/daily_fetch.py OUT/fetch_in
 DEV=ibm_fez
 python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
-# [OWNER] the night's list (scan and readout job) as on the avoid-pays night, then:
-python gpu/qubit_first.py build OUT/fetch_in/$DEV/dev OUT/qf --list OUT/avoid_edges_e.json --q-list proto/avoid-qubit-first/q_list_2026-12-16.json
+python gpu/readout_pre.py build OUT/fetch_in/$DEV/dev OUT/pre
+python gpu/readout_pre.py check OUT/pre OUT/fetch_in/$DEV/dev
+python -m psf_os submit --job OUT/pre/job ; python -m psf_os collect --job OUT/pre/job --wait-min 20
+python gpu/readout_pre.py score OUT/pre
+python gpu/daily_fetch.py OUT/fetch_in_main
+python gpu/ohm_ruler_dd.py queue OUT/fetch_in_main/queue.json $DEV --max-pending 3
+python gpu/qubit_first.py build OUT/fetch_in/$DEV/dev OUT/qf --list results/avoid-pays-2026-12-14/avoid_edges_e.json --q-list proto/avoid-qubit-first/q_list_2026-12-16.json
 python gpu/qubit_first.py check OUT/qf OUT/fetch_in/$DEV/dev
 python -m psf_os submit --job OUT/qf/job ; python -m psf_os collect --job OUT/qf/job --wait-min 20
-python gpu/qubit_first.py score OUT/qf
+python gpu/qubit_first.py score OUT/qf --readout OUT/pre/readout.json
 ```
+
+No run of either job when ibm_fez shows 4 or more pending jobs at its fetch (at most 3: run). No main job when the small
+readout job did not run or was not collected. Run script draft: `notes/drafts_2026-12-17/run_qubit_first.sh`. Rule 6:
+`notes/drafts_2026-12-17/procedure_dry_qubit_first.txt`. Score also writes `score_exact.json` (the owner's decision 3).
 
 ## Limits
 

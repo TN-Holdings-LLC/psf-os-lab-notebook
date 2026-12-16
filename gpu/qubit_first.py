@@ -13,7 +13,9 @@ backwards) on a chain of n qubits, and its readout pair.
 
   build  DEV OUT --list AVOID_E.json --q-list Q.json [--reasons a,b,c,e] [--n 12] [--steps 2] [--per-arm 3] [--shots 4000]
   check  OUT DEV     the avoid-pays checks; no G CZ on a G-listed edge; no Q chain holds a Q-low qubit
-  score  OUT         D = m(Q) - m(G): Q KEEPS MORE / G KEEPS MORE / NO DIFFERENCE SEEN (2 SE)
+  score  OUT [--readout PRE/readout.json]   D = m(Q) - m(G): Q KEEPS MORE / G KEEPS MORE / NO DIFFERENCE SEEN (2 SE);
+         with --readout (form B, 2026-12-17), each chain's qubits' shares from the small readout job are printed beside
+         (no word, no chain); score_exact.json is written beside score.json (the owner's decision 3 of 2026-12-16)
   fake   OUT [--seed N] [--q-loss X]   made-up counts (never a result)
 """
 import argparse
@@ -128,8 +130,24 @@ def cmd_score(a):
     se = (arm["G"][1] ** 2 + arm["Q"][1] ** 2) ** 0.5
     w = "Q KEEPS MORE" if d > 2 * se else "G KEEPS MORE" if d < -2 * se else "NO DIFFERENCE SEEN"
     lines.append(f"  D = m(Q) - m(G) = {arm['Q'][0]:.4f} - {arm['G'][0]:.4f} = {d:+.4f} (SE {se:.4f}): {w}")
-    json.dump(dict(chains=per, G=arm["G"], Q=arm["Q"], D=d, se=se, word=w),
+    beside = {}
+    if a.readout:
+        q = json.load(open(a.readout))["qubits"]
+        lines.append("  beside, no word: each chain's readout shares from the small readout job (P(0 | |0>), P(1 | |1>))")
+        for nm, r in sorted(recs.items()):
+            if r["role"] != "mirror":
+                continue
+            key = f"{r['arm']}{r['index']}"
+            beside[key] = {str(i): q.get(str(i)) for i in r["chain"]}
+            low = [i for i in r["chain"] if q.get(str(i)) and min(q[str(i)]["p0_given_0"], q[str(i)]["p1_given_1"]) < 0.90]
+            lines.append(f"    {key}: below 0.90 on the chain: {low or 'none'}")
+    json.dump(dict(chains=per, G=arm["G"], Q=arm["Q"], D=d, se=se, word=w, beside_readout=beside or None),
               open(os.path.join(a.out, "score.json"), "w"), indent=1)
+    json.dump(dict(rule="Q KEEPS MORE when D > 2 x se, G KEEPS MORE when D < -2 x se, else NO DIFFERENCE SEEN; D = "
+                        "m(Q) - m(G), m(arm) the mean of its chains' m, se the arms' SEs in quadrature",
+                   D=d, se=se, two_se=2 * se, word=w, m=dict(G=arm["G"], Q=arm["Q"]),
+                   chains={k: dict(m=v["m"], se=v["se"]) for k, v in per.items()}),
+              open(os.path.join(a.out, "score_exact.json"), "w"), indent=1)
     open(os.path.join(a.out, "score.txt"), "w").write("\n".join(lines) + "\n")
     print("\n".join(lines))
     return 0
@@ -168,6 +186,7 @@ def main():
     c.add_argument("dev")
     s = sub.add_parser("score")
     s.add_argument("out")
+    s.add_argument("--readout", default=None)
     k = sub.add_parser("fake")
     k.add_argument("out")
     k.add_argument("--seed", type=int, default=20261217)
