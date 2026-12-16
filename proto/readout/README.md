@@ -26,3 +26,21 @@ skips them without being told).
 - **R5** nothing the prototype writes holds an absolute path; tests: a readout folder without its readout1 circuit
   stops with an error; the threshold is a parameter (0.95 gives more low qubits than 0.90 on the same job).
 If R1, R2, R3 or R5 fails, the item stops and that is reported.
+
+## Result (run after the conditions above were committed; `compare_avoid_pays_2026-12-16.txt`)
+
+- **R1 PASS**: the six low qubits; 155 qubits judged; every share equals `pre/readout.json` (largest difference 1.1e-16).
+- **R2 PASS**: the 61 edges, their reasons and `low_qubits_e`, every edge entry and `readout_low` equal the recorded
+  list. Two path fields differ: `readout` (recorded `OUT/pre`, here the notebook path of the recorded job) and
+  `source` (recorded: a path outside the notebook, copied from the input list by `tools/avoid_edges_e.py`; here
+  `OUT/edges`). This is item 14's point: the prototype writes no machine's path.
+- **R3 PASS**: `g_chains` with the prototype's list gives the recorded G0, G1, G2.
+- **R4 PASS**: with the low qubits marked failed and reasons a, b, c only, the three chains hold none of the six; on
+  this night they are the recorded G chains (beside: none of the six low qubits lay on a G chain's path anyway).
+- **R5 PASS**: no absolute path in what the prototype writes; 4 tests pass (`tests_2026-12-16.txt`: a readout folder
+  without readout1 stops; 0.95 gives more low qubits than 0.90; paths; the device record is not changed).
+- (b) the records: no tool changed, so `reproduce.py` (114 of 114 SAME today, `proto/score-exact/reproduce_2026-12-16.txt`)
+  stands for this item too.
+
+Decision for the owner: whether psf-os takes a `readout` step, and whether placement takes the low qubits out by
+marking them failed (R4's form) or by the list's reason e (today's form).

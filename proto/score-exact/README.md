@@ -34,8 +34,8 @@ If X1, X2, X4 or X5 fails, or X3 finds an unexplained change, the item stops and
 ## Result (run after the conditions above were committed)
 
 - **X1, X2, X3 PASS** on the three nights (`compare_nights_2026-12-16.txt`): every rounded field, word and the order
-  equal the recorded `score.json`; no edge's word differs when given again from the rounded d and SE on these
-  three nights (so the gap has not changed a recorded word); ranked by `d_exact`, 12, 2 and 2 rows move, every move
+  equal the recorded `score.json`; no edge on these three nights sits so near the 2 SE line that the word given
+  again from the rounded d and SE differs (the gap is real, X5, but no recorded word falls into it); ranked by `d_exact`, 12, 2 and 2 rows move, every move
   between rows with equal rounded d; the top quarter (43, 42 and 43 edges) does not change on any night.
 - **X4 PASS**: `reproduce.py` 114 of 114 SAME (`reproduce_2026-12-16.txt`, 8 minutes here).
 - **X5 PASS**: 4 tests (`tests_2026-12-16.txt`): the edge at the 2 SE line gives FALLS WITH CZ again from

@@ -1,0 +1,14 @@
+R1 low qubits [25, 81, 83, 102, 113, 148] (recorded [25, 81, 83, 102, 113, 148]); 155 qubits judged; largest share difference against pre/readout.json 1.1e-16: PASS
+R2 61 edges (recorded 61); edges, reasons and low_qubits_e equal: True; every edge entry equal: True; readout_low equal: True; fields that differ: ['readout', 'source']: PASS
+    readout: recorded ['OUT/pre'] -> prototype ['results/avoid-pays-2026-12-14/pre']
+    source: recorded (a path outside the notebook) -> prototype OUT/edges
+R3 G chains with the prototype's list (a, b, c, e) equal the recorded G0, G1, G2: PASS
+    [50, 51, 52, 53, 54, 55, 59, 75, 74, 73, 79, 93]
+    [64, 65, 77, 85, 86, 87, 88, 89, 90, 91, 98, 111]
+    [97, 107, 108, 109, 118, 129, 130, 131, 132, 133, 134, 135]
+R4 with exclude (low qubits marked failed) and reasons a, b, c only: low qubits in the chains none: PASS; the same as the recorded G chains: True
+    [50, 51, 52, 53, 54, 55, 59, 75, 74, 73, 79, 93]
+    [64, 65, 77, 85, 86, 87, 88, 89, 90, 91, 98, 111]
+    [97, 107, 108, 109, 118, 129, 130, 131, 132, 133, 134, 135]
+R5 absolute or outside paths in the prototype's list: none: PASS (the tests are in test_readout.py)
+R1 to R5: PASS
