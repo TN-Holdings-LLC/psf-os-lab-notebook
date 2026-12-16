@@ -186,3 +186,23 @@ Fixed before computing:
   excess is +1.34 s on ibm_fez (39 priced jobs), +3.15 s on ibm_kingston (14), +10.15 s on ibm_marrakesh (64). The
   11 s comes from marrakesh's 148-circuit jobs; the coming nights are on ibm_fez. Whether the margin is one number for
   every device or per device is the owner's choice.
+
+## 6. Margins per device (2026-12-17 b): conditions, written before the computation
+
+Home's instruction of 2026-12-17, item 1, after the owner's decision 1 (2026-12-16 04:19 CET): the limit's margin is
+per device, fez 2 s, kingston 4 s, marrakesh 11 s, and 11 s for a device with no record. Tool: `margin_device.py`
+(new), which reads the records themselves (every `results/**/job` with charged seconds, its manifest's device name, dt
+and circuits), so that it can be run again after each night.
+
+Fixed before computing:
+- Per device, over its priced jobs (section 5's groups): margin = the largest (charged - formula), rounded up to the
+  next whole second, and never below 1 s. A device with no priced job takes the largest margin of all devices.
+- **H1**: on the records as of today the tool gives fez 2, kingston 4, marrakesh 11 (the owner's numbers), and 11 for
+  a device with no record.
+- **H2**: every priced job has formula + its device's margin >= charged.
+- Listed: at 60, 120 and 160 s, the jobs whose verdict under "formula + device margin <= limit" differs from the model
+  and from the formula alone (and from section 5's single 11 s).
+- The update after each night: run `margin_device.py --write proto/delays-time/margins.json`; if a device's margin
+  would rise, the tool says so and the new value is written beside the old one for the owner, never into a declared
+  night's run (a declaration names the margins file at its commit).
+If H1 or H2 fails, the item stops and that is reported.
