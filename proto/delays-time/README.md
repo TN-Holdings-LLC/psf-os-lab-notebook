@@ -81,3 +81,75 @@ python proto/delays-time/compare_delays.py --out proto/delays-time/compare_delay
 python proto/delays-time/compare_records.py --out proto/delays-time/compare_records_2026-12-16.txt --json proto/delays-time/compare_records_2026-12-16.json
 ```
 with psf-os 0.4.1 and psf-verify 0.1.0 importable (compare_records takes about 1.5 minutes here).
+
+## 3. Demon-shaped circuits (2026-12-16c): pass conditions, written before the comparison
+
+Home's instruction of 2026-12-16c, item 1: both counting rules (max, all) stay; circuits of the demon's form (feed-forward
+on a mid-circuit record, a wait inside the conditional) go through psf-os 0.4.1 and the prototype side by side. Tool:
+`compare_demon.py` (new). The circuits are `gpu/demon_night.logical` (theta = pi/2, phi = pi, FF arm, roles B, A, C =
+1, 2, 3 as the owner fixed on 2026-12-08), unchanged, with waits added, then `gpu/hyp_common.to_device` (the demon's
+own basis translation). Device record: the avoid-pays night's (ibm_fez, dt 4e-9 s, min_length 2 dt); 4 000 shots.
+
+| case | the wait added | expected from the prototype (max / all) |
+|---|---|---|
+| V0 | none (the demon as drafted) | no delay record; nothing over 100 us; nothing off the grid; delays priced 0 s |
+| V1 | if B = 1: x on A, then 2 us on A | 500 dt in the job file; 500 dt (2 us) / 500 dt; priced 0.008 s / 0.008 s |
+| V2 | if B = 1: x on A, 60 us on C; else: 70 us on C | 15 000 and 17 500 dt in the job file; 17 500 dt (70 us) / 32 500 dt (130 us); over 100 us: 0 / 1 |
+| V3 | if B = 1: x on A, then 30 000 dt on A | 30 000 dt (120 us) / same; over 100 us: 1 / 1; priced 0.48 s |
+| V4 | if B = 1: x on A, then 1 us on A; and 20 us on C on the top level before the controlled ry | 250 and 5 000 dt in the job file; 5 000 dt (20 us) / same; off grid 0 |
+
+Pass conditions:
+- **D1** V0: the prototype gives exactly what psf-os 0.4.1 gives in every column (job file, delay record, limit, grid,
+  price), under both rules.
+- **D2** V1 to V4: every number in the table above, exactly, under each rule (the job file read after QPY).
+- **D3** after `to_device` every added wait is still where it was put (inside the block, or on the top level); if the
+  translation moves or drops one, the item stops and that is reported.
+- psf-os 0.4.1's column is reported as it comes; it has no condition.
+If D1, D2 or D3 fails, the item stops there and the failure is reported, not fixed afterwards.
+
+### Result (run after the conditions above were committed)
+
+`compare_demon_2026-12-16c.txt`: **D1, D2 and D3 PASS** in all five cases. V0 is the very circuit
+`demon_night.logical` builds (operations and qubits in order). What psf-os 0.4.1 gives for the same circuits:
+V1 holds 2 dt (8 ns) in the job file instead of 500 dt (2 us); V2 and V3 pass the 100 us limit unseen and are priced
+0 s (the prototype: V2 130 us under "all", V3 120 us under both, refused); V4's 1 us inside the block becomes 1 dt and
+psf-os's grid check refuses it only because 1 is below min_length 2. Under "max" V2 is 70 us and is not refused; the
+rule decides it.
+
+## 4. The charge formula as the rule (2026-12-16c): pass conditions, written before the comparison
+
+Home's instruction of 2026-12-16c, item 2, against the owner's decision 2 of 2026-12-14 ("the rule is the charge
+formula, 2.6 + 0.000269 x circuits x shots"; `qpu_seconds_model` stays beside). Tool: `refusal_edges.py` (new), on the
+126 recorded jobs of section 2 (`compare_records_2026-12-16.json`, read only).
+
+The limit a job was built against (`max_seconds`) is not written in the manifests; the builders' defaults are 60 s
+(`psf_os.job.assemble`, `feedforward`, `grid3d`), 120 s (`gpu/hyp_common.assemble`) and 160 s (`psf_os.entrance`).
+So the edges are listed at each of 60, 120 and 160 s.
+
+Expected before looking: model - formula = 0.4 + 0.036 x circuits + 1e-6 x circuits x shots (the delays' term is the
+same in both), which is above 0 for every job; so with the formula as the rule **no job is refused that the model let
+through**, and a job can only move from refused to let through.
+
+Pass conditions:
+- **E1** for every one of the 126 jobs, model - formula equals 0.4 + 0.036 x circuits + 1e-6 x circuits x shots within
+  1e-9 s (the reason for every change is then the formula itself);
+- **E2** no job with formula > its model;
+- listed, no condition: per limit, the jobs with formula <= limit < model (would be let through only under the formula),
+  and the jobs with formula <= limit < charged (the formula lets through a job whose charged seconds were over the limit).
+If E1 or E2 fails, the item stops and that is reported.
+
+### Result (run after the conditions above were committed)
+
+`refusal_edges_2026-12-16c.txt`: **E1 and E2 PASS**. model - formula is 0.48 to 13.35 s over the 126 jobs, so with the
+formula as the rule no recorded job would be refused that the model let through.
+
+- At 60 s, three jobs would be let through only under the formula (`device-d5a-2026-10-28/job_A` 54.25 / 61.75,
+  charged 55; `ff-night2-2026-11-17/apps2` and `os3d-heisB-2026-11-08/fez` 58.55 / 61.03, charged 59). In all three the
+  charged seconds stayed under 60. (They ran, so they were built against a limit above 60 s; the limit is not recorded.)
+- At 120 s and 160 s nothing changes.
+- One job is let through at 60 s although charged 112 s: `ipe-branch-cost-night-2026-11-22`, under both rows; its
+  record has no dt, so its delays were not priced (section 2). Not a difference between the rows.
+- Beside: 53 of the 126 jobs were charged more than the formula (the formula sits near the middle of the charged
+  seconds; the model above it). The largest gaps after the ipe job are the 148-circuit jobs of 2026-11-08/09 on
+  ibm_marrakesh and ibm_kingston (formula 161.85 s, charged 165 to 172 s). As a limit the formula leaves no margin;
+  whether the rule needs one is the owner's choice.

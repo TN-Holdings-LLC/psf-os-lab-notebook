@@ -1,0 +1,19 @@
+== results/edge-scan-2026-12-07/edges
+  X1 rounded fields and order equal score.json: PASS
+  X2 word from d_exact, se_exact equals the recorded word: PASS
+     listed: edges whose word from the rounded d and SE differs: none
+  X3 rows that move when ranked by d_exact: 12; unexplained by equal rounded d: none (PASS)
+     top quarter (43 edges): changes none; rows with the cut's rounded d: ['131-132']
+== results/edge-repeat-K-2026-12-09/edges_kingston
+  X1 rounded fields and order equal score.json: PASS
+  X2 word from d_exact, se_exact equals the recorded word: PASS
+     listed: edges whose word from the rounded d and SE differs: none
+  X3 rows that move when ranked by d_exact: 2; unexplained by equal rounded d: none (PASS)
+     top quarter (42 edges): changes none; rows with the cut's rounded d: ['23-24']
+== results/edge-repeat-F-2026-12-12/edges
+  X1 rounded fields and order equal score.json: PASS
+  X2 word from d_exact, se_exact equals the recorded word: PASS
+     listed: edges whose word from the rounded d and SE differs: none
+  X3 rows that move when ranked by d_exact: 2; unexplained by equal rounded d: none (PASS)
+     top quarter (43 edges): changes none; rows with the cut's rounded d: ['44-45']
+X1 to X3 on the three nights: PASS

@@ -1,0 +1,14 @@
+psf-os 0.4.1, qiskit 2.6.2
+
+P9 (b) at share 0.25: 174 edges -> 44 (round(43.5) = 44), 170 edges -> 42 (round(42.5) = 42): PASS
+P10 two registers a(2), b(2): join_data key '1001'; the proposed rule (spaces removed, rightmost = clbit 0 over qc.clbits) gives {0: 1, 1: 0, 2: 0, 3: 1}, wanted {0: 1, 1: 0, 2: 0, 3: 1}; on the spaced form '10 01' it gives {0: 1, 1: 0, 2: 0, 3: 1}; the other reading (words left to right as qc.cregs) gives {0: 0, 1: 1, 2: 1, 3: 0}: PASS
+P11 15 qubits: BoundExceeded (15 active qubits: above 14); 14 qubits, 14 measurements: BoundExceeded (128 branches on 14 qubits: above the bound 1048576); measure inside if: Unsupported (a measurement inside a conditional block is not supported here); an ordinary circuit as psf-os: True: PASS
+P12 psf-os cost --avoid (one list for the job): exit 1, FAIL lines 4; per circuit with its own record's listed edges: FAIL on none of 18; a CZ planted on G0's listed edge [0, 1]: FAIL: PASS
+    psf-os cost: 9 circuit-65: CZ 88 on 11 edges, 52 CZ layers; 1875 dt; one qubit at most 16 CZ; layers FAIL (layer 0: CZ (40, 41) on an avoided edge)
+    psf-os cost: 12 circuit-73: CZ 88 on 11 edges, 52 CZ layers; 1915 dt; one qubit at most 16 CZ; layers FAIL (layer 2: CZ (145, 146) on an avoided edge)
+    psf-os cost: 15 circuit-81: CZ 88 on 11 edges, 52 CZ layers; 1875 dt; one qubit at most 16 CZ; layers FAIL (layer 4: CZ (5, 6) on an avoided edge)
+    psf-os cost: cost: 18 circuits; CZ 0..88 per circuit (528 in all) on 65 edges; length 415..1915 dt; one qubit at most 16 CZ; 18 x 4000 shots: 22.0 s by the formula, 22.0 s with the delays; edge layers: PASS 15, outside the form 0, FAIL 3
+P13 the CZ as written, and the least by KAK: two CZ in a row: written 2, least 0; one CZ: written 1, least 1; rzz(pi/2) as compiled: written 2, least 1; rzz(0.5) as compiled (the TFIM step): written 2, least 2; random unitary (seed 1217): written None, least 3: PASS
+P14 where(): 3 cases as wanted, none absolute: PASS
+
+P9 PASS; P10 PASS; P11 PASS; P12 PASS; P13 PASS; P14 PASS

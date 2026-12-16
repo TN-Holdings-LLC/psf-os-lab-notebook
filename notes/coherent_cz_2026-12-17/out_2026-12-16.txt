@@ -1,0 +1,32 @@
+qiskit 2.6.2; 12-qubit chain; CZ per circuit {1: 44, 2: 88, 4: 176} (F and B alike: True)
+simulator against qiskit Statevector, no error: largest difference 3.1e-15
+no error: D = s1 +4.44e-16, s2 -1.78e-15, s4 -8.88e-16
+
+C1: D = P_F - P_B with a Z turn eps on every CZ (no relaxation)
+  both   eps +0.05: D s1 -0.0206, s2 -0.0775, s4 -0.0193   reference (-0.021, -0.077, -0.019)  met
+  both   eps -0.05: D s1 -0.0206, s2 -0.0775, s4 -0.0193   reference (-0.021, -0.077, -0.019)  met
+  both   eps +0.10: D s1 -0.0558, s2 -0.1128, s4 -0.0010   reference (-0.056, -0.113, -0.001)  met
+  both: C1 PASS
+  first  eps +0.05: D s1 +0.0000, s2 -0.0000, s4 +0.0000   reference (-0.021, -0.077, -0.019)  not met
+  first  eps -0.05: D s1 +0.0000, s2 +0.0000, s4 +0.0000   reference (-0.021, -0.077, -0.019)  not met
+  first  eps +0.10: D s1 +0.0000, s2 +0.0000, s4 -0.0000   reference (-0.056, -0.113, -0.001)  not met
+  first: C1 FAIL
+  second eps +0.05: D s1 -0.0046, s2 -0.0291, s4 -0.0028   reference (-0.021, -0.077, -0.019)  not met
+  second eps -0.05: D s1 -0.0046, s2 -0.0291, s4 -0.0028   reference (-0.021, -0.077, -0.019)  not met
+  second eps +0.10: D s1 -0.0140, s2 -0.0508, s4 +0.0069   reference (-0.056, -0.113, -0.001)  not met
+  second: C1 FAIL
+
+readings that meet C1: ['both']
+C2 (both) eps 0.1: s1 F 0.684 B 0.740, s2 F 0.274 B 0.386, s4 F 0.042 B 0.043; reference F 0.27, B 0.39 (s = 2 assumed): PASS
+twirl check, eps 0: one twirled F s2 against the plain one: 0.0e+00
+  twirled (both) eps 0.05 s1: D -0.0005 (SE 0.0002), F 0.971, B 0.972
+  twirled (both) eps 0.05 s2: D -0.0050 (SE 0.0015), F 0.938, B 0.943
+  twirled (both) eps 0.05 s4: D +0.0013 (SE 0.0029), F 0.865, B 0.863
+  twirled (both) eps 0.10 s1: D -0.0015 (SE 0.0007), F 0.887, B 0.889
+  twirled (both) eps 0.10 s2: D -0.0106 (SE 0.0048), F 0.773, B 0.784
+  twirled (both) eps 0.10 s4: D -0.0139 (SE 0.0072), F 0.560, B 0.574
+C3 (both): twirled D at 0.05 s2 -0.0050 within 2 SE (0.0030) of 0; at 0.1 s2 F 0.773, B 0.784 against 0.77: FAIL
+
+C4 device A: record -0.03000, -0.09875, -0.08450; reference (-0.03, -0.099, -0.085): met
+C4 device B: record -0.06975, -0.19900, -0.14800; reference (-0.07, -0.199, -0.148): met
+C4 PASS

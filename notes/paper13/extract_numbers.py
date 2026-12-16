@@ -183,6 +183,139 @@ def main(out):
     n, ln = line_of(rel, "R-1 (at s = 2")
     add("return night (question 1)", "R-1 (declared): the record's sentence", ln.replace("**", "")[:100], f"{rel}, line {n}")
 
+    # 4c. Question 3, the second explanation: a Z turn on both qubits of every CZ (reproduced in the notebook,
+    #     notes/coherent_cz_2026-12-17; a computation, no device); added 2026-12-16
+    rel = "notes/coherent_cz_2026-12-17/out_2026-12-16.json"
+    cz = load(rel)
+    for eps in ("0.05", "-0.05", "0.1"):
+        add("question 3: the CZ-wise turn (computation, no device)",
+            f"Z turn {eps} on both qubits of every CZ, no relaxation, 12 qubits: D at s = 1, 2, 4",
+            ", ".join(f"{cz['plain'][f'both_{eps}_s{s_}']['D']:+.4f}" for s_ in (1, 2, 4)), f"{rel}, plain.both_{eps}_s*")
+    r = cz["plain"]["both_0.1_s2"]
+    add("question 3: the CZ-wise turn (computation, no device)", "Z turn 0.1, s = 2: P_F, P_B",
+        f"{r['F']:.3f}, {r['B']:.3f}", f"{rel}, plain.both_0.1_s2")
+    for eps in ("0.05", "0.1"):
+        t = cz["twirled"][f"both_{eps}_s2"]
+        add("question 3: the CZ-wise turn (computation, no device)",
+            f"twirled (200 random Pauli pairs around every CZ), Z turn {eps}, s = 2: D (SE over the twirls), P_F, P_B",
+            f"{t['D']:+.4f} ({t['se']:.4f}), {t['F']:.3f}, {t['B']:.3f}", f"{rel}, twirled.both_{eps}_s2")
+    for rd in ("first", "second"):
+        add("question 3: the CZ-wise turn (computation, no device)",
+            f"beside: the turn on the {rd} qubit of every CZ only, 0.05: D at s = 1, 2, 4",
+            ", ".join(f"{cz['plain'][f'{rd}_0.05_s{s_}']['D']:+.4f}" for s_ in (1, 2, 4)), f"{rel}, plain.{rd}_0.05_s*")
+
+    # 4d. Question 2, the size night (results/size-night-2026-12-11); added 2026-12-16
+    rel = "results/size-night-2026-12-11/size/score.json"
+    sz = load(rel)
+    for ar in ("A", "B"):
+        for k in (f"size_{ar}_n4_mirror", f"size_{ar}_n8_mirror", f"size_{ar}_n12_mirror", f"size_{ar}_n16_mirror",
+                  f"size_{ar}_n16_blocks4"):
+            r = sz[k]
+            lab = f"{ar}, n = {r['n']}{' in blocks of 4' if 'blocks' in k else ''}: interior mean (SE)"
+            val = f"{r['interior_mean']:.4f} ({r['se']:.4f})"
+            if "delta" in r:
+                lab += ", Delta vs n = 4 (SE), word"
+                val += f", {r['delta']:+.4f} ({r['delta_se']:.4f}), {r['word']}"
+            add("size night (question 2)", lab, val, f"{rel}, {k}")
+    rel = "results/size-night-2026-12-11/README.md"
+    n, ln = line_of(rel, "S-1 (at n = 16")
+    add("size night (question 2)", "S-1 (declared): the record's sentence", ln.replace("**", "")[:110], f"{rel}, line {n}")
+    rel = "results/size-night-2026-12-11/size/job/raw_counts.json"
+    add("size night (question 2)", "charged seconds", f"{load(rel)['metrics']['usage']['qpu_charge_time_seconds']} s",
+        f"{rel}, metrics.usage.qpu_charge_time_seconds")
+    rel = "results/size-night-2026-12-11/README.md"
+    for needle, label in (("| A | -0.0072", "beside: the same qubits (positions 1-2) followed across n, A: Delta n = 8, 12, 16, blocks"),
+                          ("| B | -0.0119", "beside: the same qubits followed across n, B"),
+                          ("On the eight block-interior qubits", "beside: the whole n = 16 chain minus the blocks, eight block-interior qubits"),
+                          ("B -0.0698 (0.0023)", "beside: the whole n = 16 chain minus the blocks (continued)"),
+                          ("Qubit 90 (A, chain position 14)", "beside: qubit 90 read about half 0 and half 1")):
+        n, ln = line_of(rel, needle)
+        add("size night (question 2)", label, ln.replace("**", "")[:120], f"{rel}, line {n}")
+    rel = "notes/size_night_2026-12-11/model_check_spread_out.txt"
+    for needle in ("p2 0.01", "p2 0.005"):
+        n, ln = line_of(rel, needle)
+        n2, ln2 = n + 3, open(os.path.join(ROOT, rel), encoding="utf-8").read().splitlines()[n + 2].strip()
+        add("size night (question 2)", f"beside: independent gate errors alone ({ln.split('(')[0].strip()}), whole n = 16 "
+            "minus blocks on the block interiors (model, home, no device)", ln2, f"{rel}, line {n2}")
+
+    # 4e. The arrow-phase test (results/arrow-phase-2026-12-11); added 2026-12-16
+    rel = "results/arrow-phase-2026-12-11/phase/score.json"
+    ph = load(rel)
+    for pl in ("A", "B"):
+        r = ph[f"{pl}_s2"]
+        add("arrow-phase test", f"{pl}: slope of D over |phi| <= 0.1 per radian (SE), words",
+            f"{r['slope']:+.3f} ({r['slope_se']:.3f}), {r['word_moves']}, {r['word_sign']}", f"{rel}, {pl}_s2")
+        p0 = next(p for p in r["points"] if p["phi"] == 0.0)
+        add("arrow-phase test", f"{pl}: D at phi = 0 (SE)", f"{p0['D']:+.3f} ({p0['se']:.3f})", f"{rel}, {pl}_s2.points[phi=0]")
+        add("arrow-phase test", f"beside (declared): {pl}: where the line crosses 0", f"phi = {r['beside_zero_crossing_phi']:+.2f}",
+            f"{rel}, {pl}_s2.beside_zero_crossing_phi")
+    add("arrow-phase test", "AP-1 (D MOVES WITH THE PHASE at both places)", ph["AP_1"], f"{rel}, AP_1")
+    rel = "results/arrow-phase-2026-12-11/phase/job/raw_counts.json"
+    add("arrow-phase test", "charged seconds", f"{load(rel)['metrics']['usage']['qpu_charge_time_seconds']} s",
+        f"{rel}, metrics.usage.qpu_charge_time_seconds")
+    rel = "results/arrow-phase-2026-12-11/README.md"
+    n, ln = line_of(rel, "A parabola through the seven points")
+    add("arrow-phase test", "beside: where each return is largest (parabola through seven points)", ln.replace("**", "")[:140],
+        f"{rel}, line {n}")
+
+    # 4f. The repeat scan on ibm_fez (results/edge-repeat-F-2026-12-12); added 2026-12-16
+    rel = "results/edge-repeat-F-2026-12-12/edges/repeat.json"
+    rp = load(rel)
+    add("fez repeat scan", "ER-1 (27-28, 63-64, 102-103 in the new top quarter): word; their d",
+        f"{rp['ER1_c']['word']}; " + ", ".join(f"{e} {v['later_d']:+.3f}" for e, v in rp["ER1"].items()), f"{rel}, ER1, ER1_c")
+    e2 = rp["ER2"]
+    add("fez repeat scan", "ER-2: kept of the 2026-12-07 top quarter, p (SE), words at 0.4, 0.5, 0.6",
+        f"{e2['kept']} of {e2['top']}, {e2['p']:.3f} ({e2['se']:.3f}), {e2['words']}", f"{rel}, ER2")
+    rel = "results/edge-repeat-F-2026-12-12/edges/score.json"
+    fs = load(rel)
+    add("fez repeat scan", "FALLS WITH CZ; NEGATIVE AT K", f"{fs['falls']} of {fs['edges']}; {fs['negative_at_kmax']}",
+        f"{rel}, falls, edges, negative_at_kmax")
+    rel = "results/edge-repeat-F-2026-12-12/edges/job/raw_counts.json"
+    add("fez repeat scan", "charged seconds", f"{load(rel)['metrics']['usage']['qpu_charge_time_seconds']} s",
+        f"{rel}, metrics.usage.qpu_charge_time_seconds")
+    rel = "results/edge-repeat-F-2026-12-12/edges/avoid_edges.json"
+    av = load(rel)
+    c = av["counts"]
+    add("fez repeat scan", "avoid list: edges (a, b, c); low qubits (c, added after the data)",
+        f"{c['edges']} ({c['a']}, {c['b']}, {c['c']}); {av['low_qubits']}", f"{rel}, counts, low_qubits")
+    rel = "results/edge-repeat-F-2026-12-12/README.md"
+    for needle, label in (("qubits below 0.5 at k = 0: 2026-12-07", "beside (declared): qubits below 0.5 at k = 0 on each night"),
+                          ("154; on both 49, 82, 149", "beside (declared): qubits below 0.5 at k = 0 (continued)"),
+                          ("Rank correlation of d between the two nights", "beside: d's quartiles then and now; rank correlation"),
+                          ("0.73 (Spearman)", "beside: rank correlation (continued)"),
+                          ("The two avoid lists share 44 edges", "beside: the two avoid lists")):
+        n, ln = line_of(rel, needle)
+        add("fez repeat scan", label, ln.replace("**", "")[:140], f"{rel}, line {n}")
+
+    # 4g. Does avoiding pay (results/avoid-pays-2026-12-14); added 2026-12-16
+    rel = "results/avoid-pays-2026-12-14/pays/score.json"
+    ap_ = load(rel)
+    for k in ("G0", "G1", "G2", "W0", "W1", "W2"):
+        r = ap_["chains"][k]
+        add("does avoiding pay", f"{k}: m (SE), P(all 0)", f"{r['m']:.4f} ({r['se']:.4f}), {r['p_all']:.3f}", f"{rel}, chains.{k}")
+    add("does avoiding pay", "m(G), m(W), D (SE), word", f"{ap_['G'][0]:.4f}, {ap_['W'][0]:.4f}, {ap_['D']:+.4f} ({ap_['se']:.4f}), "
+        f"{ap_['word']}", f"{rel}, G, W, D, se, word")
+    add("does avoiding pay", "AV-1 (G KEEPS MORE)", ap_["av1"], f"{rel}, av1")
+    add("does avoiding pay", "beside (declared): the model's D", f"{ap_['model']['D']:+.3f}", f"{rel}, model.D")
+    for rel_, lab in (("results/avoid-pays-2026-12-14/pays/job/raw_counts.json", "charged seconds, main job"),
+                      ("results/avoid-pays-2026-12-14/pre/job/raw_counts.json", "charged seconds, small readout job")):
+        add("does avoiding pay", lab, f"{load(rel_)['metrics']['usage']['qpu_charge_time_seconds']} s",
+            f"{rel_}, metrics.usage.qpu_charge_time_seconds")
+    rel = "results/avoid-pays-2026-12-14/avoid_edges_e.json"
+    av = load(rel)
+    c = av["counts"]
+    add("does avoiding pay", "the list: edges ((a), (b), (c), (e), (e) alone); readout-rule low qubits (e, added after data)",
+        f"{c['edges']} ({c['a']}, {c['b']}, {c['c']}, {c['e']}, {c['e_only']}); {av['low_qubits_e']}", f"{rel}, counts, low_qubits_e")
+    rel = "results/avoid-pays-2026-12-14/README.md"
+    for needle, label in (("Readout does not carry the difference", "beside: readout does not carry the difference"),
+                          ("Most of W's loss sits on a few qubits", "beside: most of W's loss on a few qubits"),
+                          ("0.724 / 1.000 in W1", "beside: most of W's loss on a few qubits (continued)"),
+                          ("W2, which has no low qubit", "beside: W2 holds no low qubit"),
+                          ("Its note on the SE", "the second hand's note on the SE"),
+                          ("gives 0.0036", "the second hand's note on the SE (continued)")):
+        n, ln = line_of(rel, needle)
+        add("does avoiding pay", label, ln.replace("**", "")[:150], f"{rel}, line {n}")
+
     # 6. Works cited and where (outside the records: written here, not read from a file); added 2026-12-10 b
     for key, where, what, ref in (
             ("[1] Peters et al. 2022", "introduction (related work); section 5",

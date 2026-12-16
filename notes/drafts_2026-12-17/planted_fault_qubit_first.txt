@@ -1,0 +1,7 @@
+# planted fault: qubit 5 named low in the Q list without its edges listed (so a Q chain runs through it)
+qubit_first build: G [50, 64, 97].., Q [0, 12, 16].. (G-listed bonds per Q chain [4, 5, 6]; Q-low qubits [5, 49, 82, 148, 149]); G and Q the same chains: False; 18 circuits x 4000 shots; formula 22.0 s, with the delays' term 22.0 s; psf-os model 23.1 s
+FAIL qf_Q0_mirror: low_q FAIL holds [5]
+FAIL qf_Q0_ro0: low_q FAIL holds [5]
+FAIL qf_Q0_ro1: low_q FAIL holds [5]
+qubit_first check 15 of 18 PASS
+qubit_first check FAILED
