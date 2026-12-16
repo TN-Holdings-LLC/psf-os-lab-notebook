@@ -32,3 +32,22 @@ the reference in `notes/coherent_cz_2026-12-17/`):
   root mean square, for C and for T; the same on the fit night; per circuit, P, C and T.
 If K1 fails, the item stops and that is reported. If a fit lands on a grid edge, that is reported and the grid is not
 moved afterwards.
+
+## Result (run after the conditions above were committed; `out_2026-12-16.txt`, `out_2026-12-16.json`)
+
+- The first run stopped at K1 (largest difference 0.55): the rebuilt return circuits were read at the wrong basis
+  state (`return_night.prep` writes the start as a key, its rightmost character on chain[0]; the prototype had read it
+  the other way). The prototype's index was corrected; the condition, the grids and the nights were not changed.
+  Second run: **K1 PASS** (largest difference 2.1e-14).
+- **K2 FAIL as written**: C gives r 0.9949; T's best fit is r 0.9949 with **eps = 0, on the edge of its grid**: on the
+  arrow night a Z turn on every CZ does not lower the weighted misfit at all, so T falls back to C. The grid was not
+  moved.
+- So on the predicted night C and T are the same: chi-square 859.7 over 15, mean of P - model -0.0112, root mean square
+  0.0475. On the fit night: chi-square 2 518.7 over 12, root mean square 0.109.
+- Beside (after the fit was seen, no word): with one r, both models are above the device at s = 1 (arrow 0.638 against
+  0.49 to 0.59; return 0.440 against 0.30 to 0.40) and below it at s = 4 and beyond; the misfit follows the depth more
+  than the order F or B. Neither model holds readout (the return night's readout circuits read 0.75 to 0.82), which
+  alone is larger than the F and B gap. Whether a readout factor first and then the turn would change T's fit was not
+  tried, since it would be a new model chosen after seeing this one (guess, not measured).
+
+Decision for the owner: none asked; this prototype does not give a reason to replace the model today.
