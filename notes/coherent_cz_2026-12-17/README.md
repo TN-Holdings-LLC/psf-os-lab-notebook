@@ -67,3 +67,25 @@ mean over all twirls (a density matrix with a random Z flip after each CZ, the t
 and -9.35e-3 at 0.1 (s = 2). So a twirled turn does leave a small D; C3's failure as written came from that, not from
 an error in this computation. (The "reference" above was the VS's own computation of 2026-12-16, so this file is the
 second hand to it.)
+
+## The exact twirled D in the notebook (2026-12-17 d): condition, written before computing
+
+Home's instruction of 2026-12-17d, item 1 (the owner's decision 1: the twirl night's "with twirl" band becomes the
+exact values). `exact_twirl.py` (new): averaged over every Pauli pair, the twirled turn rz(eps) x rz(eps) after a CZ
+is the channel rho -> c^4 rho + c^2 s^2 (Z_a rho Z_a + Z_b rho Z_b) + s^4 Z_a Z_b rho Z_a Z_b with c = cos(eps / 2),
+s = sin(eps / 2) (rz(eps) = c I - i s Z; a Pauli twirl keeps the squared weights of the Pauli parts). A 12-qubit
+density matrix runs question 3's s = 2 circuits (the same compiled circuits as `coherent_cz.py`) with that channel
+after every CZ.
+
+- **X1**: D at eps 0.05 and 0.1 equals the second hand's exact values (-2.88e-3 and -9.35e-3, as printed, to their
+  last digit), and the mean of `coherent_cz.py`'s 200 twirls lies within 2 of its SEs of it.
+- **X2**: with eps = 0 the density matrix gives P(all 0) = 1 for F and B within 1e-9.
+If X1 or X2 fails, the band is not changed and that is reported.
+
+### Result (run after the condition above was committed; `exact_twirl_2026-12-17.txt`, `.json`)
+
+**X1 and X2 PASS.** Exact twirled D at s = 2: **-0.002883** at 0.05 (P_F 0.937561, P_B 0.940444) and **-0.009349** at
+0.1 (P_F 0.774350, P_B 0.783699), the second hand's -2.88e-3 and -9.35e-3; the 200 twirls of `coherent_cz.py` lie
+within 2 SE of both. The plain D (exact state vector, as before): -0.077465 and -0.112768. Each qubit's run of
+one-qubit gates between CZs is multiplied into one matrix before the density matrix runs (only a faster order of the
+same products; checked against the gate-by-gate state vector, overlap within 3e-14). About 10 minutes here.

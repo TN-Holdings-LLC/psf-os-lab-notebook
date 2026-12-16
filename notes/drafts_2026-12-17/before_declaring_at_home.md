@@ -25,13 +25,13 @@ From `notes/drafts_2026-12-16/VSクロードへの指示_0.4.1環境.md` (the VS
 | fill in | line 7's sentence "the date and the commit are left blank ([DATE], [COMMIT])" becomes the date; [COMMIT] in "Declared at [COMMIT]" (line 12-13) | "Declared on [DATE] at notebook commit [COMMIT]" (line 11); take out "Not declared" | the same (line 9) |
 | also check in the file | the [OWNER] points section is read and either kept as written or removed (the form is B) | the places are `--chains-from results/arrow-night-2026-12-09/arrow/job/manifest.json` | G's list `results/avoid-pays-2026-12-14/avoid_edges_e.json`, Q's `proto/avoid-qubit-first/q_list_2026-12-16.json` |
 | tool at the declaring commit | `gpu/wall_night.py`, `gpu/readout_pre.py` | `gpu/twirl_arrow.py`, `gpu/readout_pre.py` | `gpu/qubit_first.py`, `gpu/avoid_pays.py`, `gpu/readout_pre.py` |
-| seconds (formula; with fez's 2 s) | 4.8 + 9.1 s (6.8, 11.1) | 4.8 + 19.8 s (6.8, 21.8) | 4.8 + 22.0 s (6.8, 24.0) |
+| seconds (formula; with fez's 2 s) | 4.8 + 9.1 s (6.8, 11.1) | 4.8 + 19.8 s (6.8, 21.8); 128 circuits x 500 shots (psf-os model 24.9 s) | 4.8 + 22.0 s (6.8, 24.0) |
 
 Then, for each night, from the notebook's root on the home PC, with the new environment:
 
 1. **Try-build on the latest recorded fez record** (nothing sent; a scratch OUT):
    - wall: `python gpu/wall_night.py build <fetch_in>/ibm_fez/dev OUT/wall --avoid results/edge-scan-2026-12-07/avoid_edges.json --start-at 84` and `check`
-   - twirl: `python gpu/twirl_arrow.py build <fetch_in>/ibm_fez/dev OUT/twirl --chains-from results/arrow-night-2026-12-09/arrow/job/manifest.json --beside-list results/edge-repeat-F-2026-12-12/edges/avoid_edges.json --beside-list results/avoid-pays-2026-12-14/avoid_edges_e.json --steps 2 --k 8 --shots 1000 --seed 20261217`
+   - twirl: `python gpu/twirl_arrow.py build <fetch_in>/ibm_fez/dev OUT/twirl --chains-from results/arrow-night-2026-12-09/arrow/job/manifest.json --beside-list results/edge-repeat-F-2026-12-12/edges/avoid_edges.json --beside-list results/avoid-pays-2026-12-14/avoid_edges_e.json --steps 2 --k 16 --shots 500 --seed 20261217`
    - G and Q: `python gpu/qubit_first.py build <fetch_in>/ibm_fez/dev OUT/qf --list results/avoid-pays-2026-12-14/avoid_edges_e.json --q-list proto/avoid-qubit-first/q_list_2026-12-16.json`
    - each ends "check ALL PASS"; the wall's answers' sha256 is written down (754ec3432b96480f... on the 2026-12-14 record).
 2. **Rule 6** on the declaration file (each line of its device procedure, without the device):
@@ -54,7 +54,7 @@ Then, for each night, from the notebook's root on the home PC, with the new envi
 | | try-build | rule 6 | run script dry |
 |---|---|---|---|
 | wall B | 6 / 6 PASS, answers 754ec343... (`notes/drafts_2026-12-16/try_build_AB.txt`) | PASS 7, FAIL 0, SKIPPED 6 | stopped before sending (`dry_run_scripts.txt`) |
-| twirl (form B) | 64 / 64 PASS (`try_build.txt`) | PASS 7, FAIL 0, SKIPPED 6 (`procedure_dry_twirl.txt`) | stopped before sending (`dry_run_script.txt`) |
+| twirl (form B, K = 16 x 500) | 128 / 128 PASS (`try_build.txt`) | PASS 7, FAIL 0, SKIPPED 6 (`procedure_dry_twirl.txt`) | stopped before sending (`dry_run_script.txt`) |
 | G and Q (form B) | 18 / 18 PASS (`try_build_qubit_first.txt`) | PASS 7, FAIL 0, SKIPPED 6 (`procedure_dry_qubit_first.txt`) | stopped before sending (`dry_run_qubit_first.txt`) |
 
 Not checked at the workplace: a send, the qiskit check's stop (2.6.x is all the workplace has), and the home PC's paths.

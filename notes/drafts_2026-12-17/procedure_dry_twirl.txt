@@ -1,4 +1,4 @@
-== prereg/drafts-2026-12-17/twirl_arrow.md in form B (fetch-in results/avoid-pays-2026-12-14/fetch_in; psf-os 0.4.1 e617126, qiskit 2.6.2; --answers /dev/null, no line reads it; no --put: no line run after a skipped score line reads its output; workplace 2026-12-17 b)
+== prereg/drafts-2026-12-17/twirl_arrow.md in form B, K = 16 x 500 shots (fetch-in results/avoid-pays-2026-12-14/fetch_in; psf-os 0.4.1 e617126, qiskit 2.6.2; --answers /dev/null, no line reads it; no --put: no line run after a skipped score line reads its output; workplace 2026-12-17 d)
 SKIPPED     python gpu/daily_fetch.py OUT/fetch_in   (reads IBM: the recorded device folder is copied instead)
 PASS        DEV=ibm_fez
 PASS        python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
@@ -8,7 +8,7 @@ SKIPPED     python -m psf_os submit --job OUT/pre/job ; python -m psf_os collect
 SKIPPED     python gpu/readout_pre.py score OUT/pre   (needs the device's counts: not run)
 SKIPPED     python gpu/daily_fetch.py OUT/fetch_in_main   (reads IBM: the recorded device folder is copied instead)
 PASS        python gpu/ohm_ruler_dd.py queue OUT/fetch_in_main/queue.json $DEV --max-pending 3
-PASS        python gpu/twirl_arrow.py build OUT/fetch_in/$DEV/dev OUT/twirl --chains-from results/arrow-night-2026-12-09/arrow/job/manifest.json --beside-list results/edge-repeat-F-2026-12-12/edges/avoid_edges.json --beside-list results/avoid-pays-2026-12-14/avoid_edges_e.json --steps 2 --k 8 --shots 1000 --seed 20261217
+PASS        python gpu/twirl_arrow.py build OUT/fetch_in/$DEV/dev OUT/twirl --chains-from results/arrow-night-2026-12-09/arrow/job/manifest.json --beside-list results/edge-repeat-F-2026-12-12/edges/avoid_edges.json --beside-list results/avoid-pays-2026-12-14/avoid_edges_e.json --steps 2 --k 16 --shots 500 --seed 20261217
 PASS        python gpu/twirl_arrow.py check OUT/twirl OUT/fetch_in/$DEV/dev
 SKIPPED     python -m psf_os submit --job OUT/twirl/job ; python -m psf_os collect --job OUT/twirl/job --wait-min 20   (reaches IBM: not run)
 SKIPPED     python gpu/twirl_arrow.py score OUT/twirl --readout OUT/pre/readout.json   (needs the device's counts: not run)

@@ -93,8 +93,15 @@ draft corrected). Words of declarations are checked separately (the list below t
 | 7. Two follow-up tests | 0.0036 | found |
 | 7. Two follow-up tests | 0.980 | found |
 | 7. Two follow-up tests | 0.988 | found |
-| 7. Two follow-up tests | 0.96 | found |
+| 7. Two follow-up tests | 0.039 | found |
+| 7. Two follow-up tests | 0.115 | found |
+| 7. Two follow-up tests | 0.032 | found |
+| 7. Two follow-up tests | 0.041 | found |
+| 7. Two follow-up tests | 0.98 | found |
 | 7. Two follow-up tests | 1.00 | found |
+| 7. Two follow-up tests | 0.979 | found |
+| 7. Two follow-up tests | 1.000 | found |
+| 7. Two follow-up tests | 0.990 | found |
 | 7. Two follow-up tests | 0.905 | found |
 | 7. Two follow-up tests | 0.907 | found |
 | 8. Limits | 0.179 | found |

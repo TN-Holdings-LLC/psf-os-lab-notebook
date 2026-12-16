@@ -188,7 +188,9 @@ fez list and does not run if that scan did not).
   edges kept, p = 0.860 (SE 0.053). FALLS WITH CZ on 146 of 173; NEGATIVE AT K on 63-64, 102-103, 0-1. The new list:
   51 edges ((a) 3, (b) 43, (c) 15). Beside, declared: the qubits below 0.5 at k = 0 changed (2026-12-07 20, 49, 57, 82,
   149; 2026-12-12 41, 49, 82, 96, 148, 149, 154; on both 49, 82, 149). Beside, not declared: rank correlation of d
-  between the nights 0.73; the two lists share 44 edges, most of the change through rule (c).
+  between the nights 0.73; the two lists share 44 edges; of the 12 edges in one list only, 5 carry (c) alone, 6 (b)
+  alone and 1 both (corrected 2026-12-17 after the second hand; the night's README says "most of the change comes
+  through rule (c)": `notes/errata_2026-12-17.md`).
 - **Does avoiding pay (2026-12-14, ibm_fez; `results/avoid-pays-2026-12-14`; declared `prereg/avoid_pays_2026-12-14.md`).**
   A small readout job first (2 circuits, charged 4 s): rule (e) at 0.90 marked 25, 81, 83, 102, 113, 148; the list 61
   edges ((a) 3, (b) 43, (c) 15, (e) 16, 10 by (e) alone). The main job (18 circuits x 4 000 shots, charged 21 s): m(G)
@@ -196,8 +198,11 @@ fez list and does not run if that scan did not).
   about twice the measured. The second hand's note on the SE: read literally, "the chains' SEs in quadrature" gives
   0.0036; the 0.0012 recorded is the SE of the difference of the two arm means; the word is the same either way.
 - Beside, not declared (avoid pays): readout does not carry the difference (interior readout of |0...0> G 0.980, W
-  0.988); most of W's loss sits on 149, 150 (W1) and 49 (W0), whose readout0 is 0.96 to 1.00; 49 and 149 were below 0.5
-  at k = 0 on 2026-12-07 and 2026-12-12. W2, holding no low qubit, reads 0.905, near G0's 0.907.
+  0.988); 149, 150 (W1) and 49 (W0) carry about a third of W's drop from readout0 to the mirror (0.039 of 0.115) and,
+  beyond a G qubit's mean drop, about four fifths of D (0.032 of 0.041); their readout0 is 0.98 to 1.00 (corrected
+  2026-12-17 after the second hand; the night's README says "most of W's loss" and "readout0 is 0.96 to 1.00":
+  `notes/errata_2026-12-17.md`); 49 and 149 were below 0.5 at k = 0 on 2026-12-07 and 2026-12-12. W2, holding no low
+  qubit, reads 0.905, near G0's 0.907.
 
 ## 8. Limits
 

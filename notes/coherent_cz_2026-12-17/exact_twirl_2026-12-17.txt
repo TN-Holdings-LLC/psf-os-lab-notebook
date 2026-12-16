@@ -1,0 +1,6 @@
+X2 no error: P_F 1.000000000000, P_B 1.000000000000: PASS
+eps 0.05: exact twirled P_F 0.937561, P_B 0.940444, D -0.002883 (traces 1.000000000, 1.000000000); the second hand -2.88e-03: same; the 200 twirls -0.0050 (SE 0.0015) within 2 SE: True
+eps 0.1: exact twirled P_F 0.774350, P_B 0.783699, D -0.009349 (traces 1.000000000, 1.000000000); the second hand -9.35e-03: same; the 200 twirls -0.0106 (SE 0.0048) within 2 SE: True
+X1: PASS
+beside, plain (exact state vector, the same file as before): eps 0.05, s = 2: D -0.077465
+beside, plain (exact state vector, the same file as before): eps 0.1, s = 2: D -0.112768

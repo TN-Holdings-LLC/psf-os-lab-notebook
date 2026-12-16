@@ -75,7 +75,7 @@ python gpu/readout_pre.py check "$OUT/pre" "$OUT/fetch_in/$DEV/dev" 2>&1 | tee "
 tail -n 1 "$OUT/check_pre.txt" | grep -q "check ALL PASS$" || stop "the readout job's check did not pass: nothing sent"
 if [ -n "$DRY_FETCH_IN" ]; then
   # dry run: the main job is built and checked on the same record too, then stop (nothing is sent)
-  python gpu/twirl_arrow.py build "$OUT/fetch_in/$DEV/dev" "$OUT/twirl" --chains-from results/arrow-night-2026-12-09/arrow/job/manifest.json --beside-list results/edge-repeat-F-2026-12-12/edges/avoid_edges.json --beside-list results/avoid-pays-2026-12-14/avoid_edges_e.json --steps 2 --k 8 --shots 1000 --seed 20261217 2>&1 | tee "$OUT/build.txt"
+  python gpu/twirl_arrow.py build "$OUT/fetch_in/$DEV/dev" "$OUT/twirl" --chains-from results/arrow-night-2026-12-09/arrow/job/manifest.json --beside-list results/edge-repeat-F-2026-12-12/edges/avoid_edges.json --beside-list results/avoid-pays-2026-12-14/avoid_edges_e.json --steps 2 --k 16 --shots 500 --seed 20261217 2>&1 | tee "$OUT/build.txt"
   python gpu/twirl_arrow.py check "$OUT/twirl" "$OUT/fetch_in/$DEV/dev" 2>&1 | tee "$OUT/check.txt" || true
   tail -n 1 "$OUT/check.txt" | grep -q "check ALL PASS$" || stop "the main job's check did not pass"
   echo "DRY RUN: stopped before sending. Both jobs built and checked in $OUT"; exit 0; fi
@@ -90,7 +90,7 @@ test -s "$OUT/pre/readout.json" || stop "the readout job was not collected and s
 python gpu/daily_fetch.py "$OUT/fetch_in_main"
 if ! python gpu/ohm_ruler_dd.py queue "$OUT/fetch_in_main/queue.json" $DEV --max-pending $MAX_PENDING 2>&1 | tee "$OUT/queue_main.txt"; then
   stop "4 or more pending jobs on $DEV at the second fetch: the main job not sent (as declared)"; fi
-if ! python gpu/twirl_arrow.py build "$OUT/fetch_in/$DEV/dev" "$OUT/twirl" --chains-from results/arrow-night-2026-12-09/arrow/job/manifest.json --beside-list results/edge-repeat-F-2026-12-12/edges/avoid_edges.json --beside-list results/avoid-pays-2026-12-14/avoid_edges_e.json --steps 2 --k 8 --shots 1000 --seed 20261217 2>&1 | tee "$OUT/build.txt"; then
+if ! python gpu/twirl_arrow.py build "$OUT/fetch_in/$DEV/dev" "$OUT/twirl" --chains-from results/arrow-night-2026-12-09/arrow/job/manifest.json --beside-list results/edge-repeat-F-2026-12-12/edges/avoid_edges.json --beside-list results/avoid-pays-2026-12-14/avoid_edges_e.json --steps 2 --k 16 --shots 500 --seed 20261217 2>&1 | tee "$OUT/build.txt"; then
   stop "the main job's build stopped: not sent"; fi
 python gpu/twirl_arrow.py check "$OUT/twirl" "$OUT/fetch_in/$DEV/dev" 2>&1 | tee "$OUT/check.txt" || true
 tail -n 1 "$OUT/check.txt" | grep -q "check ALL PASS$" || stop "the main job's check did not pass: not sent"

@@ -132,7 +132,8 @@ WITH CZ on 148 of 167; NEGATIVE AT K on 37-45 (d +1.236 (0.010)); the list 44 ed
 +1.105, 27-28 +0.775, all in the new top quarter). ER-2 held: 37 of the 43 edges kept, p = 0.860 (0.053). FALLS WITH CZ
 on 146 of 173; NEGATIVE AT K on 63-64, 102-103, 0-1; the new list 51 edges ((a) 3, (b) 43, (c) 15). Beside, declared:
 the qubits below 0.5 at k = 0 moved between the nights (on both: 49, 82, 149). Beside, not declared: the rank
-correlation of d between the two nights is 0.73; the two lists share 44 edges, most of the change through rule (c).
+correlation of d between the two nights is 0.73; the two lists share 44 edges, and of the 12 edges in one list only,
+5 carry rule (c) alone, 6 rule (b) alone and 1 both (96-103).
 
 **Does avoiding pay (ibm_fez, 2026-12-14; table 10, figure 9).** A small readout job first (2 circuits, charged 4 s):
 rule (e) at 0.90 marked 25, 81, 83, 102, 113, 148, and the list became 61 edges ((a) 3, (b) 43, (c) 15, (e) 16, 10 by
@@ -141,8 +142,10 @@ rule (e) at 0.90 marked 25, 81, 83, 102, 113, 148, and the list became 61 edges 
 Beside, declared: the model's D +0.081, about twice the measured. On the SE (the second hand): read literally, "the
 chains' SEs in quadrature" gives 0.0036; the 0.0012 recorded is the SE of the difference of the two arm means; the word
 is the same either way. Beside, not declared: readout does not carry the difference (the interior readout of |0...0>
-is G 0.980, W 0.988); most of W's loss sits on 149 and 150 (W1) and 49 (W0), whose readout0 is 0.96 to 1.00, and 49
-and 149 were below 0.5 at k = 0 on both earlier scans; W2, holding no low qubit, reads 0.905, near G0's 0.907.
+is G 0.980, W 0.988). Qubits 149 and 150 (W1) and 49 (W0) carry about a third of W's drop from readout0 to the mirror
+(0.039 of 0.115) and, beyond a G qubit's mean drop, about four fifths of D (0.032 of 0.041); their readout0 is 0.98 to
+1.00 (0.979, 1.000, 0.990). 49 and 149 were below 0.5 at k = 0 on both earlier scans; W2, holding no low qubit, reads
+0.905, near G0's 0.907.
 
 ## 8. Limits
 
