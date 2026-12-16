@@ -1,0 +1,17 @@
+{
+ "rule": "per device: the largest (charged - formula) over its priced jobs, rounded up, at least 1 s; a device with no record takes the largest",
+ "margins": {
+  "ibm_fez": 2,
+  "ibm_marrakesh": 11,
+  "ibm_kingston": 4,
+  "unnamed": 1,
+  "no record": 11
+ },
+ "largest_excess": {
+  "ibm_fez": 1.3378,
+  "ibm_marrakesh": 10.152,
+  "ibm_kingston": 3.152,
+  "unnamed": 0.968
+ },
+ "jobs": 122
+}

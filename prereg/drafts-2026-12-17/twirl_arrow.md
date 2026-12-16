@@ -2,8 +2,9 @@
 
 Workplace Claude, 2026-12-16; author The Architect. Home's instruction of 2026-12-16d, item 4-2; completed 2026-12-17
 by home's instruction of 2026-12-16e, item 2, after the owner's decision 4 (2026-12-16 03:27 CET: run it after the wall
-night and before the echo night, at the arrow night's places A and B, s = 2, K = 8 as drafted). **Not declared**;
-[DATE] and [COMMIT] are left open. Tool: `gpu/twirl_arrow.py` (new) with
+night and before the echo night, at the arrow night's places A and B, s = 2, K = 8 as drafted); put in form B on
+2026-12-17 by home's instruction of 2026-12-17, item 2, after the owner's decision 2 (2026-12-16 04:19 CET: a small
+readout job first, as form B; beside only). **Not declared**; [DATE] and [COMMIT] are left open. Tool: `gpu/twirl_arrow.py` (new) with
 `gpu/arrow_night.pair` (unchanged), `gpu/hyp_common.py` and `gpu/newq_common.py`. psf-os 0.4.1, psf-verify 0.1.0,
 qiskit 2.6.x (plan F). The record is physics only: "with these circuits, these numbers".
 
@@ -36,8 +37,14 @@ This night puts the plain and the twirled circuits in one job, alternating, so t
 - Beside, the place not changed: which bonds and qubits of the chains today's lists name (`--beside-list`). On the
   2026-12-14 record: the 2026-12-12 list (51 edges) names none on A or B; the 2026-12-14 list names, on B, bonds
   113-114 and 113-119 by reason (e) alone, through qubit 113 (readout below 0.90 that night); nothing on A.
-- 64 circuits x 1 000 shots: 2.6 + 0.000269 x 64 x 1 000 = 19.8 s (psf-os model 22.6 s). With the limit's margin of
-  the owner's decision 2 (11 s by the workplace's rule of 2026-12-17; `proto/delays-time/README.md` section 5): 30.8 s.
+- **The small readout job first (form B; beside only).** `gpu/readout_pre.py` (2 circuits on every working qubit)
+  runs before the main job; its shares are printed beside each place's qubits by `score --readout` and are used for
+  no word, no place and no circuit. No main job when the readout job did not run or was not collected; a second fetch
+  reads the queue again before the main job, which is built on the first fetch's record.
+- Seconds: the readout job 2 circuits x 4 000 shots, 2.6 + 0.000269 x 2 x 4 000 = 4.8 s (psf-os model 5.2 s); the main
+  job 64 circuits x 1 000 shots, 2.6 + 0.000269 x 64 x 1 000 = 19.8 s (psf-os model 22.6 s); together 24.6 s. With
+  ibm_fez's margin of 2 s (the owner's decision 1 of 2026-12-16 04:19 CET; `proto/delays-time/margins.json`): 6.8 s
+  and 21.8 s.
 
 ## Check
 
@@ -80,20 +87,29 @@ block values / sqrt(8); SE of the difference = the two SEs added in quadrature.
 
 ## Device procedure
 
+The lines up to the small readout job's score are part 1; the second fetch reads the queue again before the main job
+(part 2). The main job is built on the first fetch's device record, the one the readout job ran on.
+
 ```
 python gpu/daily_fetch.py OUT/fetch_in
 DEV=ibm_fez
 python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
+python gpu/readout_pre.py build OUT/fetch_in/$DEV/dev OUT/pre
+python gpu/readout_pre.py check OUT/pre OUT/fetch_in/$DEV/dev
+python -m psf_os submit --job OUT/pre/job ; python -m psf_os collect --job OUT/pre/job --wait-min 20
+python gpu/readout_pre.py score OUT/pre
+python gpu/daily_fetch.py OUT/fetch_in_main
+python gpu/ohm_ruler_dd.py queue OUT/fetch_in_main/queue.json $DEV --max-pending 3
 python gpu/twirl_arrow.py build OUT/fetch_in/$DEV/dev OUT/twirl --chains-from results/arrow-night-2026-12-09/arrow/job/manifest.json --beside-list results/edge-repeat-F-2026-12-12/edges/avoid_edges.json --beside-list results/avoid-pays-2026-12-14/avoid_edges_e.json --steps 2 --k 8 --shots 1000 --seed 20261217
 python gpu/twirl_arrow.py check OUT/twirl OUT/fetch_in/$DEV/dev
 python -m psf_os submit --job OUT/twirl/job ; python -m psf_os collect --job OUT/twirl/job --wait-min 20
-python gpu/twirl_arrow.py score OUT/twirl
+python gpu/twirl_arrow.py score OUT/twirl --readout OUT/pre/readout.json
 ```
 
-No run when ibm_fez shows 4 or more pending jobs at the fetch (at most 3: run). Run script draft:
-`notes/drafts_2026-12-17/run_twirl_arrow.sh`. Rule 6 (this block run word for word without the device):
-`notes/drafts_2026-12-17/procedure_dry_twirl.txt`. Score also writes `score_exact.json` beside `score.json` (the
-owner's decision 3; the same numbers unrounded, with the word rule).
+No run of either job when ibm_fez shows 4 or more pending jobs at its fetch (at most 3: run). No main job when the small
+readout job did not run or was not collected. Run script draft: `notes/drafts_2026-12-17/run_twirl_arrow.sh` (form B).
+Rule 6: `notes/drafts_2026-12-17/procedure_dry_twirl.txt`. Score also writes `score_exact.json` beside `score.json`
+(the owner's decision 3; the same numbers unrounded, with the word rule).
 
 ## Limits
 

@@ -21,7 +21,8 @@ plain and twirled alternate through the job.
          chosen again; --beside-list prints, beside only, which bonds and qubits of the chains a list names (the
          place is not changed by it)
   check  OUT DEV
-  score  OUT
+  score  OUT [--readout PRE/readout.json]   (form B, 2026-12-17 b: each chain's qubits' shares from the small readout
+         job printed beside; no word, no chain)
   fake   OUT [--seed N] [--tilt T] [--tilt-twirled T2]
 
 The reading (in the draft): per place, D_plain and D_twirled = P_F(all 0) - P_B(all 0), each the mean over the K
@@ -272,8 +273,19 @@ def cmd_score(a):
                      f"twirled - plain {dt_ - dp:+.4f} ({sdiff:.4f}): {w2}")
         lines.append(f"    beside: plain P_F {row['plain']['p_F']:.4f}, P_B {row['plain']['p_B']:.4f}; twirled P_F "
                      f"{row['twirled']['p_F']:.4f}, P_B {row['twirled']['p_B']:.4f}")
+    if a.readout:
+        q = json.load(open(a.readout))["qubits"]
+        lines.append("  beside, no word: each place's readout shares from the small readout job (P(0 | |0>), P(1 | |1>))")
+        for pl in sorted({k[0] for k in by}):
+            ch = next(recs[nm]["chain"] for k, nm in by.items() if k[0] == pl)
+            low = [i for i in ch if q.get(str(i)) and min(q[str(i)]["p0_given_0"], q[str(i)]["p1_given_1"]) < 0.90]
+            lines.append(f"    {pl}: " + ", ".join(f"{i} {q[str(i)]['p0_given_0']:.3f}/{q[str(i)]['p1_given_1']:.3f}"
+                                             if q.get(str(i)) else f"{i} not measured" for i in ch))
+            lines.append(f"    {pl}: below 0.90 on the chain: {low or 'none'}")
+            out.setdefault("beside_readout", {})[pl] = {str(i): q.get(str(i)) for i in ch}
     json.dump(out, open(os.path.join(a.out, "score.json"), "w"), indent=1)
-    json.dump(dict(rules=EXACT_RULES, places=out), open(os.path.join(a.out, "score_exact.json"), "w"), indent=1)
+    json.dump(dict(rules=EXACT_RULES, places={k: v for k, v in out.items() if k != "beside_readout"}),
+              open(os.path.join(a.out, "score_exact.json"), "w"), indent=1)
     open(os.path.join(a.out, "score.txt"), "w").write("\n".join(lines) + "\n")
     print("\n".join(lines))
     return 0
@@ -317,6 +329,7 @@ def main():
     c.add_argument("dev")
     s = sub.add_parser("score")
     s.add_argument("out")
+    s.add_argument("--readout", default=None)
     k = sub.add_parser("fake")
     k.add_argument("out")
     k.add_argument("--seed", type=int, default=20261217)

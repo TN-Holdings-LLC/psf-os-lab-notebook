@@ -1,8 +1,10 @@
 #!/usr/bin/env bash
-# DRAFT (workplace Claude, 2026-12-16; author The Architect): home's run script for the twirl night
-# (prereg/drafts-2026-12-17/twirl_arrow.md: question 3's mirrors plain and twirled, alternating in one job), on
-# psf-os 0.4.1 and qiskit 2.6.x as the next group. In the form of tools/run_declared_night.sh and home's run scripts: the declaring
-# commit and the versions checked, the queue checked, a stop before the job is sent, the notebook put back on every
+# DRAFT (workplace Claude, 2026-12-17; author The Architect): home's run script for the twirl night, in form B
+# (prereg/drafts-2026-12-17/twirl_arrow.md: the small readout job first, read beside only; then a second fetch and
+# queue check, then the main job, built on the first fetch's record). psf-os 0.4.1 and qiskit 2.6.x
+# (the owner, 2026-12-15 08:08 CET). In the form of tools/run_declared_night.sh and home's run scripts: the declaring
+# commit and the versions checked, the queue checked before each job, a stop before each job is sent, no main job
+# unless the readout job was collected, the notebook put back on every
 # exit (trap). No git network step (the GitHub step, VPN ON, comes before; this script runs with VPN OFF). It handles
 # no API key and reads no calibration number.
 #   NB        the notebook's git checkout (must hold DECL; clean)
@@ -11,7 +13,8 @@
 #   OUT_ROOT  where the night's folder is made
 #   DECL      the declaring commit
 #   CONFIRM (1)       1: wait for Enter before sending; 0: send without asking
-#   DRY_FETCH_IN      a recorded fetch_in folder: copied in place of the fetch, stop before sending (nothing reaches IBM)
+#   DRY_FETCH_IN      a recorded fetch_in folder: copied in place of the fetch; both jobs are built and checked on it
+#                     and the script stops before sending (nothing reaches IBM)
 # Copy this script out of the notebook before running it (it moves the notebook to DECL).
 set -euo pipefail
 STOPPED=0
@@ -53,7 +56,7 @@ SENT=0
 on_exit() {
   rc=$?
   if [ "$rc" != 0 ] && [ "$STOPPED" = 0 ] && [ "$SENT" = 0 ]; then echo "STOP: a line above failed (exit $rc): nothing was sent"; fi
-  if [ "$rc" != 0 ] && [ "$STOPPED" = 0 ] && [ "$SENT" = 1 ]; then echo "STOP: a line above failed (exit $rc) after a send was started: see $OUT/twirl/job"; fi
+  if [ "$rc" != 0 ] && [ "$STOPPED" = 0 ] && [ "$SENT" = 1 ]; then echo "STOP: a line above failed (exit $rc) after a send was started: see $OUT/pre/job and $OUT/twirl/job"; fi
   git -C "$NB" checkout -q "$BACK" && echo "notebook back at $BACK"
 }
 trap on_exit EXIT
@@ -61,21 +64,40 @@ cd "$NB"
 git checkout -q "$DECL"
 echo "notebook at $(git rev-parse --short=8 HEAD) (declaration $DECL); psf-os 0.4.1; qiskit $QV; device $DEV"
 
-# --- the declaration's device procedure
+# --- the declaration's device procedure, part 1: the small readout job (beside only)
 if [ -n "$DRY_FETCH_IN" ]; then echo "DRY RUN: the recorded fetch_in was copied (daily_fetch not run)"
 else python gpu/daily_fetch.py "$OUT/fetch_in"; fi
-if ! python gpu/ohm_ruler_dd.py queue "$OUT/fetch_in/queue.json" $DEV --max-pending $MAX_PENDING 2>&1 | tee "$OUT/queue.txt"; then
-  stop "4 or more pending jobs on $DEV: not sent (as declared)"; fi
-if ! python gpu/twirl_arrow.py build "$OUT/fetch_in/$DEV/dev" "$OUT/twirl" --chains-from results/arrow-night-2026-12-09/arrow/job/manifest.json --beside-list results/edge-repeat-F-2026-12-12/edges/avoid_edges.json --beside-list results/avoid-pays-2026-12-14/avoid_edges_e.json --steps 2 --k 8 --shots 1000 --seed 20261217 2>&1 | tee "$OUT/build.txt"; then
-  stop "the build stopped: not sent"; fi
-python gpu/twirl_arrow.py check "$OUT/twirl" "$OUT/fetch_in/$DEV/dev" 2>&1 | tee "$OUT/check.txt" || true
-tail -n 1 "$OUT/check.txt" | grep -q "check ALL PASS$" || stop "check did not pass: not sent"
-if [ -n "$DRY_FETCH_IN" ]; then echo "DRY RUN: stopped before sending. Built and checked in $OUT"; exit 0; fi
-if [ "$CONFIRM" = "1" ]; then read -r -p "Read the build line above. Enter sends the twirl job; Ctrl-C stops: " _; fi
+if ! python gpu/ohm_ruler_dd.py queue "$OUT/fetch_in/queue.json" $DEV --max-pending $MAX_PENDING 2>&1 | tee "$OUT/queue_pre.txt"; then
+  stop "4 or more pending jobs on $DEV: neither job sent (as declared)"; fi
+if ! python gpu/readout_pre.py build "$OUT/fetch_in/$DEV/dev" "$OUT/pre" 2>&1 | tee "$OUT/build_pre.txt"; then
+  stop "the readout job's build stopped: nothing sent"; fi
+python gpu/readout_pre.py check "$OUT/pre" "$OUT/fetch_in/$DEV/dev" 2>&1 | tee "$OUT/check_pre.txt" || true
+tail -n 1 "$OUT/check_pre.txt" | grep -q "check ALL PASS$" || stop "the readout job's check did not pass: nothing sent"
+if [ -n "$DRY_FETCH_IN" ]; then
+  # dry run: the main job is built and checked on the same record too, then stop (nothing is sent)
+  python gpu/twirl_arrow.py build "$OUT/fetch_in/$DEV/dev" "$OUT/twirl" --chains-from results/arrow-night-2026-12-09/arrow/job/manifest.json --beside-list results/edge-repeat-F-2026-12-12/edges/avoid_edges.json --beside-list results/avoid-pays-2026-12-14/avoid_edges_e.json --steps 2 --k 8 --shots 1000 --seed 20261217 2>&1 | tee "$OUT/build.txt"
+  python gpu/twirl_arrow.py check "$OUT/twirl" "$OUT/fetch_in/$DEV/dev" 2>&1 | tee "$OUT/check.txt" || true
+  tail -n 1 "$OUT/check.txt" | grep -q "check ALL PASS$" || stop "the main job's check did not pass"
+  echo "DRY RUN: stopped before sending. Both jobs built and checked in $OUT"; exit 0; fi
+if [ "$CONFIRM" = "1" ]; then read -r -p "Read the readout job's build line above. Enter sends it; Ctrl-C stops: " _; fi
 SENT=1
+python -m psf_os submit --job "$OUT/pre/job"
+python -m psf_os collect --job "$OUT/pre/job" --wait-min 20
+python gpu/readout_pre.py score "$OUT/pre" 2>&1 | tee "$OUT/score_pre.txt"
+test -s "$OUT/pre/readout.json" || stop "the readout job was not collected and scored: no main job (as declared)"
+
+# --- part 2: the second fetch and queue check, then the main job (on the first fetch's record)
+python gpu/daily_fetch.py "$OUT/fetch_in_main"
+if ! python gpu/ohm_ruler_dd.py queue "$OUT/fetch_in_main/queue.json" $DEV --max-pending $MAX_PENDING 2>&1 | tee "$OUT/queue_main.txt"; then
+  stop "4 or more pending jobs on $DEV at the second fetch: the main job not sent (as declared)"; fi
+if ! python gpu/twirl_arrow.py build "$OUT/fetch_in/$DEV/dev" "$OUT/twirl" --chains-from results/arrow-night-2026-12-09/arrow/job/manifest.json --beside-list results/edge-repeat-F-2026-12-12/edges/avoid_edges.json --beside-list results/avoid-pays-2026-12-14/avoid_edges_e.json --steps 2 --k 8 --shots 1000 --seed 20261217 2>&1 | tee "$OUT/build.txt"; then
+  stop "the main job's build stopped: not sent"; fi
+python gpu/twirl_arrow.py check "$OUT/twirl" "$OUT/fetch_in/$DEV/dev" 2>&1 | tee "$OUT/check.txt" || true
+tail -n 1 "$OUT/check.txt" | grep -q "check ALL PASS$" || stop "the main job's check did not pass: not sent"
+if [ "$CONFIRM" = "1" ]; then read -r -p "Read the main job's build line above. Enter sends the main job; Ctrl-C stops: " _; fi
 python -m psf_os submit --job "$OUT/twirl/job"
 python -m psf_os collect --job "$OUT/twirl/job" --wait-min 20
-python gpu/twirl_arrow.py score "$OUT/twirl" 2>&1 | tee "$OUT/score.txt"
+python gpu/twirl_arrow.py score "$OUT/twirl" --readout "$OUT/pre/readout.json" 2>&1 | tee "$OUT/score.txt"
 pip list 2>/dev/null | grep -i -E "^(qiskit|qiskit-aer|qiskit-ibm-runtime|numpy) " > "$OUT/versions.txt" || true
 python --version >> "$OUT/versions.txt"
 echo "psf-os 0.4.1 ($(git -C "$PSFOS" rev-parse --short=7 HEAD)); notebook $DECL" >> "$OUT/versions.txt"

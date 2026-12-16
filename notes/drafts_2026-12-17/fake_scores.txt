@@ -26,3 +26,14 @@ twirl_arrow score: D = P_F(all 0) - P_B(all 0), mean over the K blocks, SE = spr
   B s2: plain D -0.0041 (0.0049): PLAIN D NOT NEGATIVE; twirled D +0.0014 (0.0032); twirled - plain +0.0055 (0.0059): NOT READ (plain D not negative)
     beside: plain P_F 0.8467, P_B 0.8509; twirled P_F 0.8475, P_B 0.8461
 
+## made-up readout job and made-up main counts (never a result): score with --readout
+twirl_arrow score: D = P_F(all 0) - P_B(all 0), mean over the K blocks, SE = spread / sqrt(K)
+  A s2: plain D -0.3860 (0.0089): PLAIN D NEGATIVE; twirled D -0.0034 (0.0064); twirled - plain +0.3826 (0.0109): TWIRL SHRINKS D TO NEAR 0
+    beside: plain P_F 0.4585, P_B 0.8445; twirled P_F 0.8473, P_B 0.8506
+  B s2: plain D -0.3921 (0.0100): PLAIN D NEGATIVE; twirled D +0.0014 (0.0032); twirled - plain +0.3935 (0.0105): TWIRL SHRINKS D TO NEAR 0
+    beside: plain P_F 0.4587, P_B 0.8509; twirled P_F 0.8475, P_B 0.8461
+  beside, no word: each place's readout shares from the small readout job (P(0 | |0>), P(1 | |1>))
+    A: 50 0.980/0.958, 51 0.978/0.962, 52 0.977/0.969, 53 0.983/0.956, 54 0.978/0.962, 55 0.980/0.961, 59 0.983/0.958, 75 0.979/0.961, 74 0.982/0.958, 73 0.979/0.958, 79 0.978/0.962, 93 0.979/0.963
+    A: below 0.90 on the chain: none
+    B: 155 0.982/0.957, 139 0.980/0.954, 135 0.984/0.959, 134 0.979/0.962, 133 0.976/0.955, 119 0.982/0.959, 113 0.977/0.956, 114 0.982/0.960, 115 0.983/0.958, 99 0.977/0.958, 95 0.979/0.960, 94 0.979/0.963
+    B: below 0.90 on the chain: none

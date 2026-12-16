@@ -36,8 +36,9 @@ much as avoiding a long list of edges, and leave far more of the device usable. 
 The avoid-pays circuits: size_night's mirror (s = 2 symmetric Trotter steps of the transverse-field Ising chain, then
 the same steps backwards; noise free every qubit returns to |0>) on each chain, and each chain's readout pair. The
 readout job: 2 circuits x 4 000 shots, 2.6 + 0.000269 x 2 x 4 000 = 4.8 s (psf-os model 5.2 s). The main job: 18
-circuits x 4 000 shots, 2.6 + 0.000269 x 18 x 4 000 = 22.0 s (psf-os model 23.1 s). Together 26.8 s; with the limit's
-margin (11 s per job by the workplace's rule of 2026-12-17) 15.8 s and 33.0 s.
+circuits x 4 000 shots, 2.6 + 0.000269 x 18 x 4 000 = 22.0 s (psf-os model 23.1 s). Together 26.8 s; with ibm_fez's
+margin of 2 s per job (the owner's decision 1 of 2026-12-16 04:19 CET; `proto/delays-time/margins.json`) 6.8 s and
+24.0 s.
 
 ## Check
 
