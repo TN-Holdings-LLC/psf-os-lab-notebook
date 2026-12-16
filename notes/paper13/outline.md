@@ -114,7 +114,7 @@ nights: arrow, then return, then size.
   Z turn on both qubits right after every CZ, with no relaxation, in question 3's own circuits (12 qubits, exact state
   vectors; reproduced in the notebook, `notes/coherent_cz_2026-12-17/`; numbers in `numbers.md`, "question 3: the
   CZ-wise turn"): D is below 0 at every s, largest at s = 2, and the same for either sign of the turn (0.05: -0.0206,
-  -0.0775, -0.0193; 0.1: -0.0558, -0.1128, -0.0010). s = 4's size does not fit the night (-0.085 at A, -0.148 at B).
+  -0.0775, -0.0193; 0.1: -0.0558, -0.1128, -0.0010). s = 4's size does not fit the night (-0.084 at A, -0.148 at B).
   Twirled (random Pauli pairs around every CZ), D at 0.05, s = 2 goes to -0.0050 (SE 0.0015). So (i) per step: a
   relaxation and a one-way turn are both needed; (ii) per CZ: a turn alone, of either sign, gives D < 0. The test that
   tells them apart (plain and twirled in one job; draft `prereg/drafts-2026-12-17/twirl_arrow.md`) belongs to the

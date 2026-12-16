@@ -139,6 +139,7 @@ q101) can differ in the last digit.
 | beside: the same qubits (positions 1-2) followed across n, A: Delta n = 8, 12, 16, blocks | \| A \| -0.0072 (0.0038) \| -0.0080 (0.0038) \| -0.0135 (0.0039) \| -0.0082 (0.0038) \| | `results/size-night-2026-12-11/README.md, line 54` |
 | beside: the same qubits followed across n, B | \| B \| -0.0119 (0.0033) \| -0.0363 (0.0037) \| -0.0653 (0.0040) \| -0.0026 (0.0031) \| | `results/size-night-2026-12-11/README.md, line 55` |
 | beside: the whole n = 16 chain minus the blocks, eight block-interior qubits | On the eight block-interior qubits, the whole n = 16 chain minus the blocks: A -0.0174 (0.0024) (without qubit 90 | `results/size-night-2026-12-11/README.md, line 57` |
+| beside: the whole n = 16 chain minus the blocks (continued) | -0.0182 (0.0022)); B -0.0698 (0.0023). The same qubit with the same gates returns less when its chain is one long | `results/size-night-2026-12-11/README.md, line 58` |
 | beside: qubit 90 read about half 0 and half 1 | - Qubit 90 (A, chain position 14) read about half 0 and half 1 that night, also with nothing done to it: P(0) = 0.529 | `results/size-night-2026-12-11/README.md, line 40` |
 | beside: independent gate errors alone (p2 0.01  p1 0.0005), whole n = 16 minus blocks on the block interiors (model, home, no device) | block interiors, whole n16 minus blocks: -0.0047 | `notes/size_night_2026-12-11/model_check_spread_out.txt, line 4` |
 | beside: independent gate errors alone (p2 0.005  p1 0.0003), whole n = 16 minus blocks on the block interiors (model, home, no device) | block interiors, whole n16 minus blocks: -0.0027 | `notes/size_night_2026-12-11/model_check_spread_out.txt, line 9` |
@@ -169,6 +170,7 @@ q101) can differ in the last digit.
 | beside (declared): qubits below 0.5 at k = 0 on each night | - Beside, as declared: qubits below 0.5 at k = 0: 2026-12-07 20, 49, 57, 82, 149; 2026-12-12 41, 49, 82, 96, 148, 149, | `results/edge-repeat-F-2026-12-12/README.md, line 30` |
 | beside (declared): qubits below 0.5 at k = 0 (continued) | 154; on both 49, 82, 149. | `results/edge-repeat-F-2026-12-12/README.md, line 31` |
 | beside: d's quartiles then and now; rank correlation | 0.017, 0.035, 0.115 then; 0.020, 0.036, 0.151 now. Rank correlation of d between the two nights over the 173 edges: | `results/edge-repeat-F-2026-12-12/README.md, line 41` |
+| beside: rank correlation (continued) | 0.73 (Spearman). | `results/edge-repeat-F-2026-12-12/README.md, line 42` |
 | beside: the two avoid lists | - The two avoid lists share 44 edges. Only on 2026-12-07: 103-104, 131-132, 20-21, 47-57, 57-67. Only now: 1-2, | `results/edge-repeat-F-2026-12-12/README.md, line 43` |
 
 ## does avoiding pay
@@ -190,6 +192,7 @@ q101) can differ in the last digit.
 | beside: readout does not carry the difference | - Readout does not carry the difference: the interior P(reads 0) on each chain's \|0...0> readout is G 0.980, W 0.988 | `results/avoid-pays-2026-12-14/README.md, line 53` |
 | beside: most of W's loss on a few qubits | - Most of W's loss sits on a few qubits (`beside/per_qubit.txt`, mirror / readout0): 149 0.411 / 0.979 and 150 | `results/avoid-pays-2026-12-14/README.md, line 55` |
 | beside: most of W's loss on a few qubits (continued) | 0.724 / 1.000 in W1; 49 0.664 / 0.990 in W0. 49 and 149 were below 0.5 at k = 0 on both 2026-12-07 and 2026-12-12 | `results/avoid-pays-2026-12-14/README.md, line 56` |
+| beside: W2 holds no low qubit | (reason (c)). W2, which has no low qubit (its 5 listed bonds are by (b)), reads 0.905, near G0's 0.907. | `results/avoid-pays-2026-12-14/README.md, line 57` |
 | the second hand's note on the SE | PC's files). Its note on the SE: the declaration's "the chains' SEs in quadrature" taken literally (the six SEs without | `results/avoid-pays-2026-12-14/README.md, line 72` |
 | the second hand's note on the SE (continued) | the thirds of the arm means) gives 0.0036; the 0.0012 recorded is the SE of the difference of the two arm means. D is | `results/avoid-pays-2026-12-14/README.md, line 73` |
 

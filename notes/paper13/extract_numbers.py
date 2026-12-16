@@ -227,6 +227,7 @@ def main(out):
     for needle, label in (("| A | -0.0072", "beside: the same qubits (positions 1-2) followed across n, A: Delta n = 8, 12, 16, blocks"),
                           ("| B | -0.0119", "beside: the same qubits followed across n, B"),
                           ("On the eight block-interior qubits", "beside: the whole n = 16 chain minus the blocks, eight block-interior qubits"),
+                          ("B -0.0698 (0.0023)", "beside: the whole n = 16 chain minus the blocks (continued)"),
                           ("Qubit 90 (A, chain position 14)", "beside: qubit 90 read about half 0 and half 1")):
         n, ln = line_of(rel, needle)
         add("size night (question 2)", label, ln.replace("**", "")[:120], f"{rel}, line {n}")
@@ -281,6 +282,7 @@ def main(out):
     for needle, label in (("qubits below 0.5 at k = 0: 2026-12-07", "beside (declared): qubits below 0.5 at k = 0 on each night"),
                           ("154; on both 49, 82, 149", "beside (declared): qubits below 0.5 at k = 0 (continued)"),
                           ("Rank correlation of d between the two nights", "beside: d's quartiles then and now; rank correlation"),
+                          ("0.73 (Spearman)", "beside: rank correlation (continued)"),
                           ("The two avoid lists share 44 edges", "beside: the two avoid lists")):
         n, ln = line_of(rel, needle)
         add("fez repeat scan", label, ln.replace("**", "")[:140], f"{rel}, line {n}")
@@ -308,6 +310,7 @@ def main(out):
     for needle, label in (("Readout does not carry the difference", "beside: readout does not carry the difference"),
                           ("Most of W's loss sits on a few qubits", "beside: most of W's loss on a few qubits"),
                           ("0.724 / 1.000 in W1", "beside: most of W's loss on a few qubits (continued)"),
+                          ("W2, which has no low qubit", "beside: W2 holds no low qubit"),
                           ("Its note on the SE", "the second hand's note on the SE"),
                           ("gives 0.0036", "the second hand's note on the SE (continued)")):
         n, ln = line_of(rel, needle)
