@@ -81,3 +81,11 @@ after every CZ.
   last digit), and the mean of `coherent_cz.py`'s 200 twirls lies within 2 of its SEs of it.
 - **X2**: with eps = 0 the density matrix gives P(all 0) = 1 for F and B within 1e-9.
 If X1 or X2 fails, the band is not changed and that is reported.
+
+### Result (run after the condition above was committed; `exact_twirl_2026-12-17.txt`, `.json`)
+
+**X1 and X2 PASS.** Exact twirled D at s = 2: **-0.002883** at 0.05 (P_F 0.937561, P_B 0.940444) and **-0.009349** at
+0.1 (P_F 0.774350, P_B 0.783699), the second hand's -2.88e-3 and -9.35e-3; the 200 twirls of `coherent_cz.py` lie
+within 2 SE of both. The plain D (exact state vector, as before): -0.077465 and -0.112768. Each qubit's run of
+one-qubit gates between CZs is multiplied into one matrix before the density matrix runs (only a faster order of the
+same products; checked against the gate-by-gate state vector, overlap within 3e-14). About 10 minutes here.
