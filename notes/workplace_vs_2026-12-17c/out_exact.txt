@@ -1,0 +1,5 @@
+exact mean over all twirls, eps 0.05, s2, F: P(all 0) 1 - 62.4393e-3; trace 1.000000000
+exact mean over all twirls, eps 0.05, s2, B: P(all 0) 1 - 59.5564e-3; trace 1.000000000
+exact mean over all twirls, eps 0.1, s2, F: P(all 0) 1 - 225.6503e-3; trace 1.000000000
+exact mean over all twirls, eps 0.1, s2, B: P(all 0) 1 - 216.3013e-3; trace 1.000000000
+D = P_F - P_B, exact mean over all twirls: eps 0.05 -2.88e-3; eps 0.1 -9.35e-3

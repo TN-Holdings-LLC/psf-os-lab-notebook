@@ -1,0 +1,8 @@
+eps 0.05 the draft's own 8 twirls, place A: P_F 0.938 P_B 0.945 D -6.8e-3 (spread/sqrt(8) 5.8e-3)
+eps 0.05 the draft's own 8 twirls, place B: P_F 0.939 P_B 0.934 D +5.4e-3 (spread/sqrt(8) 10.8e-3)
+eps 0.05 my 500 sets of 8: P_F 0.937 P_B 0.940; D over all 4000: -2.87e-3 (SE 0.32e-3); one twirl's D spread 20.6e-3; mean of a set of 8: lowest -28.9e-3, 5 % -14.7e-3, median -3.1e-3, 95 % +9.4e-3, highest +24.6e-3
+   |mean| <= 2 x its own spread/sqrt(8) in 443 of 500 sets (no shot noise)
+eps 0.1 the draft's own 8 twirls, place A: P_F 0.775 P_B 0.797 D -21.7e-3 (spread/sqrt(8) 19.0e-3)
+eps 0.1 the draft's own 8 twirls, place B: P_F 0.779 P_B 0.761 D +17.7e-3 (spread/sqrt(8) 35.8e-3)
+eps 0.1 my 500 sets of 8: P_F 0.774 P_B 0.783; D over all 4000: -9.23e-3 (SE 1.07e-3); one twirl's D spread 67.7e-3; mean of a set of 8: lowest -91.0e-3, 5 % -47.8e-3, median -9.9e-3, 95 % +30.4e-3, highest +81.5e-3
+   |mean| <= 2 x its own spread/sqrt(8) in 443 of 500 sets (no shot noise)

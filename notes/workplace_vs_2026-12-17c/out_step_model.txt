@@ -1,0 +1,4 @@
+relaxation only           s1 D +0.0e-3  s2 D +0.0e-3  s4 D +0.0e-3
+Z turn only               s1 D +0.0e-3  s2 D -0.0e-3  s4 D +0.0e-3
+both                      s1 D +0.0e-3  s2 D +2.3e-3  s4 D +30.5e-3
+both, the turn reversed   s1 D -0.0e-3  s2 D -2.3e-3  s4 D -30.5e-3

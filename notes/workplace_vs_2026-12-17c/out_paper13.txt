@@ -1,0 +1,228 @@
+queue.json of the stopped first run, ibm_fez: ['"ibm_fez": 3, "ibm_kingston": 14']
+same  numbers.md [DD night]: DQ2 q101: DD minus no DD (SE), word: +0.009 (0.025), NO CHANGE SEEN
+same  numbers.md [DD night]: DQ2 q102: DD minus no DD (SE), word: +0.008 (0.026), NO CHANGE SEEN
+same  numbers.md [DD night]: DQ2 q103: DD minus no DD (SE), word: -0.004 (0.026), NO CHANGE SEEN
+same  numbers.md [DD night]: DQ2 q104: DD minus no DD (SE), word: +0.033 (0.026), NO CHANGE SEEN
+same  draft.md: q104 DD: q104 +0.033 (0.026)
+(next row pooled from the RECORD's per-arm rulers, not from the counts)
+same  numbers.md [DD night]: DQ1 d: DD minus no DD (SE), R2 word: -0.000 (0.019), NO CHANGE SEEN
+(next row pooled from the RECORD's per-arm rulers, not from the counts)
+same  numbers.md [DD night]: DQ1 de: DD minus no DD (SE), R2 word: -0.003 (0.018), NO CHANGE SEEN
+(next row pooled from the RECORD's per-arm rulers, not from the counts)
+same  numbers.md [DD night]: DQ1 raw_W_excess: DD minus no DD (SE), R2 word: -0.002 (0.034), NO CHANGE SEEN
+circuits in the job: 350 shots {1000} charged 94 s; formula 96.7
+tau fields: {'tau_ref_dt': 1446} {'tau_ref_dt': 1446}
+same  numbers.md [split night]: SQ-A q101: |1> change over 2 tau_M (SE), word: +0.170 (0.013), MOVES WITH THE WAIT
+same  numbers.md [split night]: SQ-A' q101: DD minus no DD (SE), word: +0.031 (0.013), RAISED BY DD
+same  numbers.md [split night]: SQ-A q102: |1> change over 2 tau_M (SE), word: +0.169 (0.017), MOVES WITH THE WAIT
+same  numbers.md [split night]: SQ-A' q102: DD minus no DD (SE), word: +0.013 (0.013), NO CHANGE SEEN
+same  numbers.md [split night]: SQ-A q103: |1> change over 2 tau_M (SE), word: +0.397 (0.014), MOVES WITH THE WAIT
+same  numbers.md [split night]: SQ-A' q103: DD minus no DD (SE), word: +0.097 (0.012), RAISED BY DD
+same  numbers.md [split night]: SQ-A q104: |1> change over 2 tau_M (SE), word: +0.213 (0.011), MOVES WITH THE WAIT
+same  numbers.md [split night]: SQ-A' q104: DD minus no DD (SE), word: +0.159 (0.012), RAISED BY DD
+same  draft.md: SQ-A range: +0.169 to +0.397
+same  numbers.md [split night]: SQ-B 101-102: d over 16 CZ (SE), word: +0.090 (0.009), FALLS WITH CZ
+   101-102 ends at k = 16: +0.759 +0.816
+same  numbers.md [split night]: SQ-B 102-103: d over 16 CZ (SE), word: +1.163 (0.012), FALLS WITH CZ
+   102-103 ends at k = 16: -0.395 -0.130
+same  numbers.md [split night]: SQ-B 103-104: d over 16 CZ (SE), word: +0.028 (0.006), FALLS WITH CZ
+   103-104 ends at k = 16: +0.885 +0.935
+same  draft.md: split, SQ-B: 102-103 by d +1.163 (0.012) against +0.090 and +0.028
+same  numbers.md [split night]: charged seconds: 39 s (formula 40.3 s)
+same  numbers.md [edge scan]: scored edges; FALLS WITH CZ: 173; 134
+same  numbers.md [edge scan]: NEGATIVE AT K: 63-64, 102-103, 27-28
+same  numbers.md [edge scan]: ES-1 102-103: d (SE), word, mean at k = 16: +1.112 (0.012), FALLS WITH CZ, -0.201..
+same  draft.md: ES-1: d +1.112 (0.012), mean <Z> at k = 16 -0.201..
+same  numbers.md [edge scan]: d over the edges: lowest, quarter, median, three quarters, highest (computed from the d co: -0.491, 0.017, 0.035, 0.109, 1.218
+same  draft.md: d range: d from -0.491 to 1.218, median 0.035
+same  numbers.md [edge scan]: beside: edges with d below 0 by more than 2 SE (computed from the rows): 81-82 -0.491, 57-67 -0.217, 47-57 -0.177, 82-83 -0.089, 96-103 -0.037, 98-111 -0.022
+same  numbers.md [edge scan]: charged seconds: 18 s
+same  numbers.md [edge scan]: avoid list: edges (a, b, c); low qubits (c, added after the data): 49 (3, 43, 10); [20, 49, 57, 82, 149]
+same  numbers.md [edge scan]: beside: own <Z> of 82 and 83 on 82-83, k= 0 (second hand): 82 -0.414, 83 +0.707
+same  numbers.md [edge scan]: beside: own <Z> of 82 and 83 on 82-83, k=16 (second hand): 82 +0.794, 83 -0.323
+   edges below 0 by more than 2 SE: 6 of them touching 57 or 82: 4
+same  numbers.md [kingston scan]: scored edges; FALLS WITH CZ: 167; 148
+same  numbers.md [kingston scan]: NEGATIVE AT K: 37-45
+same  numbers.md [kingston scan]: 37-45: d (SE), word, mean at k = 16: +1.236 (0.010), FALLS WITH CZ, -0.283..
+same  numbers.md [kingston scan]: d over the edges: lowest, quarter, median, three quarters, highest (computed from the d co: -0.027, 0.020, 0.044, 0.179, 1.236
+   three quarters by three methods: int(p(n-1)) 0.179 int(p n) 0.181 linear 0.180
+same  numbers.md [kingston scan]: beside: edges with d below 0 by more than 2 SE (computed from the rows): 148-149 -0.027, 25-26 -0.024, 24-25 -0.017
+same  numbers.md [kingston scan]: charged seconds: 18 s
+same  numbers.md [kingston scan]: avoid list: edges (a, b, c); low qubits (c, added after the data): 44 (1, 42, 2); [79]
+same  numbers.md [fez repeat scan]: ER-1 (27-28, 63-64, 102-103 in the new top quarter): word; their d: HOLDS; 63-64 +1.177, 102-103 +1.105, 27-28 +0.775
+same  numbers.md [fez repeat scan]: ER-2: kept of the 2026-12-07 top quarter, p (SE), words at 0.4, 0.5, 0.6: 37 of 43, 0.860 (0.053), {'0.4': 'STAYS', '0.5': 'STAYS', '0.6': 'STAYS'}
+same  numbers.md [fez repeat scan]: FALLS WITH CZ; NEGATIVE AT K: 146 of 173; ['63-64', '102-103', '0-1']
+same  numbers.md [fez repeat scan]: charged seconds: 18 s
+same  numbers.md [fez repeat scan]: avoid list: edges (a, b, c); low qubits (c, added after the data): 51 (3, 43, 15); [41, 49, 82, 96, 148, 149, 154]
+   low at k = 0: first [20, 49, 57, 82, 149] second [41, 49, 82, 96, 148, 149, 154] both [49, 82, 149]
+   first night: the 43rd largest d (the last of the top quarter) 0.121, the 43rd smallest 0.017
+   quartiles, first night: int(p(n-1)) ['0.017', '0.035', '0.109'] int(p n) ['0.017', '0.035', '0.109'] linear ['0.017', '0.035', '0.109']
+   second night: the 43rd largest d (the last of the top quarter) 0.162, the 43rd smallest 0.020
+   quartiles, second night: int(p(n-1)) ['0.021', '0.036', '0.141'] int(p n) ['0.021', '0.036', '0.141'] linear ['0.021', '0.036', '0.141']
+   Spearman over 173: 0.73
+   lists: shared 44 only first [('20-21', 'c'), ('47-57', 'c'), ('57-67', 'c'), ('103-104', 'b'), ('131-132', 'b')] only second [('1-2', 'b'), ('5-6', 'b'), ('36-41', 'c'), ('83-96', 'c'), ('96-103', 'bc'), ('136-143', 'b'), ('145-146', 'b')]
+same  tables.md 9: 63-64: 63-64 d +1.177
+same  tables.md 9: 102-103: 102-103 d +1.105
+same  tables.md 9: 27-28: 27-28 d +0.775
+same  numbers.md [arrow night (question 3)]: A, s = 1: P_F, P_B, D = P_F - P_B (SE), word: 0.488.., 0.518.., -0.030 (0.011), BACKWARD FIRST RETURNS MORE
+same  numbers.md [arrow night (question 3)]: A, s = 2: P_F, P_B, D = P_F - P_B (SE), word: 0.392.., 0.491.., -0.099 (0.011), BACKWARD FIRST RETURNS MORE
+same  numbers.md [arrow night (question 3)]: A, s = 4: P_F, P_B, D = P_F - P_B (SE), word: 0.273.., 0.358.., -0.084 (0.010), BACKWARD FIRST RETURNS MORE
+same  numbers.md [arrow night (question 3)]: B, s = 1: P_F, P_B, D = P_F - P_B (SE), word: 0.517.., 0.587.., -0.070 (0.011), BACKWARD FIRST RETURNS MORE
+same  numbers.md [arrow night (question 3)]: B, s = 2: P_F, P_B, D = P_F - P_B (SE), word: 0.330.., 0.529.., -0.199 (0.011), BACKWARD FIRST RETURNS MORE
+same  numbers.md [arrow night (question 3)]: B, s = 4: P_F, P_B, D = P_F - P_B (SE), word: 0.106.., 0.254.., -0.148 (0.008), BACKWARD FIRST RETURNS MORE
+same  numbers.md [arrow night (question 3)]: beside (declared, no word): sign of D at A and B, s = 1, 2, 4: same, same, same
+same  numbers.md [arrow night (question 3)]: charged seconds: 15 s
+same  numbers.md [arrow-phase test]: A: slope of D over |phi| <= 0.1 per radian (SE), words: -0.255 (0.080), D MOVES WITH THE PHASE, THE SIGN DOES NOT TURN
+same  numbers.md [arrow-phase test]: A: D at phi = 0 (SE): -0.077 (0.013)
+same  numbers.md [arrow-phase test]: beside (declared): A: where the line crosses 0: phi = -0.33
+same  tables.md 8: A: | A | -0.038 (0.012) | -0.063 (0.013) | -0.074 (0.013) | -0.077 (0.013) | -0.087 (0.013) | -0.120 (0.013) | -0.091 (0.012) | -0.255 (0.080) | D MOVES WITH THE PHASE; THE SIGN DOES NOT TURN |
+same  numbers.md [arrow-phase test]: B: slope of D over |phi| <= 0.1 per radian (SE), words: -0.155 (0.079), D DOES NOT MOVE WITH THE PHASE, THE SIGN DOES NOT TURN
+same  numbers.md [arrow-phase test]: B: D at phi = 0 (SE): -0.168 (0.013)
+same  numbers.md [arrow-phase test]: beside (declared): B: where the line crosses 0: phi = -1.10
+same  tables.md 8: B: | B | -0.152 (0.011) | -0.154 (0.012) | -0.154 (0.013) | -0.168 (0.013) | -0.211 (0.012) | -0.164 (0.013) | -0.150 (0.012) | -0.155 (0.079) | D DOES NOT MOVE WITH THE PHASE; THE SIGN DOES NOT TURN |
+same  numbers.md [arrow-phase test]: AP-1 (D MOVES WITH THE PHASE at both places): DOES NOT HOLD
+same  numbers.md [arrow-phase test]: charged seconds: 24 s
+   retention per CZ from my split numbers: 1 - 6.8e-3 and 1 - 1.9e-3
+same  numbers.md [return night (question 1)]: 0101..., s = 1: P (SE), P_exact, model low..high, word: 0.301 (0.007), 0.551, 0.409..0.507, BELOW THE EXACT
+same  numbers.md [return night (question 1)]: 0101..., s = 2: P (SE), P_exact, model low..high, word: 0.086 (0.004), 0.157, 0.087..0.133, BELOW THE EXACT
+same  numbers.md [return night (question 1)]: 0101..., s = 4: P (SE), P_exact, model low..high, word: 0.021 (0.002), 0.052, 0.016..0.037, BELOW THE EXACT
+same  numbers.md [return night (question 1)]: 0101..., s = 6: P (SE), P_exact, model low..high, word: 0.012 (0.002), 0.030, 0.005..0.019, BELOW THE EXACT
+same  numbers.md [return night (question 1)]: 0101..., s = 8: P (SE), P_exact, model low..high, word: 0.013 (0.002), 0.026, 0.003..0.014, BELOW THE EXACT
+same  numbers.md [return night (question 1)]: 0101..., readout circuit (s = 0): P (SE): 0.776 (0.007)
+same  numbers.md [return night (question 1)]: 1010..., s = 1: P (SE), P_exact, model low..high, word: 0.334 (0.007), 0.551, 0.409..0.507, BELOW THE EXACT
+same  numbers.md [return night (question 1)]: 1010..., s = 2: P (SE), P_exact, model low..high, word: 0.113 (0.005), 0.157, 0.087..0.133, BELOW THE EXACT
+same  numbers.md [return night (question 1)]: 1010..., s = 4: P (SE), P_exact, model low..high, word: 0.035 (0.003), 0.052, 0.016..0.037, BELOW THE EXACT
+same  numbers.md [return night (question 1)]: 1010..., s = 6: P (SE), P_exact, model low..high, word: 0.020 (0.002), 0.030, 0.005..0.019, BELOW THE EXACT
+same  numbers.md [return night (question 1)]: 1010..., s = 8: P (SE), P_exact, model low..high, word: 0.017 (0.002), 0.026, 0.003..0.014, BELOW THE EXACT
+same  numbers.md [return night (question 1)]: 1010..., readout circuit (s = 0): P (SE): 0.746 (0.007)
+same  numbers.md [return night (question 1)]: 00...0, s = 1: P (SE), P_exact, model low..high, word: 0.402 (0.008), 0.551, 0.409..0.507, BELOW THE EXACT
+same  numbers.md [return night (question 1)]: 00...0, s = 2: P (SE), P_exact, model low..high, word: 0.117 (0.005), 0.157, 0.087..0.133, BELOW THE EXACT
+same  numbers.md [return night (question 1)]: 00...0, s = 4: P (SE), P_exact, model low..high, word: 0.036 (0.003), 0.052, 0.016..0.037, BELOW THE EXACT
+same  numbers.md [return night (question 1)]: 00...0, s = 6: P (SE), P_exact, model low..high, word: 0.024 (0.002), 0.030, 0.005..0.019, BELOW THE EXACT
+same  numbers.md [return night (question 1)]: 00...0, s = 8: P (SE), P_exact, model low..high, word: 0.021 (0.002), 0.026, 0.003..0.014, BELOW THE EXACT
+same  numbers.md [return night (question 1)]: 00...0, readout circuit (s = 0): P (SE): 0.821 (0.006)
+   words: {'BELOW THE EXACT'} ; |00...0> above both alternating starts at every s: True
+same  numbers.md [return night (question 1)]: charged seconds: 21 s
+same  numbers.md [size night (question 2)]: A, n = 4: interior mean (SE): 0.942.. (0.002..)
+same  numbers.md [size night (question 2)]: A, n = 8: interior mean (SE), Delta vs n = 4 (SE), word: 0.926.. (0.001..), -0.015.. (0.003..), MORE LOSS AT LARGER n
+same  numbers.md [size night (question 2)]: A, n = 12: interior mean (SE), Delta vs n = 4 (SE), word: 0.916.. (0.001..), -0.025.. (0.002..), MORE LOSS AT LARGER n
+same  numbers.md [size night (question 2)]: A, n = 16: interior mean (SE), Delta vs n = 4 (SE), word: 0.874.. (0.001..), -0.067.. (0.002..), MORE LOSS AT LARGER n
+same  numbers.md [size night (question 2)]: A, n = 16 in blocks of 4: interior mean (SE), Delta vs n = 4 (SE), word: 0.884.. (0.001..), -0.058.. (0.003..), MORE LOSS AT LARGER n
+   A positions 1-2 in 1e-3: -7.2500 (3.8009); -8.0000 (3.8105); -13.5000 (3.8882); -8.2500 (3.8144)
+same  numbers.md [size night (question 2)]: beside: the same qubits (positions 1-2) followed across n, A: Delta n = 8, 12, 16, blocks: | A | -0.007.. (0.003..) | -0.008.. (0.003..) | -0.013.. (0.003..) | -0.008.. (0.003..) |
+same  draft.md: A whole minus blocks: A -0.017.. (0.002..)
+   A without qubit 90: -18.2e-3 (2.2e-3)
+   qubit 90 P(0): {'size_A_n16_ro0': '0.529', 'size_A_n16_ro1': '0.087', 'size_A_n16_mirror': '0.503', 'size_A_n16_blocks4': '0.515'}
+same  numbers.md [size night (question 2)]: B, n = 4: interior mean (SE): 0.960.. (0.002..)
+same  numbers.md [size night (question 2)]: B, n = 8: interior mean (SE), Delta vs n = 4 (SE), word: 0.919.. (0.001..), -0.041.. (0.002..), MORE LOSS AT LARGER n
+same  numbers.md [size night (question 2)]: B, n = 12: interior mean (SE), Delta vs n = 4 (SE), word: 0.913.. (0.001..), -0.047.. (0.002..), MORE LOSS AT LARGER n
+same  numbers.md [size night (question 2)]: B, n = 16: interior mean (SE), Delta vs n = 4 (SE), word: 0.894.. (0.001..), -0.066.. (0.002..), MORE LOSS AT LARGER n
+same  numbers.md [size night (question 2)]: B, n = 16 in blocks of 4: interior mean (SE), Delta vs n = 4 (SE), word: 0.939.. (0.001..), -0.021.. (0.002..), MORE LOSS AT LARGER n
+   B positions 1-2 in 1e-3: -11.8750 (3.2780); -36.2500 (3.6569); -65.2500 (4.0374); -2.6250 (3.1149)
+DIFF  numbers.md [size night (question 2)]: beside: the same qubits followed across n, B: mine | B | -0.011.. (0.003..) | -0.036.. (0.003..) | -0.065.. (0.004..) | -0.002.. (0.003..) | | there | B | -0.011.. (0.003..) | -0.036.. (0.003..) | -0.065.. (0.004..) | -0.002.. (0.003..) |
+same  draft.md: B whole minus blocks: B -0.069.. (0.002..)
+same  tables.md 7: n = 4: | n = 4 | 0.942.. (0.002..) | reference |  | 0.960.. (0.002..) | reference |  |
+same  tables.md 7: n = 8: | n = 8 | 0.926.. (0.001..) | -0.015.. (0.003..) | MORE LOSS AT LARGER n | 0.919.. (0.001..) | -0.041.. (0.002..) | MORE LOSS AT LARGER n |
+same  tables.md 7: n = 12: | n = 12 | 0.916.. (0.001..) | -0.025.. (0.002..) | MORE LOSS AT LARGER n | 0.913.. (0.001..) | -0.047.. (0.002..) | MORE LOSS AT LARGER n |
+same  tables.md 7: n = 16: | n = 16 | 0.874.. (0.001..) | -0.067.. (0.002..) | MORE LOSS AT LARGER n | 0.894.. (0.001..) | -0.066.. (0.002..) | MORE LOSS AT LARGER n |
+same  tables.md 7: n = 16 in blocks of 4: | n = 16 in blocks of 4 | 0.884.. (0.001..) | -0.058.. (0.003..) | MORE LOSS AT LARGER n | 0.939.. (0.001..) | -0.021.. (0.002..) | MORE LOSS AT LARGER n |
+same  numbers.md [size night (question 2)]: charged seconds: 29 s
+same  numbers.md [does avoiding pay]: the list: edges ((a), (b), (c), (e), (e) alone); readout-rule low qubits (e, added after d: 61 (3, 43, 15, 16, 10); [25, 81, 83, 102, 113, 148]
+same  numbers.md [does avoiding pay]: G0: m (SE), P(all 0): 0.906.. (0.001..), 0.369
+same  tables.md 10: G0: | G0 | 0.906.. (0.001..) | 0.369 |
+   G0: listed bonds by a, b, c 0, by a, b, c, e 0; readout |0...0> interior 0.974; minus mirror 0.067
+same  numbers.md [does avoiding pay]: G1: m (SE), P(all 0): 0.919.. (0.001..), 0.419
+same  tables.md 10: G1: | G1 | 0.919.. (0.001..) | 0.419 |
+   G1: listed bonds by a, b, c 0, by a, b, c, e 0; readout |0...0> interior 0.984; minus mirror 0.064
+same  numbers.md [does avoiding pay]: G2: m (SE), P(all 0): 0.917.. (0.001..), 0.402
+same  tables.md 10: G2: | G2 | 0.917.. (0.001..) | 0.402 |
+   G2: listed bonds by a, b, c 0, by a, b, c, e 0; readout |0...0> interior 0.983; minus mirror 0.066
+same  numbers.md [does avoiding pay]: W0: m (SE), P(all 0): 0.878.. (0.001..), 0.269
+same  tables.md 10: W0: | W0 | 0.878.. (0.001..) | 0.269 |
+   W0: listed bonds by a, b, c 6, by a, b, c, e 6; readout |0...0> interior 0.982; minus mirror 0.103
+same  numbers.md [does avoiding pay]: W1: m (SE), P(all 0): 0.835.. (0.001..), 0.102
+same  tables.md 10: W1: | W1 | 0.835.. (0.001..) | 0.102 |
+   W1: listed bonds by a, b, c 6, by a, b, c, e 6; readout |0...0> interior 0.991; minus mirror 0.155
+same  numbers.md [does avoiding pay]: W2: m (SE), P(all 0): 0.905.. (0.001..), 0.342
+same  tables.md 10: W2: | W2 | 0.905.. (0.001..) | 0.342 |
+   W2: listed bonds by a, b, c 5, by a, b, c, e 5; readout |0...0> interior 0.989; minus mirror 0.084
+same  numbers.md [does avoiding pay]: m(G), m(W), D (SE), word: 0.914.., 0.873.., +0.041.. (0.001..), G KEEPS MORE
+   SE read literally (six SEs in quadrature): 3.6e-3; D over it 11.3
+same  numbers.md [does avoiding pay]: AV-1 (G KEEPS MORE): HOLDS
+same  numbers.md [does avoiding pay]: beside (declared): the model's D: +0.081
+   the model's D with 16 CZ on each bond instead of 8: +0.159
+   the same without the upper limit <Z> <= 1 (the declaration names only the floor -1): +0.079
+same  numbers.md [does avoiding pay]: charged seconds, main job: 21 s
+same  numbers.md [does avoiding pay]: charged seconds, small readout job: 4 s
+   interior readout of |0...0>: G 0.980 W 0.988
+   149 in W1: mirror 0.411, readout0 in the main job 0.978, readout0 in the small job 0.979; P(1 | |1>) main 0.964, small 0.972
+   150 in W1: mirror 0.724, readout0 in the main job 1.000, readout0 in the small job 0.999; P(1 | |1>) main 0.991, small 0.992
+   49 in W0: mirror 0.664, readout0 in the main job 0.990, readout0 in the small job 0.990; P(1 | |1>) main 0.982, small 0.985
+   W0: drop 0.103, largest parts 49 0.033, 48 0.012, 46 0.011
+   W1: drop 0.155, largest parts 149 0.057, 150 0.028, 148 0.018
+   W2: drop 0.084, largest parts 13 0.017, 7 0.009, 4 0.009
+   G0: drop 0.067, largest parts 75 0.015, 53 0.010, 55 0.010
+   G1: drop 0.064, largest parts 98 0.014, 91 0.013, 85 0.006
+   G2: drop 0.066, largest parts 107 0.017, 133 0.007, 131 0.007
+   the same three qubits' drop beyond a G qubit's mean drop: 0.032 of D 0.041
+   their drop on W's mean 0.039; the whole drop of W 0.114 (share 0.34); of D 0.95
+
+decimals of draft.md not among the rows computed above (looked at one by one, see the report):
+   0.041 [Abstract]; 0.002.. [6. The three questions]; 0.030.. [6. The three questions]; 0.05 [6. The three questions]; 0.020.. [6. The three questions]; 0.077.. [6. The three questions]; 0.019.. [6. The three questions]; 0.055.. [6. The three questions]; 0.112.. [6. The three questions]; 0.001.. [6. The three questions]; 0.005.. [6. The three questions]; 0.065.. [6. The three questions]; 0.004.. [6. The three questions]; 0.017.. [6. The three questions]; 0.002.. [6. The three questions]; 0.069.. [6. The three questions]; 0.004.. [6. The three questions]; 0.002.. [6. The three questions]; 0.20 [6. The three questions]; 0.73 [7. Two follow-up tests]; 0.90 [7. Two follow-up tests]; 0.003.. [7. Two follow-up tests]; 0.980 [7. Two follow-up tests]; 0.988 [7. Two follow-up tests]; 0.96 [7. Two follow-up tests]; 1.00 [7. Two follow-up tests]; 0.905 [7. Two follow-up tests]; 0.907 [7. Two follow-up tests]
+
+options dd: 350 circuits x [1000] shots; {'dynamical_decoupling.enable': False, 'twirling.enable_gates': False, 'twirling.enable_measure': False}; created 2026-12-03T10:39:08Z
+options split: 35 circuits x [4000] shots; {'dynamical_decoupling.enable': False, 'twirling.enable_gates': False, 'twirling.enable_measure': False}; created 2026-12-04T11:11:48Z
+options scan: 15 circuits x [4000] shots; {'dynamical_decoupling.enable': False, 'twirling.enable_gates': False, 'twirling.enable_measure': False}; created 2026-12-07T11:35:15Z
+options kingston: 15 circuits x [4000] shots; {'dynamical_decoupling.enable': False, 'twirling.enable_gates': False, 'twirling.enable_measure': False}; created 2026-12-09T10:42:20Z
+options repeat: 15 circuits x [4000] shots; {'dynamical_decoupling.enable': False, 'twirling.enable_gates': False, 'twirling.enable_measure': False}; created 2026-12-12T11:33:46Z
+options arrow: 12 circuits x [4000] shots; {'dynamical_decoupling.enable': False, 'twirling.enable_gates': False, 'twirling.enable_measure': False}; created 2026-12-09T10:35:38Z
+options phase: 28 circuits x [3000] shots; {'dynamical_decoupling.enable': False, 'twirling.enable_gates': False, 'twirling.enable_measure': False}; created 2026-12-11T11:53:48Z
+options return: 18 circuits x [4000] shots; {'dynamical_decoupling.enable': False, 'twirling.enable_gates': False, 'twirling.enable_measure': False}; created 2026-12-10T12:19:13Z
+options size: 26 circuits x [4000] shots; {'dynamical_decoupling.enable': False, 'twirling.enable_gates': False, 'twirling.enable_measure': False}; created 2026-12-11T11:02:32Z
+options pre: 2 circuits x [4000] shots; {'dynamical_decoupling.enable': False, 'twirling.enable_gates': False, 'twirling.enable_measure': False}; created 2026-12-14T11:28:42Z
+options pays: 18 circuits x [4000] shots; {'dynamical_decoupling.enable': False, 'twirling.enable_gates': False, 'twirling.enable_measure': False}; created 2026-12-14T11:29:57Z
+
+rows of numbers.md this code did not compute:
+  [DD night] first declaration (queue limit 2): ibm_fez pending 3, no run | from `results/dd-night-2026-12-03/README.md, line 8`
+  [DD night] job: circuits x shots | from `results/dd-night-2026-12-03b/README.md, line 12`
+  [DD night] charge by the formula | from `results/dd-night-2026-12-03b/README.md, line 13`
+  [DD night] running count after the night | from `results/dd-night-2026-12-03b/README.md, line 24`
+  [edge scan] second hand (home VS, own code): agreement | from `results/edge-scan-2026-12-07/README.md, line 67`
+  [arrow night (question 3)] beside, model (home, no device, 6 qubits): relaxation only | from `notes/arrow_night_2026-12-09/model_check_out.txt, line 16`
+  [arrow night (question 3)] beside, model (home, no device, 6 qubits): Z turn only | from `notes/arrow_night_2026-12-09/model_check_out.txt, line 17`
+  [arrow night (question 3)] beside, model (home, no device, 6 qubits): relaxation + Z turn | from `notes/arrow_night_2026-12-09/model_check_out.txt, line 18`
+  [arrow night (question 3)] beside, model (home, no device, 6 qubits): relaxation + Z turn, other sign | from `notes/arrow_night_2026-12-09/model_check_out.txt, line 19`
+  [return night (question 1)] R-1 (declared): the record's sentence | from `results/return-night-2026-12-10/README.md, line 28`
+  [question 3: the CZ-wise turn (computation, no device)] Z turn 0.05 on both qubits of every CZ, no relaxation, 12 qubits: D at s = 1, 2, 4 | from `notes/coherent_cz_2026-12-17/out_2026-12-16.json, plain.both_0.05_s*`
+  [question 3: the CZ-wise turn (computation, no device)] Z turn -0.05 on both qubits of every CZ, no relaxation, 12 qubits: D at s = 1, 2, 4 | from `notes/coherent_cz_2026-12-17/out_2026-12-16.json, plain.both_-0.05_s*`
+  [question 3: the CZ-wise turn (computation, no device)] Z turn 0.1 on both qubits of every CZ, no relaxation, 12 qubits: D at s = 1, 2, 4 | from `notes/coherent_cz_2026-12-17/out_2026-12-16.json, plain.both_0.1_s*`
+  [question 3: the CZ-wise turn (computation, no device)] Z turn 0.1, s = 2: P_F, P_B | from `notes/coherent_cz_2026-12-17/out_2026-12-16.json, plain.both_0.1_s2`
+  [question 3: the CZ-wise turn (computation, no device)] twirled (200 random Pauli pairs around every CZ), Z turn 0.05, s = 2: D (SE over the twirls), P_F, P_B | from `notes/coherent_cz_2026-12-17/out_2026-12-16.json, twirled.both_0.05_s2`
+  [question 3: the CZ-wise turn (computation, no device)] twirled (200 random Pauli pairs around every CZ), Z turn 0.1, s = 2: D (SE over the twirls), P_F, P_B | from `notes/coherent_cz_2026-12-17/out_2026-12-16.json, twirled.both_0.1_s2`
+  [question 3: the CZ-wise turn (computation, no device)] beside: the turn on the first qubit of every CZ only, 0.05: D at s = 1, 2, 4 | from `notes/coherent_cz_2026-12-17/out_2026-12-16.json, plain.first_0.05_s*`
+  [question 3: the CZ-wise turn (computation, no device)] beside: the turn on the second qubit of every CZ only, 0.05: D at s = 1, 2, 4 | from `notes/coherent_cz_2026-12-17/out_2026-12-16.json, plain.second_0.05_s*`
+  [size night (question 2)] S-1 (declared): the record's sentence | from `results/size-night-2026-12-11/README.md, line 27`
+  [size night (question 2)] beside: the whole n = 16 chain minus the blocks, eight block-interior qubits | from `results/size-night-2026-12-11/README.md, line 57`
+  [size night (question 2)] beside: the whole n = 16 chain minus the blocks (continued) | from `results/size-night-2026-12-11/README.md, line 58`
+  [size night (question 2)] beside: qubit 90 read about half 0 and half 1 | from `results/size-night-2026-12-11/README.md, line 40`
+  [size night (question 2)] beside: independent gate errors alone (p2 0.01  p1 0.000..), whole n = 16 minus blocks on the block interiors ( | from `notes/size_night_2026-12-11/model_check_spread_out.txt, line 4`
+  [size night (question 2)] beside: independent gate errors alone (p2 0.005  p1 0.000..), whole n = 16 minus blocks on the block interiors  | from `notes/size_night_2026-12-11/model_check_spread_out.txt, line 9`
+  [arrow-phase test] beside: where each return is largest (parabola through seven points) | from `results/arrow-phase-2026-12-11/README.md, line 44`
+  [fez repeat scan] beside (declared): qubits below 0.5 at k = 0 on each night | from `results/edge-repeat-F-2026-12-12/README.md, line 30`
+  [fez repeat scan] beside (declared): qubits below 0.5 at k = 0 (continued) | from `results/edge-repeat-F-2026-12-12/README.md, line 31`
+  [fez repeat scan] beside: d's quartiles then and now; rank correlation | from `results/edge-repeat-F-2026-12-12/README.md, line 41`
+  [fez repeat scan] beside: rank correlation (continued) | from `results/edge-repeat-F-2026-12-12/README.md, line 42`
+  [fez repeat scan] beside: the two avoid lists | from `results/edge-repeat-F-2026-12-12/README.md, line 43`
+  [does avoiding pay] beside: readout does not carry the difference | from `results/avoid-pays-2026-12-14/README.md, line 53`
+  [does avoiding pay] beside: most of W's loss on a few qubits | from `results/avoid-pays-2026-12-14/README.md, line 55`
+  [does avoiding pay] beside: most of W's loss on a few qubits (continued) | from `results/avoid-pays-2026-12-14/README.md, line 56`
+  [does avoiding pay] beside: W2 holds no low qubit | from `results/avoid-pays-2026-12-14/README.md, line 57`
+  [does avoiding pay] the second hand's note on the SE | from `results/avoid-pays-2026-12-14/README.md, line 72`
+  [does avoiding pay] the second hand's note on the SE (continued) | from `results/avoid-pays-2026-12-14/README.md, line 73`
+  [works cited (not from the records)] [1] Peters et al. 2022: forward-and-back circuits to choose qubits: prior work of the edge scan | from `PRX Quantum 3, 040333; arXiv:2201.004..`
+  [works cited (not from the records)] [2] Harris et al. 2026: mirror-shaped folding (U U-dagger)^((r-1)/2) U, one order, ibm_fez, 100 qubits | from `arXiv:2603.102..`
+  [works cited (not from the records)] [3] Martiel et al. 2026: fidelity from the circuit's structure and code syndromes, no classical simulation | from `arXiv:2607.259.. (v3)`
+  [works cited (not from the records)] [4] Liu and Zhang 2026: incoherent error grows with the rounds, coherent first as their square (theory) | from `arXiv:2601.048..`
+
+rows of numbers.md computed here: 100 of 140
+same 122, different 1

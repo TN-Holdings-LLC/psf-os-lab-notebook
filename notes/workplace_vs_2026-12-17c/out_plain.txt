@@ -1,0 +1,12 @@
+eps +0.00 place A: s1 P_F 1.000 P_B 1.000 D +0e-4; s2 P_F 1.000 P_B 1.000 D +0e-4; s4 P_F 1.000 P_B 1.000 D +0e-4
+eps +0.00 place B: s1 P_F 1.000 P_B 1.000 D +0e-4; s2 P_F 1.000 P_B 1.000 D +0e-4; s4 P_F 1.000 P_B 1.000 D +0e-4
+eps +0.05 place A: s1 P_F 0.907 P_B 0.928 D -206e-4; s2 P_F 0.697 P_B 0.775 D -775e-4; s4 P_F 0.181 P_B 0.200 D -193e-4
+eps +0.05 place B: s1 P_F 0.907 P_B 0.928 D -206e-4; s2 P_F 0.697 P_B 0.775 D -775e-4; s4 P_F 0.181 P_B 0.200 D -193e-4
+eps -0.05 place A: s1 P_F 0.907 P_B 0.928 D -206e-4; s2 P_F 0.697 P_B 0.775 D -775e-4; s4 P_F 0.181 P_B 0.200 D -193e-4
+eps -0.05 place B: s1 P_F 0.907 P_B 0.928 D -206e-4; s2 P_F 0.697 P_B 0.775 D -775e-4; s4 P_F 0.181 P_B 0.200 D -193e-4
+eps +0.10 place A: s1 P_F 0.684 P_B 0.740 D -558e-4; s2 P_F 0.274 P_B 0.386 D -1128e-4; s4 P_F 0.042 P_B 0.043 D -10e-4
+eps +0.10 place B: s1 P_F 0.684 P_B 0.740 D -558e-4; s2 P_F 0.274 P_B 0.386 D -1128e-4; s4 P_F 0.042 P_B 0.043 D -10e-4
+eps -0.10 place A: s1 P_F 0.684 P_B 0.740 D -558e-4; s2 P_F 0.274 P_B 0.386 D -1128e-4; s4 P_F 0.042 P_B 0.043 D -10e-4
+eps -0.10 place B: s1 P_F 0.684 P_B 0.740 D -558e-4; s2 P_F 0.274 P_B 0.386 D -1128e-4; s4 P_F 0.042 P_B 0.043 D -10e-4
+eps +0.05 on the first qubit of every CZ only: D at s = 1, 2, 4 +0e-4, +0e-4, +0e-4
+eps +0.05 on the second qubit of every CZ only: D at s = 1, 2, 4 -46e-4, -291e-4, -28e-4
