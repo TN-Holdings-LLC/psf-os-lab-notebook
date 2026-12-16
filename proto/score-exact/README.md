@@ -30,3 +30,27 @@ On the three edge-scan nights in `reproduce.py` (`results/edge-scan-2026-12-07/e
   SEEN from the rounded 0.0200 and 0.0100) gives its word again from `score_exact.json`; a folder missing one edge's
   counts stops with an error.
 If X1, X2, X4 or X5 fails, or X3 finds an unexplained change, the item stops and that is reported.
+
+## Result (run after the conditions above were committed)
+
+- **X1, X2, X3 PASS** on the three nights (`compare_nights_2026-12-16.txt`): every rounded field, word and the order
+  equal the recorded `score.json`; no edge's word differs when given again from the rounded d and SE on these
+  three nights (so the gap has not changed a recorded word); ranked by `d_exact`, 12, 2 and 2 rows move, every move
+  between rows with equal rounded d; the top quarter (43, 42 and 43 edges) does not change on any night.
+- **X4 PASS**: `reproduce.py` 114 of 114 SAME (`reproduce_2026-12-16.txt`, 8 minutes here).
+- **X5 PASS**: 4 tests (`tests_2026-12-16.txt`): the edge at the 2 SE line gives FALLS WITH CZ again from
+  `score_exact.json` and NO FALL SEEN from the rounded values; a folder missing one circuit's counts stops
+  ("edge (0, 1): no counts for edges_g00_k00"); `score.json` is never written over and `score_exact.json` is not
+  written twice. The first run of the missing-counts test failed in the test itself (it looked for the counts under
+  the wrong key; the file keeps them under "rows"); the test was corrected, the condition was not.
+
+## 3. Other scorers that write rounded values (read, not changed)
+
+`gpu/du_score.py` (per-h rows to 4 places), `gpu/hub_score.py` (z and exact to 4 places). Their words were not
+checked here. The prototype's form (a `*_exact.json` beside, never over) would carry over; the owner decides whether
+to go further.
+
+## Decision for the owner
+
+Whether a later notebook tool writes `score_exact.json` beside every score (and which scorers), keeping `score.json`
+as it is (decision 4 of 2026-12-14).
