@@ -1,0 +1,97 @@
+# DRAFT (not declared): question 3's mirrors with and without twirling, alternating in one job, on ibm_fez
+
+Workplace Claude, 2026-12-16; author The Architect. Home's instruction of 2026-12-16d, item 4-2. **Not declared**;
+[DATE] and [COMMIT] are left open, [OWNER] marks the open choices. Tool: `gpu/twirl_arrow.py` (new) with
+`gpu/arrow_night.pair` (unchanged), `gpu/hyp_common.py` and `gpu/newq_common.py`. psf-os 0.4.1, psf-verify 0.1.0,
+qiskit 2.6.x (plan F). The record is physics only: "with these circuits, these numbers".
+
+Declared on [DATE] at notebook commit [COMMIT].
+
+## Why
+
+Question 3 (the arrow night of 2026-12-09) read BACKWARD FIRST RETURNS MORE at all six places and depths (D -0.030 to
+-0.199). Two explanations stand side by side and neither is chosen: the step-wise model (a relaxation and a one-way
+phase are both needed) and a coherent Z turn on every CZ. The second was reproduced in the notebook
+(`notes/coherent_cz_2026-12-17/`): a fixed turn eps on both qubits of every CZ, no relaxation, gives D < 0, largest at
+s = 2, of either sign of eps; twirling (a random Pauli pair before every CZ and its image after) takes most of it away.
+This night puts the plain and the twirled circuits in one job, alternating, so that the same device and hour see both.
+
+## Circuits
+
+- The arrow night's mirrors, F = U then U-dagger and B = U-dagger then U, U = s symmetric Trotter steps of the
+  transverse-field Ising chain (J = h = 0.25), 12 qubits, compiled by `hyp_common.to_device` (88 CZ at s = 2).
+- The twirled copy: a random Pauli pair before every CZ and its image after (X on one qubit becomes X on it and Z on
+  the other), the same pairs by CZ index in F and B, then one-qubit gates merged to rz, sx and x. Noise free it is the
+  same operation as the plain circuit (check, below).
+- [OWNER] s = 2 only (the largest D in the computation and at both places of question 3); K = 8 twirls; 1 000 shots
+  per circuit; seed 20261217 (the twirls are fixed by the seed and written in each record).
+- Per place and per k = 1..8, four circuits in this order: F plain, B plain, F twirled k, B twirled k. The plain
+  circuits repeat 8 times, so plain and twirled alternate through the job.
+- Places A and B as the arrow night: `newq_common.path_scan`, A from the bottom of the qubit numbers, B from the top,
+  sharing no qubit. [OWNER] the avoided edges: by default the arrow night's (edge scan of 2026-12-07, NEGATIVE AT K and
+  the top quarter by d, `--drop-top 0.25`). On the 2026-12-14 fez record: A = 50-51-52-53-54-55-59-75-74-73-79-93,
+  B = 155-139-135-134-133-119-113-114-115-99-95-94 (the arrow night's chains).
+- 64 circuits x 1 000 shots: 2.6 + 0.000269 x 64 x 1 000 = 19.8 s (psf-os model 22.6 s).
+
+## Check
+
+The gate set, 88 CZ per circuit, only the chain's qubits and working couplers, no CZ on an avoided edge, the time grid,
+the ideal return P(all 0) = 1 for every circuit, the plain pair's gates and length equal (the arrow night's checks), and
+each twirled circuit acting as its plain circuit (the same state up to a phase from |0...0> and from three random
+product states). Beside: the twirled circuits are 72 dt shorter than the plain ones on the 2026-12-14 record (one-qubit
+gates merged); the CZ are the same.
+
+## What the computation says, as numbers (written before the data)
+
+From `notes/coherent_cz_2026-12-17/out_2026-12-16.txt` (exact state vectors, no relaxation, s = 2):
+
+| Z turn on both qubits of every CZ | D plain | D twirled (200 twirls) |
+|---|---|---|
+| 0.05 | -0.0775 | -0.0050 (SE 0.0015) |
+| 0.1 | -0.1128 | -0.0106 (SE 0.0048) |
+
+The device's own plain D at s = 2 on 2026-12-09: -0.099 (A), -0.199 (B).
+
+- **Coherent Z turn on every CZ.** Plain D below 0 at both places; twirled D near 0: twirling takes away most of the
+  plain D (about 0.9 of it in the computation).
+- **Step-wise model (relaxation and a one-way phase).** A twirl around the CZ does not touch a phase that sits in the
+  steps' one-qubit part or in the waiting, so the twirled D stays near the plain D (guess, not measured: this model
+  was not run with twirls).
+- The expected spread with K = 8 blocks of 1 000 shots: about 0.008 for each D and 0.011 for their difference (from
+  binomial counts at returns near 0.5; guess, not measured).
+
+## The reading (fixed before the data)
+
+Per place: D_plain and D_twirled = P_F(all 0) - P_B(all 0), each the mean over the 8 blocks, SE = the spread of the 8
+block values / sqrt(8); SE of the difference = the two SEs added in quadrature.
+
+- **TW-1**: **PLAIN D NEGATIVE** when D_plain < -2 SE; **PLAIN D NOT NEGATIVE** otherwise.
+- **TW-2** (read only when TW-1 says PLAIN D NEGATIVE): **TWIRL SHRINKS D TO NEAR 0** when D_twirled - D_plain > 2 SE
+  of the difference and |D_twirled| <= 2 SE; **TWIRL SHRINKS D, NOT TO 0** when the difference is over 2 SE and
+  |D_twirled| > 2 SE; **TWIRL DOES NOT SHRINK D** otherwise. When TW-1 says PLAIN D NOT NEGATIVE, TW-2 is NOT READ.
+- Beside, no word: P_F and P_B of each arm; the 8 block values; whether the words agree at A and B.
+- Made-up counts (never a result) reach every word: `notes/drafts_2026-12-17/fake_scores.txt`.
+
+## Device procedure
+
+```
+python gpu/daily_fetch.py OUT/fetch_in
+DEV=ibm_fez
+python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
+python gpu/twirl_arrow.py build OUT/fetch_in/$DEV/dev OUT/twirl --edges results/edge-scan-2026-12-07/edges/score.json --drop-top 0.25 --steps 2 --k 8 --shots 1000 --seed 20261217
+python gpu/twirl_arrow.py check OUT/twirl OUT/fetch_in/$DEV/dev
+python -m psf_os submit --job OUT/twirl/job ; python -m psf_os collect --job OUT/twirl/job --wait-min 20
+python gpu/twirl_arrow.py score OUT/twirl
+```
+
+No run when ibm_fez shows 4 or more pending jobs at the fetch (at most 3: run). Run script draft:
+`notes/drafts_2026-12-17/run_twirl_arrow.sh`.
+
+## Limits
+
+- One evolution, one depth, one device, one night. A word on the twirl says how D moved with twirling on these
+  circuits; it does not name the device's error.
+- The twirled circuits are shorter (72 dt on the 2026-12-14 record); a D that follows the length would also move
+  (guess, not measured).
+- Twirling also turns other coherent errors around the CZ into random ones; TW-2 cannot say which coherent error it
+  removed.

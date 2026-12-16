@@ -1,0 +1,13 @@
+# planted fault: after_pauli replaced by the identity (the image after the CZ wrong); K = 2
+twirl_arrow build: places A [50, 51, 52, 53, 54, 55, 59, 75, 74, 73, 79, 93] and B [155, 139, 135, 134, 133, 119, 113, 114, 115, 99, 95, 94] (12 qubits), steps [2], K 2, seed 1; 16 circuits x 1000 shots; formula 6.9 s, with the delays' term 6.9 s; psf-os model 7.9 s
+FAIL tw_002_A_s2_k1_twirled_F: ideal FAIL P(all 0) 0.000000, same_operation_as_plain FAIL
+FAIL tw_003_A_s2_k1_twirled_B: ideal FAIL P(all 0) 0.000001, same_operation_as_plain FAIL
+FAIL tw_006_A_s2_k2_twirled_F: ideal FAIL P(all 0) 0.000000, same_operation_as_plain FAIL
+FAIL tw_007_A_s2_k2_twirled_B: ideal FAIL P(all 0) 0.000000, same_operation_as_plain FAIL
+FAIL tw_010_B_s2_k1_twirled_F: ideal FAIL P(all 0) 0.000000, same_operation_as_plain FAIL
+FAIL tw_011_B_s2_k1_twirled_B: ideal FAIL P(all 0) 0.000000, same_operation_as_plain FAIL
+FAIL tw_014_B_s2_k2_twirled_F: ideal FAIL P(all 0) 0.000000, same_operation_as_plain FAIL
+FAIL tw_015_B_s2_k2_twirled_B: ideal FAIL P(all 0) 0.000000, same_operation_as_plain FAIL
+beside: twirled length minus plain length -72 .. -72 dt over 8 circuits
+twirl_arrow check 8 of 16 PASS
+twirl_arrow check FAILED

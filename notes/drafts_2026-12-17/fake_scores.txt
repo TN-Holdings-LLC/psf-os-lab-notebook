@@ -1,0 +1,28 @@
+## made-up counts (never a result): fake --tilt 0.6 --tilt-twirled 0.0
+twirl_arrow score: D = P_F(all 0) - P_B(all 0), mean over the K blocks, SE = spread / sqrt(K)
+  A s2: plain D -0.3860 (0.0089): PLAIN D NEGATIVE; twirled D -0.0034 (0.0064); twirled - plain +0.3826 (0.0109): TWIRL SHRINKS D TO NEAR 0
+    beside: plain P_F 0.4585, P_B 0.8445; twirled P_F 0.8473, P_B 0.8506
+  B s2: plain D -0.3921 (0.0100): PLAIN D NEGATIVE; twirled D +0.0014 (0.0032); twirled - plain +0.3935 (0.0105): TWIRL SHRINKS D TO NEAR 0
+    beside: plain P_F 0.4587, P_B 0.8509; twirled P_F 0.8475, P_B 0.8461
+
+## made-up counts (never a result): fake --tilt 0.6 --tilt-twirled 0.4
+twirl_arrow score: D = P_F(all 0) - P_B(all 0), mean over the K blocks, SE = spread / sqrt(K)
+  A s2: plain D -0.3860 (0.0089): PLAIN D NEGATIVE; twirled D -0.2863 (0.0079); twirled - plain +0.0998 (0.0118): TWIRL SHRINKS D, NOT TO 0
+    beside: plain P_F 0.4585, P_B 0.8445; twirled P_F 0.5644, P_B 0.8506
+  B s2: plain D -0.3921 (0.0100): PLAIN D NEGATIVE; twirled D -0.2891 (0.0079); twirled - plain +0.1030 (0.0128): TWIRL SHRINKS D, NOT TO 0
+    beside: plain P_F 0.4587, P_B 0.8509; twirled P_F 0.5570, P_B 0.8461
+
+## made-up counts (never a result): fake --tilt 0.6 --tilt-twirled 0.6
+twirl_arrow score: D = P_F(all 0) - P_B(all 0), mean over the K blocks, SE = spread / sqrt(K)
+  A s2: plain D -0.3860 (0.0089): PLAIN D NEGATIVE; twirled D -0.3981 (0.0061); twirled - plain -0.0121 (0.0107): TWIRL DOES NOT SHRINK D
+    beside: plain P_F 0.4585, P_B 0.8445; twirled P_F 0.4525, P_B 0.8506
+  B s2: plain D -0.3921 (0.0100): PLAIN D NEGATIVE; twirled D -0.3955 (0.0062); twirled - plain -0.0034 (0.0118): TWIRL DOES NOT SHRINK D
+    beside: plain P_F 0.4587, P_B 0.8509; twirled P_F 0.4506, P_B 0.8461
+
+## made-up counts (never a result): fake 
+twirl_arrow score: D = P_F(all 0) - P_B(all 0), mean over the K blocks, SE = spread / sqrt(K)
+  A s2: plain D +0.0053 (0.0073): PLAIN D NOT NEGATIVE; twirled D -0.0034 (0.0064); twirled - plain -0.0086 (0.0097): NOT READ (plain D not negative)
+    beside: plain P_F 0.8498, P_B 0.8445; twirled P_F 0.8473, P_B 0.8506
+  B s2: plain D -0.0041 (0.0049): PLAIN D NOT NEGATIVE; twirled D +0.0014 (0.0032); twirled - plain +0.0055 (0.0059): NOT READ (plain D not negative)
+    beside: plain P_F 0.8467, P_B 0.8509; twirled P_F 0.8475, P_B 0.8461
+
