@@ -1,6 +1,8 @@
 # Where the Loss Sits: A User-Side Diagnosis on IBM Heron Without the Calibration Map
 
-DRAFT (body text, from `outline.md`), workplace 2026-12-16; author line as in papers 11 and 12 [AUTHOR LINE]. Every
+Author: TN Holdings (as papers 11 and 12; the owner's decision 9 of 2026-12-16).
+
+DRAFT (body text, from `outline.md`), workplace 2026-12-16, revised 2026-12-17. Every
 number below is in `numbers.md`, which `extract_numbers.py` makes from the committed records; declared words are quoted
 as declared; what lies outside a declaration is marked "beside, not declared"; guesses are marked "guess, not
 measured". Figures 1 to 5 and tables 1 to 6 are as listed in `outline.md`; figures 6 to 9 come from `make_figures.py`.
