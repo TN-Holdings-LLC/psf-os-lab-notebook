@@ -1,0 +1,30 @@
+psf-os 0.4.1, qiskit 2.6.2; 126 recorded jobs with charged seconds
+
+delays: jobs where the prototype sees a different delay than psf-os: 0
+jobs holding control flow: 49 (1191 circuits)
+recorded qpu_seconds_model that time_model 'model' does not give again (beyond rounding): 0
+
+all: 126 jobs
+  model    minus charged: median +1.55 s, mean |.| 2.84 s, range -52.4 .. +16.4 s; relative median +5.9%
+  formula  minus charged: median +0.27 s, mean |.| 1.43 s, range -55.4 .. +4.0 s; relative median +1.0%
+no control flow, no delay: 72 jobs
+  model    minus charged: median +1.96 s, mean |.| 3.03 s, range -3.8 .. +13.2 s; relative median +6.9%
+  formula  minus charged: median +0.50 s, mean |.| 1.11 s, range -10.2 .. +4.0 s; relative median +1.4%
+with control flow: 49 jobs
+  model    minus charged: median +1.20 s, mean |.| 2.35 s, range -52.4 .. +4.2 s; relative median +3.6%
+  formula  minus charged: median -0.50 s, mean |.| 1.90 s, range -55.4 .. +1.1 s; relative median -1.7%
+with delays: 9 jobs
+  model    minus charged: median +1.78 s, mean |.| 8.81 s, range -52.4 .. +16.4 s; relative median +8.5%
+  formula  minus charged: median +0.78 s, mean |.| 7.67 s, range -55.4 .. +3.0 s; relative median +3.2%
+
+the ten largest gaps (by the 'model' row):
+  results/ipe-branch-cost-night-2026-11-22/bc/job0/job: 68 x 2950, charged 112 s, model 59.61, formula 56.56, control flow in 64, delay 4644000 dt
+  results/dd-night-2026-12-03b/dd/job: 350 x 1000, charged 94 s, model 110.36, formula 97.01, control flow in 0, delay 64596 dt
+  results/os3d-physA-2026-11-07/j2_4x2x2/job: 286 x 4000, charged 309 s, model 322.18, formula 310.34, control flow in 0, delay 0 dt
+  results/os3d-physA-2026-11-07/j1_4x4x3/job: 181 x 4000, charged 194 s, model 205.0, formula 197.36, control flow in 0, delay 0 dt
+  results/utility-depth-2026-11-11/ibm_fez/job: 137 x 4000, charged 146 s, model 155.89, formula 150.01, control flow in 0, delay 0 dt
+  results/ohm-ruler6-night-2026-12-01/or6/job: 175 x 1000, charged 48 s, model 56.55, formula 49.67, control flow in 0, delay 0 dt
+  results/night-2026-11-10/isingL/ibm_fez/job: 148 x 4000, charged 160 s, model 168.17, formula 161.85, control flow in 0, delay 0 dt
+  results/ohm-ruler4-night-2026-11-26/or4/job: 173 x 1000, charged 48 s, model 55.94, formula 49.14, control flow in 0, delay 0 dt
+  results/ohm-ruler3-night-2026-11-25/or3/job: 169 x 1000, charged 47 s, model 54.71, formula 48.06, control flow in 0, delay 0 dt
+  results/ohm-ruler5-night-2026-11-27/or5/job: 175 x 1000, charged 49 s, model 56.55, formula 49.67, control flow in 0, delay 0 dt

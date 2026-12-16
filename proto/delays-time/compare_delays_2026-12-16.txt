@@ -1,0 +1,47 @@
+psf-os 0.4.1, qiskit 2.6.2; dt 4e-09 s, grid {'granularity': 1, 'min_length': 2, 'pulse_alignment': 1, 'acquire_alignment': 1}; 4000 shots for the price
+
+== 1 top level 30000 dt  (the control: psf-os already refuses it (120 us))
+  psf-os 0.4.1  job file: 30000 dt; delay [120.0] us; over 100 us: 1; off grid: 0; delays priced 0.48 s (model 4.60 s, formula 4.16 s)
+  proto max     job file: 30000 dt; delay [120.0] us; over 100 us: 1; off grid: 0; delays priced 0.48 s (model 4.60 s, formula 4.16 s)
+  proto all     job file: 30000 dt; delay [120.0] us; over 100 us: 1; off grid: 0; delays priced 0.48 s (model 4.60 s, formula 4.16 s)
+
+== 2 if_else, 30000 dt inside  (same delay, inside a conditional block)
+  psf-os 0.4.1  job file: >30000 dt; delay - us; over 100 us: 0; off grid: 0; delays priced 0.0 s (model 4.12 s, formula 3.68 s)
+  proto max     job file: >30000 dt; delay [120.0] us; over 100 us: 1; off grid: 0; delays priced 0.48 s (model 4.60 s, formula 4.16 s)
+  proto all     job file: >30000 dt; delay [120.0] us; over 100 us: 1; off grid: 0; delays priced 0.48 s (model 4.60 s, formula 4.16 s)
+
+== 3 if_else, 3 us inside  (a delay in us inside a block: QPY keeps 3, drops us)
+  psf-os 0.4.1  job file: >3 dt; delay - us; over 100 us: 0; off grid: 0; delays priced 0.0 s (model 4.12 s, formula 3.68 s)
+  proto max     job file: >750 dt; delay [3.0] us; over 100 us: 0; off grid: 0; delays priced 0.012 s (model 4.13 s, formula 3.69 s)
+  proto all     job file: >750 dt; delay [3.0] us; over 100 us: 0; off grid: 0; delays priced 0.012 s (model 4.13 s, formula 3.69 s)
+
+== 4 if_else, 1 us inside  (as 3; 1 dt is below min_length 2, so the grid check catches it by chance)
+  psf-os 0.4.1  job file: >1 dt; delay - us; over 100 us: 0; off grid: 1; delays priced 0.0 s (model 4.12 s, formula 3.68 s)
+  proto max     job file: >250 dt; delay [1.0] us; over 100 us: 0; off grid: 0; delays priced 0.004 s (model 4.12 s, formula 3.68 s)
+  proto all     job file: >250 dt; delay [1.0] us; over 100 us: 0; off grid: 0; delays priced 0.004 s (model 4.12 s, formula 3.68 s)
+
+== 5 if/else 60 us | 70 us  (two branches on one qubit: max gives 70 us, all gives 130 us)
+  psf-os 0.4.1  job file: >60 dt, >70 dt; delay - us; over 100 us: 0; off grid: 0; delays priced 0.0 s (model 4.12 s, formula 3.68 s)
+  proto max     job file: >15000 dt, >17500 dt; delay [70.0] us; over 100 us: 0; off grid: 0; delays priced 0.28 s (model 4.40 s, formula 3.96 s)
+  proto all     job file: >15000 dt, >17500 dt; delay [130.0] us; over 100 us: 1; off grid: 0; delays priced 0.52 s (model 4.64 s, formula 4.20 s)
+
+== 6 for loop 3 x 40 us  (a for loop: 120 us in all)
+  psf-os 0.4.1  job file: >40 dt; delay - us; over 100 us: 0; off grid: 0; delays priced 0.0 s (model 4.12 s, formula 3.68 s)
+  proto max     job file: >10000 dt; delay [120.0] us; over 100 us: 1; off grid: 0; delays priced 0.48 s (model 4.60 s, formula 4.16 s)
+  proto all     job file: >10000 dt; delay [120.0] us; over 100 us: 1; off grid: 0; delays priced 0.48 s (model 4.60 s, formula 4.16 s)
+
+== 7 for loop, 1 dt inside  (off the grid inside a for loop: psf-os opens if_else only)
+  psf-os 0.4.1  job file: >1 dt; delay - us; over 100 us: 0; off grid: 0; delays priced 0.0 s (model 4.12 s, formula 3.68 s)
+  proto max     job file: >1 dt; delay [0.008] us; over 100 us: 0; off grid: 1; delays priced 0.0 s (model 4.12 s, formula 3.68 s)
+  proto all     job file: >1 dt; delay [0.008] us; over 100 us: 0; off grid: 1; delays priced 0.0 s (model 4.12 s, formula 3.68 s)
+
+== 8 while loop with a delay  (no known length: the prototype refuses it)
+  psf-os 0.4.1  job file: >10 dt; delay - us; over 100 us: 0; off grid: 0; delays priced 0.0 s (model 4.12 s, formula 3.68 s)
+  proto max     refused: a while loop holding a delay (its number of turns is not known before the run)
+  proto all     refused: a while loop holding a delay (its number of turns is not known before the run)
+
+== 9 top level only, 2 x 20 us  (no control flow: both must give the same)
+  psf-os 0.4.1  job file: 5000 dt, 5000 dt; delay [40.0] us; over 100 us: 0; off grid: 0; delays priced 0.16 s (model 4.28 s, formula 3.84 s)
+  proto max     job file: 5000 dt, 5000 dt; delay [40.0] us; over 100 us: 0; off grid: 0; delays priced 0.16 s (model 4.28 s, formula 3.84 s)
+  proto all     job file: 5000 dt, 5000 dt; delay [40.0] us; over 100 us: 0; off grid: 0; delays priced 0.16 s (model 4.28 s, formula 3.84 s)
+
