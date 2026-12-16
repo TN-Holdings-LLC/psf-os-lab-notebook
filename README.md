@@ -70,6 +70,8 @@ counts and compares with the committed scores; the steps and what to report back
 [`docs/REPRODUCE.md`](docs/REPRODUCE.md). On 2026-12-01, from fresh virtual environments (psf-os 0.3.3, qiskit 2.6.2):
 99 of 99 the same, twice (2 and 8 CPUs). Versions behind each result: [`results/ENVIRONMENT.md`](results/ENVIRONMENT.md).
 The daily record: [`results/daily/RECORD.md`](results/daily/RECORD.md).
+Errata to records' READMEs (sentences outside the declared words that later numbers do not bear out; the records
+themselves are never changed): [`notes/errata_2026-12-17.md`](notes/errata_2026-12-17.md).
 
 **Noise wall, stage 1 (2026-10-29), two devices.** The kicked-Ising ring (J = pi/4, h = 0.6; exact answer at any n)
 at n = 20 and 36, L = 24, 50, 100 steps (up to 3600 CZ per circuit). Probe: a weight-2 charge conserved by the circuit
