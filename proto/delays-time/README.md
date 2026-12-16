@@ -81,3 +81,28 @@ python proto/delays-time/compare_delays.py --out proto/delays-time/compare_delay
 python proto/delays-time/compare_records.py --out proto/delays-time/compare_records_2026-12-16.txt --json proto/delays-time/compare_records_2026-12-16.json
 ```
 with psf-os 0.4.1 and psf-verify 0.1.0 importable (compare_records takes about 1.5 minutes here).
+
+## 3. Demon-shaped circuits (2026-12-16c): pass conditions, written before the comparison
+
+Home's instruction of 2026-12-16c, item 1: both counting rules (max, all) stay; circuits of the demon's form (feed-forward
+on a mid-circuit record, a wait inside the conditional) go through psf-os 0.4.1 and the prototype side by side. Tool:
+`compare_demon.py` (new). The circuits are `gpu/demon_night.logical` (theta = pi/2, phi = pi, FF arm, roles B, A, C =
+1, 2, 3 as the owner fixed on 2026-12-08), unchanged, with waits added, then `gpu/hyp_common.to_device` (the demon's
+own basis translation). Device record: the avoid-pays night's (ibm_fez, dt 4e-9 s, min_length 2 dt); 4 000 shots.
+
+| case | the wait added | expected from the prototype (max / all) |
+|---|---|---|
+| V0 | none (the demon as drafted) | no delay record; nothing over 100 us; nothing off the grid; delays priced 0 s |
+| V1 | if B = 1: x on A, then 2 us on A | 500 dt in the job file; 500 dt (2 us) / 500 dt; priced 0.008 s / 0.008 s |
+| V2 | if B = 1: x on A, 60 us on C; else: 70 us on C | 15 000 and 17 500 dt in the job file; 17 500 dt (70 us) / 32 500 dt (130 us); over 100 us: 0 / 1 |
+| V3 | if B = 1: x on A, then 30 000 dt on A | 30 000 dt (120 us) / same; over 100 us: 1 / 1; priced 0.48 s |
+| V4 | if B = 1: x on A, then 1 us on A; and 20 us on C on the top level before the controlled ry | 250 and 5 000 dt in the job file; 5 000 dt (20 us) / same; off grid 0 |
+
+Pass conditions:
+- **D1** V0: the prototype gives exactly what psf-os 0.4.1 gives in every column (job file, delay record, limit, grid,
+  price), under both rules.
+- **D2** V1 to V4: every number in the table above, exactly, under each rule (the job file read after QPY).
+- **D3** after `to_device` every added wait is still where it was put (inside the block, or on the top level); if the
+  translation moves or drops one, the item stops and that is reported.
+- psf-os 0.4.1's column is reported as it comes; it has no condition.
+If D1, D2 or D3 fails, the item stops there and the failure is reported, not fixed afterwards.
