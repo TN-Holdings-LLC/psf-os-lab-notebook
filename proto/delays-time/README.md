@@ -137,3 +137,19 @@ Pass conditions:
 - listed, no condition: per limit, the jobs with formula <= limit < model (would be let through only under the formula),
   and the jobs with formula <= limit < charged (the formula lets through a job whose charged seconds were over the limit).
 If E1 or E2 fails, the item stops and that is reported.
+
+### Result (run after the conditions above were committed)
+
+`refusal_edges_2026-12-16c.txt`: **E1 and E2 PASS**. model - formula is 0.48 to 13.35 s over the 126 jobs, so with the
+formula as the rule no recorded job would be refused that the model let through.
+
+- At 60 s, three jobs would be let through only under the formula (`device-d5a-2026-10-28/job_A` 54.25 / 61.75,
+  charged 55; `ff-night2-2026-11-17/apps2` and `os3d-heisB-2026-11-08/fez` 58.55 / 61.03, charged 59). In all three the
+  charged seconds stayed under 60. (They ran, so they were built against a limit above 60 s; the limit is not recorded.)
+- At 120 s and 160 s nothing changes.
+- One job is let through at 60 s although charged 112 s: `ipe-branch-cost-night-2026-11-22`, under both rows; its
+  record has no dt, so its delays were not priced (section 2). Not a difference between the rows.
+- Beside: 53 of the 126 jobs were charged more than the formula (the formula sits near the middle of the charged
+  seconds; the model above it). The largest gaps after the ipe job are the 148-circuit jobs of 2026-11-08/09 on
+  ibm_marrakesh and ibm_kingston (formula 161.85 s, charged 165 to 172 s). As a limit the formula leaves no margin;
+  whether the rule needs one is the owner's choice.

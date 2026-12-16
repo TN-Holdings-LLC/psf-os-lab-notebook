@@ -1,0 +1,28 @@
+126 recorded jobs
+E1 (model - formula = 0.4 + 0.036 n + 1e-6 n shots): PASS
+E2 (no job with formula > model): PASS
+
+model - formula over the jobs: 0.48 .. 13.35 s
+
+limit 60 s: jobs over the limit by the model 18, by the formula 15, by the charged seconds 16
+  let through only under the formula (formula <= 60 < model): 3
+    results/device-d5a-2026-10-28/job_A: 192 x 1000, formula 54.25, model 61.75, charged 55
+    results/ff-night2-2026-11-17/apps2/job: 52 x 4000, formula 58.55, model 61.03, charged 59
+    results/os3d-heisB-2026-11-08/fez/job: 52 x 4000, formula 58.55, model 61.03, charged 59
+  let through by the formula although charged over 60 s (formula <= 60 < charged): 1
+    results/ipe-branch-cost-night-2026-11-22/bc/job0/job: 68 x 2950, formula 56.56, model 59.61, charged 112
+
+limit 120 s: jobs over the limit by the model 7, by the formula 7, by the charged seconds 7
+  let through only under the formula (formula <= 120 < model): 0
+  let through by the formula although charged over 120 s (formula <= 120 < charged): 0
+
+limit 160 s: jobs over the limit by the model 6, by the formula 6, by the charged seconds 5
+  let through only under the formula (formula <= 160 < model): 0
+  let through by the formula although charged over 160 s (formula <= 160 < charged): 0
+
+jobs charged more than the formula: 53 (the five largest)
+  results/ipe-branch-cost-night-2026-11-22/bc/job0/job: 68 x 2950, formula 56.56, model 59.61, charged 112
+  results/lc3d-2026-11-09/ibm_marrakesh/job: 148 x 4000, formula 161.85, model 168.17, charged 172
+  results/os3d-heisE-2026-11-08/marrakesh/job: 148 x 4000, formula 161.85, model 168.17, charged 170
+  results/os3d-heisE-kingston-2026-11-08/kingston/job: 148 x 4000, formula 161.85, model 168.17, charged 165
+  results/timing-night-2026-11-18/tmA/job: 43 x 4000, formula 48.87, model 50.99, charged 52
