@@ -287,6 +287,16 @@ def main(out):
         n, ln = line_of(rel, needle)
         add("fez repeat scan", label, ln.replace("**", "")[:140], f"{rel}, line {n}")
 
+    a0 = {tuple(e["qubits"]): e["reasons"] for e in load("results/edge-scan-2026-12-07/avoid_edges.json")["edges"]}
+    a1 = {tuple(e["qubits"]): e["reasons"] for e in load("results/edge-repeat-F-2026-12-12/edges/avoid_edges.json")["edges"]}
+    ch = sorted(set(a0) ^ set(a1))
+    rs = [set(a0.get(k) or a1.get(k)) for k in ch]
+    both = [f"{k[0]}-{k[1]}" for k, r in zip(ch, rs) if r >= {"b", "c"}]
+    add("fez repeat scan", "the two lists: edges in one list only, by reason (computed from the two lists; added 2026-12-17 "
+        "after the second hand)", f"{len(ch)}: (c) alone {sum(r == {'c'} for r in rs)}, (b) alone {sum(r == {'b'} for r in rs)}, "
+        f"both {len(both)} ({', '.join(both)})",
+        "results/edge-scan-2026-12-07/avoid_edges.json and results/edge-repeat-F-2026-12-12/edges/avoid_edges.json, edges[].reasons")
+
     # 4g. Does avoiding pay (results/avoid-pays-2026-12-14); added 2026-12-16
     rel = "results/avoid-pays-2026-12-14/pays/score.json"
     ap_ = load(rel)
@@ -316,6 +326,28 @@ def main(out):
         n, ln = line_of(rel, needle)
         add("does avoiding pay", label, ln.replace("**", "")[:150], f"{rel}, line {n}")
 
+    rel = "results/avoid-pays-2026-12-14/beside/per_qubit.txt"
+    pq = {}
+    for ln in open(os.path.join(ROOT, rel), encoding="utf-8"):
+        p = ln.split()
+        if p and p[0].startswith("pays_") and p[0].endswith("_mirror"):
+            pq[p[0][5:7]] = [(int(x.split(":")[0]), *map(float, x.split(":")[1].split("/"))) for x in p[1:]]
+    inner = lambda k: pq[k][1:-1]                                                # noqa: E731  (the 10 interior qubits)
+    drop = lambda k: sum(r0 - m for _, m, r0 in inner(k)) / len(inner(k))       # noqa: E731  (readout0 - mirror)
+    mw = sum(drop(k) for k in ("W0", "W1", "W2")) / 3
+    mg = sum(drop(k) for k in ("G0", "G1", "G2")) / 3
+    three = {q: (m, r0) for k in ("W0", "W1") for q, m, r0 in inner(k) if q in (49, 149, 150)}
+    on_w = sum(r0 - m for m, r0 in three.values()) / 30
+    beyond = sum((r0 - m) - mg for m, r0 in three.values()) / 30
+    add("does avoiding pay", "computed from the per-qubit beside file (added 2026-12-17 after the second hand): W's mean "
+        "drop (readout0 - mirror over the interior qubits), G's", f"{mw:.3f}, {mg:.3f}", rel)
+    add("does avoiding pay", "149, 150 and 49: their part of W's mean drop, and its share",
+        f"{on_w:.3f} of {mw:.3f} (share {on_w / mw:.2f})", rel)
+    add("does avoiding pay", "149, 150 and 49: their drop beyond G's mean drop, on W's mean, against D",
+        f"{beyond:.3f} of D {ap_['D']:.3f} (about {beyond / ap_['D']:.0%})", f"{rel}; D from pays/score.json")
+    add("does avoiding pay", "149, 150 and 49: readout0 (mirror / readout0)",
+        ", ".join(f"{q} {m:.3f} / {r0:.3f}" for q, (m, r0) in sorted(three.items())), rel)
+
     # 6. Works cited and where (outside the records: written here, not read from a file); added 2026-12-10 b
     for key, where, what, ref in (
             ("[1] Peters et al. 2022", "introduction (related work); section 5",
@@ -331,7 +363,12 @@ def main(out):
     lines = ["# Paper 13: the numbers the text quotes (made by `extract_numbers.py`; do not edit by hand)", "",
              "Each value is read from the committed record named beside it. \"Beside\" rows are not declared words.",
              "Values are rounded to 3 decimals here; a page that rounds 0.0315 up (the split night's README: +0.032 for SQ-A'",
-             "q101) can differ in the last digit.", ""]
+             "q101) can differ in the last digit.", "",
+             "**The paper's rounding (2026-12-17, after the second hand):** a number computed from a record is rounded at the",
+             "place shown, an exact half away from zero, as the records' READMEs do (so -0.011875 is written -0.0119); a number",
+             "quoted from a README is quoted as written. Python's own formatting rounds the binary value, so a value computed",
+             "here can differ from that rule only at an exact decimal half; the second hand found one such row (the size",
+             "night's B, the same qubits followed across n, quoted from the README as -0.0119).", ""]
     sec = None
     for s, label, value, src in rows:
         if s != sec:

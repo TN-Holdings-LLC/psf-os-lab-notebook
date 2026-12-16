@@ -4,6 +4,12 @@ Each value is read from the committed record named beside it. "Beside" rows are 
 Values are rounded to 3 decimals here; a page that rounds 0.0315 up (the split night's README: +0.032 for SQ-A'
 q101) can differ in the last digit.
 
+**The paper's rounding (2026-12-17, after the second hand):** a number computed from a record is rounded at the
+place shown, an exact half away from zero, as the records' READMEs do (so -0.011875 is written -0.0119); a number
+quoted from a README is quoted as written. Python's own formatting rounds the binary value, so a value computed
+here can differ from that rule only at an exact decimal half; the second hand found one such row (the size
+night's B, the same qubits followed across n, quoted from the README as -0.0119).
+
 
 ## DD night
 
@@ -172,6 +178,7 @@ q101) can differ in the last digit.
 | beside: d's quartiles then and now; rank correlation | 0.017, 0.035, 0.115 then; 0.020, 0.036, 0.151 now. Rank correlation of d between the two nights over the 173 edges: | `results/edge-repeat-F-2026-12-12/README.md, line 41` |
 | beside: rank correlation (continued) | 0.73 (Spearman). | `results/edge-repeat-F-2026-12-12/README.md, line 42` |
 | beside: the two avoid lists | - The two avoid lists share 44 edges. Only on 2026-12-07: 103-104, 131-132, 20-21, 47-57, 57-67. Only now: 1-2, | `results/edge-repeat-F-2026-12-12/README.md, line 43` |
+| the two lists: edges in one list only, by reason (computed from the two lists; added 2026-12-17 after the second hand) | 12: (c) alone 5, (b) alone 6, both 1 (96-103) | `results/edge-scan-2026-12-07/avoid_edges.json and results/edge-repeat-F-2026-12-12/edges/avoid_edges.json, edges[].reasons` |
 
 ## does avoiding pay
 
@@ -195,6 +202,10 @@ q101) can differ in the last digit.
 | beside: W2 holds no low qubit | (reason (c)). W2, which has no low qubit (its 5 listed bonds are by (b)), reads 0.905, near G0's 0.907. | `results/avoid-pays-2026-12-14/README.md, line 57` |
 | the second hand's note on the SE | PC's files). Its note on the SE: the declaration's "the chains' SEs in quadrature" taken literally (the six SEs without | `results/avoid-pays-2026-12-14/README.md, line 72` |
 | the second hand's note on the SE (continued) | the thirds of the arm means) gives 0.0036; the 0.0012 recorded is the SE of the difference of the two arm means. D is | `results/avoid-pays-2026-12-14/README.md, line 73` |
+| computed from the per-qubit beside file (added 2026-12-17 after the second hand): W's mean drop (readout0 - mirror over the interior qubits), G's | 0.115, 0.066 | `results/avoid-pays-2026-12-14/beside/per_qubit.txt` |
+| 149, 150 and 49: their part of W's mean drop, and its share | 0.039 of 0.115 (share 0.34) | `results/avoid-pays-2026-12-14/beside/per_qubit.txt` |
+| 149, 150 and 49: their drop beyond G's mean drop, on W's mean, against D | 0.032 of D 0.041 (about 79%) | `results/avoid-pays-2026-12-14/beside/per_qubit.txt; D from pays/score.json` |
+| 149, 150 and 49: readout0 (mirror / readout0) | 49 0.664 / 0.990, 149 0.411 / 0.979, 150 0.724 / 1.000 | `results/avoid-pays-2026-12-14/beside/per_qubit.txt` |
 
 ## works cited (not from the records)
 
