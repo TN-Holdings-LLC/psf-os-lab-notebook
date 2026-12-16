@@ -1,0 +1,173 @@
+{
+ "rule": {
+  "q": "touches a qubit low in at least 2 of the nightly sets"
+ },
+ "note": "made after data were seen: for placing circuits only, never a word of a declaration",
+ "nights": {
+  "2026-12-07": {
+   "source": "results/edge-scan-2026-12-07/avoid_edges.json",
+   "reason": "c",
+   "qubits": [
+    20,
+    49,
+    57,
+    82,
+    149
+   ]
+  },
+  "2026-12-12": {
+   "source": "results/edge-repeat-F-2026-12-12/edges/avoid_edges.json",
+   "reason": "c",
+   "qubits": [
+    41,
+    49,
+    82,
+    96,
+    148,
+    149,
+    154
+   ]
+  },
+  "2026-12-14": {
+   "source": "results/avoid-pays-2026-12-14/avoid_edges_e.json",
+   "reason": "e",
+   "qubits": [
+    25,
+    81,
+    83,
+    102,
+    113,
+    148
+   ]
+  }
+ },
+ "low_qubits_q": {
+  "49": [
+   "2026-12-07",
+   "2026-12-12"
+  ],
+  "82": [
+   "2026-12-07",
+   "2026-12-12"
+  ],
+  "148": [
+   "2026-12-12",
+   "2026-12-14"
+  ],
+  "149": [
+   "2026-12-07",
+   "2026-12-12"
+  ]
+ },
+ "counts": {
+  "edges": 8,
+  "q": 8
+ },
+ "edges": [
+  {
+   "edge": "38-49",
+   "qubits": [
+    38,
+    49
+   ],
+   "reasons": [
+    "q"
+   ],
+   "low_qubits_q": [
+    49
+   ]
+  },
+  {
+   "edge": "48-49",
+   "qubits": [
+    48,
+    49
+   ],
+   "reasons": [
+    "q"
+   ],
+   "low_qubits_q": [
+    49
+   ]
+  },
+  {
+   "edge": "49-50",
+   "qubits": [
+    49,
+    50
+   ],
+   "reasons": [
+    "q"
+   ],
+   "low_qubits_q": [
+    49
+   ]
+  },
+  {
+   "edge": "81-82",
+   "qubits": [
+    81,
+    82
+   ],
+   "reasons": [
+    "q"
+   ],
+   "low_qubits_q": [
+    82
+   ]
+  },
+  {
+   "edge": "82-83",
+   "qubits": [
+    82,
+    83
+   ],
+   "reasons": [
+    "q"
+   ],
+   "low_qubits_q": [
+    82
+   ]
+  },
+  {
+   "edge": "147-148",
+   "qubits": [
+    147,
+    148
+   ],
+   "reasons": [
+    "q"
+   ],
+   "low_qubits_q": [
+    148
+   ]
+  },
+  {
+   "edge": "148-149",
+   "qubits": [
+    148,
+    149
+   ],
+   "reasons": [
+    "q"
+   ],
+   "low_qubits_q": [
+    148,
+    149
+   ]
+  },
+  {
+   "edge": "149-150",
+   "qubits": [
+    149,
+    150
+   ],
+   "reasons": [
+    "q"
+   ],
+   "low_qubits_q": [
+    149
+   ]
+  }
+ ]
+}

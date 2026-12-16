@@ -30,3 +30,19 @@ avoiding only the Q list's edges. The circuits, the readout pairs and m(chain) a
   through a low qubit) fails the check.
 If Q1 or Q2 fails, the item stops and that is reported. If the Q chains equal the G chains, there is nothing to
 compare; that is reported and the draft says so.
+
+## Result (run after the rule and conditions above were committed)
+
+- **Q1 PASS** (`q_list_2026-12-16.txt`, `.json`): the nightly sets are 2026-12-07 [20, 49, 57, 82, 149], 2026-12-12
+  [41, 49, 82, 96, 148, 149, 154], 2026-12-14 [25, 81, 83, 102, 113, 148]. Low over several nights: **49, 82, 149**
+  (12-07 and 12-12) and **148** (12-12 and 12-14). The Q list has 8 edges. Beside: 150, where W's loss also sat on
+  2026-12-14, is in none of the sets.
+- **Q2 PASS** (`notes/drafts_2026-12-17/try_build_qubit_first.txt`): G = the avoid-pays G chains; Q = 0..11, 12.., 16..;
+  check 18 of 18 PASS; the Q chains run through 4, 5 and 6 bonds of G's list and hold none of the four qubits.
+- **Q3 PASS**: made-up counts reach all three words; the planted fault (qubit 5 named low, its edges not listed)
+  fails the check on Q0.
+- Beside: the edge model gives D = m(Q) - m(G) = -0.099 on the 2026-12-14 record (it gave twice the measured D on the
+  avoid-pays night).
+
+Draft: `prereg/drafts-2026-12-17/qubit_first.md`. Decisions for the owner: whether to run it; whether the night's own
+readout set joins the nightly sets before the job; which scan and readout job make G's list on the night.

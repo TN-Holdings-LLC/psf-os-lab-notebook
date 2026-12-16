@@ -1,0 +1,6 @@
+## made-up counts (never a result): fake --q-loss 0.0
+  D = m(Q) - m(G) = 0.9702 - 0.9699 = +0.0003 (SE 0.0007): NO DIFFERENCE SEEN
+## made-up counts (never a result): fake --q-loss 0.05
+  D = m(Q) - m(G) = 0.9205 - 0.9699 = -0.0495 (SE 0.0009): G KEEPS MORE
+## made-up counts (never a result): fake --q-loss -0.05
+  D = m(Q) - m(G) = 1.0000 - 0.9699 = +0.0301 (SE 0.0005): Q KEEPS MORE
