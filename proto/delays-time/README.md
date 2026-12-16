@@ -206,3 +206,20 @@ Fixed before computing:
   would rise, the tool says so and the new value is written beside the old one for the owner, never into a declared
   night's run (a declaration names the margins file at its commit).
 If H1 or H2 fails, the item stops and that is reported.
+
+### Result (run after the conditions above were committed; `margin_device_2026-12-17.txt`, `margins.json`)
+
+- **H1 PASS**: from the records, fez 2 s (largest excess +1.34 s over 39 priced jobs), kingston 4 s (+3.15 s, 14),
+  marrakesh 11 s (+10.15 s, 64); a device with no record 11 s. Beside: 5 jobs of 2026-10-28 have no device name in
+  their manifests; the rule gives that group 1 s (+0.97 s). A coming night always names its device, so the group only
+  shows in this list.
+- **H2 PASS**.
+- Changes at 60 s: against the formula alone, three jobs would be refused (two marrakesh, charged 59 and 55; one fez,
+  `os3d-heisB-2026-11-08`, formula + 2 = 60.55, charged 59). Against section 5's single 11 s, seven jobs are let
+  through again (the fez and kingston Ohm ruler nights among them). Against the model: two. At 120 s nothing changes; at
+  160 s one fez job is let through again compared with the single 11 s (`utility-depth-2026-11-11`, 152.01).
+- Beside: `ipe-branch-cost-night-2026-11-22` (fez, unpriced: its record has no dt) is let through at 60 s by the fez
+  margin although charged 112 s; its delays were never priced (psf-os before 0.3.2). Records since 0.3.2 carry dt, so
+  their delays are priced in the formula itself.
+- The update after each night: `python proto/delays-time/margin_device.py --write proto/delays-time/margins.json`
+  (1.5 minutes here). A rise is kept beside as "proposed" for the owner; a declaration names `margins.json` at its commit.
