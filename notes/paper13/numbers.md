@@ -107,6 +107,92 @@ q101) can differ in the last digit.
 | charged seconds | 21 s | `results/return-night-2026-12-10/ret/job/raw_counts.json, metrics.usage.qpu_charge_time_seconds` |
 | R-1 (declared): the record's sentence | R-1 (at s = 2, \|0101...> or \|1010...> reads ABOVE THE EXACT): fails. Both alternating starts read BE | `results/return-night-2026-12-10/README.md, line 28` |
 
+## question 3: the CZ-wise turn (computation, no device)
+
+| number | value | read from |
+|---|---|---|
+| Z turn 0.05 on both qubits of every CZ, no relaxation, 12 qubits: D at s = 1, 2, 4 | -0.0206, -0.0775, -0.0193 | `notes/coherent_cz_2026-12-17/out_2026-12-16.json, plain.both_0.05_s*` |
+| Z turn -0.05 on both qubits of every CZ, no relaxation, 12 qubits: D at s = 1, 2, 4 | -0.0206, -0.0775, -0.0193 | `notes/coherent_cz_2026-12-17/out_2026-12-16.json, plain.both_-0.05_s*` |
+| Z turn 0.1 on both qubits of every CZ, no relaxation, 12 qubits: D at s = 1, 2, 4 | -0.0558, -0.1128, -0.0010 | `notes/coherent_cz_2026-12-17/out_2026-12-16.json, plain.both_0.1_s*` |
+| Z turn 0.1, s = 2: P_F, P_B | 0.274, 0.386 | `notes/coherent_cz_2026-12-17/out_2026-12-16.json, plain.both_0.1_s2` |
+| twirled (200 random Pauli pairs around every CZ), Z turn 0.05, s = 2: D (SE over the twirls), P_F, P_B | -0.0050 (0.0015), 0.938, 0.943 | `notes/coherent_cz_2026-12-17/out_2026-12-16.json, twirled.both_0.05_s2` |
+| twirled (200 random Pauli pairs around every CZ), Z turn 0.1, s = 2: D (SE over the twirls), P_F, P_B | -0.0106 (0.0048), 0.773, 0.784 | `notes/coherent_cz_2026-12-17/out_2026-12-16.json, twirled.both_0.1_s2` |
+| beside: the turn on the first qubit of every CZ only, 0.05: D at s = 1, 2, 4 | +0.0000, -0.0000, +0.0000 | `notes/coherent_cz_2026-12-17/out_2026-12-16.json, plain.first_0.05_s*` |
+| beside: the turn on the second qubit of every CZ only, 0.05: D at s = 1, 2, 4 | -0.0046, -0.0291, -0.0028 | `notes/coherent_cz_2026-12-17/out_2026-12-16.json, plain.second_0.05_s*` |
+
+## size night (question 2)
+
+| number | value | read from |
+|---|---|---|
+| A, n = 4: interior mean (SE) | 0.9420 (0.0026) | `results/size-night-2026-12-11/size/score.json, size_A_n4_mirror` |
+| A, n = 8: interior mean (SE), Delta vs n = 4 (SE), word | 0.9265 (0.0017), -0.0155 (0.0031), MORE LOSS AT LARGER n | `results/size-night-2026-12-11/size/score.json, size_A_n8_mirror` |
+| A, n = 12: interior mean (SE), Delta vs n = 4 (SE), word | 0.9167 (0.0014), -0.0253 (0.0029), MORE LOSS AT LARGER n | `results/size-night-2026-12-11/size/score.json, size_A_n12_mirror` |
+| A, n = 16: interior mean (SE), Delta vs n = 4 (SE), word | 0.8744 (0.0013), -0.0676 (0.0029), MORE LOSS AT LARGER n | `results/size-night-2026-12-11/size/score.json, size_A_n16_mirror` |
+| A, n = 16 in blocks of 4: interior mean (SE), Delta vs n = 4 (SE), word | 0.8840 (0.0016), -0.0580 (0.0031), MORE LOSS AT LARGER n | `results/size-night-2026-12-11/size/score.json, size_A_n16_blocks4` |
+| B, n = 4: interior mean (SE) | 0.9607 (0.0022) | `results/size-night-2026-12-11/size/score.json, size_B_n4_mirror` |
+| B, n = 8: interior mean (SE), Delta vs n = 4 (SE), word | 0.9192 (0.0017), -0.0416 (0.0028), MORE LOSS AT LARGER n | `results/size-night-2026-12-11/size/score.json, size_B_n8_mirror` |
+| B, n = 12: interior mean (SE), Delta vs n = 4 (SE), word | 0.9138 (0.0014), -0.0470 (0.0026), MORE LOSS AT LARGER n | `results/size-night-2026-12-11/size/score.json, size_B_n12_mirror` |
+| B, n = 16: interior mean (SE), Delta vs n = 4 (SE), word | 0.8941 (0.0013), -0.0666 (0.0025), MORE LOSS AT LARGER n | `results/size-night-2026-12-11/size/score.json, size_B_n16_mirror` |
+| B, n = 16 in blocks of 4: interior mean (SE), Delta vs n = 4 (SE), word | 0.9391 (0.0013), -0.0216 (0.0025), MORE LOSS AT LARGER n | `results/size-night-2026-12-11/size/score.json, size_B_n16_blocks4` |
+| S-1 (declared): the record's sentence | S-1 (at n = 16, MORE LOSS AT LARGER n in both arrangements, and SAME PER QUBIT for the blocks in both): fails. | `results/size-night-2026-12-11/README.md, line 27` |
+| charged seconds | 29 s | `results/size-night-2026-12-11/size/job/raw_counts.json, metrics.usage.qpu_charge_time_seconds` |
+| beside: the same qubits (positions 1-2) followed across n, A: Delta n = 8, 12, 16, blocks | \| A \| -0.0072 (0.0038) \| -0.0080 (0.0038) \| -0.0135 (0.0039) \| -0.0082 (0.0038) \| | `results/size-night-2026-12-11/README.md, line 54` |
+| beside: the same qubits followed across n, B | \| B \| -0.0119 (0.0033) \| -0.0363 (0.0037) \| -0.0653 (0.0040) \| -0.0026 (0.0031) \| | `results/size-night-2026-12-11/README.md, line 55` |
+| beside: the whole n = 16 chain minus the blocks, eight block-interior qubits | On the eight block-interior qubits, the whole n = 16 chain minus the blocks: A -0.0174 (0.0024) (without qubit 90 | `results/size-night-2026-12-11/README.md, line 57` |
+| beside: qubit 90 read about half 0 and half 1 | - Qubit 90 (A, chain position 14) read about half 0 and half 1 that night, also with nothing done to it: P(0) = 0.529 | `results/size-night-2026-12-11/README.md, line 40` |
+| beside: independent gate errors alone (p2 0.01  p1 0.0005), whole n = 16 minus blocks on the block interiors (model, home, no device) | block interiors, whole n16 minus blocks: -0.0047 | `notes/size_night_2026-12-11/model_check_spread_out.txt, line 4` |
+| beside: independent gate errors alone (p2 0.005  p1 0.0003), whole n = 16 minus blocks on the block interiors (model, home, no device) | block interiors, whole n16 minus blocks: -0.0027 | `notes/size_night_2026-12-11/model_check_spread_out.txt, line 9` |
+
+## arrow-phase test
+
+| number | value | read from |
+|---|---|---|
+| A: slope of D over \|phi\| <= 0.1 per radian (SE), words | -0.255 (0.080), D MOVES WITH THE PHASE, THE SIGN DOES NOT TURN | `results/arrow-phase-2026-12-11/phase/score.json, A_s2` |
+| A: D at phi = 0 (SE) | -0.077 (0.013) | `results/arrow-phase-2026-12-11/phase/score.json, A_s2.points[phi=0]` |
+| beside (declared): A: where the line crosses 0 | phi = -0.33 | `results/arrow-phase-2026-12-11/phase/score.json, A_s2.beside_zero_crossing_phi` |
+| B: slope of D over \|phi\| <= 0.1 per radian (SE), words | -0.155 (0.079), D DOES NOT MOVE WITH THE PHASE, THE SIGN DOES NOT TURN | `results/arrow-phase-2026-12-11/phase/score.json, B_s2` |
+| B: D at phi = 0 (SE) | -0.168 (0.013) | `results/arrow-phase-2026-12-11/phase/score.json, B_s2.points[phi=0]` |
+| beside (declared): B: where the line crosses 0 | phi = -1.10 | `results/arrow-phase-2026-12-11/phase/score.json, B_s2.beside_zero_crossing_phi` |
+| AP-1 (D MOVES WITH THE PHASE at both places) | DOES NOT HOLD | `results/arrow-phase-2026-12-11/phase/score.json, AP_1` |
+| charged seconds | 24 s | `results/arrow-phase-2026-12-11/phase/job/raw_counts.json, metrics.usage.qpu_charge_time_seconds` |
+| beside: where each return is largest (parabola through seven points) | - Where each return is largest. A parabola through the seven points puts the top of each return at a small | `results/arrow-phase-2026-12-11/README.md, line 44` |
+
+## fez repeat scan
+
+| number | value | read from |
+|---|---|---|
+| ER-1 (27-28, 63-64, 102-103 in the new top quarter): word; their d | HOLDS; 63-64 +1.177, 102-103 +1.105, 27-28 +0.775 | `results/edge-repeat-F-2026-12-12/edges/repeat.json, ER1, ER1_c` |
+| ER-2: kept of the 2026-12-07 top quarter, p (SE), words at 0.4, 0.5, 0.6 | 37 of 43, 0.860 (0.053), {'0.4': 'STAYS', '0.5': 'STAYS', '0.6': 'STAYS'} | `results/edge-repeat-F-2026-12-12/edges/repeat.json, ER2` |
+| FALLS WITH CZ; NEGATIVE AT K | 146 of 173; ['63-64', '102-103', '0-1'] | `results/edge-repeat-F-2026-12-12/edges/score.json, falls, edges, negative_at_kmax` |
+| charged seconds | 18 s | `results/edge-repeat-F-2026-12-12/edges/job/raw_counts.json, metrics.usage.qpu_charge_time_seconds` |
+| avoid list: edges (a, b, c); low qubits (c, added after the data) | 51 (3, 43, 15); [41, 49, 82, 96, 148, 149, 154] | `results/edge-repeat-F-2026-12-12/edges/avoid_edges.json, counts, low_qubits` |
+| beside (declared): qubits below 0.5 at k = 0 on each night | - Beside, as declared: qubits below 0.5 at k = 0: 2026-12-07 20, 49, 57, 82, 149; 2026-12-12 41, 49, 82, 96, 148, 149, | `results/edge-repeat-F-2026-12-12/README.md, line 30` |
+| beside (declared): qubits below 0.5 at k = 0 (continued) | 154; on both 49, 82, 149. | `results/edge-repeat-F-2026-12-12/README.md, line 31` |
+| beside: d's quartiles then and now; rank correlation | 0.017, 0.035, 0.115 then; 0.020, 0.036, 0.151 now. Rank correlation of d between the two nights over the 173 edges: | `results/edge-repeat-F-2026-12-12/README.md, line 41` |
+| beside: the two avoid lists | - The two avoid lists share 44 edges. Only on 2026-12-07: 103-104, 131-132, 20-21, 47-57, 57-67. Only now: 1-2, | `results/edge-repeat-F-2026-12-12/README.md, line 43` |
+
+## does avoiding pay
+
+| number | value | read from |
+|---|---|---|
+| G0: m (SE), P(all 0) | 0.9068 (0.0014), 0.369 | `results/avoid-pays-2026-12-14/pays/score.json, chains.G0` |
+| G1: m (SE), P(all 0) | 0.9192 (0.0013), 0.419 | `results/avoid-pays-2026-12-14/pays/score.json, chains.G1` |
+| G2: m (SE), P(all 0) | 0.9170 (0.0014), 0.402 | `results/avoid-pays-2026-12-14/pays/score.json, chains.G2` |
+| W0: m (SE), P(all 0) | 0.8789 (0.0016), 0.269 | `results/avoid-pays-2026-12-14/pays/score.json, chains.W0` |
+| W1: m (SE), P(all 0) | 0.8356 (0.0017), 0.102 | `results/avoid-pays-2026-12-14/pays/score.json, chains.W1` |
+| W2: m (SE), P(all 0) | 0.9051 (0.0015), 0.342 | `results/avoid-pays-2026-12-14/pays/score.json, chains.W2` |
+| m(G), m(W), D (SE), word | 0.9143, 0.8732, +0.0411 (0.0012), G KEEPS MORE | `results/avoid-pays-2026-12-14/pays/score.json, G, W, D, se, word` |
+| AV-1 (G KEEPS MORE) | HOLDS | `results/avoid-pays-2026-12-14/pays/score.json, av1` |
+| beside (declared): the model's D | +0.081 | `results/avoid-pays-2026-12-14/pays/score.json, model.D` |
+| charged seconds, main job | 21 s | `results/avoid-pays-2026-12-14/pays/job/raw_counts.json, metrics.usage.qpu_charge_time_seconds` |
+| charged seconds, small readout job | 4 s | `results/avoid-pays-2026-12-14/pre/job/raw_counts.json, metrics.usage.qpu_charge_time_seconds` |
+| the list: edges ((a), (b), (c), (e), (e) alone); readout-rule low qubits (e, added after data) | 61 (3, 43, 15, 16, 10); [25, 81, 83, 102, 113, 148] | `results/avoid-pays-2026-12-14/avoid_edges_e.json, counts, low_qubits_e` |
+| beside: readout does not carry the difference | - Readout does not carry the difference: the interior P(reads 0) on each chain's \|0...0> readout is G 0.980, W 0.988 | `results/avoid-pays-2026-12-14/README.md, line 53` |
+| beside: most of W's loss on a few qubits | - Most of W's loss sits on a few qubits (`beside/per_qubit.txt`, mirror / readout0): 149 0.411 / 0.979 and 150 | `results/avoid-pays-2026-12-14/README.md, line 55` |
+| beside: most of W's loss on a few qubits (continued) | 0.724 / 1.000 in W1; 49 0.664 / 0.990 in W0. 49 and 149 were below 0.5 at k = 0 on both 2026-12-07 and 2026-12-12 | `results/avoid-pays-2026-12-14/README.md, line 56` |
+| the second hand's note on the SE | PC's files). Its note on the SE: the declaration's "the chains' SEs in quadrature" taken literally (the six SEs without | `results/avoid-pays-2026-12-14/README.md, line 72` |
+| the second hand's note on the SE (continued) | the thirds of the arm means) gives 0.0036; the 0.0012 recorded is the SE of the difference of the two arm means. D is | `results/avoid-pays-2026-12-14/README.md, line 73` |
+
 ## works cited (not from the records)
 
 | number | value | read from |

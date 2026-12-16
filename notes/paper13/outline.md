@@ -85,7 +85,7 @@ Where the Loss Sits: A User-Side Diagnosis on IBM Heron Without the Calibration 
 - Choosing qubits by a forward-and-back circuit is prior work [1]; the text claims only the declared, one-job,
   calibration-free way of doing it here.
 
-## 6. The three questions (declared 2026-12-07; question 3 run 2026-12-09, question 1 run 2026-12-10, question 2 pending)
+## 6. The three questions (declared 2026-12-07; question 3 run 2026-12-09, question 1 run 2026-12-10, question 2 run 2026-12-11), and the arrow-phase test (2026-12-11)
 
 Placement avoids reasons (a) and (b) of the 2026-12-07 list only; chains may bend (`newq_common.path_scan`). Order of
 nights: arrow, then return, then size.
@@ -110,6 +110,23 @@ nights: arrow, then return, then size.
   opposite with the turn reversed). Read so: the device's noise breaks the circuits' time-reversal symmetry, an
   irreversible process together with a phase that turns one way (guess, not measured). The text does not say that
   time itself has a direction. The model's sizes are not fitted to the night.
+- **Added 2026-12-16 (home's instruction 12-16d): a second explanation, beside the first; neither is chosen.** A fixed
+  Z turn on both qubits right after every CZ, with no relaxation, in question 3's own circuits (12 qubits, exact state
+  vectors; reproduced in the notebook, `notes/coherent_cz_2026-12-17/`; numbers in `numbers.md`, "question 3: the
+  CZ-wise turn"): D is below 0 at every s, largest at s = 2, and the same for either sign of the turn (0.05: -0.0206,
+  -0.0775, -0.0193; 0.1: -0.0558, -0.1128, -0.0010). s = 4's size does not fit the night (-0.085 at A, -0.148 at B).
+  Twirled (random Pauli pairs around every CZ), D at 0.05, s = 2 goes to -0.0050 (SE 0.0015). So (i) per step: a
+  relaxation and a one-way turn are both needed; (ii) per CZ: a turn alone, of either sign, gives D < 0. The test that
+  tells them apart (plain and twirled in one job; draft `prereg/drafts-2026-12-17/twirl_arrow.md`) belongs to the
+  next paper. The original bullet above is kept as written (`q3_two_readings_2026-12-16.md` lists where the first
+  explanation is stated and proposes how the text names both).
+- **The arrow-phase test (2026-12-11, ibm_fez, 28 circuits x 3 000 shots, charged 24 s; `results/arrow-phase-2026-12-11`;
+  declared `prereg/arrow_phase_2026-12-11.md`).** An added rz(phi) on question 3's s = 2 mirrors. A: slope -0.255
+  (0.080) per radian, D MOVES WITH THE PHASE, THE SIGN DOES NOT TURN; B: -0.155 (0.079), D DOES NOT MOVE WITH THE PHASE,
+  THE SIGN DOES NOT TURN. **AP-1 (D MOVES WITH THE PHASE at both places) did not hold**; as declared, read at B as "no
+  move seen at this sensitivity". At phi = 0 question 3's sign again (A -0.077, B -0.168). Beside, declared: the lines
+  cross 0 at phi = -0.33 (A) and -1.10 (B), outside the range. Beside, not declared: each return is largest at a small
+  positive phi (a parabola through the seven points).
 - **Question 1, the return night (2026-12-10, ibm_fez, 18 circuits, charged 21 s; `results/return-night-2026-12-10`).**
   All fifteen words read BELOW THE EXACT (three starts, s = 1, 2, 4, 6, 8). **R-1 did not hold:** at s = 2 the
   alternating starts read 0.086 (0101...) and 0.113 (1010...) against the exact 0.157, inside or under the model's
@@ -123,7 +140,17 @@ nights: arrow, then return, then size.
 - **The two questions read apart.** The existing theory's plain prediction failed in question 3 only (SAME BOTH WAYS:
   six of six read BACKWARD FIRST RETURNS MORE). In question 1 the words are the existing theory's (BELOW THE EXACT
   everywhere; R-1 did not hold). The text does not join the two into one reading.
-- Size: [results pending; the size night is planned for 2026-12-11 on ibm_fez].
+- **Question 2, the size night (2026-12-11, ibm_fez, 26 circuits x 4 000 shots, charged 29 s;
+  `results/size-night-2026-12-11`).** Interior means fall with n in both arrangements; every Delta against n = 4 reads
+  MORE LOSS AT LARGER n, the blocks of 4 too (A n = 16 -0.0676 (0.0029), blocks -0.0580 (0.0031); B n = 16 -0.0666
+  (0.0025), blocks -0.0216 (0.0025)). **S-1 failed:** the whole chains read MORE LOSS AT LARGER n as the bet said, the
+  blocks did not read SAME PER QUBIT. By the declaration's table these words are what "existing theory with crosstalk
+  between neighbours driven at once" said.
+- Beside, not declared (size): the declared mean is over different qubits at different n; the same qubits followed
+  across n (positions 1-2) lose little in A (-0.0135 (0.0039) at n = 16) and much in B (-0.0653 (0.0040)); on the eight
+  block-interior qubits the whole n = 16 chain minus the blocks is A -0.0174 (0.0024), B -0.0698 (0.0023). A model with
+  independent gate errors alone gives -0.0047 and -0.0027 for that difference (home, no device). Qubit 90 read about
+  half 0 and half 1 that night, with nothing done to it.
 - Discussion, one sentence: how P_F and P_B themselves fall from s = 1 to s = 4 can be set beside the theory of [4]
   (in proportion to the rounds for an incoherent error, first as their square for a coherent one); that theory is for
   an all-to-all model, and whether it holds on Heron's sparse couplers is not known. Not applied to D.
@@ -138,7 +165,7 @@ the mean. This touches mirror-circuit benchmarks (Proctor et al. [5]), mirror-sh
 device [2], and the rulers of paper 12; they are cited as reasons to run both orders, not as claims about those
 works' results. Whether the order difference enters such folding is a guess, not measured.
 
-## 7. Two follow-up tests (the repeat scan declared 2026-12-09, part K run 2026-12-09; part F and "does avoiding pay" pending)
+## 7. Two follow-up tests (the repeat scan declared 2026-12-09, part K run 2026-12-09, part F 2026-12-12; "does avoiding pay" 2026-12-14)
 
 Order: after the three questions; the repeat scan first, "does avoiding pay" after it (it is placed from that night's
 fez list and does not run if that scan did not).
@@ -154,7 +181,21 @@ fez list and does not run if that scan did not).
   -0.28). d from -0.027 to 1.236, median 0.044. The avoid list: 44 edges, (a) 1, (b) 42, (c) 2 (qubit 79, <Z> 0.29
   and 0.23 at k = 0). Beside: three edges below 0 by more than 2 SE, all small (-0.017 to -0.027); nothing like
   ibm_fez's 81-82 (-0.491) on 2026-12-07.
-- Part F (ibm_fez, ER-1 and ER-2) and "does avoiding pay": [results pending].
+- **Part F, ibm_fez again (2026-12-12, 15 circuits x 4 000 shots, charged 18 s; `results/edge-repeat-F-2026-12-12`).**
+  **ER-1 held** (63-64 +1.177, 102-103 +1.105, 27-28 +0.775, all in the new top quarter). **ER-2 held**: 37 of the 43
+  edges kept, p = 0.860 (SE 0.053). FALLS WITH CZ on 146 of 173; NEGATIVE AT K on 63-64, 102-103, 0-1. The new list:
+  51 edges ((a) 3, (b) 43, (c) 15). Beside, declared: the qubits below 0.5 at k = 0 changed (2026-12-07 20, 49, 57, 82,
+  149; 2026-12-12 41, 49, 82, 96, 148, 149, 154; on both 49, 82, 149). Beside, not declared: rank correlation of d
+  between the nights 0.73; the two lists share 44 edges, most of the change through rule (c).
+- **Does avoiding pay (2026-12-14, ibm_fez; `results/avoid-pays-2026-12-14`; declared `prereg/avoid_pays_2026-12-14.md`).**
+  A small readout job first (2 circuits, charged 4 s): rule (e) at 0.90 marked 25, 81, 83, 102, 113, 148; the list 61
+  edges ((a) 3, (b) 43, (c) 15, (e) 16, 10 by (e) alone). The main job (18 circuits x 4 000 shots, charged 21 s): m(G)
+  0.9143, m(W) 0.8732, **D = +0.0411 (SE 0.0012): G KEEPS MORE; AV-1 held.** Beside, declared: the model's D +0.081,
+  about twice the measured. The second hand's note on the SE: read literally, "the chains' SEs in quadrature" gives
+  0.0036; the 0.0012 recorded is the SE of the difference of the two arm means; the word is the same either way.
+- Beside, not declared (avoid pays): readout does not carry the difference (interior readout of |0...0> G 0.980, W
+  0.988); most of W's loss sits on 149, 150 (W1) and 49 (W0), whose readout0 is 0.96 to 1.00; 49 and 149 were below 0.5
+  at k = 0 on 2026-12-07 and 2026-12-12. W2, holding no low qubit, reads 0.905, near G0's 0.907.
 
 ## 8. Limits
 
@@ -183,6 +224,16 @@ fez list and does not run if that scan did not).
 | Figure 5 | Question 3: D against s at A and B with 2 SE bars; beside, the model's D for relaxation + Z turn (not fitted) | `arrow/score.json`; `notes/arrow_night_2026-12-09/model_check_out.txt` |
 | Table 6 | Question 1: P (SE), P_exact, the model's range and the word for three starts at s = 1, 2, 4, 6, 8; readout circuits | `results/return-night-2026-12-10/ret/score.json` |
 | Table 5 | Kingston scan: counts of words, NEGATIVE AT K, d quartiles (method named), the avoid list's counts | `results/edge-repeat-K-2026-12-09/edges_kingston/score.json`, `avoid_edges.json` |
+| Table 7 | Question 2: interior mean (SE), Delta (SE), word for A and B at n = 4, 8, 12, 16 and the blocks (added 2026-12-16) | `results/size-night-2026-12-11/size/score.json` |
+| Table 8 | The arrow-phase test: D(phi) (SE) at A and B, the slopes and words (added 2026-12-16) | `results/arrow-phase-2026-12-11/phase/score.json` |
+| Table 9 | Part F: ER-1, ER-2, the scan's counts, the list (added 2026-12-16) | `results/edge-repeat-F-2026-12-12/edges/repeat.json`, `score.json`, `avoid_edges.json` |
+| Table 10 | Does avoiding pay: the six chains' m (SE), P(all 0), D (SE), word, AV-1; the model's D beside (added 2026-12-16) | `results/avoid-pays-2026-12-14/pays/score.json` |
+| Figure 6 | Question 3, two explanations beside the night: the device's D and the CZ-wise turn's D (0.05, 0.1) against s (added 2026-12-16) | `arrow/score.json`; `notes/coherent_cz_2026-12-17/out_2026-12-16.json` |
+| Figure 7 | The arrow-phase test: D against phi at A and B with 2 SE bars (added 2026-12-16) | `phase/score.json` |
+| Figure 8 | Question 2: interior mean against n, A and B, the blocks marked (added 2026-12-16) | `size/score.json` |
+| Figure 9 | Does avoiding pay: m per chain with 2 SE bars, G and W (added 2026-12-16) | `pays/score.json` |
+
+Figures are made by `make_figures.py` (matplotlib, from the records only; added 2026-12-16).
 
 ## References (bibliographic form; each checked to exist and to say what is quoted, 2026-12-10)
 
