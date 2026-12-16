@@ -191,6 +191,11 @@ def cmd_score(a):
         lines.append(f"  t {t}: M xx {out['xx']['M']:.3f} xxz {out['xxz']['M']:.3f}, difference {d:+.3f} (SE {se:.3f}) "
                      f"exact {dx:+.3f}: {w}; reads xx {out['xx']['reads']} xxz {out['xxz']['reads']}")
     json.dump(rows, open(os.path.join(a.out, "score.json"), "w"), indent=1)
+    # 2026-12-17 (the owner's decision 3 of 2026-12-16): the same numbers unrounded with the word's rule, beside
+    json.dump(dict(rule="CHAINS DIFFER when |d| > 2 x se, else NO DIFFERENCE SEEN; d = M(xx) - M(xxz), se the two "
+                        "SEs in quadrature", rows=[dict(steps=r["steps"], d=r["d"], se=r["se"], two_se=2 * r["se"],
+                                                       word=r["word"]) for r in rows]),
+              open(os.path.join(a.out, "score_exact.json"), "w"), indent=1)
     open(os.path.join(a.out, "score.txt"), "w").write("\n".join(lines) + "\n")
     print("\n".join(lines))
     return 0
