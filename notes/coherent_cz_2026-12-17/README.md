@@ -59,3 +59,11 @@ What this does and does not say: the reference's numbers come out of question 3'
 both qubits of every CZ, and twirling removes most of that D. It does not say the device has such a turn; it is one
 candidate, as the reference itself says (s = 4's size does not fit: the model gives -0.019 and -0.001, the device
 -0.085 and -0.148).
+
+## The second hand (2026-12-17c, the workplace VS; `notes/workplace_vs_2026-12-17c/`)
+
+Every number above was given again with the VS's own code. On C3's open beside sentence: the VS computed the exact
+mean over all twirls (a density matrix with a random Z flip after each CZ, the twirl's average): D = -2.88e-3 at 0.05
+and -9.35e-3 at 0.1 (s = 2). So a twirled turn does leave a small D; C3's failure as written came from that, not from
+an error in this computation. (The "reference" above was the VS's own computation of 2026-12-16, so this file is the
+second hand to it.)

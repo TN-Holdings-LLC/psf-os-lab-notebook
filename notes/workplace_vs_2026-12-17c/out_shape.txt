@@ -1,0 +1,14 @@
+arrow A s1: F {'rz': 342, 'sx': 184, 'cz': 44} B {'rz': 342, 'sx': 184, 'cz': 44} same counts True; first CZ of F [(0, 1), (0, 1), (1, 2), (1, 2), (2, 3), (2, 3), (3, 4), (3, 4), (4, 5), (4, 5), (5, 6), (5, 6)]
+arrow A s2: F {'rz': 684, 'sx': 368, 'cz': 88} B {'rz': 684, 'sx': 368, 'cz': 88} same counts True; first CZ of F [(0, 1), (0, 1), (1, 2), (1, 2), (0, 1), (0, 1), (2, 3), (2, 3), (1, 2), (1, 2), (3, 4), (3, 4)]
+arrow A s4: F {'rz': 1368, 'sx': 736, 'cz': 176} B {'rz': 1368, 'sx': 736, 'cz': 176} same counts True; first CZ of F [(0, 1), (0, 1), (1, 2), (1, 2), (0, 1), (0, 1), (2, 3), (2, 3), (1, 2), (1, 2), (0, 1), (0, 1)]
+arrow B s1: F {'rz': 342, 'sx': 184, 'cz': 44} B {'rz': 342, 'sx': 184, 'cz': 44} same counts True; first CZ of F [(0, 1), (0, 1), (1, 2), (1, 2), (2, 3), (2, 3), (3, 4), (3, 4), (4, 5), (4, 5), (5, 6), (5, 6)]
+arrow B s2: F {'rz': 684, 'sx': 368, 'cz': 88} B {'rz': 684, 'sx': 368, 'cz': 88} same counts True; first CZ of F [(0, 1), (0, 1), (1, 2), (1, 2), (2, 3), (2, 3), (3, 4), (3, 4), (4, 5), (4, 5), (5, 6), (5, 6)]
+arrow B s4: F {'rz': 1368, 'sx': 736, 'cz': 176} B {'rz': 1368, 'sx': 736, 'cz': 176} same counts True; first CZ of F [(0, 1), (0, 1), (1, 2), (1, 2), (2, 3), (2, 3), (3, 4), (3, 4), (4, 5), (4, 5), (5, 6), (5, 6)]
+tw_000_A_s2_k1_plain_F.qpy: {'rz': 684, 'sx': 368, 'cz': 88}; CZ list as the arrow night's: True; no error P 1.000000000000
+tw_001_A_s2_k1_plain_B.qpy: {'rz': 684, 'sx': 368, 'cz': 88}; CZ list as the arrow night's: True; no error P 1.000000000000
+tw_002_A_s2_k1_twirled_F.qpy: {'rz': 412, 'sx': 224, 'cz': 88, 'x': 26}; CZ list as the arrow night's: True; no error P 1.000000000000
+tw_003_A_s2_k1_twirled_B.qpy: {'rz': 412, 'sx': 224, 'cz': 88, 'x': 25}; CZ list as the arrow night's: True; no error P 1.000000000000
+tw_032_B_s2_k1_plain_F.qpy: {'rz': 684, 'sx': 368, 'cz': 88}; CZ list as the arrow night's: True; no error P 1.000000000000
+tw_033_B_s2_k1_plain_B.qpy: {'rz': 684, 'sx': 368, 'cz': 88}; CZ list as the arrow night's: True; no error P 1.000000000000
+tw_034_B_s2_k1_twirled_F.qpy: {'rz': 405, 'sx': 224, 'cz': 88, 'x': 22}; CZ list as the arrow night's: True; no error P 1.000000000000
+tw_035_B_s2_k1_twirled_B.qpy: {'rz': 405, 'sx': 224, 'cz': 88, 'x': 22}; CZ list as the arrow night's: True; no error P 1.000000000000
