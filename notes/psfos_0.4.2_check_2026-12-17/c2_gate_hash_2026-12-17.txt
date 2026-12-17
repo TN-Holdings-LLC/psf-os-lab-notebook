@@ -1,0 +1,11 @@
+practice-marrakesh-2026-11-04    SAME
+practice-fez-2026-11-04          SAME
+daily-2026-11-05-marrakesh       SAME
+daily-2026-11-05-fez             SAME
+4 of 4 reproduced
+practice-marrakesh-2026-11-04    GATES SAME (70 circuits, 5c3b37c7ef02)
+practice-fez-2026-11-04          GATES SAME (70 circuits, deacfca095b1)
+daily-2026-11-05-marrakesh       GATES SAME (10 circuits, 1a64474d20cb)
+daily-2026-11-05-fez             GATES SAME (10 circuits, f04c7f418ff8)
+4 of 4 rebuilt with the same gates
+exit 0
