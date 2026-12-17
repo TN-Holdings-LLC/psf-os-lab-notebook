@@ -1,0 +1,106 @@
+{
+ "max_abs_diff": {
+  "score.json D": 0.0,
+  "score.json SE": 0.0,
+  "score.json P_F, P_B": 0.0,
+  "score.json 16 block values": 0.0,
+  "score.json diff": 0.0,
+  "score.json SE of the difference": 1.734723475976807e-18,
+  "score_exact.json D": 0.0,
+  "score_exact.json SE": 0.0,
+  "score_exact.json P_F, P_B": 0.0,
+  "score_exact.json 16 block values": 0.0,
+  "score_exact.json diff": 0.0,
+  "score_exact.json SE of the difference": 1.734723475976807e-18,
+  "score.json beside readout": 0.0,
+  "readout.json P(0|0), P(1|1)": 0.0,
+  "score.txt (4 decimals)": 0.0
+ },
+ "words": [
+  {
+   "item": "score.json A TW-1",
+   "mine": "PLAIN D NEGATIVE",
+   "record": "PLAIN D NEGATIVE",
+   "same": true
+  },
+  {
+   "item": "score.json A TW-2",
+   "mine": "TWIRL SHRINKS D TO NEAR 0",
+   "record": "TWIRL SHRINKS D TO NEAR 0",
+   "same": true
+  },
+  {
+   "item": "score.json B TW-1",
+   "mine": "PLAIN D NEGATIVE",
+   "record": "PLAIN D NEGATIVE",
+   "same": true
+  },
+  {
+   "item": "score.json B TW-2",
+   "mine": "TWIRL SHRINKS D, NOT TO 0",
+   "record": "TWIRL SHRINKS D, NOT TO 0",
+   "same": true
+  },
+  {
+   "item": "score_exact.json A TW-1",
+   "mine": "PLAIN D NEGATIVE",
+   "record": "PLAIN D NEGATIVE",
+   "same": true
+  },
+  {
+   "item": "score_exact.json A TW-2",
+   "mine": "TWIRL SHRINKS D TO NEAR 0",
+   "record": "TWIRL SHRINKS D TO NEAR 0",
+   "same": true
+  },
+  {
+   "item": "score_exact.json B TW-1",
+   "mine": "PLAIN D NEGATIVE",
+   "record": "PLAIN D NEGATIVE",
+   "same": true
+  },
+  {
+   "item": "score_exact.json B TW-2",
+   "mine": "TWIRL SHRINKS D, NOT TO 0",
+   "record": "TWIRL SHRINKS D, NOT TO 0",
+   "same": true
+  },
+  {
+   "item": "score.txt A",
+   "mine": "PLAIN D NEGATIVE / TWIRL SHRINKS D TO NEAR 0",
+   "record": "present",
+   "same": true
+  },
+  {
+   "item": "score.txt B",
+   "mine": "PLAIN D NEGATIVE / TWIRL SHRINKS D, NOT TO 0",
+   "record": "present",
+   "same": true
+  }
+ ],
+ "below_0_9": {
+  "mine": [
+   3,
+   25,
+   55,
+   81,
+   83,
+   102,
+   148,
+   149,
+   153
+  ],
+  "record": [
+   3,
+   25,
+   55,
+   81,
+   83,
+   102,
+   148,
+   149,
+   153
+  ],
+  "same": true
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "wall_xx_t1": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "ok": true
+ },
+ "wall_xx_t2": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "ok": true
+ },
+ "wall_xx_t3": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "ok": true
+ },
+ "wall_xxz_t1": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "ok": true
+ },
+ "wall_xxz_t2": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "ok": true
+ },
+ "wall_xxz_t3": {
+  "gates": "PASS",
+  "cz_count": "PASS",
+  "grid": "PASS",
+  "qubits": "PASS",
+  "avoided": "PASS",
+  "as_answers": "PASS",
+  "ok": true
+ }
+}

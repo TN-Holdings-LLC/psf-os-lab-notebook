@@ -334,6 +334,17 @@ RESULTS = {
                                    ["tools/rescore_avoid_pays.py", "{T}", "list"], "avoid_edges_e.json"),
     "avoid-pays-2026-12-14": ("results/avoid-pays-2026-12-14", ["pays"],
                               ["tools/rescore_avoid_pays.py", "{T}", "pays"], "pays/score.json"),
+    # added 2026-12-17 at home: the wall night (form B, declaration b, ada96825), by the declaration's two score lines
+    "wall-night-2026-12-17-pre": ("results/wall-night-2026-12-17", ["pre"], ["gpu/readout_pre.py", "score", "{T}/pre"],
+                                  "pre/readout.json"),
+    "wall-night-2026-12-17": ("results/wall-night-2026-12-17", ["wall"], ["gpu/wall_night.py", "score", "{T}/wall"],
+                              "wall/score.json"),
+    # added 2026-12-17 at home: the twirl night (form B, e7c78eba), by the declaration's two score lines
+    "twirl-arrow-2026-12-17-pre": ("results/twirl-arrow-2026-12-17", ["pre"], ["gpu/readout_pre.py", "score", "{T}/pre"],
+                                   "pre/readout.json"),
+    "twirl-arrow-2026-12-17": ("results/twirl-arrow-2026-12-17", ["pre", "twirl"],
+                               ["gpu/twirl_arrow.py", "score", "{T}/twirl", "--readout", "{T}/pre/readout.json"],
+                               "twirl/score.json"),
 }
 
 

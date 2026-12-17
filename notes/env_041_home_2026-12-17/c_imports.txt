@@ -1,0 +1,3 @@
+qiskit 2.6.2 numpy 2.5.5
+psf-os 0.4.1
+psf-verify 0.1.0

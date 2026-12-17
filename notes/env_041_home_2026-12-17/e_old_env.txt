@@ -1,0 +1,4 @@
+old venv qiskit 2.5.2
+e652257 0.3.3: the workplace reading of 2026-11-24 applied before release
+11a47f6a Merge workplace 2026-12-17f: paper 13 B and C, echo and demon in form B, the seconds of the five nights
+0

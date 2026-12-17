@@ -1,0 +1,3 @@
+beside: twirled length minus plain length -72 .. -72 dt over 64 circuits
+twirl_arrow check 128 of 128 PASS
+twirl_arrow check ALL PASS

@@ -1,0 +1,14 @@
+# 2026-12-17, home: the first run of e922e274 stopped at gpu/daily_fetch.py (nothing sent):
+#   qiskit.providers.exceptions.QiskitBackendNotFoundError: 'No backend matches the criteria. ...'
+# The account's instances and devices (home PC, qiskit-ibm-runtime 0.49.0, read only):
+#   instances [('open-instance', 'open')]
+#   backends ['ibm_fez', 'ibm_kingston']
+# On 2026-12-14 the same fetch read ibm_marrakesh (results/avoid-pays-2026-12-14/fetch_in/queue.json: 2 pending).
+# Whether IBM took it off the open plan for good is not known here.
+#
+# The fix, tried with a stand-in service (ibm_marrakesh raises QiskitBackendNotFoundError; fez 1, kingston 12 pending;
+# the fetch itself not run):
+queue {'ibm_fez': 1, 'ibm_kingston': 12} not visible ['ibm_marrakesh'] -> chosen ['ibm_fez']
+queue.json: {"pending": {"ibm_fez": 1, "ibm_kingston": 12}, "not_visible": ["ibm_marrakesh"], "limit": 10, "chosen": ["ibm_fez"]}
+python gpu/ohm_ruler_dd.py queue OUT/queue.json ibm_fez --max-pending 3
+queue: ibm_fez 1 pending (...); at most 3: run

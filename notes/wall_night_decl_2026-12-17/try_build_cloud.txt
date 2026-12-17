@@ -1,0 +1,7 @@
+# Home's check before declaring, 2026-12-17: psf-os 0.4.1 (e617126), psf-verify 0.1.0, qiskit 2.6.2 in the cloud workspace (the home PC's own try-build is the home VS's dry run)
+readout_pre check ALL PASS
+readout_pre check ALL PASS
+wall_night check 6 of 6 PASS
+wall_night check ALL PASS
+wall_night check ALL PASS
+754ec3432b96480f

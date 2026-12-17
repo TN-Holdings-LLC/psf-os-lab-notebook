@@ -1,0 +1,28 @@
+largest difference, mine vs record:
+  score.json D                       0.00e+00
+  score.json SE                      0.00e+00
+  score.json P_F, P_B                0.00e+00
+  score.json 16 block values         0.00e+00
+  score.json diff                    0.00e+00
+  score.json SE of the difference    1.73e-18
+  score_exact.json D                 0.00e+00
+  score_exact.json SE                0.00e+00
+  score_exact.json P_F, P_B          0.00e+00
+  score_exact.json 16 block values   0.00e+00
+  score_exact.json diff              0.00e+00
+  score_exact.json SE of the difference 1.73e-18
+  score.json beside readout          0.00e+00
+  readout.json P(0|0), P(1|1)        0.00e+00
+  score.txt (4 decimals)             0.00e+00
+words:
+  score.json A TW-1          mine PLAIN D NEGATIVE             record PLAIN D NEGATIVE             same
+  score.json A TW-2          mine TWIRL SHRINKS D TO NEAR 0    record TWIRL SHRINKS D TO NEAR 0    same
+  score.json B TW-1          mine PLAIN D NEGATIVE             record PLAIN D NEGATIVE             same
+  score.json B TW-2          mine TWIRL SHRINKS D, NOT TO 0    record TWIRL SHRINKS D, NOT TO 0    same
+  score_exact.json A TW-1    mine PLAIN D NEGATIVE             record PLAIN D NEGATIVE             same
+  score_exact.json A TW-2    mine TWIRL SHRINKS D TO NEAR 0    record TWIRL SHRINKS D TO NEAR 0    same
+  score_exact.json B TW-1    mine PLAIN D NEGATIVE             record PLAIN D NEGATIVE             same
+  score_exact.json B TW-2    mine TWIRL SHRINKS D, NOT TO 0    record TWIRL SHRINKS D, NOT TO 0    same
+  score.txt A                mine PLAIN D NEGATIVE / TWIRL SHRINKS D TO NEAR 0 record present                      same
+  score.txt B                mine PLAIN D NEGATIVE / TWIRL SHRINKS D, NOT TO 0 record present                      same
+below 0.9: mine [3, 25, 55, 81, 83, 102, 148, 149, 153] record [3, 25, 55, 81, 83, 102, 148, 149, 153] same
