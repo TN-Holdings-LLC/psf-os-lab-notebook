@@ -10,3 +10,4 @@
   workplace).
 - `procedure_dry.txt`: rule 6 on the declaration: 13 lines, PASS 7, FAIL 0, SKIPPED 6.
 - The home PC's own dry run of the run script at the declaring commit comes next (`run_wall_B.sh`, DRY_FETCH_IN).
+- 2026-12-17, about 12:01 CET: the run of e922e274 stopped at the fetch (ibm_marrakesh not visible to the account; nothing sent). Declaration b (`prereg/wall_night_2026-12-17b.md`) with `gpu/daily_fetch.py` fixed: `daily_fetch_fix.txt`; rule 6 on it: `procedure_dry_b.txt`.
