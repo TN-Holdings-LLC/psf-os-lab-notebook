@@ -50,7 +50,32 @@ None: no earlier record holds these circuits [OWNER: add one only with a record 
   (|i - j| <= 2 t) and outside it (where the exact change is 0).
 - Score on made-up counts (exact <Z> x 0.85^depth, qubits independent) runs end to end; made-up counts are never a result.
 
-## Device procedure (draft; rule 6 run 2026-12-08 on the 2026-12-07 fez record, `notes/drafts_2026-12-08c/`)
+## Device procedure (form B, the owner's decision E of 2026-12-17 03:25 CET; rule 6 run 2026-12-17 on the 2026-12-14 fez record, `notes/drafts_2026-12-17f/`)
+
+The small readout job runs first (`gpu/readout_pre.py`, as in the wall, twirl and G and Q drafts): it is built and
+checked on the first fetch, sent, collected and scored; a second fetch reads the queue again before the main job,
+which is built on the first fetch's device record. The readout job is used for no word and no placement: the readout
+shares of the night's own qubits (from `OUT/pre/readout.json`) are only set beside the night's numbers. No main job
+when the readout job did not run or was not collected. The draft's earlier procedure (one job) is kept below it for
+the record.
+
+```
+python gpu/daily_fetch.py OUT/fetch_in
+DEV=ibm_fez
+python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
+python gpu/readout_pre.py build OUT/fetch_in/$DEV/dev OUT/pre
+python gpu/readout_pre.py check OUT/pre OUT/fetch_in/$DEV/dev
+python -m psf_os submit --job OUT/pre/job ; python -m psf_os collect --job OUT/pre/job --wait-min 20
+python gpu/readout_pre.py score OUT/pre
+python gpu/daily_fetch.py OUT/fetch_in_main
+python gpu/ohm_ruler_dd.py queue OUT/fetch_in_main/queue.json $DEV --max-pending 3
+python gpu/echo_night.py build OUT/fetch_in/$DEV/dev OUT/echo --avoid results/edge-scan-2026-12-07/avoid_edges.json --start-at 84
+python gpu/echo_night.py check OUT/echo OUT/fetch_in/$DEV/dev
+python -m psf_os submit --job OUT/echo/job ; python -m psf_os collect --job OUT/echo/job --wait-min 20
+python gpu/echo_night.py score OUT/echo
+```
+
+The earlier procedure, one job (rule 6 run 2026-12-08 on the 2026-12-07 fez record, `notes/drafts_2026-12-08c/`):
 
 ```
 python gpu/daily_fetch.py OUT/fetch_in

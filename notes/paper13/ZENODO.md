@@ -27,12 +27,12 @@ On ibm_fez (IBM Heron), with only the coupling graph and the lists of failed qub
 ## Checks done on the draft PDF (2026-12-17)
 
 - `latexmk -pdf paper13.tex`: 10 pages, no overfull box, no undefined reference.
-- `check_draft_numbers.py`: every decimal of the text (100) is in `numbers.md`; every declared word quoted (15) is in
+- `check_draft_numbers.py`: every decimal of the text (102 after 2026-12-17 f) is in `numbers.md`; every declared word quoted (15) is in
   `prereg/`.
 - No product name, no personal name other than cited authors, no local path (grep on `draft.md`, `paper13.tex`, the
   tables and the PDF's text).
 
 ## For the owner
 
-- The figure 4 caption cites the second hand's file by its notebook path (a folder named after where the second hand
-  worked); the paper's text names the second hands only as "the project's two second hands".
+- Decided 2026-12-17 (03:25 CET): Zenodo after the second hand has read `second_hand_pdf_2026-12-17.md`; the figure 4
+  caption no longer names a notebook folder (done).

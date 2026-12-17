@@ -123,6 +123,8 @@ night's B, the same qubits followed across n, quoted from the README as -0.0119)
 | Z turn 0.1, s = 2: P_F, P_B | 0.274, 0.386 | `notes/coherent_cz_2026-12-17/out_2026-12-16.json, plain.both_0.1_s2` |
 | twirled (200 random Pauli pairs around every CZ), Z turn 0.05, s = 2: D (SE over the twirls), P_F, P_B | -0.0050 (0.0015), 0.938, 0.943 | `notes/coherent_cz_2026-12-17/out_2026-12-16.json, twirled.both_0.05_s2` |
 | twirled (200 random Pauli pairs around every CZ), Z turn 0.1, s = 2: D (SE over the twirls), P_F, P_B | -0.0106 (0.0048), 0.773, 0.784 | `notes/coherent_cz_2026-12-17/out_2026-12-16.json, twirled.both_0.1_s2` |
+| twirled, exact average over the Pauli pairs (density matrix, no sampling), Z turn 0.05, s = 2: D, P_F, P_B | -0.002883, 0.937561, 0.940444 | `notes/coherent_cz_2026-12-17/exact_twirl_2026-12-17.json, 0.05` |
+| twirled, exact average over the Pauli pairs (density matrix, no sampling), Z turn 0.1, s = 2: D, P_F, P_B | -0.009349, 0.774350, 0.783699 | `notes/coherent_cz_2026-12-17/exact_twirl_2026-12-17.json, 0.1` |
 | beside: the turn on the first qubit of every CZ only, 0.05: D at s = 1, 2, 4 | +0.0000, -0.0000, +0.0000 | `notes/coherent_cz_2026-12-17/out_2026-12-16.json, plain.first_0.05_s*` |
 | beside: the turn on the second qubit of every CZ only, 0.05: D at s = 1, 2, 4 | -0.0046, -0.0291, -0.0028 | `notes/coherent_cz_2026-12-17/out_2026-12-16.json, plain.second_0.05_s*` |
 

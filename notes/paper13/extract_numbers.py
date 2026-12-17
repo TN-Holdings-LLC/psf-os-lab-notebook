@@ -199,6 +199,13 @@ def main(out):
         add("question 3: the CZ-wise turn (computation, no device)",
             f"twirled (200 random Pauli pairs around every CZ), Z turn {eps}, s = 2: D (SE over the twirls), P_F, P_B",
             f"{t['D']:+.4f} ({t['se']:.4f}), {t['F']:.3f}, {t['B']:.3f}", f"{rel}, twirled.both_{eps}_s2")
+    # added 2026-12-17 (handover f; the owner's decision C): the exact twirl average (no sampling), beside the 200 twirls
+    rel_x = "notes/coherent_cz_2026-12-17/exact_twirl_2026-12-17.json"
+    ex = load(rel_x)
+    for eps in ("0.05", "0.1"):
+        add("question 3: the CZ-wise turn (computation, no device)",
+            f"twirled, exact average over the Pauli pairs (density matrix, no sampling), Z turn {eps}, s = 2: D, P_F, P_B",
+            f"{ex[eps]['D']:+.6f}, {ex[eps]['F']:.6f}, {ex[eps]['B']:.6f}", f"{rel_x}, {eps}")
     for rd in ("first", "second"):
         add("question 3: the CZ-wise turn (computation, no device)",
             f"beside: the turn on the {rd} qubit of every CZ only, 0.05: D at s = 1, 2, 4",

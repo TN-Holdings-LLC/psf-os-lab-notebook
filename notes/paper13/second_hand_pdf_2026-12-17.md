@@ -27,3 +27,8 @@ the PDF adds. Nothing here is a new claim; the paper uses the records only.
 8. **Build.** `python notes/paper13/make_tables.py`, `make_figures.py`, `make_tex.py`, then `latexmk -pdf paper13.tex`
    in `notes/paper13/`: 10 pages, no overfull box, no undefined reference; the three tools give the same files when
    run twice.
+9. **Changed on 2026-12-17 (handover f; the owner's decisions B and C).** Section 6 (ii) now gives, beside the 200
+   random twirls, the exact twirl average: -0.002883 at 0.05 and -0.009349 at 0.1 (`numbers.md`, two new rows from
+   `notes/coherent_cz_2026-12-17/exact_twirl_2026-12-17.json`; the text's decimals are now 102, all found). The
+   figure 4 caption no longer names a notebook folder: "checked by the project's second hand (files in the notebook's
+   notes)". The PDF's date line stays "Version 1 (draft)".

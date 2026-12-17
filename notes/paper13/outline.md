@@ -117,7 +117,8 @@ nights: arrow, then return, then size.
   vectors; reproduced in the notebook, `notes/coherent_cz_2026-12-17/`; numbers in `numbers.md`, "question 3: the
   CZ-wise turn"): D is below 0 at every s, largest at s = 2, and the same for either sign of the turn (0.05: -0.0206,
   -0.0775, -0.0193; 0.1: -0.0558, -0.1128, -0.0010). s = 4's size does not fit the night (-0.084 at A, -0.148 at B).
-  Twirled (random Pauli pairs around every CZ), D at 0.05, s = 2 goes to -0.0050 (SE 0.0015). So (i) per step: a
+  Twirled (random Pauli pairs around every CZ), D at 0.05, s = 2 goes to -0.0050 (SE 0.0015); beside, the exact twirl average
+  (2026-12-17, the owner's decision C): -0.002883 at 0.05 and -0.009349 at 0.1. So (i) per step: a
   relaxation and a one-way turn are both needed; (ii) per CZ: a turn alone, of either sign, gives D < 0. The test that
   tells them apart (plain and twirled in one job; draft `prereg/drafts-2026-12-17/twirl_arrow.md`) belongs to the
   next paper. The original bullet above is kept as written (`q3_two_readings_2026-12-16.md` lists where the first
