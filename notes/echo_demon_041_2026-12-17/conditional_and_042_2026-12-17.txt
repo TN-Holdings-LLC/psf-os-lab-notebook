@@ -1,0 +1,5 @@
+# the built circuits read with psf-os 0.4.2's functions (branch work-0.4.2); built at 0.4.1 and, beside, at 0.4.2
+echo: 50 circuits; with a control-flow block 0; delays inside a block 0; 0.4.2 delay_per_qubit total 0; delay_record 0 entries
+  gate hash built at 0.4.1 1e0e7c27ca5fcb56c0b09564349336737da8ab23146ca76248ede67701e76b53; at 0.4.2 1e0e7c27ca5fcb56c0b09564349336737da8ab23146ca76248ede67701e76b53: SAME
+demon: 8 circuits; with a control-flow block 4; delays inside a block 0; 0.4.2 delay_per_qubit total 0; delay_record 0 entries
+  gate hash built at 0.4.1 3a32fdc2f715defdfcca1cc98ce8f132398c18e525195b891557c679849259c1; at 0.4.2 3a32fdc2f715defdfcca1cc98ce8f132398c18e525195b891557c679849259c1: SAME

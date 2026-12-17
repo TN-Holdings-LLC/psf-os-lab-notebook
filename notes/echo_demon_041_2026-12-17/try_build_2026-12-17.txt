@@ -1,0 +1,10 @@
+# try-build (2026-12-17, handover) on the 2026-12-14 fez record (results/avoid-pays-2026-12-14/fetch_in/ibm_fez/dev), psf-os 0.4.1 (e617126), qiskit 2.6.2
+## echo
+echo_night build: chain 84..95 (12 qubits), depths [1, 3], 50 circuits x 2000 shots; formula 29.5 s, with the delays' term 29.5 s; psf-os model 31.8 s
+echo_night check 50 of 50 PASS
+echo_night check ALL PASS
+## demon
+demon_night build: B, A, C = [1, 2, 3]; thetas [0.25, 0.5, 0.75, 1.0] pi, phi 1.0 pi; 8 circuits x 4000 shots; formula 11.2 s, with the delays' term 11.2 s; psf-os model 11.9 s
+bit order, noise-free demon_th1o2_rec (join_data read backwards, not decisive on this arm): P(C=0) 0.494, P(B=1) 0.506: PASS
+demon_night check 8 of 8 PASS
+demon_night check ALL PASS

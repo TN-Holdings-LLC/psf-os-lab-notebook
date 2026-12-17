@@ -25,3 +25,32 @@ The pass conditions below were written and committed before anything was run.
 - **The demon's conditional, one line.** Whether any delay sits inside the FF arm's if_else (the form psf-os 0.4.1
   does not price and 0.4.2 counts by the longest branch): counted on the built circuits with psf-os 0.4.2's
   `delay_per_qubit` beside 0.4.1's `delay_record`.
+
+## Results (run after the conditions above were committed)
+
+| condition | result | file |
+|---|---|---|
+| E1 echo try-build | chain 84..95 (12 qubits), depths 1 and 3, 50 circuits x 2 000 shots; `check` 50 of 50 PASS: the same chain, count and seconds as the draft says | `try_build_2026-12-17.txt` |
+| D1 demon try-build | B, A, C = 1, 2, 3; 8 circuits x 4 000 shots; `check` 8 of 8 PASS, the bit-order rows PASS: as the draft says | `try_build_2026-12-17.txt` |
+| E2 / D2 rule 6, as written | echo: 7 lines, PASS 4, FAIL 0, SKIPPED 3; demon: the same | `procedure_dry_2026-12-17.txt` |
+| form B, rule 6 (beside) | echo: 13 lines, PASS 7, FAIL 0, SKIPPED 6; demon: the same | `form_B_echo.md`, `form_B_demon.md`, `procedure_dry_2026-12-17.txt` |
+| the demon's conditional | 4 of the 8 circuits hold an if_else; no delay inside any block (and none at the top level), so 0.4.1 and 0.4.2 price the same; the echo holds no control flow | `conditional_and_042_2026-12-17.txt` |
+
+Seconds (beside; by the charge formula, and the limit as 0.4.2 will test it with ibm_fez's margin of 2 s):
+
+| job | circuits x shots | formula | formula + 2 s | the builder's max_seconds | psf-os 0.4.1 model |
+|---|---|---|---|---|---|
+| echo (main) | 50 x 2 000 | 29.5 s | 31.5 s | 120 | 31.8 s |
+| demon (main) | 8 x 4 000 | 11.2 s | 13.2 s | 120 | 11.9 s |
+| readout job, form B only | 2 x 4 000 | 4.8 s | 6.8 s | 30 | 5.2 s |
+| echo night in form B | | 34.3 s | | | |
+| demon night in form B | | 16.0 s | | | |
+
+The demon's formula holds neither the mid-circuit measurement's time nor the conditional's (the draft says so; guess,
+not measured: small next to 4 000 shots). In form B the readout job's low qubits are beside only: the echo's chain
+84..95 and the demon's 1, 2, 3 are fixed by the owner's decisions of 2026-12-08; on the 2026-12-14 readout job rule (e)
+marked 25, 81, 83, 102, 113 and 148, none of them on either placement.
+
+Beside: the same two builds made with the psf-os 0.4.2 branch first on the path give the same gate hashes as at 0.4.1
+(`conditional_and_042_2026-12-17.txt`). The demon's build line in `try_build_2026-12-17.txt` is from a second build
+into a fresh folder (the first log kept only its last lines); its circuits are the ones checked.
