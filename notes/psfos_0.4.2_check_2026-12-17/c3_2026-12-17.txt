@@ -1,0 +1,14 @@
+psf-os 0.4.2 from psf-os
+
+C3a delay_record (0.4.2) = prototype 'max' on 126 of 126 jobs: PASS
+C3b seconds_formula = time_model 'formula' within 1e-9 s on 126 of 126 jobs: PASS
+C3c limit 60 s, margins.json: prototype refuses 18, 0.4.2 refuses 19: FAIL
+    results/device-d5a-2026-10-28/job_A (device name None): prototype lets through, 0.4.2 tested 65.25 s refuses
+C3c limit 120 s, margins.json: prototype refuses 7, 0.4.2 refuses 7: PASS
+C3c limit 160 s, margins.json: prototype refuses 6, 0.4.2 refuses 6: PASS
+
+C3d (beside) limit 60 s, built-in margins against margins.json: 0 differ
+C3d (beside) limit 120 s, built-in margins against margins.json: 0 differ
+C3d (beside) limit 160 s, built-in margins against margins.json: 0 differ
+
+C3 NOT ALL PASS
