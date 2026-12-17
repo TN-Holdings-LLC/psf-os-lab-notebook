@@ -226,13 +226,13 @@ fez list and does not run if that scan did not).
 | Figure 1 | Split night: the three edges' mean <Z> against k (0, 2, 4, 8, 16) | `split/score.json` SQ_B z_by_k |
 | Figure 2 | Edge scan: d of the 173 edges, sorted, with 2 SE bars; the three NEGATIVE AT K marked | `edges/score.json` rows |
 | Figure 3 | Edge scan: the heavy-hex graph of ibm_fez with each edge shaded by d (couplers from the record only) | `edges/score.json`, `fetch_in/ibm_fez/dev` (couplers) |
-| Figure 4 | 82-83: each end's own <Z> at k = 0, 4, 16 (beside, not declared) | `edges/job/raw_counts.json` via the second hand (`notes/workplace_vs_2026-12-08/vs_30/`) |
+| Figure 4 | 82-83: each end's own <Z> at k = 0 and 16, the two k the second hand's output holds (beside, not declared) | `edges/job/raw_counts.json` via the second hand (`notes/workplace_vs_2026-12-08/vs_30/`) |
 | Table 4 | Question 3: P_F, P_B, D (SE), word at A and B, s = 1, 2, 4 | `results/arrow-night-2026-12-09/arrow/score.json` |
 | Figure 5 | Question 3: D against s at A and B with 2 SE bars; beside, the model's D for relaxation + Z turn (not fitted) | `arrow/score.json`; `notes/arrow_night_2026-12-09/model_check_out.txt` |
 | Table 6 | Question 1: P (SE), P_exact, the model's range and the word for three starts at s = 1, 2, 4, 6, 8; readout circuits | `results/return-night-2026-12-10/ret/score.json` |
-| Table 5 | Kingston scan: counts of words, NEGATIVE AT K, d quartiles (method named), the avoid list's counts | `results/edge-repeat-K-2026-12-09/edges_kingston/score.json`, `avoid_edges.json` |
+| Table 8 (table 5 before 2026-12-17, handover) | Kingston scan: counts of words, NEGATIVE AT K, d quartiles (method named), the avoid list's counts | `results/edge-repeat-K-2026-12-09/edges_kingston/score.json`, `avoid_edges.json` |
 | Table 7 | Question 2: interior mean (SE), Delta (SE), word for A and B at n = 4, 8, 12, 16 and the blocks (added 2026-12-16) | `results/size-night-2026-12-11/size/score.json` |
-| Table 8 | The arrow-phase test: D(phi) (SE) at A and B, the slopes and words (added 2026-12-16) | `results/arrow-phase-2026-12-11/phase/score.json` |
+| Table 5 (table 8 before 2026-12-17, handover) | The arrow-phase test: D(phi) (SE) at A and B, the slopes and words (added 2026-12-16) | `results/arrow-phase-2026-12-11/phase/score.json` |
 | Table 9 | Part F: ER-1, ER-2, the scan's counts, the list (added 2026-12-16) | `results/edge-repeat-F-2026-12-12/edges/repeat.json`, `score.json`, `avoid_edges.json` |
 | Table 10 | Does avoiding pay: the six chains' m (SE), P(all 0), D (SE), word, AV-1; the model's D beside (added 2026-12-16) | `results/avoid-pays-2026-12-14/pays/score.json` |
 | Figure 6 | Question 3, two explanations beside the night: the device's D and the CZ-wise turn's D (0.05, 0.1) against s (added 2026-12-16) | `arrow/score.json`; `notes/coherent_cz_2026-12-17/out_2026-12-16.json` |
@@ -240,8 +240,10 @@ fez list and does not run if that scan did not).
 | Figure 8 | Question 2: interior mean against n, A and B, the blocks marked (added 2026-12-16) | `size/score.json` |
 | Figure 9 | Does avoiding pay: m per chain with 2 SE bars, G and W (added 2026-12-16) | `pays/score.json` |
 
-Figures are made by `make_figures.py` (matplotlib, from the records only; added 2026-12-16); tables 7 to 10 by
-`make_tables.py` into `tables.md` (2026-12-17). Both give the same files when run twice.
+Figures are made by `make_figures.py` (matplotlib, from the records only; figures 6 to 9 added 2026-12-16, 1 to 5 on
+2026-12-17, handover; SVG, PNG and PDF); tables 1 to 10 by `make_tables.py` into `tables.md` and `tables/tabN.tex`
+(7 to 10 on 2026-12-17, 1 to 6 and the LaTeX the same day, handover). Tables are numbered in the order the text first
+names them. Both tools give the same files when run twice.
 
 ## References (bibliographic form; each checked to exist and to say what is quoted, 2026-12-10)
 

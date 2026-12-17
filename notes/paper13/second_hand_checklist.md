@@ -109,19 +109,18 @@ draft corrected). Words of declarations are checked separately (the list below t
 
 ## Declared words quoted in the draft (to check against each declaration and score file)
 
-- BACKWARD FIRST RETURNS MORE
-- BELOW THE
-- D DOES NOT MOVE WITH THE PHASE
-- D MOVES WITH THE PHASE
-- DD RAISES
-- FALL WITH CZ
-- FALLS WITH CZ
-- G KEEPS MORE
-- MORE LOSS AT LARGER
-- MOVE WITH THE WAIT
-- NEGATIVE AT K
-- NO CHANGE
-- NO CHANGE SEEN
-- SAME BOTH WAYS
-- SAME PER QUBIT
-- THE SIGN DOES NOT TURN
+- BACKWARD FIRST RETURNS MORE: in prereg/
+- BELOW THE: in prereg/
+- D DOES NOT MOVE WITH THE PHASE: in prereg/
+- D MOVES WITH THE PHASE: in prereg/
+- FALLS WITH CZ: in prereg/
+- G KEEPS MORE: in prereg/
+- MORE LOSS AT LARGER: in prereg/
+- MOVES WITH THE WAIT: in prereg/
+- NEGATIVE AT K: in prereg/
+- NO CHANGE: in prereg/
+- NO CHANGE SEEN: in prereg/
+- RAISED BY DD: in prereg/
+- SAME BOTH WAYS: in prereg/
+- SAME PER QUBIT: in prereg/
+- THE SIGN DOES NOT TURN: in prereg/
