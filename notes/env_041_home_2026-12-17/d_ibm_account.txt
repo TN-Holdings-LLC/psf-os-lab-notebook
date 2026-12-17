@@ -1,0 +1,3 @@
+D (2026-12-17, VPN OFF, owner's OK): saved account names and the first device names only
+['default-ibm-quantum-platform']
+['ibm_fez', 'ibm_kingston']

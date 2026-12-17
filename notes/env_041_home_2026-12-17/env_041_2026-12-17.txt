@@ -1,0 +1,72 @@
+env 0.4.1 at home, 2026-12-17 (home VS). Paths written with ~.
+
+== how the sources were taken (no GitHub, no IBM)
+notebook   ~/vs_rus/nb041: clone of ~/or_nb + bundles (takehome 12-15e, 12-16m, 12-17d) -> 11a47f6a
+psf-os     ~/psf-os-041: clone of the local ~/psf-os_push, checkout e617126 (psf_os.__version__ 0.4.1)
+psf-verify ~/psf-verify-010: clone of the local ~/psfverify_push_1215, tag v0.1.0 = 471e79d7 (same commit as ~/psf-verify's v0.1.0)
+~/or_nb was not written by this work (it moved 12c7e902 -> 11a47f6a by a fast-forward at 2026-12-17 11:35 CET, home's step; status clean)
+
+== new environment ~/psf_zero_wsl_env_041 (python3.12 -m venv; python3 on this WSL is 3.14.4, so 3.12 was named)
+Python 3.12.13
+numpy                  2.5.5
+qiskit                 2.6.2
+qiskit-aer             0.18.4
+qiskit-ibm-runtime     0.49.0   (0.49.0 installed with qiskit 2.6.2; 0.52.1 not needed)
+scipy                  1.18.1
+rustworkx              0.18.1
+pip check: No broken requirements found.
+
+== C. checks (nothing sent)
+imports: qiskit 2.6.2 numpy 2.5.5 / psf-os 0.4.1 / psf-verify 0.1.0
+reproduce.py --psf-os ~/psf-os-041 --gate-hash (in ~/vs_rus/nb041, 532 s): 114 of 114 reproduced; gates 0 of 4 SAME
+  every gate difference is the sentinel record ksent_n40_D24-fold_rule.qpy only (see c_reproduce_full.txt, last 20 lines below)
+notebook clone status after reproduce: empty
+wall B dry run (DECL 11a47f6a, DRY_FETCH_IN results/avoid-pays-2026-12-14/fetch_in): last line
+  DRY RUN: stopped before sending. Both jobs built and checked in ~/nights_dry/wall_night_2026-12-17
+  readout_pre check ALL PASS; wall_night check ALL PASS; notebook back at 11a47f6a; dry exit 0
+  sha256 wall/answers.json 4b3bdf1de4232f50c73dd1f3fd6e438af5c7d471e181a63e81a12b7b3124b482
+  (the readout job writes no answers.json)
+
+== the gate difference, looked at (home machine; rebuild of the four run2d results)
+home, psf-os 0.4.1, qiskit 2.6.2, py 3.12.13: 0 of 4 (new hashes 357632aef4a5, 6f9e55024a89, 76d29180135b, bfe5e34c9a44)
+home, psf-os 0.4.1, qiskit 2.5.2, py 3.12.13: 0 of 4, the same new hashes
+home, psf-os 0.4.1, qiskit 2.5.2, py 3.14.4:  0 of 4, the same new hashes
+home, psf-os 0.3.3, qiskit 2.5.2, py 3.12.13: different, the same new hashes
+PYTHONHASHSEED 0, 1, 7: the same new hash
+workplace (notes/reproduce_0.4.1_2026-12-15): py 3.13.18, qiskit 2.6.2, psf-os 0.4.1 and 0.3.3: 4 of 4 SAME
+inside the sentinel: the 4 circuits have the same two-qubit gates in the same order and the same gate counts;
+  320 of 7840 one-qubit stretches differ (1 - |overlap| at most 2.0e-3), e.g. rz 0.658044 recorded vs rz 0.785398 (pi/4) rebuilt.
+  The record's json differs only in export.sha256. The user circuits, floors and mirrors rebuild the same.
+psf-os job.py:132 already notes that "the ring sentinel's one-qubit synthesis differed between environments on 2026-11-18".
+
+== D. IBM saved account (owner's OK, VPN OFF): usable. names ['default-ibm-quantum-platform']; devices ['ibm_fez', 'ibm_kingston'] (key not shown)
+
+== E. the old environments are unchanged
+~/psf_zero_wsl_env_fresh does not exist on this PC. qiskit 2.5.2 environments here: ~/psf_zero_wsl_env_312 (py 3.12.13),
+~/psf_zero_wsl_env (py 3.14.4), ~/qiskit_latest_env, ~/vs_rus/venv; none was changed. ~/rel033b_psfos at e652257 (0.3.3).
+~/vs_rus/venv: qiskit 2.5.2
+
+== reproduce, last 20 lines
+arrow-night-2026-12-09           SAME
+edge-repeat-K-2026-12-09         SAME
+edge-repeat-K-2026-12-09-avoid   SAME
+return-night-2026-12-10          SAME
+size-night-2026-12-11            SAME
+arrow-phase-2026-12-11           SAME
+edge-repeat-F-2026-12-12         SAME
+edge-repeat-F-2026-12-12-avoid   SAME
+avoid-pays-2026-12-14-pre        SAME
+avoid-pays-2026-12-14-list       SAME
+avoid-pays-2026-12-14            SAME
+114 of 114 reproduced
+practice-marrakesh-2026-11-04    GATES DIFFERENT (job 5c3b37c7ef02 vs 357632aef4a5; records ['ksent_n40_D24-fold_rule.qpy'])
+practice-fez-2026-11-04          GATES DIFFERENT (job deacfca095b1 vs 6f9e55024a89; records ['ksent_n40_D24-fold_rule.qpy'])
+daily-2026-11-05-marrakesh       GATES DIFFERENT (job 1a64474d20cb vs 76d29180135b; records ['ksent_n40_D24-fold_rule.qpy'])
+daily-2026-11-05-fez             GATES DIFFERENT (job f04c7f418ff8 vs bfe5e34c9a44; records ['ksent_n40_D24-fold_rule.qpy'])
+0 of 4 rebuilt with the same gates
+Command exited with non-zero status 1
+elapsed 532.39 s
+reproduce exit 1
+
+== decision (2026-12-17, the owner: as recommended)
+the 0 of 4 gate rebuilds are recorded as how this home machine rebuilds the sentinel; the cause is left for the workplace when time allows; the next nights may run in this environment; a job holding a sentinel built at home says so in its record.
