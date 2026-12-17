@@ -41,6 +41,16 @@ Declaration: `prereg/twirl_arrow_2026-12-17.md` (declared in e7c78eba), form B, 
 - Readout shares (beside only): on A, qubit 55 P(1 | |1>) 0.835 (0.839 at the wall night an hour before); on B, none
   below 0.90 (qubit 113, marked by rule (e) on 2026-12-14, read 0.921 / 0.915).
 
+## Second hand (home VS, 2026-12-17)
+
+`second_hand/` (`report_ja.md`, `twirl_second_hand.py`, `compare_with_record.py`, their outputs, `SHA256SUMS`). Own
+state vector and own reading of the raw counts, none of `gpu/twirl_arrow.py`, `gpu/arrow_night.py`,
+`gpu/readout_pre.py`, `gpu/hyp_common.py`, `gpu/newq_common.py`, psf-os or psf-verify; the record's scores opened
+only at the end, and no result seen before (the commit subject carried none). **All agree**: D, SE, the 16 block values
+and the readout shares to 0, the SE of the difference to 2e-18, the words and the list below 0.9 the same. The 128
+circuits as sent return P(all 0) = 1, carry 88 CZ each, act as their plain circuits from |0...0> and three random
+product states, and carry the same Paulis in F and B; the PC folder and this record the same in their 302 common files.
+
 ## Limits
 
 One evolution, one depth, one device, one day. The twirled circuits are 72 dt shorter. A word on the twirl says how D
