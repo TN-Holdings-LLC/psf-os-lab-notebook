@@ -1,0 +1,30 @@
+{
+ "1": [
+  "DQ1: the t = 3 lean of three rulers (d, de, the raw W's excess); DQ2: physical qubits 101 to 104 on the t = 4 |0> mirror. Binomial SEs; words at 2 SE as declared."
+ ],
+ "2": [
+  "No prediction; the words were fixed before the data."
+ ],
+ "3": [
+  "Quartiles at positions int(p x (n - 1)) of the sorted d. Rule (c) was added after the data, for placing circuits only."
+ ],
+ "4": [
+  "Beside (declared, no word): the sign of D at A and B, s = 1, 2, 4: same, same, same."
+ ],
+ "5": [
+  "AP-1 (D MOVES WITH THE PHASE at both places): DOES NOT HOLD."
+ ],
+ "6": [
+  "The model's range is as declared (`prereg/return_night_2026-12-07.md`)."
+ ],
+ "7": [
+  "Binomial SEs; words at 2 SE as declared."
+ ],
+ "8": [
+  "Quartiles at positions int(p x (n - 1)); with 167 edges other methods give 0.179 to 0.181 at three quarters."
+ ],
+ "9": [],
+ "10": [
+  "m(G) 0.9143, m(W) 0.8732, D = +0.0411 (SE 0.0012): G KEEPS MORE; AV-1 (G KEEPS MORE): HOLDS. Beside, declared: the model's D +0.081."
+ ]
+}

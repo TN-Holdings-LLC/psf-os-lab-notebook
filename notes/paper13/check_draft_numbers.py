@@ -18,7 +18,7 @@ def main(out):
     values = " ".join(line.split("|")[2] for line in nums.splitlines() if line.startswith("| ") and line.count("|") >= 4)
     values += " " + " ".join(re.findall(r"\| ([^|]+) \|", nums))
     rows, seen = [], set()
-    for sec in re.split(r"\n## ", draft):
+    for sec in re.split(r"\n## ", draft.split("\n## References", 1)[0]):  # identifiers of references not checked
         head = sec.splitlines()[0][:60]
         for m in re.finditer(r"[-+]?\d+\.\d+", sec):
             tok = m.group(0)
@@ -36,10 +36,16 @@ def main(out):
     lines += [f"| {h} | {t} | {f} |" for h, t, f in rows]
     lines += ["", "## Declared words quoted in the draft (to check against each declaration and score file)", ""]
     words = sorted(set(re.findall(r"\b[A-Z][A-Z ]{6,}[A-Z]\b", draft)))
-    lines += [f"- {w}" for w in words]
+    # 2026-12-17 (handover): each word looked up in the declarations (prereg/*.md); a word not found there is marked
+    import glob
+    pre = " ".join(open(f, encoding="utf-8").read() for f in glob.glob(os.path.join(HERE, "..", "..", "prereg", "*.md")))
+    pre = re.sub(r"\s+", " ", pre)
+    lines += [f"- {w}: " + ("in prereg/" if w in pre else "NOT in prereg/: check by hand") for w in words]
     open(out, "w", encoding="utf-8", newline="\n").write("\n".join(lines) + "\n")
     nf = sum(1 for r in rows if r[2] != "found")
-    print(f"check_draft_numbers: {len(rows)} numbers, {nf} not found in numbers.md; {len(words)} declared words listed")
+    nw = sum(1 for ln in lines if ln.endswith("check by hand") and ln.startswith("- "))
+    print(f"check_draft_numbers: {len(rows)} numbers, {nf} not found in numbers.md; {len(words)} declared words listed, "
+          f"{nw} not in prereg/")
     return 0
 
 

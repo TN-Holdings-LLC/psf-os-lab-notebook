@@ -2,10 +2,12 @@
 
 Author: TN Holdings (as papers 11 and 12; the owner's decision 9 of 2026-12-16).
 
-DRAFT (body text, from `outline.md`), workplace 2026-12-16, revised 2026-12-17. Every
+DRAFT (body text, from `outline.md`), workplace 2026-12-16, revised 2026-12-17 (twice). Every
 number below is in `numbers.md`, which `extract_numbers.py` makes from the committed records; declared words are quoted
 as declared; what lies outside a declaration is marked "beside, not declared"; guesses are marked "guess, not
-measured". Figures 1 to 5 and tables 1 to 6 are as listed in `outline.md`; figures 6 to 9 come from `make_figures.py`.
+measured". Figures 1 to 9 come from `make_figures.py` and tables 1 to 10 from `make_tables.py`, numbered in the order
+the text first names them; `make_tex.py` builds `paper13.tex` from this file (the lines above the abstract are not
+part of the paper).
 
 ## Abstract
 
@@ -20,7 +22,7 @@ than running through them (D +0.041, SE 0.0012), about half of what a model gave
 
 ## 1. Introduction
 
-Paper 12 left an open item: on its sixth Ohm ruler night, physical qubits 101 to 104 read low on the t = 4 |0> mirror,
+Paper 12 [6] left an open item: on its sixth Ohm ruler night, physical qubits 101 to 104 read low on the t = 4 |0> mirror,
 and the record could not say whether waiting, readout or gates did it. The question here is narrower than "how good is
 the device": can a user, with the coupling graph and the failed lists only, place such a loss without the calibration
 map? Each night below answers a narrower question than the one before, and each was declared before its data.
@@ -39,7 +41,7 @@ Every night was declared in git before its data (the declaration file and its co
 night had answers. The device's own dynamical decoupling and twirling were off in SamplerV2 (each night's
 `job/submission.json`). Standard errors are binomial; words are fixed before the data and read at 2 SE; the queue rule
 was read at the fetch, and a night whose queue was over its limit was not sent. A second hand with its own code
-re-read each night (the home VS or the workplace VS), and `reproduce.py` re-scores the records from their raw counts.
+re-read each night (one of the project's two second hands), and `reproduce.py` re-scores the records from their raw counts.
 
 ## 3. The DD night (2026-12-03): idle time is not the cause
 
@@ -51,9 +53,9 @@ DD acting on these qubits.
 
 ## 4. The split night (2026-12-04): waits move every qubit, and one coupler stands apart
 
-35 circuits x 4 000 shots, charged 39 s. SQ-A: all four qubits MOVE WITH THE WAIT (|1> relaxes over 2 tau_M; +0.169 to
-+0.397). SQ-B: all three edges FALL WITH CZ, 102-103 by d +1.163 (0.012) against +0.090 and +0.028. SQ-A': DD RAISES
-101, 103 and 104, so DD acts on these qubits, and the DD night's NO CHANGE SEEN on the mirror says the mirror's low
+35 circuits x 4 000 shots, charged 39 s. SQ-A: all four qubits read MOVES WITH THE WAIT (|1> relaxes over 2 tau_M;
++0.169 to +0.397). SQ-B: all three edges read FALLS WITH CZ, 102-103 by d +1.163 (0.012) against +0.090 and +0.028
+(table 2, figure 1). SQ-A': RAISED BY DD on 101, 103 and 104 (NO CHANGE SEEN on 102), so DD acts on these qubits, and the DD night's NO CHANGE SEEN on the mirror says the mirror's low
 values do not come from what DD removes. Beside, not declared: 102-103's ends pass below zero at k = 16, which a loss of
 signal alone does not do (guess, not measured).
 
@@ -63,7 +65,7 @@ signal alone does not do (guess, not measured).
 and is NEGATIVE AT K (d +1.112 (0.012), mean <Z> at k = 16 -0.2015). FALLS WITH CZ on 134 of 173; NEGATIVE AT K on
 63-64, 102-103, 27-28; d from -0.491 to 1.218, median 0.035 (table 3, figures 2 and 3). The second hand agreed on all
 173 edges. Beside, not declared: six edges have d below 0 by more than 2 SE, four of them sharing qubits 57 and 82; on
-82-83, 83 falls (+0.707 to -0.323) while 82 rises (-0.414 to +0.794), so the edge's mean does not fall. The list of
+82-83, 83 falls (+0.707 to -0.323) while 82 rises (-0.414 to +0.794), so the edge's mean does not fall (figure 4). The list of
 edges to avoid has 49 edges ((a) 3, (b) 43, (c) 10); rule (c) was added after the data, for placing circuits only.
 
 ## 6. The three questions and the arrow-phase test
@@ -78,7 +80,7 @@ not come out at any s or place. The declaration's own limit stands with it: a de
 also give the same sign at both places, and a second device is its control. F and B take the same CZ count, one-qubit
 gate counts and length, so the difference comes from the order of the gates, not their amount.
 
-Two explanations, side by side; neither is chosen (figure 6).
+Two explanations, side by side; neither is chosen (figure 5 for (i), figure 6 for (ii)).
 
 - (i) Per step (a model check at home, 6 qubits, density matrix): backward-first is forward-first with every angle
   negated. With the error put once per Trotter step, D stays 0 with relaxation alone or a fixed Z turn alone, and is
@@ -93,7 +95,7 @@ Either breaks the circuits' symmetry under time reversal; which one, if either, 
 here (guess, not measured). The text does not say that time itself has a direction. The test that tells (i) from (ii),
 the same circuits with and without twirling in one job, is left to the next paper.
 
-**The arrow-phase test (2026-12-11; 28 circuits x 3 000 shots, charged 24 s; figure 7, table 8).** An added rz(phi) on
+**The arrow-phase test (2026-12-11; 28 circuits x 3 000 shots, charged 24 s; figure 7, table 5).** An added rz(phi) on
 question 3's s = 2 mirrors. A: slope -0.255 (0.080) per radian, D MOVES WITH THE PHASE, THE SIGN DOES NOT TURN. B:
 -0.155 (0.079), D DOES NOT MOVE WITH THE PHASE, THE SIGN DOES NOT TURN. AP-1 (D MOVES WITH THE PHASE at both places) did
 not hold; as declared, B's word is read as "no move seen at this sensitivity". At phi = 0 the night gives question 3's
@@ -125,7 +127,7 @@ they are cited as reasons to run both orders, not as claims about those works' r
 
 ## 7. Two follow-up tests
 
-**The edge scan again, part K (ibm_kingston, 2026-12-09; 15 circuits, charged 18 s; no prediction; table 5).** FALLS
+**The edge scan again, part K (ibm_kingston, 2026-12-09; 15 circuits, charged 18 s; no prediction; table 8).** FALLS
 WITH CZ on 148 of 167; NEGATIVE AT K on 37-45 (d +1.236 (0.010)); the list 44 edges ((a) 1, (b) 42, (c) 2).
 
 **Part F (ibm_fez, 2026-12-12; 15 circuits x 4 000 shots, charged 18 s; table 9).** ER-1 held (63-64 +1.177, 102-103
@@ -158,4 +160,14 @@ calibration number was read, so nothing is compared with the device's published 
 
 ## References
 
-As in `outline.md` ([1] to [5]).
+1. E. Peters, P. Shyamsundar, A. C. Y. Li, G. Perdue, "Qubit assignment using time reversal", PRX Quantum 3, 040333
+   (2022); arXiv:2201.00445.
+2. J. Harris, K. Lively, P. K. Schuhmacher, "Reducing Quantum Error Mitigation Bias Using Verifiable Benchmark
+   Circuits", arXiv:2603.10224 (2026).
+3. S. Martiel et al., "Sampling hard circuits with verifiably high fidelity", arXiv:2607.25941 (2026).
+4. Z. Liu, P. Zhang, "Distinguishing Coherent and Incoherent Errors in Multi-Round Time-Reversed Dynamics via
+   Scramblons", arXiv:2601.04856 (2026).
+5. T. Proctor, S. Seritan, K. Rudinger, E. Nielsen, R. Blume-Kohout, K. Young, "Scalable randomized benchmarking of
+   quantum computers using mirror circuits", Phys. Rev. Lett. 129, 150502 (2022); arXiv:2112.09853.
+6. TN Holdings, "Rulers Inside the Circuit: What Raw Quantum Dynamics Carries, and What It Leaves, on IBM Heron", v1
+   (2026), doi:10.5281/zenodo.24746946 (paper 12).
