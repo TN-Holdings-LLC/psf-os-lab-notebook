@@ -89,7 +89,8 @@ Two explanations, side by side; neither is chosen (figure 5 for (i), figure 6 fo
 - (ii) Per CZ (reproduced in the notebook, 12 qubits, exact state vectors): with a fixed Z turn on both qubits right
   after every CZ and no relaxation at all, D is below 0 at every s, largest at s = 2, the same for either sign of the
   turn (0.05: -0.0206, -0.0775, -0.0193; 0.1: -0.0558, -0.1128, -0.0010 at s = 1, 2, 4). At s = 4 its size does not fit
-  the night (-0.084 at A, -0.148 at B). Twirled, D at 0.05, s = 2 goes to -0.0050 (SE 0.0015).
+  the night (-0.084 at A, -0.148 at B). Twirled, D at 0.05, s = 2 goes to -0.0050 (SE 0.0015) over 200 random twirls; beside, the exact average over
+  the Pauli pairs (no sampling) is -0.002883 at 0.05 and -0.009349 at 0.1.
 
 Either breaks the circuits' symmetry under time reversal; which one, if either, acts on the device is not settled
 here (guess, not measured). The text does not say that time itself has a direction. The test that tells (i) from (ii),

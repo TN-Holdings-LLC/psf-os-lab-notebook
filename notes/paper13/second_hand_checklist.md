@@ -44,6 +44,8 @@ draft corrected). Words of declarations are checked separately (the list below t
 | 6. The three questions and the arrow-phase test | -0.148 | found |
 | 6. The three questions and the arrow-phase test | -0.0050 | found |
 | 6. The three questions and the arrow-phase test | 0.0015 | found |
+| 6. The three questions and the arrow-phase test | -0.002883 | found |
+| 6. The three questions and the arrow-phase test | -0.009349 | found |
 | 6. The three questions and the arrow-phase test | -0.255 | found |
 | 6. The three questions and the arrow-phase test | 0.080 | found |
 | 6. The three questions and the arrow-phase test | -0.155 | found |

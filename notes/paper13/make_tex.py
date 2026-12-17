@@ -27,9 +27,9 @@ CAP = {
                    "circled. From \\texttt{results/edge-scan-2026-12-07/edges/score.json}.",
     ("figure", 3): "The edge scan on the coupling graph of ibm\\_fez, each scored edge shaded by d; dotted: couplers not "
                    "scored. Qubits are placed from the device record's couplers only (\\texttt{make\\_figures.py}).",
-    ("figure", 4): "Beside, not declared: on edge 82-83, each end's own $\\langle Z\\rangle$ at k = 0 and 16 (the "
-                   "second hand's output, \\texttt{notes/workplace\\_vs\\_2026-12-08/vs\\_30/out\\_q83.txt}); "
-                   "the edge's mean does not fall although 83 does.",
+    ("figure", 4): "Beside, not declared: on edge 82-83, each end's own $\\langle Z\\rangle$ at k = 0 and 16, "
+                   "checked by the project's second hand (files in the notebook's notes); the edge's mean does not "
+                   "fall although 83 does.",
     ("table", 4): "Question 3, the arrow night (ibm\\_fez, 2026-12-09).",
     ("figure", 5): "Question 3: the device's D against s at A and B (2 SE), with explanation (i)'s model beside: "
                    "relaxation and a fixed Z turn once per Trotter step, 6 qubits, density matrix, not fitted "
