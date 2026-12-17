@@ -1,0 +1,49 @@
+{
+ "kind": "twirl_arrow",
+ "draft": "prereg/drafts-2026-12-17/twirl_arrow.md",
+ "psfos_role": "user",
+ "device": "ibm_fez",
+ "valid": true,
+ "shots": 500,
+ "export": {
+  "qpy": "tw_022_A_s2_k6_twirled_F.qpy",
+  "circuits": 1,
+  "sha256": "ef0bee8567100a0a9a9dbe44997e2ed43c97cea5f3ead626e4d7c4f0a2c73547"
+ },
+ "place": "A",
+ "steps": 2,
+ "k": 6,
+ "arm": "twirled",
+ "first": "F",
+ "chain": [
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  59,
+  75,
+  74,
+  73,
+  79,
+  93
+ ],
+ "measured": [
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  59,
+  75,
+  74,
+  73,
+  79,
+  93
+ ],
+ "avoided_edges": [],
+ "cz_planned": 88,
+ "paulis": "ZYYZXYYZIZXXZIZYIYXYZZIIXIIZZXXIIYYZIYYIYYXIXXZIYXIZXZZZIZYYZIXIXZXZZXXYYIZXZIIZIIXYXIYXXYYIXIZYXZZZXZXZZXXXXZYZZYZIXZZIYXYYIXIIXYZIIIXIXZZZIZIIIIZXYYIYIYYYZYIXYYYIIXZYYIZYZZXX"
+}

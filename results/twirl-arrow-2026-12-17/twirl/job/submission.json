@@ -1,0 +1,15 @@
+{
+ "job_id": "dchseukf4m3s73cce84g",
+ "submitted": "2026-12-17T11:28:57+00:00 (2026-12-17 12:28:57 CET)",
+ "local": false,
+ "backend": "ibm_fez",
+ "stay": true,
+ "calibration_at_submit": "2026-12-17 11:57:06+01:00",
+ "options": "dynamical decoupling off, twirling off (gates and measure); SamplerV2 applies no other error mitigation",
+ "sampler_options": {
+  "dynamical_decoupling.enable": false,
+  "twirling.enable_gates": false,
+  "twirling.enable_measure": false
+ },
+ "psfos": "psf_os.ibm"
+}

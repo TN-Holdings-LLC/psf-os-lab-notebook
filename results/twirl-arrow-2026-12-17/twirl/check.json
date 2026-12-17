@@ -1,0 +1,3464 @@
+{
+ "results": {
+  "tw_000_A_s2_k1_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_001_A_s2_k1_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_002_A_s2_k1_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_003_A_s2_k1_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_004_A_s2_k2_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_005_A_s2_k2_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_006_A_s2_k2_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_007_A_s2_k2_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_008_A_s2_k3_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_009_A_s2_k3_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_010_A_s2_k3_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_011_A_s2_k3_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_012_A_s2_k4_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_013_A_s2_k4_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_014_A_s2_k4_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_015_A_s2_k4_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_016_A_s2_k5_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_017_A_s2_k5_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_018_A_s2_k5_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_019_A_s2_k5_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_020_A_s2_k6_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_021_A_s2_k6_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_022_A_s2_k6_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_023_A_s2_k6_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_024_A_s2_k7_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_025_A_s2_k7_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_026_A_s2_k7_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_027_A_s2_k7_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_028_A_s2_k8_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_029_A_s2_k8_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_030_A_s2_k8_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_031_A_s2_k8_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_032_A_s2_k9_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_033_A_s2_k9_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_034_A_s2_k9_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_035_A_s2_k9_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_036_A_s2_k10_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_037_A_s2_k10_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_038_A_s2_k10_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_039_A_s2_k10_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_040_A_s2_k11_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_041_A_s2_k11_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_042_A_s2_k11_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_043_A_s2_k11_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_044_A_s2_k12_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_045_A_s2_k12_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_046_A_s2_k12_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_047_A_s2_k12_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_048_A_s2_k13_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_049_A_s2_k13_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_050_A_s2_k13_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_051_A_s2_k13_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_052_A_s2_k14_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_053_A_s2_k14_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_054_A_s2_k14_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_055_A_s2_k14_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_056_A_s2_k15_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_057_A_s2_k15_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_058_A_s2_k15_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_059_A_s2_k15_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_060_A_s2_k16_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_061_A_s2_k16_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_062_A_s2_k16_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_063_A_s2_k16_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_064_B_s2_k1_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_065_B_s2_k1_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_066_B_s2_k1_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_067_B_s2_k1_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_068_B_s2_k2_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_069_B_s2_k2_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_070_B_s2_k2_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_071_B_s2_k2_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_072_B_s2_k3_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_073_B_s2_k3_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_074_B_s2_k3_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_075_B_s2_k3_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_076_B_s2_k4_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_077_B_s2_k4_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_078_B_s2_k4_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_079_B_s2_k4_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_080_B_s2_k5_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_081_B_s2_k5_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_082_B_s2_k5_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_083_B_s2_k5_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_084_B_s2_k6_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_085_B_s2_k6_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_086_B_s2_k6_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_087_B_s2_k6_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_088_B_s2_k7_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_089_B_s2_k7_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_090_B_s2_k7_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_091_B_s2_k7_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_092_B_s2_k8_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_093_B_s2_k8_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_094_B_s2_k8_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_095_B_s2_k8_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_096_B_s2_k9_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_097_B_s2_k9_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_098_B_s2_k9_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_099_B_s2_k9_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_100_B_s2_k10_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_101_B_s2_k10_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_102_B_s2_k10_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_103_B_s2_k10_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_104_B_s2_k11_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_105_B_s2_k11_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_106_B_s2_k11_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_107_B_s2_k11_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_108_B_s2_k12_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_109_B_s2_k12_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_110_B_s2_k12_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_111_B_s2_k12_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_112_B_s2_k13_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_113_B_s2_k13_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_114_B_s2_k13_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_115_B_s2_k13_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_116_B_s2_k14_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_117_B_s2_k14_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_118_B_s2_k14_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_119_B_s2_k14_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_120_B_s2_k15_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_121_B_s2_k15_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_122_B_s2_k15_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_123_B_s2_k15_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_124_B_s2_k16_plain_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_125_B_s2_k16_plain_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "pair_gates": "PASS",
+   "pair_length": "PASS",
+   "ok": true
+  },
+  "tw_126_B_s2_k16_twirled_F": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  },
+  "tw_127_B_s2_k16_twirled_B": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "ideal": "PASS",
+   "same_operation_as_plain": "PASS",
+   "ok": true
+  }
+ },
+ "gates_and_lengths": {
+  "tw_000_A_s2_k1_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 1,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_001_A_s2_k1_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 1,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_002_A_s2_k1_twirled_F": {
+   "ops": {
+    "rz": 412,
+    "sx": 224,
+    "cz": 88,
+    "x": 26
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 1,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_003_A_s2_k1_twirled_B": {
+   "ops": {
+    "rz": 412,
+    "sx": 224,
+    "cz": 88,
+    "x": 25
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 1,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_004_A_s2_k2_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 2,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_005_A_s2_k2_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 2,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_006_A_s2_k2_twirled_F": {
+   "ops": {
+    "rz": 398,
+    "sx": 224,
+    "cz": 88,
+    "x": 22
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 2,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_007_A_s2_k2_twirled_B": {
+   "ops": {
+    "rz": 398,
+    "sx": 224,
+    "cz": 88,
+    "x": 22
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 2,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_008_A_s2_k3_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 3,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_009_A_s2_k3_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 3,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_010_A_s2_k3_twirled_F": {
+   "ops": {
+    "rz": 405,
+    "sx": 224,
+    "cz": 88,
+    "x": 25
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 3,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_011_A_s2_k3_twirled_B": {
+   "ops": {
+    "rz": 405,
+    "sx": 224,
+    "cz": 88,
+    "x": 25
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 3,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_012_A_s2_k4_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 4,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_013_A_s2_k4_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 4,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_014_A_s2_k4_twirled_F": {
+   "ops": {
+    "rz": 399,
+    "sx": 224,
+    "cz": 88,
+    "x": 22
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 4,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_015_A_s2_k4_twirled_B": {
+   "ops": {
+    "rz": 399,
+    "sx": 224,
+    "cz": 88,
+    "x": 21
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 4,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_016_A_s2_k5_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 5,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_017_A_s2_k5_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 5,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_018_A_s2_k5_twirled_F": {
+   "ops": {
+    "rz": 405,
+    "sx": 224,
+    "cz": 88,
+    "x": 23
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 5,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_019_A_s2_k5_twirled_B": {
+   "ops": {
+    "rz": 405,
+    "sx": 224,
+    "cz": 88,
+    "x": 25
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 5,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_020_A_s2_k6_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 6,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_021_A_s2_k6_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 6,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_022_A_s2_k6_twirled_F": {
+   "ops": {
+    "rz": 399,
+    "sx": 224,
+    "cz": 88,
+    "x": 26
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 6,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_023_A_s2_k6_twirled_B": {
+   "ops": {
+    "rz": 399,
+    "sx": 224,
+    "cz": 88,
+    "x": 28
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 6,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_024_A_s2_k7_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 7,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_025_A_s2_k7_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 7,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_026_A_s2_k7_twirled_F": {
+   "ops": {
+    "rz": 403,
+    "sx": 224,
+    "cz": 88,
+    "x": 28
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 7,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_027_A_s2_k7_twirled_B": {
+   "ops": {
+    "rz": 403,
+    "sx": 224,
+    "cz": 88,
+    "x": 28
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 7,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_028_A_s2_k8_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 8,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_029_A_s2_k8_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 8,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_030_A_s2_k8_twirled_F": {
+   "ops": {
+    "rz": 397,
+    "sx": 224,
+    "cz": 88,
+    "x": 22
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 8,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_031_A_s2_k8_twirled_B": {
+   "ops": {
+    "rz": 397,
+    "sx": 224,
+    "cz": 88,
+    "x": 23
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 8,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_032_A_s2_k9_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 9,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_033_A_s2_k9_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 9,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_034_A_s2_k9_twirled_F": {
+   "ops": {
+    "rz": 405,
+    "sx": 224,
+    "cz": 88,
+    "x": 22
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 9,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_035_A_s2_k9_twirled_B": {
+   "ops": {
+    "rz": 405,
+    "sx": 224,
+    "cz": 88,
+    "x": 23
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 9,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_036_A_s2_k10_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 10,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_037_A_s2_k10_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 10,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_038_A_s2_k10_twirled_F": {
+   "ops": {
+    "rz": 398,
+    "sx": 224,
+    "cz": 88,
+    "x": 24
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 10,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_039_A_s2_k10_twirled_B": {
+   "ops": {
+    "rz": 398,
+    "sx": 224,
+    "cz": 88,
+    "x": 23
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 10,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_040_A_s2_k11_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 11,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_041_A_s2_k11_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 11,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_042_A_s2_k11_twirled_F": {
+   "ops": {
+    "rz": 404,
+    "sx": 224,
+    "cz": 88,
+    "x": 18
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 11,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_043_A_s2_k11_twirled_B": {
+   "ops": {
+    "rz": 404,
+    "sx": 224,
+    "cz": 88,
+    "x": 18
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 11,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_044_A_s2_k12_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 12,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_045_A_s2_k12_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 12,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_046_A_s2_k12_twirled_F": {
+   "ops": {
+    "rz": 396,
+    "sx": 224,
+    "cz": 88,
+    "x": 26
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 12,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_047_A_s2_k12_twirled_B": {
+   "ops": {
+    "rz": 396,
+    "sx": 224,
+    "cz": 88,
+    "x": 25
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 12,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_048_A_s2_k13_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 13,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_049_A_s2_k13_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 13,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_050_A_s2_k13_twirled_F": {
+   "ops": {
+    "rz": 403,
+    "sx": 224,
+    "cz": 88,
+    "x": 23
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 13,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_051_A_s2_k13_twirled_B": {
+   "ops": {
+    "rz": 403,
+    "sx": 224,
+    "cz": 88,
+    "x": 23
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 13,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_052_A_s2_k14_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 14,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_053_A_s2_k14_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 14,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_054_A_s2_k14_twirled_F": {
+   "ops": {
+    "rz": 403,
+    "sx": 224,
+    "cz": 88,
+    "x": 20
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 14,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_055_A_s2_k14_twirled_B": {
+   "ops": {
+    "rz": 403,
+    "sx": 224,
+    "cz": 88,
+    "x": 20
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 14,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_056_A_s2_k15_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 15,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_057_A_s2_k15_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 15,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_058_A_s2_k15_twirled_F": {
+   "ops": {
+    "rz": 401,
+    "sx": 224,
+    "cz": 88,
+    "x": 22
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 15,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_059_A_s2_k15_twirled_B": {
+   "ops": {
+    "rz": 401,
+    "sx": 224,
+    "cz": 88,
+    "x": 22
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 15,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_060_A_s2_k16_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 16,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_061_A_s2_k16_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "A",
+   "steps": 2,
+   "k": 16,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_062_A_s2_k16_twirled_F": {
+   "ops": {
+    "rz": 404,
+    "sx": 224,
+    "cz": 88,
+    "x": 22
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 16,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_063_A_s2_k16_twirled_B": {
+   "ops": {
+    "rz": 404,
+    "sx": 224,
+    "cz": 88,
+    "x": 22
+   },
+   "length_dt": 1803,
+   "place": "A",
+   "steps": 2,
+   "k": 16,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_064_B_s2_k1_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 1,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_065_B_s2_k1_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 1,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_066_B_s2_k1_twirled_F": {
+   "ops": {
+    "rz": 400,
+    "sx": 224,
+    "cz": 88,
+    "x": 21
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 1,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_067_B_s2_k1_twirled_B": {
+   "ops": {
+    "rz": 400,
+    "sx": 224,
+    "cz": 88,
+    "x": 21
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 1,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_068_B_s2_k2_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 2,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_069_B_s2_k2_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 2,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_070_B_s2_k2_twirled_F": {
+   "ops": {
+    "rz": 398,
+    "sx": 224,
+    "cz": 88,
+    "x": 28
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 2,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_071_B_s2_k2_twirled_B": {
+   "ops": {
+    "rz": 398,
+    "sx": 224,
+    "cz": 88,
+    "x": 28
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 2,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_072_B_s2_k3_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 3,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_073_B_s2_k3_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 3,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_074_B_s2_k3_twirled_F": {
+   "ops": {
+    "rz": 404,
+    "sx": 224,
+    "cz": 88,
+    "x": 24
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 3,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_075_B_s2_k3_twirled_B": {
+   "ops": {
+    "rz": 404,
+    "sx": 224,
+    "cz": 88,
+    "x": 24
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 3,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_076_B_s2_k4_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 4,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_077_B_s2_k4_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 4,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_078_B_s2_k4_twirled_F": {
+   "ops": {
+    "rz": 405,
+    "sx": 224,
+    "cz": 88,
+    "x": 22
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 4,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_079_B_s2_k4_twirled_B": {
+   "ops": {
+    "rz": 405,
+    "sx": 224,
+    "cz": 88,
+    "x": 23
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 4,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_080_B_s2_k5_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 5,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_081_B_s2_k5_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 5,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_082_B_s2_k5_twirled_F": {
+   "ops": {
+    "rz": 404,
+    "sx": 224,
+    "cz": 88,
+    "x": 24
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 5,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_083_B_s2_k5_twirled_B": {
+   "ops": {
+    "rz": 404,
+    "sx": 224,
+    "cz": 88,
+    "x": 23
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 5,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_084_B_s2_k6_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 6,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_085_B_s2_k6_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 6,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_086_B_s2_k6_twirled_F": {
+   "ops": {
+    "rz": 406,
+    "sx": 224,
+    "cz": 88,
+    "x": 19
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 6,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_087_B_s2_k6_twirled_B": {
+   "ops": {
+    "rz": 406,
+    "sx": 224,
+    "cz": 88,
+    "x": 19
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 6,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_088_B_s2_k7_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 7,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_089_B_s2_k7_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 7,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_090_B_s2_k7_twirled_F": {
+   "ops": {
+    "rz": 402,
+    "sx": 224,
+    "cz": 88,
+    "x": 19
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 7,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_091_B_s2_k7_twirled_B": {
+   "ops": {
+    "rz": 402,
+    "sx": 224,
+    "cz": 88,
+    "x": 20
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 7,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_092_B_s2_k8_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 8,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_093_B_s2_k8_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 8,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_094_B_s2_k8_twirled_F": {
+   "ops": {
+    "rz": 399,
+    "sx": 224,
+    "cz": 88,
+    "x": 24
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 8,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_095_B_s2_k8_twirled_B": {
+   "ops": {
+    "rz": 399,
+    "sx": 224,
+    "cz": 88,
+    "x": 25
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 8,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_096_B_s2_k9_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 9,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_097_B_s2_k9_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 9,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_098_B_s2_k9_twirled_F": {
+   "ops": {
+    "rz": 403,
+    "sx": 224,
+    "cz": 88,
+    "x": 20
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 9,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_099_B_s2_k9_twirled_B": {
+   "ops": {
+    "rz": 403,
+    "sx": 224,
+    "cz": 88,
+    "x": 20
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 9,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_100_B_s2_k10_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 10,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_101_B_s2_k10_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 10,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_102_B_s2_k10_twirled_F": {
+   "ops": {
+    "rz": 402,
+    "sx": 224,
+    "cz": 88,
+    "x": 22
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 10,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_103_B_s2_k10_twirled_B": {
+   "ops": {
+    "rz": 402,
+    "sx": 224,
+    "cz": 88,
+    "x": 23
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 10,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_104_B_s2_k11_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 11,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_105_B_s2_k11_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 11,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_106_B_s2_k11_twirled_F": {
+   "ops": {
+    "rz": 403,
+    "sx": 224,
+    "cz": 88,
+    "x": 18
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 11,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_107_B_s2_k11_twirled_B": {
+   "ops": {
+    "rz": 403,
+    "sx": 224,
+    "cz": 88,
+    "x": 18
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 11,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_108_B_s2_k12_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 12,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_109_B_s2_k12_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 12,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_110_B_s2_k12_twirled_F": {
+   "ops": {
+    "rz": 406,
+    "sx": 224,
+    "cz": 88,
+    "x": 23
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 12,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_111_B_s2_k12_twirled_B": {
+   "ops": {
+    "rz": 406,
+    "sx": 224,
+    "cz": 88,
+    "x": 23
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 12,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_112_B_s2_k13_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 13,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_113_B_s2_k13_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 13,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_114_B_s2_k13_twirled_F": {
+   "ops": {
+    "rz": 400,
+    "sx": 224,
+    "cz": 88,
+    "x": 26
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 13,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_115_B_s2_k13_twirled_B": {
+   "ops": {
+    "rz": 400,
+    "sx": 224,
+    "cz": 88,
+    "x": 27
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 13,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_116_B_s2_k14_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 14,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_117_B_s2_k14_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 14,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_118_B_s2_k14_twirled_F": {
+   "ops": {
+    "rz": 400,
+    "sx": 224,
+    "cz": 88,
+    "x": 24
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 14,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_119_B_s2_k14_twirled_B": {
+   "ops": {
+    "rz": 400,
+    "sx": 224,
+    "cz": 88,
+    "x": 24
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 14,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_120_B_s2_k15_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 15,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_121_B_s2_k15_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 15,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_122_B_s2_k15_twirled_F": {
+   "ops": {
+    "rz": 399,
+    "sx": 224,
+    "cz": 88,
+    "x": 25
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 15,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_123_B_s2_k15_twirled_B": {
+   "ops": {
+    "rz": 399,
+    "sx": 224,
+    "cz": 88,
+    "x": 25
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 15,
+   "arm": "twirled",
+   "first": "B"
+  },
+  "tw_124_B_s2_k16_plain_F": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 16,
+   "arm": "plain",
+   "first": "F"
+  },
+  "tw_125_B_s2_k16_plain_B": {
+   "ops": {
+    "rz": 684,
+    "sx": 368,
+    "cz": 88
+   },
+   "length_dt": 1875,
+   "place": "B",
+   "steps": 2,
+   "k": 16,
+   "arm": "plain",
+   "first": "B"
+  },
+  "tw_126_B_s2_k16_twirled_F": {
+   "ops": {
+    "rz": 403,
+    "sx": 224,
+    "cz": 88,
+    "x": 21
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 16,
+   "arm": "twirled",
+   "first": "F"
+  },
+  "tw_127_B_s2_k16_twirled_B": {
+   "ops": {
+    "rz": 403,
+    "sx": 224,
+    "cz": 88,
+    "x": 21
+   },
+   "length_dt": 1803,
+   "place": "B",
+   "steps": 2,
+   "k": 16,
+   "arm": "twirled",
+   "first": "B"
+  }
+ },
+ "twirled_beside": {
+  "tw_002_A_s2_k1_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 662,
+   "plain_one_qubit": 1052
+  },
+  "tw_003_A_s2_k1_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 661,
+   "plain_one_qubit": 1052
+  },
+  "tw_006_A_s2_k2_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 644,
+   "plain_one_qubit": 1052
+  },
+  "tw_007_A_s2_k2_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 644,
+   "plain_one_qubit": 1052
+  },
+  "tw_010_A_s2_k3_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 654,
+   "plain_one_qubit": 1052
+  },
+  "tw_011_A_s2_k3_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 654,
+   "plain_one_qubit": 1052
+  },
+  "tw_014_A_s2_k4_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 645,
+   "plain_one_qubit": 1052
+  },
+  "tw_015_A_s2_k4_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 644,
+   "plain_one_qubit": 1052
+  },
+  "tw_018_A_s2_k5_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 652,
+   "plain_one_qubit": 1052
+  },
+  "tw_019_A_s2_k5_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 654,
+   "plain_one_qubit": 1052
+  },
+  "tw_022_A_s2_k6_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 649,
+   "plain_one_qubit": 1052
+  },
+  "tw_023_A_s2_k6_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 651,
+   "plain_one_qubit": 1052
+  },
+  "tw_026_A_s2_k7_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 655,
+   "plain_one_qubit": 1052
+  },
+  "tw_027_A_s2_k7_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 655,
+   "plain_one_qubit": 1052
+  },
+  "tw_030_A_s2_k8_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 643,
+   "plain_one_qubit": 1052
+  },
+  "tw_031_A_s2_k8_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 644,
+   "plain_one_qubit": 1052
+  },
+  "tw_034_A_s2_k9_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 651,
+   "plain_one_qubit": 1052
+  },
+  "tw_035_A_s2_k9_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 652,
+   "plain_one_qubit": 1052
+  },
+  "tw_038_A_s2_k10_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 646,
+   "plain_one_qubit": 1052
+  },
+  "tw_039_A_s2_k10_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 645,
+   "plain_one_qubit": 1052
+  },
+  "tw_042_A_s2_k11_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 646,
+   "plain_one_qubit": 1052
+  },
+  "tw_043_A_s2_k11_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 646,
+   "plain_one_qubit": 1052
+  },
+  "tw_046_A_s2_k12_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 646,
+   "plain_one_qubit": 1052
+  },
+  "tw_047_A_s2_k12_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 645,
+   "plain_one_qubit": 1052
+  },
+  "tw_050_A_s2_k13_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 650,
+   "plain_one_qubit": 1052
+  },
+  "tw_051_A_s2_k13_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 650,
+   "plain_one_qubit": 1052
+  },
+  "tw_054_A_s2_k14_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 647,
+   "plain_one_qubit": 1052
+  },
+  "tw_055_A_s2_k14_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 647,
+   "plain_one_qubit": 1052
+  },
+  "tw_058_A_s2_k15_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 647,
+   "plain_one_qubit": 1052
+  },
+  "tw_059_A_s2_k15_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 647,
+   "plain_one_qubit": 1052
+  },
+  "tw_062_A_s2_k16_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 650,
+   "plain_one_qubit": 1052
+  },
+  "tw_063_A_s2_k16_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 650,
+   "plain_one_qubit": 1052
+  },
+  "tw_066_B_s2_k1_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 645,
+   "plain_one_qubit": 1052
+  },
+  "tw_067_B_s2_k1_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 645,
+   "plain_one_qubit": 1052
+  },
+  "tw_070_B_s2_k2_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 650,
+   "plain_one_qubit": 1052
+  },
+  "tw_071_B_s2_k2_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 650,
+   "plain_one_qubit": 1052
+  },
+  "tw_074_B_s2_k3_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 652,
+   "plain_one_qubit": 1052
+  },
+  "tw_075_B_s2_k3_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 652,
+   "plain_one_qubit": 1052
+  },
+  "tw_078_B_s2_k4_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 651,
+   "plain_one_qubit": 1052
+  },
+  "tw_079_B_s2_k4_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 652,
+   "plain_one_qubit": 1052
+  },
+  "tw_082_B_s2_k5_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 652,
+   "plain_one_qubit": 1052
+  },
+  "tw_083_B_s2_k5_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 651,
+   "plain_one_qubit": 1052
+  },
+  "tw_086_B_s2_k6_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 649,
+   "plain_one_qubit": 1052
+  },
+  "tw_087_B_s2_k6_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 649,
+   "plain_one_qubit": 1052
+  },
+  "tw_090_B_s2_k7_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 645,
+   "plain_one_qubit": 1052
+  },
+  "tw_091_B_s2_k7_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 646,
+   "plain_one_qubit": 1052
+  },
+  "tw_094_B_s2_k8_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 647,
+   "plain_one_qubit": 1052
+  },
+  "tw_095_B_s2_k8_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 648,
+   "plain_one_qubit": 1052
+  },
+  "tw_098_B_s2_k9_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 647,
+   "plain_one_qubit": 1052
+  },
+  "tw_099_B_s2_k9_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 647,
+   "plain_one_qubit": 1052
+  },
+  "tw_102_B_s2_k10_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 648,
+   "plain_one_qubit": 1052
+  },
+  "tw_103_B_s2_k10_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 649,
+   "plain_one_qubit": 1052
+  },
+  "tw_106_B_s2_k11_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 645,
+   "plain_one_qubit": 1052
+  },
+  "tw_107_B_s2_k11_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 645,
+   "plain_one_qubit": 1052
+  },
+  "tw_110_B_s2_k12_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 653,
+   "plain_one_qubit": 1052
+  },
+  "tw_111_B_s2_k12_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 653,
+   "plain_one_qubit": 1052
+  },
+  "tw_114_B_s2_k13_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 650,
+   "plain_one_qubit": 1052
+  },
+  "tw_115_B_s2_k13_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 651,
+   "plain_one_qubit": 1052
+  },
+  "tw_118_B_s2_k14_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 648,
+   "plain_one_qubit": 1052
+  },
+  "tw_119_B_s2_k14_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 648,
+   "plain_one_qubit": 1052
+  },
+  "tw_122_B_s2_k15_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 648,
+   "plain_one_qubit": 1052
+  },
+  "tw_123_B_s2_k15_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 648,
+   "plain_one_qubit": 1052
+  },
+  "tw_126_B_s2_k16_twirled_F": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 648,
+   "plain_one_qubit": 1052
+  },
+  "tw_127_B_s2_k16_twirled_B": {
+   "length_dt": 1803,
+   "plain_length_dt": 1875,
+   "one_qubit": 648,
+   "plain_one_qubit": 1052
+  }
+ }
+}

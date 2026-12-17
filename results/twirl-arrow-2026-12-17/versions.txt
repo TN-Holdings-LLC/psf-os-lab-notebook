@@ -1,0 +1,6 @@
+numpy                  2.5.5
+qiskit                 2.6.2
+qiskit-aer             0.18.4
+qiskit-ibm-runtime     0.49.0
+Python 3.12.13
+psf-os 0.4.1 (e617126); notebook e7c78eba
