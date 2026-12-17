@@ -1,0 +1,47 @@
+ gpu/daily_fetch.py                                 |  22 +++-
+ notes/wall_night_decl_2026-12-17/README.md         |   1 +
+ .../wall_night_decl_2026-12-17/daily_fetch_fix.txt |  14 +++
+ .../wall_night_decl_2026-12-17/procedure_dry_b.txt |  14 +++
+ prereg/wall_night_2026-12-17b.md                   | 135 +++++++++++++++++++++
+ 5 files changed, 181 insertions(+), 5 deletions(-)
+diff --git a/gpu/daily_fetch.py b/gpu/daily_fetch.py
+index 5ed6b81a..394bde98 100644
+--- a/gpu/daily_fetch.py
++++ b/gpu/daily_fetch.py
+@@ -15,6 +15,7 @@ import os
+ import subprocess
+ import sys
+ 
++from qiskit.providers.exceptions import QiskitBackendNotFoundError
+ from qiskit_ibm_runtime import QiskitRuntimeService
+ 
+ ORDER = ["ibm_marrakesh", "ibm_fez", "ibm_kingston"]
+@@ -23,12 +24,23 @@ base = sys.argv[1]
+ if os.path.exists(base):
+     raise SystemExit(f"STOP: {base} exists")
+ svc = QiskitRuntimeService()
+-q = {n: svc.backend(n).status().pending_jobs for n in ORDER}
+-chosen = [n for n in ORDER if q[n] <= LIMIT] or [min(ORDER, key=lambda n: (q[n], ORDER.index(n)))]
++# 2026-12-17: a device of ORDER the account no longer sees (ibm_marrakesh was not listed for the open instance on
++# 2026-12-17) is written in queue.json as not visible, with no pending count, and is not chosen; before, one such
++# device stopped the whole fetch. The rule for the others is unchanged.
++q, not_visible = {}, []
++for n in ORDER:
++    try:
++        q[n] = svc.backend(n).status().pending_jobs
++    except QiskitBackendNotFoundError:
++        not_visible.append(n)
++seen = [n for n in ORDER if n in q]
++if not seen:
++    raise SystemExit("STOP: none of " + ", ".join(ORDER) + " is visible to the account")
++chosen = [n for n in seen if q[n] <= LIMIT] or [min(seen, key=lambda n: (q[n], ORDER.index(n)))]
+ os.makedirs(base)
+-json.dump(dict(pending=q, read=dt.datetime.now(dt.timezone.utc).isoformat(), limit=LIMIT, chosen=chosen),
+-          open(os.path.join(base, "queue.json"), "w"), indent=1)
+-print("queue", q, "-> chosen", chosen)
++json.dump(dict(pending=q, not_visible=not_visible, read=dt.datetime.now(dt.timezone.utc).isoformat(), limit=LIMIT,
++               chosen=chosen), open(os.path.join(base, "queue.json"), "w"), indent=1)
++print("queue", q, "not visible", not_visible, "-> chosen", chosen)
+ for n in chosen:
+     subprocess.run([sys.executable, "-m", "psf_os", "fetch", "--backend", n, "--out", os.path.join(base, n, "dev")],
+                    check=True)

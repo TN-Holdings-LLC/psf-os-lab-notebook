@@ -47,6 +47,17 @@ Declaration: `prereg/wall_night_2026-12-17b.md` (declared in ada96825), form B, 
 - Device-wide, 11 qubits below 0.9 tonight (3, 25, 55, 63, 81, 83, 90, 102, 148, 149, 153); on 2026-12-14 rule (e)
   marked 6 (25, 81, 83, 102, 113, 148). Five are on both; readout lows move from night to night.
 
+## Second hand (home VS, 2026-12-17)
+
+`second_hand/` (`report_ja.md`, `wall_second_hand.py`, `compare_with_record.py`, their outputs, the `daily_fetch.py`
+diff, `SHA256SUMS`). Own state vector and own reading of the raw counts, none of `gpu/wall_night.py`,
+`gpu/readout_pre.py`, `gpu/hyp_common.py`, psf-os or psf-verify (qiskit only to read the QPY files); the record's
+answers and scores opened only at the end. **All agree**: the exact values to 2e-15, the device M, d, SE and the readout
+shares to 0, the 12 words and the list below 0.9 the same; the circuits as sent, run on its state vector, give the exact
+<Z> to 2.4e-14; the PC folder and this record the same in their 62 common files. Note from the second hand: the
+subject line of d1895a02 (the words and d) was on screen when the bundle was taken in, before the calculation; the
+calculation and the words follow the declaration's formulas.
+
 ## Limits
 
 One chain, one device, one night; three steps cannot tell t from sqrt(t). The readout shares were read about a minute
