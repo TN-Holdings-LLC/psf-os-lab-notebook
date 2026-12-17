@@ -65,7 +65,32 @@ after reading them for this form. None in this draft.
   "111"), so its backward reading is recorded only. A parser made to read backwards fails `check` on the FF arm on
   both paths. The workplace VS read the same rows from the same circuits by hand (return 26).
 
-## Device procedure (draft; rule 6 run 2026-12-08 on the 2026-12-07 fez record, `notes/drafts_2026-12-08c/`)
+## Device procedure (form B, the owner's decision E of 2026-12-17 03:25 CET; rule 6 run 2026-12-17 on the 2026-12-14 fez record, `notes/drafts_2026-12-17f/`)
+
+The small readout job runs first (`gpu/readout_pre.py`, as in the wall, twirl and G and Q drafts): it is built and
+checked on the first fetch, sent, collected and scored; a second fetch reads the queue again before the main job,
+which is built on the first fetch's device record. The readout job is used for no word and no placement: the readout
+shares of the night's own qubits (from `OUT/pre/readout.json`) are only set beside the night's numbers. No main job
+when the readout job did not run or was not collected. The draft's earlier procedure (one job) is kept below it for
+the record.
+
+```
+python gpu/daily_fetch.py OUT/fetch_in
+DEV=ibm_fez
+python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
+python gpu/readout_pre.py build OUT/fetch_in/$DEV/dev OUT/pre
+python gpu/readout_pre.py check OUT/pre OUT/fetch_in/$DEV/dev
+python -m psf_os submit --job OUT/pre/job ; python -m psf_os collect --job OUT/pre/job --wait-min 20
+python gpu/readout_pre.py score OUT/pre
+python gpu/daily_fetch.py OUT/fetch_in_main
+python gpu/ohm_ruler_dd.py queue OUT/fetch_in_main/queue.json $DEV --max-pending 3
+python gpu/demon_night.py build OUT/fetch_in/$DEV/dev OUT/demon --avoid results/edge-scan-2026-12-07/avoid_edges.json
+python gpu/demon_night.py check OUT/demon OUT/fetch_in/$DEV/dev
+python -m psf_os submit --job OUT/demon/job ; python -m psf_os collect --job OUT/demon/job --wait-min 20
+python gpu/demon_night.py score OUT/demon
+```
+
+The earlier procedure, one job (rule 6 run 2026-12-08 on the 2026-12-07 fez record, `notes/drafts_2026-12-08c/`):
 
 ```
 python gpu/daily_fetch.py OUT/fetch_in
