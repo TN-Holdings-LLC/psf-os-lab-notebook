@@ -40,3 +40,19 @@ harness fix, if one is needed, is reported here as such.
 | file | what |
 |---|---|
 | `check_042.py` | C3 and C4 (C1 and C2 are psf-os's pytest and `reproduce.py`, run as they are) |
+
+## Results (run after the conditions above were committed)
+
+| condition | result | file |
+|---|---|---|
+| C1 psf-os's tests | 0.4.1: 426 passed, 3 skipped; one skip was the notebook comparison, skipped because that run had no `PSF_OS_NOTEBOOK`; run again with it, it passes. 0.4.2: 455 passed, 2 skipped. In the same environment the 2 skips are the same at both (quimb not installed). 28 tests added. **PASS** | `c1_tests_2026-12-17.txt` |
+| C2 re-scoring | 114 of 114 SAME; gate hash 4 of 4 GATES SAME. **PASS** | `c2_reproduce_2026-12-17.txt`, `c2_gate_hash_2026-12-17.txt` |
+| C3a delays | 126 of 126 jobs the same as the prototype's "max". **PASS** | `c3_2026-12-17.txt` |
+| C3b formula | 126 of 126 within 1e-9 s. **PASS** | `c3_2026-12-17.txt` |
+| C3c refusals with margins.json | 120 s and 160 s: the same sets. **60 s: NOT PASS**, one job: `results/device-d5a-2026-10-28/job_A`, whose manifest names no device. 0.4.2 gives a device with no name the file's "no record" margin, 11 s (tested 65.25 s: refused); the prototype calls it "unnamed" and uses the file's own 1 s for that key (55.25 s: let through). For the owner: keep 11 s for a job without a device name (the stricter side, the owner's rule for a device with no record), or look up "unnamed". Every job built from now on carries the device's name, so no coming night is affected. | `c3_2026-12-17.txt` |
+| C3d (beside) built-in margins | no difference from margins.json at 60, 120 and 160 s | `c3_2026-12-17.txt` |
+| C4 try-builds | the readout job, wall, twirl, G and Q: the same gate hashes and circuit counts at 0.4.1 and 0.4.2. **PASS**. Manifest differences: `limit` (new in 0.4.2), `psf_os_build` version and `written` time only | `c4_2026-12-17.txt` |
+
+Harness fix (reported as such): C4's first run looked for `circuits.qpy` in `OUT/<name>/` while the builders write
+`OUT/<name>/job/`; it found nothing and printed FAIL for all four. The path was corrected and C4 run again; the
+conditions were not changed.

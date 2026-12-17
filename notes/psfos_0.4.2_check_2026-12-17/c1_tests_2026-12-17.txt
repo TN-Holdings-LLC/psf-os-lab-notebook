@@ -1,0 +1,8 @@
+# C1: psf-os's own test suite (python -m pytest -q -p no:cacheprovider tests; venv: qiskit 2.6.2, qiskit-aer 0.18.4, numpy 2.5.5, psf-verify 0.1.0; quimb not installed)
+0.4.1 (e617126), full run: 426 passed, 3 skipped in 1402.27s
+  skipped: tests/test_exact_tn.py (quimb not installed), tests/test_observables.py::test_tn_equals_statevector (quimb),
+  tests/test_cost_layers.py::test_same_numbers_as_the_notebook_prototype (that run had no PSF_OS_NOTEBOOK set)
+0.4.1 (e617126), tests/test_cost_layers.py and tests/test_observables.py again with PSF_OS_NOTEBOOK set: 20 passed, 1 skipped (quimb)
+0.4.2 (work-0.4.2, f1b705d), full run with TOQB_DIR and PSF_OS_NOTEBOOK set: 455 passed, 2 skipped in 1315.68s
+  skipped: tests/test_exact_tn.py (quimb), tests/test_observables.py::test_tn_equals_statevector (quimb)
+the same environment at both: 0.4.1 427 passed + 2 skipped (quimb); 0.4.2 455 passed + 2 skipped (quimb); 28 tests added
