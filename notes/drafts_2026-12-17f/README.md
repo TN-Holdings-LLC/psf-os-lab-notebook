@@ -23,3 +23,17 @@ The pass conditions below were written and committed before the drafts were chan
   `notes/drafts_2026-12-17/run_twirl_arrow.sh`, run dry (`DRY_FETCH_IN` = the 2026-12-14 fetch_in, `DECL` = the commit
   that changes the drafts): both jobs built and checked, the script stops before sending, the notebook put back.
 - **F6.** `notes/drafts_2026-12-17/before_declaring_at_home.md` gains rows for the echo and demon nights.
+
+## Results (run after the conditions above were committed)
+
+| condition | result | file |
+|---|---|---|
+| F1 drafts | each draft's "Device procedure" now holds the form B block of `form_B_<night>.md` word for word, a paragraph saying the readout job serves no word and no placement (its shares for the night's qubits set beside only; no main job without it), and the earlier one-job block kept below it under "The earlier procedure, one job". The heading's line changed to name form B and this folder. Nothing else changed (`git diff 15e6dea5 b4e302db -- prereg/`). **PASS** | the drafts |
+| F2 try-build | readout job 2 / 2, echo 50 / 50 (chain 84..95), demon 8 / 8 (1, 2, 3; bit-order rows PASS). **PASS** | `try_build_2026-12-17f.txt` |
+| F3 rule 6 | echo and demon: 13 lines, PASS 7, FAIL 0, SKIPPED 6. **PASS** | `procedure_dry_2026-12-17f.txt` |
+| F4 seconds | readout job 4.8 s (6.8 with the margin, max 30); echo 29.5 s (31.5, max 120); demon 11.2 s (13.2, max 120). **PASS** | `seconds_five_nights.md` (all five nights) |
+| F5 run scripts | `run_echo.sh`, `run_demon.sh` (the twirl script with only the main job's lines and names changed) run dry at DECL = b4e302db: both jobs built and checked, "DRY RUN: stopped before sending", the notebook put back. **PASS** | `dry_run_scripts_2026-12-17f.txt` |
+| F6 | `notes/drafts_2026-12-17/before_declaring_at_home.md`: echo and demon columns and rows added (draft, file, what to fill in, tools, seconds, try-build commands, run scripts, the workplace's checks). **PASS** | that file |
+
+Item 3 of the instruction: `seconds_five_nights.md` (made by `seconds_five_nights.py`) puts the five nights' seconds
+on one page: 115.3 s by the formula for the ten jobs, each job under its max_seconds with fez's 2 s added.
