@@ -1,0 +1,12 @@
+((psf_zero_wsl_env_041) ) psf@TN-Holdings:~/toqb_push_2026-10-15$ NB=~/or_nb PSFOS=~/psf-os-041 PSFVERIFY=~/psf-verify-010 OUT_ROOT=~/nights DECL=e922e274 CONFIRM=1 bash $S
+notebook at e922e274 (declaration e922e274); psf-os 0.4.1; qiskit 2.6.2; device ibm_fez
+qiskit_runtime_service.__init__:WARNING:2026-12-17 12:01:33,450: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+Traceback (most recent call last):
+  File "/home/psf/or_nb/gpu/daily_fetch.py", line 26, in <module>
+    q = {n: svc.backend(n).status().pending_jobs for n in ORDER}
+            ^^^^^^^^^^^^^^
+  File "/home/psf/psf_zero_wsl_env_041/lib/python3.12/site-packages/qiskit_ibm_runtime/qiskit_runtime_service.py", line 986, in backend
+    raise QiskitBackendNotFoundError("No backend matches the criteria." + cloud_msg_url)
+qiskit.providers.exceptions.QiskitBackendNotFoundError: 'No backend matches the criteria. Learn more about available backends here https://quantum.cloud.ibm.com/docs/guides/qpu-information#view-your-resources'
+STOP: a line above failed (exit 1): nothing was sent
+notebook back at main

@@ -1,0 +1,26 @@
+{
+ "rule": "CHAINS DIFFER when |d| > 2 x se, else NO DIFFERENCE SEEN; d = M(xx) - M(xxz), se the two SEs in quadrature",
+ "rows": [
+  {
+   "steps": 1,
+   "d": 0.022749999999999937,
+   "se": 0.015181626950857409,
+   "two_se": 0.030363253901714817,
+   "word": "NO DIFFERENCE SEEN"
+  },
+  {
+   "steps": 2,
+   "d": 0.21399999999999997,
+   "se": 0.01716936861826899,
+   "two_se": 0.03433873723653798,
+   "word": "CHAINS DIFFER"
+  },
+  {
+   "steps": 3,
+   "d": 0.3527499999999999,
+   "se": 0.019966252386840154,
+   "two_se": 0.03993250477368031,
+   "word": "CHAINS DIFFER"
+  }
+ ]
+}

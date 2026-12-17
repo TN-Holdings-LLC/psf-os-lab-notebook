@@ -1,0 +1,4 @@
+wall_night score: WQ-1, M of the XX chain minus M of the XXZ chain, per step
+  t 1: M xx 0.635 xxz 0.613, difference +0.023 (SE 0.015) exact -0.000: NO DIFFERENCE SEEN; reads xx True xxz True
+  t 2: M xx 1.076 xxz 0.862, difference +0.214 (SE 0.017) exact +0.250: CHAINS DIFFER; reads xx True xxz True
+  t 3: M xx 1.528 xxz 1.175, difference +0.353 (SE 0.020) exact +0.422: CHAINS DIFFER; reads xx True xxz True

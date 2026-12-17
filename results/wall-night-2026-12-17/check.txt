@@ -1,0 +1,2 @@
+wall_night check 6 of 6 PASS
+wall_night check ALL PASS

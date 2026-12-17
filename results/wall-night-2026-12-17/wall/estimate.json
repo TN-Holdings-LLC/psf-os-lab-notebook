@@ -1,0 +1,7 @@
+{
+ "circuits": 6,
+ "shots": 4000,
+ "seconds_formula": 9.1,
+ "seconds_formula_plus_delays": 9.1,
+ "psf_os_model": 9.7
+}
