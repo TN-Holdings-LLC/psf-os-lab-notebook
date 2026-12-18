@@ -1,0 +1,89 @@
+# the four files built at the workplace on 2026-12-18 from psf-verify pypi-0.1.x (6ada07f) and psf-os pypi-0.4.2 (b7c182a)
+# (python -m build 1.6.1; twine 7.0.0 check --strict: PASSED for all four); not uploaded. The wheel bytes carry the
+# build time, so a rebuild gives other sha256 values with the same contents.
+psf_verify-0.1.0.tar.gz: 87532 bytes, sha256 a2f5f798d44f4e66
+psf_verify-0.1.0-py3-none-any.whl: 54172 bytes, sha256 bceba51fe989531d
+psf_os-0.4.2.tar.gz: 392857 bytes, sha256 c9c6b9fbafbdd8e1
+psf_os-0.4.2-py3-none-any.whl: 263896 bytes, sha256 e70e3757b465b844
+
+## psf_verify-0.1.0-py3-none-any.whl: 17 files
+  psf_verify/__init__.py
+  psf_verify/_sim.py
+  psf_verify/assent.py
+  psf_verify/recount.py
+  psf_verify/seal.py
+  psf_verify/words.py
+  psf_verify/build/__init__.py
+  psf_verify/build/floor.py
+  psf_verify/build/mirror.py
+  psf_verify/build/plan.py
+  psf_verify/build/rulers.py
+  psf_verify/build/twin.py
+  psf_verify-0.1.0.dist-info/licenses/LICENSE
+  psf_verify-0.1.0.dist-info/METADATA
+  psf_verify-0.1.0.dist-info/WHEEL
+  psf_verify-0.1.0.dist-info/top_level.txt
+  psf_verify-0.1.0.dist-info/RECORD
+
+## psf_os-0.4.2-py3-none-any.whl: 57 files
+  psf_os/__init__.py
+  psf_os/__main__.py
+  psf_os/allocate.py
+  psf_os/card.py
+  psf_os/chain.py
+  psf_os/circuits.py
+  psf_os/cli.py
+  psf_os/compile.py
+  psf_os/compiled.py
+  psf_os/cost.py
+  psf_os/crosstalk2d.py
+  psf_os/device.py
+  psf_os/dual.py
+  psf_os/entrance.py
+  psf_os/entrance3d.py
+  psf_os/exact_tn.py
+  psf_os/feedforward.py
+  psf_os/footprint.py
+  psf_os/gatehash.py
+  psf_os/grid3d.py
+  psf_os/grid3d_line.py
+  psf_os/ibm.py
+  psf_os/ising2d.py
+  psf_os/job.py
+  psf_os/keys.py
+  psf_os/kim.py
+  psf_os/lattice2d.py
+  psf_os/layers.py
+  psf_os/ledger.py
+  psf_os/loop.py
+  psf_os/mirror2d.py
+  psf_os/mps.py
+  psf_os/observables.py
+  psf_os/place.py
+  psf_os/plan.py
+  psf_os/quirk.py
+  psf_os/quirk_chain.py
+  psf_os/readout.py
+  psf_os/registry.py
+  psf_os/repair.py
+  psf_os/repair2d.py
+  psf_os/report2d.py
+  psf_os/ring2d.py
+  psf_os/scan.py
+  psf_os/sentinel.py
+  psf_os/sim.py
+  psf_os/strict.py
+  psf_os/strip.py
+  psf_os/tomo.py
+  psf_os/twin.py
+  psf_os/user2d.py
+  psf_os-0.4.2.dist-info/licenses/LICENSE
+  psf_os-0.4.2.dist-info/METADATA
+  psf_os-0.4.2.dist-info/WHEEL
+  psf_os-0.4.2.dist-info/entry_points.txt
+  psf_os-0.4.2.dist-info/top_level.txt
+  psf_os-0.4.2.dist-info/RECORD
+
+## psf_verify-0.1.0.tar.gz: 40 files, by top-level entry: CHANGELOG.md 1, CITATION.cff 1, CONTRIBUTING.md 1, LICENSE 1, MANIFEST.in 1, PKG-INFO 1, README.md 1, docs 2, examples 2, psf_verify 12, psf_verify.egg-info 5, pyproject.toml 1, setup.cfg 1, tests 10
+
+## psf_os-0.4.2.tar.gz: 136 files, by top-level entry: CHANGELOG.md 1, CITATION.cff 1, CONTRIBUTING.md 1, LICENSE 1, MANIFEST.in 1, PKG-INFO 1, README.md 1, docs 3, examples 10, psf_os 51, psf_os.egg-info 6, pyproject.toml 1, setup.cfg 1, tests 57
