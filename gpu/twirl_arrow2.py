@@ -19,8 +19,8 @@ B twirled k.
   fake   OUT [--seed N] [--tilt T] [--tilt-identity T1] [--tilt-twirled T2]
 
 The reading (in the draft): TW-1 and TW-2 as on 2026-12-17 (plain against twirled); beside, declared before the data:
-the changes plain -> twirled and identity -> twirled of P_F and P_B; the third arm's word is a candidate for the owner
-(printed as "candidate", not a word of a declaration). With K >= 32 a beside line: the blocks' D against the number of
+the changes plain -> twirled and identity -> twirled of P_F and P_B; TW-3a (plain against identity) and TW-3b (identity
+against twirled) as words (the owner, 2026-12-18; candidates until then). With K >= 32 a beside line: the blocks' D against the number of
 CZ in the block whose Pauli pair holds an X or Y (a letter that turns a Z error's sign).
 """
 import argparse
@@ -197,7 +197,7 @@ def cmd_score(a):
         else:
             w2 = "TWIRL DOES NOT SHRINK D"
         di, si = row["identity"]["D"], row["identity"]["se"]
-        # candidate words for the third arm ([OWNER]; not declared)
+        # TW-3a and TW-3b (the owner's decision of 2026-12-18 01:31 CET)
         c_len = "MERGING MOVES D" if abs(di - dp) > 2 * math.hypot(si, sp) else "MERGING DOES NOT MOVE D"
         c_tw = "PAULIS MOVE D" if abs(dt_ - di) > 2 * math.hypot(st_, si) else "PAULIS DO NOT MOVE D"
         ch = {}
@@ -207,7 +207,7 @@ def cmd_score(a):
                                        for x in ("F", "B")}
         out[f"{pl}_s{s}"] = dict(place=pl, steps=s, **{arm: row[arm] for arm in ARMS}, diff=dt_ - dp, se_diff=sdiff,
                                  word_TW1=w1, word_TW2=w2, beside_changes=ch,
-                                 candidate_TW3=dict(plain_vs_identity=c_len, identity_vs_twirled=c_tw))
+                                 word_TW3a=c_len, word_TW3b=c_tw)
         lines.append(f"  {pl} s{s}: plain D {dp:+.4f} ({sp:.4f}): {w1}; twirled D {dt_:+.4f} ({st_:.4f}); "
                      f"twirled - plain {dt_ - dp:+.4f} ({sdiff:.4f}): {w2}")
         lines.append(f"    beside (declared, no word): identity D {di:+.4f} ({si:.4f}); P_F plain {row['plain']['p_F']:.4f}, "
@@ -217,7 +217,7 @@ def cmd_score(a):
             c = ch[f"{frm}_to_twirled"]
             lines.append(f"    beside (declared, no word): {frm} -> twirled: P_F {c['F']['change']:+.4f} ({c['F']['se']:.4f}), "
                          f"P_B {c['B']['change']:+.4f} ({c['B']['se']:.4f})")
-        lines.append(f"    candidate ([OWNER], not a word): plain vs identity: {c_len}; identity vs twirled: {c_tw}")
+        lines.append(f"    TW-3a (plain against identity): {c_len}; TW-3b (identity against twirled): {c_tw}")
         if len(ks) >= 32:
             nxy = []
             for k in ks:

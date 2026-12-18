@@ -3,7 +3,8 @@
 Drafted by the workplace on 2026-12-18 (home's instruction of 2026-12-18, item 2 (c)) from the wall declaration of
 2026-12-17 (`prereg/wall_night_2026-12-17b.md`, ada96825; the night's record `results/wall-night-2026-12-17/`). For
 after the demon night (the order of nights, the owner, 2026-12-17: ... -> demon -> deep wall -> twirl 2). **Not
-declared**; [OWNER] marks the open choices. Declared by home on [DATE] at notebook commit [COMMIT]. Tool:
+declared.** The owner's decision of 2026-12-18 (01:31 CET) written in: the prediction below. Declared by home on [DATE]
+at notebook commit [COMMIT]. Tool:
 `gpu/wall_night.py` (with `gpu/hyp_common.py`), **unchanged**: the steps are its `--steps` option. The small readout
 job is `gpu/readout_pre.py`, unchanged. Beside lines: `tools/night_beside.py` (undeclared, reads only). **Versions:
 psf-os 0.4.1 (e617126), psf-verify 0.1.0, qiskit 2.6.x.** Device: ibm_fez. The record is physics only: "with this
@@ -55,15 +56,17 @@ preparation and readout.
 ## Answers
 
 The exact <Z> per qubit and M per circuit are written at build in `OUT/wall/answers.json` with its sha256 in
-`answers.sha256` (on the try-build below the sha256 begins 412e1fb34af16a57 at the workplace; the home PC's bytes may
-differ, as for the 2026-12-17 wall's answers). The night's own build writes its own and records it before the job is
+`answers.sha256`. The night runs with OpenBLAS's Haswell kernel (`OPENBLAS_CORETYPE=Haswell`, set by the run script;
+the owner's decision of 2026-12-18), with which home and the workplace write the same bytes: on the try-build below the
+sha256 begins 18938eb3187e3646 (beside, with the SkylakeX kernel: 412e1fb34af16a57). The night's own build writes its own and records it before the job is
 sent.
 
-## Prediction
+## Prediction (written before the data; the owner, 2026-12-18 01:31 CET)
 
-[OWNER] None in this draft. If one is placed, it can rest only on the 2026-12-17 night (t = 2 and 3 CHAINS DIFFER (+),
-the device's d at 0.86 and 0.84 of the exact d); written as a candidate, not placed: "at t = 4 and 5, CHAINS DIFFER
-(+)".
+- **DW-1: at t = 4 and at t = 5, WQ-1 reads CHAINS DIFFER (+).** It holds when both steps read CHAINS DIFFER with the
+  plus sign; it does not hold otherwise.
+- The ground: on 2026-12-17 the device's d was 0.86 (t = 2) and 0.84 (t = 3) of the exact d, hardly lower from one step
+  to the next, while the exact d grows to +0.7764 and +1.0163 at t = 4 and 5.
 
 ## The reading (fixed before the data; SE from the shot-by-shot spread of M, 2 SE)
 
@@ -79,10 +82,13 @@ the device's d at 0.86 and 0.84 of the exact d); written as a candidate, not pla
 - `check`: the gate set, the planned CZ count, the time grid, only chain qubits and working couplers, no CZ on an
   avoided edge, the noise-free circuit equal to the answers' <Z> (to 1e-9).
 - Try-build on the 2026-12-17 ibm_fez record (`results/wall-night-2026-12-17/fetch_in`), psf-os 0.4.1 and qiskit
-  2.6.2: chain 84..95, **12 of 12 PASS**; the readout job 2 of 2 PASS.
+  2.6.2, the Haswell kernel: chain 84..95, **12 of 12 PASS**; the readout job 2 of 2 PASS
+  (`notes/drafts_2026-12-18c/try_build_2026-12-18c.txt`; before, with the SkylakeX kernel,
+  `notes/drafts_2026-12-18b/try_build_deep_wall_2026-12-18.txt`).
 - Made-up counts (exact <Z> x 0.9^steps; never a result): NO DIFFERENCE SEEN at t = 0 and 1, CHAINS DIFFER at t = 2 to
   5; the beside lines print (d over the exact d 0.79, 0.73, 0.62, 0.58 at t = 2 to 5 for these made-up counts).
-- Rule 6 (`tools/procedure_dry.py`) on this file: `notes/drafts_2026-12-18b/procedure_dry_2026-12-18b.txt`.
+- Rule 6 (`tools/procedure_dry.py`) on this file: `notes/drafts_2026-12-18c/procedure_dry_2026-12-18c.txt`. Run script
+  draft: `notes/drafts_2026-12-18c/run_deep_wall.sh`.
 
 ## Device procedure
 
