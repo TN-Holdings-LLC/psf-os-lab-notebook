@@ -345,6 +345,17 @@ RESULTS = {
     "twirl-arrow-2026-12-17": ("results/twirl-arrow-2026-12-17", ["pre", "twirl"],
                                ["gpu/twirl_arrow.py", "score", "{T}/twirl", "--readout", "{T}/pre/readout.json"],
                                "twirl/score.json"),
+    # added 2026-12-18 at home: the two repeat nights (85807815), by the declarations' score lines
+    "avoid-pays-2026-12-18-pre": ("results/avoid-pays-2026-12-18", ["pre"], ["gpu/readout_pre.py", "score", "{T}/pre"],
+                                  "pre/readout.json"),
+    "avoid-pays-2026-12-18-list": ("results/avoid-pays-2026-12-18", ["pre"],
+                                   ["tools/avoid_edges_e.py", "score", "results/edge-repeat-F-2026-12-12/edges/avoid_edges.json",
+                                    "results/edge-repeat-F-2026-12-12/edges", "{T}/pre", "{T}/avoid_edges_e.json"],
+                                   "avoid_edges_e.json"),
+    "wall-night-2026-12-18-pre": ("results/wall-night-2026-12-18", ["pre"], ["gpu/readout_pre.py", "score", "{T}/pre"],
+                                  "pre/readout.json"),
+    "wall-night-2026-12-18": ("results/wall-night-2026-12-18", ["wall"], ["gpu/wall_night.py", "score", "{T}/wall"],
+                              "wall/score.json"),
 }
 
 

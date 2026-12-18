@@ -1,0 +1,2 @@
+beside, no word: chain qubits below 0.9 in the small readout job: chain: 90 (0.847)
+beside, no word: the device's d over the exact d: t 1: d +0.024, exact 0 (ratio not defined); t 2: d +0.232 / exact +0.250 = 0.93; t 3: d +0.345 / exact +0.422 = 0.82

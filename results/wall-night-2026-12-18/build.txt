@@ -1,0 +1,3 @@
+wall_night build: chain 84..95 (12 qubits), steps [1, 2, 3], J dt 0.7854, Delta 1.0; 6 circuits x 4000 shots; CZ {'wall_xx_t1': 44, 'wall_xxz_t1': 66, 'wall_xx_t2': 88, 'wall_xxz_t2': 132, 'wall_xx_t3': 132, 'wall_xxz_t3': 198}; formula 9.1 s, with the delays' term 9.1 s; psf-os model 9.7 s
+wall_night check 6 of 6 PASS
+wall_night check ALL PASS
