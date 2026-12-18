@@ -16,6 +16,8 @@
 #   CONFIRM (1)       1: wait for Enter before sending; 0: send without asking
 #   DRY_FETCH_IN      a recorded fetch_in folder: copied in place of the fetch; both jobs are built and checked on it
 #                     and the script stops before sending (nothing reaches IBM)
+#   NIGHT_MACHINE     written into versions.txt as "machine: ..." (home passes NIGHT_MACHINE=home; empty: unknown)
+#   (2026-12-18 c) OPENBLAS_CORETYPE=Haswell is exported by the script itself (the owner's decision 1 of 2026-12-18)
 # Copy this script out of the notebook before running it (it moves the notebook to DECL).
 set -euo pipefail
 STOPPED=0
@@ -39,6 +41,28 @@ case "$(git -C "$PSFOS" rev-parse --short=7 HEAD)" in
   *) stop "psf-os is not at 0.4.1 (e617126 or 5343b0f)";;
 esac
 export PYTHONPATH="$PSFOS${PSFVERIFY:+:$PSFVERIFY}:$NB"
+# the owner's decision of 2026-12-18 (01:31 CET): home and the workplace build the same bytes with OpenBLAS's
+# Haswell kernel (notes/home_desk_diff_2026-12-18/); set before any Python line, and the kernel numpy reports checked
+export OPENBLAS_CORETYPE=Haswell
+KERNEL=$(python - 2>/dev/null <<'PYK' || echo unknown
+import ctypes, glob, os, numpy
+k = "unknown"
+for lib in glob.glob(os.path.join(os.path.dirname(numpy.__file__), "..", "numpy.libs", "*openblas*")):
+    L = ctypes.CDLL(lib)
+    for fn in ("scipy_openblas_get_corename64_", "scipy_openblas_get_corename", "openblas_get_corename"):
+        if hasattr(L, fn):
+            f = getattr(L, fn)
+            f.restype = ctypes.c_char_p
+            k = f().decode()
+            break
+print(k)
+PYK
+)
+case "$KERNEL" in
+  Haswell) echo "OpenBLAS kernel: Haswell (OPENBLAS_CORETYPE=Haswell)";;
+  unknown) echo "OpenBLAS kernel: could not be read here; going on with OPENBLAS_CORETYPE=Haswell set";;
+  *) stop "OpenBLAS reports the kernel $KERNEL, not Haswell: the bytes would differ from the other machine";;
+esac
 python -c "import psf_os; assert psf_os.__version__ == '0.4.1', psf_os.__version__" 2>/dev/null || stop "psf-os on the path is not 0.4.1"
 python -c "import psf_verify.assent" 2>/dev/null || stop "psf-verify 0.1.0 is not importable (psf-os 0.4.1 needs psf_verify.assent)"
 QV=$(python -c "import qiskit; print(qiskit.__version__)" 2>/dev/null) || stop "qiskit is not installed"
@@ -102,4 +126,7 @@ python gpu/demon_night.py score "$OUT/demon" 2>&1 | tee "$OUT/score.txt"
 pip list 2>/dev/null | grep -i -E "^(qiskit|qiskit-aer|qiskit-ibm-runtime|numpy) " > "$OUT/versions.txt" || true
 python --version >> "$OUT/versions.txt"
 echo "psf-os 0.4.1 ($(git -C "$PSFOS" rev-parse --short=7 HEAD)); notebook $DECL" >> "$OUT/versions.txt"
+echo "openblas_coretype: ${OPENBLAS_CORETYPE}" >> "$OUT/versions.txt"
+echo "openblas_kernel: ${KERNEL}" >> "$OUT/versions.txt"
+echo "machine: ${NIGHT_MACHINE:-unknown}" >> "$OUT/versions.txt"
 echo "DONE: $OUT"

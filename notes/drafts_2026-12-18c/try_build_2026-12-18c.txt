@@ -1,0 +1,17 @@
+# try-builds (2026-12-18 c) with OPENBLAS_CORETYPE=Haswell on the 2026-12-17 fez record (results/wall-night-2026-12-17/fetch_in/ibm_fez/dev), psf-os 0.4.1 (e617126), qiskit 2.6.2
+numpy 2.5.5: OpenBLAS kernel Haswell (OPENBLAS_CORETYPE='Haswell')
+## the repeat wall
+wall_night build: chain 84..95 (12 qubits), steps [1, 2, 3], J dt 0.7854, Delta 1.0; 6 circuits x 4000 shots; CZ {'wall_xx_t1': 44, 'wall_xxz_t1': 66, 'wall_xx_t2': 88, 'wall_xxz_t2': 132, 'wall_xx_t3': 132, 'wall_xxz_t3': 198}; formula 9.1 s, with the delays' term 9.1 s; psf-os model 9.7 s
+wall_night check 6 of 6 PASS
+wall_night check ALL PASS
+answers sha256: 4b3bdf1de4232f50c73dd1f3fd6e438af5c7d471e181a63e81a12b7b3124b482
+## the deep wall
+wall_night build: chain 84..95 (12 qubits), steps [0, 1, 2, 3, 4, 5], J dt 0.7854, Delta 1.0; 12 circuits x 4000 shots; CZ {'wall_xx_t0': 0, 'wall_xxz_t0': 0, 'wall_xx_t1': 44, 'wall_xxz_t1': 66, 'wall_xx_t2': 88, 'wall_xxz_t2': 132, 'wall_xx_t3': 132, 'wall_xxz_t3': 198, 'wall_xx_t4': 176, 'wall_xxz_t4': 264, 'wall_xx_t5': 220, 'wall_xxz_t5': 330}; formula 15.5 s, with the delays' term 15.5 s; psf-os model 16.4 s
+wall_night check 12 of 12 PASS
+answers sha256: 18938eb3187e3646a1083b3ed5aad9d15b87ac178271a462fe79d0da53654d8c
+## twirl 2, K = 32 x 250
+twirl_arrow2 build: places A [50, 51, 52, 53, 54, 55, 59, 75, 74, 73, 79, 93] and B [155, 139, 135, 134, 133, 119, 113, 114, 115, 99, 95, 94] (12 qubits), steps [2], K 32, seed 20261217; arms plain, identity, twirled; 384 circuits x 250 shots; formula 28.4 s, with the delays' term 28.4 s; psf-os model 42.7 s
+lengths (dt): plain 1875 .. 1875, identity 1803 .. 1803, twirled 1803 .. 1803; identity = twirled in length on 128 of 128 circuits
+twirl_arrow2 check 384 of 384 PASS
+twirl_arrow2 check ALL PASS
+twirl 2 K = 32 x 250 gate hash, Haswell 6e18686a2a25ac59 | SkylakeX (2026-12-18 b build) 6e18686a2a25ac59 | SAME

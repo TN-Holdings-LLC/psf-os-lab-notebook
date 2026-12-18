@@ -59,10 +59,11 @@ sqrt(t) (the regime of Ohm's law). At readable depths only the start may show.
 ## Answers
 
 The exact <Z> per qubit and M per circuit (state vector on the chain) are written at build in `OUT/wall/answers.json`
-with its sha256 in `answers.sha256`. On the try-build below the sha256 begins 754ec3432b96480f at the workplace and
-4b3bdf1de4232f50 on the home PC (the same record and versions; the bytes of `answers.json` differ between the two
-machines, as the sentinel's gates do, `notes/env_041_home_2026-12-17/`). The night's own build writes its own and
-records it before the job is sent.
+with its sha256 in `answers.sha256`. The night runs with OpenBLAS's Haswell kernel (`OPENBLAS_CORETYPE=Haswell`,
+set by the run script before any line; the owner's decision of 2026-12-18): with it the sha256 begins
+**4b3bdf1de4232f50**, at home and at the workplace alike (`notes/home_desk_diff_2026-12-18/`). Beside: with the
+SkylakeX kernel (the workplace's CPU when the variable is not set) it began 754ec3432b96480f; the circuits are the
+same either way. The night's own build writes its own and records it before the job is sent.
 
 ## Prediction
 
