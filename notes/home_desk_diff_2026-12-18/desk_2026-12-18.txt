@@ -1,0 +1,24 @@
+# desk, 2026-12-18 (psf-os 0.4.1, qiskit 2.6.2, numpy 2.5.5, Python 3.13.18)
+numpy 2.5.5: OpenBLAS kernel SkylakeX (OPENBLAS_CORETYPE='')
+numpy 2.5.5: OpenBLAS kernel Haswell (OPENBLAS_CORETYPE='Haswell')
+
+## diag compare: desk as it is | desk again (the same run twice)
+wall answers: 0 of 78 floats differ in their bits; largest difference 0.000e+00
+sentinel: 4000 one-qubit stretches; 0 differ; of those 0 are the same 2 x 2 operation up to a phase (to 1e-9), 0 are another operation
+
+## diag compare: desk as it is | desk with numpy's AVX-512 paths off AND OPENBLAS_CORETYPE=Haswell
+wall answers: 63 of 78 floats differ in their bits; largest difference 9.992e-16
+sentinel: 4000 one-qubit stretches; 4000 differ; of those 3680 are the same 2 x 2 operation up to a phase (to 1e-9), 320 are another operation (the first: ('ksent_n40_D24-fold_rule-0', 9, 2321))
+
+## the split (the wall's answers.json on the 2026-12-17 fez record, chain 84..95; sha256, first 16)
+as it is (SkylakeX kernel):                                  754ec3432b96480f
+numpy's AVX-512 paths off only (NPY_DISABLE_CPU_FEATURES):     754ec3432b96480f
+OPENBLAS_CORETYPE=Haswell only:                              4b3bdf1de4232f50   (home's; diag compare against both off: 0 of 78 floats differ, 0 of 4 000 stretches)
+both:                                                        4b3bdf1de4232f50   (also on the 2026-12-14 record)
+
+## reproduce.py --psf-os <0.4.1> --gate-hash, the four run2d results, with both off
+practice-marrakesh-2026-11-04    GATES DIFFERENT (job 5c3b37c7ef02 vs 357632aef4a5; records ['ksent_n40_D24-fold_rule.qpy'])
+practice-fez-2026-11-04          GATES DIFFERENT (job deacfca095b1 vs 6f9e55024a89; records ['ksent_n40_D24-fold_rule.qpy'])
+daily-2026-11-05-marrakesh       GATES DIFFERENT (job 1a64474d20cb vs 76d29180135b; records ['ksent_n40_D24-fold_rule.qpy'])
+daily-2026-11-05-fez             GATES DIFFERENT (job f04c7f418ff8 vs bfe5e34c9a44; records ['ksent_n40_D24-fold_rule.qpy'])
+(home's own run, notes/env_041_home_2026-12-17/c_reproduce_full.txt, gives the same four hashes)
