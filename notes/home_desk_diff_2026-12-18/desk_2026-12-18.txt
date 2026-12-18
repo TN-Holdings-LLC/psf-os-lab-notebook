@@ -1,0 +1,11 @@
+# desk, 2026-12-18 (psf-os 0.4.1, qiskit 2.6.2, numpy 2.5.5, Python 3.13.18)
+numpy 2.5.5: OpenBLAS kernel SkylakeX (OPENBLAS_CORETYPE='')
+numpy 2.5.5: OpenBLAS kernel Haswell (OPENBLAS_CORETYPE='Haswell')
+
+## diag compare: desk as it is | desk again (the same run twice)
+wall answers: 0 of 78 floats differ in their bits; largest difference 0.000e+00
+sentinel: 4000 one-qubit stretches; 0 differ; of those 0 are the same 2 x 2 operation up to a phase (to 1e-9), 0 are another operation
+
+## diag compare: desk as it is | desk with numpy's AVX-512 paths off AND OPENBLAS_CORETYPE=Haswell
+wall answers: 63 of 78 floats differ in their bits; largest difference 9.992e-16
+sentinel: 4000 one-qubit stretches; 4000 differ; of those 3680 are the same 2 x 2 operation up to a phase (to 1e-9), 320 are another operation (the first: ('ksent_n40_D24-fold_rule-0', 9, 2321))
