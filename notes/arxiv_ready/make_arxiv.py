@@ -24,7 +24,11 @@ OUT = os.path.join(ROOT, "notes", "arxiv_ready")
 SYN_REF = "synthesis-2026-11-28"                  # the branch holding the synthesis paper's release (home)
 SYN_TEX = "notes/synthesis_2026-11-28/release_v1/arxiv/main.tex"
 P12 = os.path.join(ROOT, "notes", "paper12")
-AUTHOR = r"\author{Toru Nishiha\\ \small TN Holdings LLC, Japan\\ \small \texttt{love.os.architect@proton.me}}"
+# 2026-12-18 (home, the owner): no personal name in the notebook. The name is given only when the packages are built
+# for a submission, on the owner's machine, and the packages built that way are not committed:
+#   ARXIV_AUTHOR_NAME="..." python notes/arxiv_ready/make_arxiv.py
+NAME = os.environ.get("ARXIV_AUTHOR_NAME", "[AUTHOR NAME]")
+AUTHOR = r"\author{" + NAME + r"\\ \small TN Holdings LLC, Japan\\ \small \texttt{love.os.architect@proton.me}}"
 FIGS = ("fig1_raw_window.pdf", "fig2_readout_half.pdf", "fig3_t3_lean.pdf", "fig4_qubit_record.pdf")
 
 
@@ -47,6 +51,9 @@ def synthesis(ref):
     tex = drop_head_comments(tex)
     pend = r"\newcommand{\pending}[1]{\textbf{[PENDING: #1]}}" + "\n"
     assert tex.count(pend) == 1 and tex.count(r"\pending") == 1, "pending is used, or defined otherwise"
+    old = re.findall(r"\\author\{.*\}", tex)
+    assert len(old) == 1
+    tex = tex.replace(old[0], AUTHOR)  # 2026-12-18: the same author line as paper 12's (the name given at build time)
     return tex.replace(pend, ""), {}
 
 
@@ -56,7 +63,7 @@ def paper12():
     assert len(old) == 1
     tex = tex.replace(old[0], AUTHOR)
     assert tex.count("pdfauthor={TN Holdings}") == 1
-    tex = tex.replace("pdfauthor={TN Holdings}", "pdfauthor={Toru Nishiha}")
+    tex = tex.replace("pdfauthor={TN Holdings}", "pdfauthor={" + NAME + "}")
 
     def inline(m):
         return open(os.path.join(P12, m.group(1)), encoding="utf-8").read().rstrip("\n")

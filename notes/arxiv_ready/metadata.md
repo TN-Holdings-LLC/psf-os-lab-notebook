@@ -13,7 +13,7 @@ of people asked to endorse are not written in this record.
 ## 1. Synthesis paper (`synthesis_v1_arxiv.tar.gz`)
 
 - **Title**: What a User-Side Layer Can Know Without the Calibration Map: Declared Tests on IBM Heron Devices, 2026
-- **Authors**: Toru Nishiha (TN Holdings LLC)
+- **Authors**: [the representative's name, typed at submission] (TN Holdings LLC)
 - **Abstract**: `synthesis_v1_abstract.txt` (home's `arxiv_abstract.txt` of 2026-11-29, unchanged): 1 721 characters
   counted (Python `len`, the final newline not counted); arXiv's limit is 1 920.
 - **Comments**: 6 pages, 4 tables. Records, analyses and code: https://github.com/TN-Holdings-LLC/psf-os-lab-notebook ;
@@ -26,7 +26,7 @@ of people asked to endorse are not written in this record.
 ## 2. Paper 12 (`paper12_v1_arxiv.tar.gz`)
 
 - **Title**: Rulers Inside the Circuit: What Raw Quantum Dynamics Carries, and What It Leaves, on IBM Heron
-- **Authors**: Toru Nishiha (TN Holdings LLC)
+- **Authors**: [the representative's name, typed at submission] (TN Holdings LLC)
 - **Abstract**: `paper12_v1_abstract.txt` (the Zenodo abstract with its TeX written out: `\_` as `_`, `$\geq$` as
   `>=`): 1 460 characters counted; limit 1 920.
 - **Comments**: 9 pages, 4 figures, 4 tables. Records, analyses and code:
@@ -41,7 +41,8 @@ of people asked to endorse are not written in this record.
 
 ## What differs from the Zenodo versions
 
-- The author line (`Toru Nishiha \\ TN Holdings LLC, Japan \\ love.os.architect@proton.me`, as the synthesis paper's
+- The author line (`[AUTHOR NAME] \\ TN Holdings LLC, Japan \\ love.os.architect@proton.me`; the name is given at build
+  time, `ARXIV_AUTHOR_NAME=... python notes/arxiv_ready/make_arxiv.py`, and that build is not committed, as the synthesis paper's
   arXiv version), and for paper 12 the PDF author field with it.
 - The internal comment lines at the top of each tex, and the synthesis paper's unused `\pending` macro, are removed.
 - The text extracted from the PDFs built from these packages equals the Zenodo PDFs' word for word, but for the author
