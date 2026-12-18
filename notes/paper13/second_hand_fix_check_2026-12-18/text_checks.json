@@ -1,0 +1,493 @@
+{
+ "decimals": {
+  "count": 141,
+  "missing_in_numbers_md": []
+ },
+ "sample": [
+  {
+   "name": "twirl A share taken away",
+   "text": "1.06",
+   "own": "1.06",
+   "agree": true
+  },
+  {
+   "name": "twirl B share taken away",
+   "text": "0.83",
+   "own": "0.83",
+   "agree": true
+  },
+  {
+   "name": "arrow A s2 D (quoted beside the twirl)",
+   "text": "-0.099",
+   "own": "-0.099",
+   "agree": true
+  },
+  {
+   "name": "arrow B s2 D (quoted beside the twirl)",
+   "text": "-0.199",
+   "own": "-0.199",
+   "agree": true
+  },
+  {
+   "name": "avoid-pays D",
+   "text": "+0.0411",
+   "own": "+0.0411",
+   "agree": true
+  },
+  {
+   "name": "avoid-pays D (3 places, abstract)",
+   "text": "+0.041",
+   "own": "+0.041",
+   "agree": true
+  },
+  {
+   "name": "edge scan ES-1 102-103 d",
+   "text": "+1.112",
+   "own": "+1.112",
+   "agree": true
+  }
+ ],
+ "words": [
+  {
+   "word": "B, 16",
+   "prereg_files": [
+    "ohm_ruler_night_2026-11-24.md",
+    "ohm_ruler_night_DRAFT.md",
+    "split_101_104_2026-12-04.md"
+   ]
+  },
+  {
+   "word": "BACKWARD FIRST RETURNS MORE",
+   "prereg_files": [
+    "arrow_night.md",
+    "arrow_night_2026-12-07.md",
+    "arrow_phase.md",
+    "arrow_phase_2026-12-11.md",
+    "twirl_arrow.md",
+    "twirl_arrow_2026-12-17.md"
+   ]
+  },
+  {
+   "word": "BELOW THE",
+   "prereg_files": [
+    "echo_night.md",
+    "return_night.md",
+    "return_night_2026-12-07.md"
+   ]
+  },
+  {
+   "word": "D DOES NOT MOVE WITH THE PHASE, THE SIGN DOES NOT TURN",
+   "prereg_files": [
+    "arrow_phase.md",
+    "arrow_phase_2026-12-11.md"
+   ]
+  },
+  {
+   "word": "D MOVES WITH THE PHASE",
+   "prereg_files": [
+    "arrow_phase.md",
+    "arrow_phase_2026-12-11.md"
+   ]
+  },
+  {
+   "word": "D MOVES WITH THE PHASE, THE SIGN DOES NOT TURN",
+   "prereg_files": []
+  },
+  {
+   "word": "FALLS WITH CZ",
+   "prereg_files": [
+    "edge_scan.md",
+    "edge_scan_2026-12-07.md",
+    "split_101_104.md",
+    "split_101_104_2026-12-04.md"
+   ]
+  },
+  {
+   "word": "FALLS WITH CZ, 102-103",
+   "prereg_files": []
+  },
+  {
+   "word": "G 0",
+   "prereg_files": []
+  },
+  {
+   "word": "G KEEPS MORE",
+   "prereg_files": [
+    "avoid_pays.md",
+    "avoid_pays_2026-12-14.md",
+    "avoid_pays_2026-12-18.md",
+    "avoid_pays_repeat.md",
+    "packing_night_2026-11-17.md",
+    "parallel_night_2026-11-18.md",
+    "qubit_first.md"
+   ]
+  },
+  {
+   "word": "MORE LOSS AT LARGER",
+   "prereg_files": [
+    "size_night.md",
+    "size_night_2026-12-07.md"
+   ]
+  },
+  {
+   "word": "MOVES WITH THE WAIT",
+   "prereg_files": [
+    "split_101_104.md",
+    "split_101_104_2026-12-04.md"
+   ]
+  },
+  {
+   "word": "NEGATIVE AT K",
+   "prereg_files": [
+    "arrow_night_2026-12-07.md",
+    "arrow_phase.md",
+    "arrow_phase_2026-12-11.md",
+    "echo_night.md",
+    "edge_scan.md",
+    "edge_scan_2026-12-07.md",
+    "edge_scan_repeat.md",
+    "edge_scan_repeat_2026-12-09.md",
+    "edge_scan_repeat_per_device.md",
+    "return_night_2026-12-07.md",
+    "size_night.md",
+    "size_night_2026-12-07.md",
+    "wall_night.md"
+   ]
+  },
+  {
+   "word": "NO CHANGE",
+   "prereg_files": [
+    "ohm_ruler_dd_night_2026-12-03.md",
+    "ohm_ruler_dd_night_2026-12-03b.md",
+    "split_101_104.md",
+    "split_101_104_2026-12-04.md",
+    "wait2x_t3.md",
+    "xtalk_note_DRAFT.md"
+   ]
+  },
+  {
+   "word": "NO CHANGE SEEN",
+   "prereg_files": [
+    "ohm_ruler_dd_night_2026-12-03.md",
+    "ohm_ruler_dd_night_2026-12-03b.md",
+    "split_101_104.md",
+    "split_101_104_2026-12-04.md",
+    "wait2x_t3.md"
+   ]
+  },
+  {
+   "word": "PLAIN D NEGATIVE",
+   "prereg_files": [
+    "twirl_arrow.md",
+    "twirl_arrow2.md",
+    "twirl_arrow_2026-12-17.md"
+   ]
+  },
+  {
+   "word": "RAISED BY DD",
+   "prereg_files": [
+    "ohm_ruler_dd_night_2026-12-03.md",
+    "ohm_ruler_dd_night_2026-12-03b.md",
+    "split_101_104.md",
+    "split_101_104_2026-12-04.md"
+   ]
+  },
+  {
+   "word": "SAME BOTH WAYS",
+   "prereg_files": [
+    "arrow_night.md",
+    "arrow_night_2026-12-07.md"
+   ]
+  },
+  {
+   "word": "SAME PER QUBIT",
+   "prereg_files": [
+    "size_night.md",
+    "size_night_2026-12-07.md"
+   ]
+  },
+  {
+   "word": "TWIRL SHRINKS D TO NEAR 0",
+   "prereg_files": [
+    "twirl_arrow.md",
+    "twirl_arrow2.md",
+    "twirl_arrow_2026-12-17.md"
+   ]
+  },
+  {
+   "word": "TWIRL SHRINKS D, NOT TO 0",
+   "prereg_files": [
+    "twirl_arrow.md",
+    "twirl_arrow2.md",
+    "twirl_arrow_2026-12-17.md"
+   ]
+  },
+  {
+   "word": "U, U",
+   "prereg_files": [
+    "twirl_arrow.md",
+    "twirl_arrow_2026-12-17.md"
+   ]
+  },
+  {
+   "word": "W 0",
+   "prereg_files": [
+    "ohm_2026-11-12.md",
+    "ohm_DRAFT.md",
+    "ohm_ruler4_night_2026-11-26.md",
+    "ohm_ruler4_night_DRAFT.md",
+    "ohm_ruler5_night_2026-11-27.md",
+    "ohm_ruler5_night_DRAFT.md"
+   ]
+  },
+  {
+   "word": "WITH CZ",
+   "prereg_files": [
+    "edge_scan.md",
+    "edge_scan_2026-12-07.md",
+    "split_101_104.md",
+    "split_101_104_2026-12-04.md"
+   ]
+  }
+ ],
+ "first_mention": {
+  "tables": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "figures": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "tex_floats": [
+  [
+   "tab",
+   1,
+   1
+  ],
+  [
+   "tab",
+   2,
+   2
+  ],
+  [
+   "fig",
+   1,
+   1
+  ],
+  [
+   "tab",
+   3,
+   3
+  ],
+  [
+   "fig",
+   2,
+   2
+  ],
+  [
+   "fig",
+   3,
+   3
+  ],
+  [
+   "fig",
+   4,
+   4
+  ],
+  [
+   "tab",
+   4,
+   4
+  ],
+  [
+   "fig",
+   5,
+   5
+  ],
+  [
+   "fig",
+   6,
+   6
+  ],
+  [
+   "tab",
+   5,
+   5
+  ],
+  [
+   "fig",
+   7,
+   7
+  ],
+  [
+   "tab",
+   6,
+   6
+  ],
+  [
+   "tab",
+   7,
+   7
+  ],
+  [
+   "fig",
+   8,
+   8
+  ],
+  [
+   "tab",
+   8,
+   8
+  ],
+  [
+   "fig",
+   9,
+   9
+  ],
+  [
+   "tab",
+   9,
+   9
+  ],
+  [
+   "tab",
+   10,
+   10
+  ],
+  [
+   "tab",
+   11,
+   11
+  ],
+  [
+   "fig",
+   10,
+   10
+  ]
+ ],
+ "tex_caption_titles_ok": false,
+ "charged": [
+  {
+   "text": 18,
+   "record": "edge-scan-2026-12-07/edges/job/raw_counts.json",
+   "record_s": 18,
+   "agree": true
+  },
+  {
+   "text": 39,
+   "record": "split-2026-12-04/split/job/raw_counts.json",
+   "record_s": 39,
+   "agree": true
+  },
+  {
+   "text": 18,
+   "record": "edge-scan-2026-12-07/edges/job/raw_counts.json",
+   "record_s": 18,
+   "agree": true
+  },
+  {
+   "text": 15,
+   "record": "arrow-night-2026-12-09/arrow/job/raw_counts.json",
+   "record_s": 15,
+   "agree": true
+  },
+  {
+   "text": 24,
+   "record": "arrow-phase-2026-12-11/phase/job/raw_counts.json",
+   "record_s": 24,
+   "agree": true
+  },
+  {
+   "text": 21,
+   "record": "return-night-2026-12-10/ret/job/raw_counts.json",
+   "record_s": 21,
+   "agree": true
+  },
+  {
+   "text": 29,
+   "record": "size-night-2026-12-11/size/job/raw_counts.json",
+   "record_s": 29,
+   "agree": true
+  },
+  {
+   "text": 20,
+   "record": "twirl-arrow-2026-12-17/twirl/job/raw_counts.json",
+   "record_s": 20,
+   "agree": true
+  },
+  {
+   "text": 18,
+   "record": "edge-repeat-K-2026-12-09/edges_kingston/job/raw_counts.json",
+   "record_s": 18,
+   "agree": true
+  },
+  {
+   "text": 18,
+   "record": "edge-repeat-F-2026-12-12/edges/job/raw_counts.json",
+   "record_s": 18,
+   "agree": true
+  },
+  {
+   "text": 4,
+   "record": "avoid-pays-2026-12-14/pre/job/raw_counts.json",
+   "record_s": 4,
+   "agree": true
+  },
+  {
+   "text": 21,
+   "record": "avoid-pays-2026-12-14/pays/job/raw_counts.json",
+   "record_s": 21,
+   "agree": true
+  }
+ ],
+ "products_draft.md body": {
+  "IBM": 2,
+  "Heron": 3
+ },
+ "products_paper13.tex": {
+  "IBM": 4,
+  "Heron": 5,
+  "proton": 1
+ },
+ "capitalised": [
+  "Abstract",
+  "All",
+  "Delta",
+  "Does",
+  "Every",
+  "Harris",
+  "Heron",
+  "Ising",
+  "Liu",
+  "Martiel",
+  "Ohm",
+  "Part",
+  "Pauli",
+  "Per",
+  "Peters",
+  "Question",
+  "The",
+  "Trotter",
+  "Two",
+  "Zhang"
+ ]
+}

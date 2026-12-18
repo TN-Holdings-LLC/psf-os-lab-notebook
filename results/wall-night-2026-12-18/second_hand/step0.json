@@ -1,0 +1,31 @@
+{
+ "checked_out": "52cfc351",
+ "folders": [
+  {
+   "common": 35,
+   "differing": [],
+   "only_notebook": [
+    "README.md",
+    "run_log.txt"
+   ],
+   "only_pc": [],
+   "notebook_second_hand": [],
+   "as_expected": true,
+   "pc": "avoid_pays_repeat_2026-12-18",
+   "notebook": "results/avoid-pays-2026-12-18"
+  },
+  {
+   "common": 63,
+   "differing": [],
+   "only_notebook": [
+    "README.md",
+    "run_log.txt"
+   ],
+   "only_pc": [],
+   "notebook_second_hand": [],
+   "as_expected": true,
+   "pc": "wall_repeat_2026-12-18",
+   "notebook": "results/wall-night-2026-12-18"
+  }
+ ]
+}

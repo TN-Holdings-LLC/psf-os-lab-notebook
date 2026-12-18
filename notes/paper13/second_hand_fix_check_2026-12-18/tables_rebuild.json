@@ -1,0 +1,69 @@
+{
+ "1": {
+  "rows": 7,
+  "differ": [],
+  "exact_half_python_rounding": []
+ },
+ "2": {
+  "rows": 12,
+  "differ": [],
+  "exact_half_python_rounding": []
+ },
+ "3": {
+  "rows": 7,
+  "differ": [],
+  "exact_half_python_rounding": []
+ },
+ "4": {
+  "rows": 6,
+  "differ": [],
+  "exact_half_python_rounding": []
+ },
+ "5": {
+  "rows": 10,
+  "differ": [],
+  "exact_half_python_rounding": []
+ },
+ "6": {
+  "rows": 18,
+  "differ": [],
+  "exact_half_python_rounding": []
+ },
+ "7": {
+  "rows": 10,
+  "differ": [],
+  "exact_half_python_rounding": []
+ },
+ "8": {
+  "rows": 4,
+  "differ": [],
+  "exact_half_python_rounding": []
+ },
+ "9": {
+  "rows": 7,
+  "differ": [],
+  "exact_half_python_rounding": []
+ },
+ "10": {
+  "rows": 6,
+  "differ": [],
+  "exact_half_python_rounding": []
+ },
+ "11": {
+  "rows": 6,
+  "differ": [],
+  "exact_half_python_rounding": []
+ },
+ "11_note_equal": true,
+ "tex1_same_numbers": true,
+ "tex2_same_numbers": true,
+ "tex3_same_numbers": true,
+ "tex4_same_numbers": true,
+ "tex5_same_numbers": true,
+ "tex6_same_numbers": true,
+ "tex7_same_numbers": true,
+ "tex8_same_numbers": true,
+ "tex9_same_numbers": false,
+ "tex10_same_numbers": true,
+ "tex11_same_numbers": false
+}

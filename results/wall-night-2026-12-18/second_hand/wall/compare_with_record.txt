@@ -1,0 +1,31 @@
+largest difference, mine vs record:
+  exact Z vs answers.json            1.22e-15
+  exact M vs answers.json            2.22e-15
+  WQ-1 d                             0.00e+00
+  WQ-1 SE                            3.47e-18
+  WQ-1 exact d                       2.00e-15
+  device M                           0.00e+00
+  device SE                          3.47e-18
+  exact M vs score.json              2.22e-15
+  READS mse                          2.05e-16
+  READS exact mean square            1.44e-15
+  score_exact d                      0.00e+00
+  score_exact SE                     3.47e-18
+  readout P(0|0)                     0.00e+00
+  readout P(1|1)                     0.00e+00
+  beside_readout.txt (3 decimals)    0.00e+00
+words:
+  t1                     mine NO DIFFERENCE SEEN     record NO DIFFERENCE SEEN     same
+  wall_xx_t1 READS       mine READS                  record READS                  same
+  wall_xxz_t1 READS      mine READS                  record READS                  same
+  t2                     mine CHAINS DIFFER (+)      record CHAINS DIFFER (+)      same
+  wall_xx_t2 READS       mine READS                  record READS                  same
+  wall_xxz_t2 READS      mine READS                  record READS                  same
+  t3                     mine CHAINS DIFFER (+)      record CHAINS DIFFER (+)      same
+  wall_xx_t3 READS       mine READS                  record READS                  same
+  wall_xxz_t3 READS      mine READS                  record READS                  same
+  score_exact t1         mine NO DIFFERENCE SEEN     record NO DIFFERENCE SEEN     same
+  score_exact t2         mine CHAINS DIFFER          record CHAINS DIFFER          same
+  score_exact t3         mine CHAINS DIFFER          record CHAINS DIFFER          same
+below 0.9: mine [23, 43, 83, 90, 102, 113, 141, 148] record [23, 43, 83, 90, 102, 113, 141, 148] same
+answers.json sha256 4b3bdf1de4232f50c73dd1f3fd6e438af5c7d471e181a63e81a12b7b3124b482 (starts 4b3bdf1d)

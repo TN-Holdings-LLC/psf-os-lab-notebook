@@ -1,0 +1,114 @@
+python 3.14.4 matplotlib 3.11.2 numpy 2.5.5
+Note: switching to '8580781585f83e27229f7e66ae19d1b61fb5f94a'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+85807815 Declare the two repeat nights on ibm_fez (avoid-pays and the wall, the same declarations on another day), psf-os 0.4.1; rule 6 PASS, FAIL 0
+run1 vs run2:
+  same files (46)
+run1 vs committed:
+1,30c1,30
+< 1bbaa141a0e58958879e9946b69d9dab6599d48db843a610207544ccab4a8131  figures/figure10_avoid_pays.pdf
+< 4fa96b84ac97ab784ab361c17f198624facf6497027c8831eac56cfa7fec6aec  figures/figure10_avoid_pays.png
+< 692f5a7caf4cef3d656057dd9aa84ccc07b84f6ef51377c25e4740f924b3df83  figures/figure10_avoid_pays.svg
+< aef7a4e99ebd54f482d739e8955b99ce03f8720e84c7d032cc63d71b0fb2f905  figures/figure1_split_edges.pdf
+< e511a733eb0ce550cf541a45cd94251b04d1fc18cf2244e1d9c43f9f1efe34f3  figures/figure1_split_edges.png
+< 3659b7f4f6a07cbaecc194955a82ec6434bb4aac68bcccc97629487cce96354f  figures/figure1_split_edges.svg
+< 2f9ad0843478e411bcd31e1341785d456d515122d014d563e7a35074e37f221f  figures/figure2_scan_sorted.pdf
+< 1d764926a1e69f1e312650dc060d5247537077129ac6e3bf8cafb46e73da8d49  figures/figure2_scan_sorted.png
+< 1a119558fa18a65a3f570e38ab85cac5d9401accaa969d0281895afcd652e74f  figures/figure2_scan_sorted.svg
+< 0e8152f26f847940ec4a8e663ec1bc7e03cd2867b2383940ca84e722690077e6  figures/figure3_scan_graph.pdf
+< ea820ac3fe16e5f48490c757edea89e0cb5515cf55a11a8cf031ab1a1a830254  figures/figure3_scan_graph.png
+< 86928e23086f8b93235c61f792f8c00eaeed1735ee70b1e0272c66dcadf2238a  figures/figure3_scan_graph.svg
+< dd1afa0d226e4887c575e66ecff8dc2ec2b36cd0bb18d2d913547c03cf8707dd  figures/figure4_82_83.pdf
+< 165c282b0f1a9bf711e7da50b3ef0dc1eea3a0cacc4fedb42700118897d86cc1  figures/figure4_82_83.png
+< e90ee4432511325b97f8ab6f71cfa8f1140c3790a668bea3e6de2ccc897602e0  figures/figure4_82_83.svg
+< 8be850736735a3dc74be544ec6b9a30bc9806dd1a096c2f07238933a4a304482  figures/figure5_q3_per_step.pdf
+< 3c61fbbfaf3bc79ae32ef90e8aee4b0a8d40dc522d71d0b8a52888650dc65220  figures/figure5_q3_per_step.png
+< 0596d98af002e234e1fcc26f4833b79b2d616fe6c43aec06e1a0d9918a861609  figures/figure5_q3_per_step.svg
+< 9a56cecac333552d8b87c51f5b142a7be4877d7b3820d704c290cf374d9d1bb9  figures/figure6_q3_two_explanations.pdf
+< 08699a8494aa56de90188253843e9676fa7e821a1bb826b61ca63e746ba0ab5c  figures/figure6_q3_two_explanations.png
+< 09fb15556261551744b24cc5ae1aaafee44ed77ba9cdd15e12d0858d0f6ab275  figures/figure6_q3_two_explanations.svg
+< d2bcc385d5ca785594c381c284a1bfd9a7d16a943525347c0da8cf48e98b1581  figures/figure7_arrow_phase.pdf
+< f839f60ef00ddf9e4214feebe4f8422aafae66563ef9f285b174020169ef9e12  figures/figure7_arrow_phase.png
+< ec344a7c1e59575f2dbe07cf696844afbde3f849751abc89c68a4c501555dcbc  figures/figure7_arrow_phase.svg
+< bbb1e6c5dac94287b0229a51f7972f5d01c80a2740f206c1f7759a3eac98dab3  figures/figure8_size.pdf
+< 81b374623d8dcc6ef79862042cb8f5c397ab8124da13a5056e0e090891fca94b  figures/figure8_size.png
+< 67f8ee9b63dd2b672c5e6bcf4ab260519d333946ffcd5f9cf354da459398c80d  figures/figure8_size.svg
+< 8ac64b6e81415c35e5682aabca8a5ccb18525b5ca87f62d2036044eaf00e026e  figures/figure9_twirl_test.pdf
+< acd731d8f926a052fea2906d2a47ec8373f986fec0e95c4da3c4d1ee2737e7c8  figures/figure9_twirl_test.png
+< 4219a7977543c9a034febddc7ddafc235967faaefd8c88fb86c145bb4ea5b919  figures/figure9_twirl_test.svg
+---
+> 179b3af334112ab8ddbb3335f23efca20691f10054518f454d53e18669e9c6c6  figures/figure10_avoid_pays.pdf
+> a104ecd410ab4dd512d575e62c2354dd8bab8dcfe144c8a4d17795bffd8f3823  figures/figure10_avoid_pays.png
+> 415258e872dae37c2585135022a717f270ed331e1c831c5ff8c86d7168a76e31  figures/figure10_avoid_pays.svg
+> 35d94e02d4ec9a35055cad04d7446018323adb565e6975ac2e43ab718f97720b  figures/figure1_split_edges.pdf
+> a025a8452a20397ddfa68ef0b9f93d16c2c1777a920d7271736145ce79052c9e  figures/figure1_split_edges.png
+> ede3d2aecae368191ec45c7f6f06399a2c5e00f2728a3c5959fd412aecaa4a42  figures/figure1_split_edges.svg
+> 7e7ac2ccce0c7a3a837463a124f88425b74f48d4ef3e4f0278420e33e194e709  figures/figure2_scan_sorted.pdf
+> 2d8f826767c2410df23c7d073b3827c1a0a7dd5029501e4db8d820c9b88a7571  figures/figure2_scan_sorted.png
+> b3e3bf13b1bdc6b95df8fc0026cf8a0ee9fd8b72ead293344ed97402bb8aecc3  figures/figure2_scan_sorted.svg
+> 4f988d7bca21f2554ef4159e86aabeac439e0c22d590d74c3356ee99a5c83458  figures/figure3_scan_graph.pdf
+> da2efe8938f76fefea086a27b5a3d73f25b6a4ad461f06717b9330b280f79899  figures/figure3_scan_graph.png
+> ff90992e0f15d2928474f98b806038fa2f41acc285823c0f5bb92fb38840f7f5  figures/figure3_scan_graph.svg
+> cdcce2a3df351f3036b663d41d57ce288e3a88b34f7cd990d2693d30b79bde79  figures/figure4_82_83.pdf
+> 49544769994c6416154570e52c05b6b58fe7e7c8902af6ea79fbea5878fcf781  figures/figure4_82_83.png
+> ef4ddc186ee8d1b5afdaf7109dfaf1bb60f6c3039a269102fc2bff95c33ef67a  figures/figure4_82_83.svg
+> 5e50f0ad047d829493bb85a1a4e0e9087ef7e40a3dd5c938502aa1e1071b044f  figures/figure5_q3_per_step.pdf
+> d7c77f0b9a9d5eaa10d48755173d35db009384f19ac501e693c7c7ce288d8f2d  figures/figure5_q3_per_step.png
+> 799d9d3654cf463eb1c0ba963847f90b7beee2b5913ad234ca18c837c7719e04  figures/figure5_q3_per_step.svg
+> 2fb41e8c206ebea8acb419516edbad66ed5cf9a019e55558e7de614b500a3c26  figures/figure6_q3_two_explanations.pdf
+> f12de5a63de39550d79eb32c4658cd0ae702e9fd57aabfa59588f648ba09bb82  figures/figure6_q3_two_explanations.png
+> 4ecba0f3fd2fb402cfc3ffca12078401c8a7963c0ae1040cae2c166f8b89aeaa  figures/figure6_q3_two_explanations.svg
+> 7723b7c527d1441566598a50a3faf52d456a159cb383015964c37d972354fca9  figures/figure7_arrow_phase.pdf
+> e39c80b1b7ac8988e6af0997dc26719c253ddbb6ab1727380d62ab76cf5f9059  figures/figure7_arrow_phase.png
+> 317c99720c6b3b48bda36216c0cf243ff2119733f2160a5e23794b6dad016507  figures/figure7_arrow_phase.svg
+> 7ffff0e75238ccb554d2e09a2aabbbc55c04e38e43074352919d84d3c9c8e80c  figures/figure8_size.pdf
+> c1fe548b253d94391952a652cc193ba2810b778c78b74be0014c6bd7cf0b68b1  figures/figure8_size.png
+> 3588b6f4195beb6ef1fbe0244d126729e2c96464420b2a9f8588600576353e85  figures/figure8_size.svg
+> 95cd854bce26cefd46b60df904fe8c94fc63d876952992ba324755852e0a4ef6  figures/figure9_twirl_test.pdf
+> 3d7b19a06ccbfae295e340aac095d633c6b09ee83cccec3c20ac3a1b8f9d4cc0  figures/figure9_twirl_test.png
+> 391596f18b92340ffc905ad711a0c552bcad1b040b01f6221f701e8732eaaf41  figures/figure9_twirl_test.svg
+ M notes/paper13/figures/figure10_avoid_pays.pdf
+ M notes/paper13/figures/figure10_avoid_pays.png
+ M notes/paper13/figures/figure10_avoid_pays.svg
+ M notes/paper13/figures/figure1_split_edges.pdf
+ M notes/paper13/figures/figure1_split_edges.png
+ M notes/paper13/figures/figure1_split_edges.svg
+ M notes/paper13/figures/figure2_scan_sorted.pdf
+ M notes/paper13/figures/figure2_scan_sorted.png
+ M notes/paper13/figures/figure2_scan_sorted.svg
+ M notes/paper13/figures/figure3_scan_graph.pdf
+ M notes/paper13/figures/figure3_scan_graph.png
+ M notes/paper13/figures/figure3_scan_graph.svg
+ M notes/paper13/figures/figure4_82_83.pdf
+ M notes/paper13/figures/figure4_82_83.png
+ M notes/paper13/figures/figure4_82_83.svg
+ M notes/paper13/figures/figure5_q3_per_step.pdf
+ M notes/paper13/figures/figure5_q3_per_step.png
+ M notes/paper13/figures/figure5_q3_per_step.svg
+ M notes/paper13/figures/figure6_q3_two_explanations.pdf
+ M notes/paper13/figures/figure6_q3_two_explanations.png
+ M notes/paper13/figures/figure6_q3_two_explanations.svg
+ M notes/paper13/figures/figure7_arrow_phase.pdf
+ M notes/paper13/figures/figure7_arrow_phase.png
+ M notes/paper13/figures/figure7_arrow_phase.svg
+ M notes/paper13/figures/figure8_size.pdf
+ M notes/paper13/figures/figure8_size.png
+ M notes/paper13/figures/figure8_size.svg
+ M notes/paper13/figures/figure9_twirl_test.pdf
+ M notes/paper13/figures/figure9_twirl_test.png
+ M notes/paper13/figures/figure9_twirl_test.svg

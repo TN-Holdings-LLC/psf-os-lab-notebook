@@ -1,0 +1,8 @@
+pages 12
+page 5 non-ascii: ['ϕ', '•', '∆']
+page 7 non-ascii: ['ϕ']
+page 8 non-ascii: ['∆']
+fonts: [('AKKLYJ+LMRoman8-Regular', 'pfa'), ('BIFNMB+LMMathSymbols6-Regular', 'pfa'), ('BIVYOF+Inter-Regular', 'n/a'), ('BJXKZG+Inter-Regular', 'n/a'), ('BNFGIO+LMMono9-Regular', 'pfa'), ('BQXACV+Inter-Regular', 'n/a'), ('BSOKWQ+Inter-Regular', 'n/a'), ('CJMHJZ+Inter-Regular', 'n/a'), ('CTMGIA+LMRoman10-Regular', 'pfa'), ('CZGDVD+Inter-Regular', 'n/a'), ('DXTXFK+LMMathSymbols7-Regular', 'pfa'), ('DZCADQ+Inter-Regular', 'n/a'), ('EDUWFR+Inter-Regular', 'n/a'), ('EIAEZO+Inter-Regular', 'n/a'), ('EKMHRO+Inter-Regular', 'n/a'), ('EPMVRA+LMMathSymbols8-Regular', 'pfa'), ('EVNEFR+LMRoman17-Regular', 'pfa'), ('FDGMTU+Inter-Regular', 'n/a'), ('FDRWBM+Inter-Regular', 'n/a'), ('GMGCRY+Inter-Regular', 'n/a'), ('GWDNSQ+Inter-Regular', 'n/a'), ('GZYABE+LMMathItalic9-Regular', 'pfa'), ('HBPVWQ+Inter-Regular', 'n/a'), ('JBHJSZ+LMMathItalic6-Regular', 'pfa'), ('JGLIJR+LMRoman9-Regular', 'pfa'), ('JGTCVT+LMRoman6-Regular', 'pfa'), ('JWHNTN+LMMathItalic7-Regular', 'pfa'), ('LZPWMZ+LMMathSymbols9-Regular', 'pfa'), ('MAWNUB+LMMathItalic8-Regular', 'pfa'), ('OQNOGO+LMMono10-Regular', 'pfa'), ('PDBEZR+LMRoman12-Regular', 'pfa'), ('QURDMW+LMMathSymbols10-Regular', 'pfa'), ('TQNGLF+LMMathItalic10-Regular', 'pfa'), ('UEBKCB+LMRoman12-Bold', 'pfa'), ('UPNVRV+Inter-Regular', 'n/a'), ('WCAPHI+LMRoman9-Bold', 'pfa'), ('YZJRPE+LMRoman10-Bold', 'pfa')]
+non-ascii total 8
+687d9af00e74dcff9afbffe37148b61d98ab58763c3a95d19e8ba4b2bb2495f8  ../paper13.pdf
+687d9af00e74dcff9afbffe37148b61d98ab58763c3a95d19e8ba4b2bb2495f8  /home/psf/vs_rus/nb041/notes/paper13/paper13.pdf

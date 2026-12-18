@@ -1,0 +1,18 @@
+calibration 2026-12-14: low [25, 81, 83, 102, 113, 148]; list 61 edges {'a': 3, 'b': 43, 'c': 15, 'e': 16} e-only 10
+  chains same as the night's pays/runs: {'G0': True, 'G1': True, 'G2': True, 'W0': True, 'W1': True, 'W2': True}
+
+2026-12-18 readout job: 155 qubits judged; below 0.9: 43 (0.860), 83 (0.879), 90 (0.868), 102 (0.855), 113 (0.888), 148 (0.691)
+  43: P(0|0) 0.8792  P(1|1) 0.8598
+  83: P(0|0) 0.8922  P(1|1) 0.8788
+  90: P(0|0) 1.0000  P(1|1) 0.8680
+  102: P(0|0) 0.9483  P(1|1) 0.8545
+  113: P(0|0) 0.8878  P(1|1) 0.9002
+  148: P(0|0) 0.9343  P(1|1) 0.6913
+list (12-12 a, b, c + e): 59 edges; a 3, b 43, c 15, e 15 (e alone 8)
+G chains found by the declaration's search: 2 of 3
+  G0: 50-51-52-53-54-55-59-75-74-73-79-93
+  G1: 91-98-111-110-109-108-107-106-105-117-125-124
+beside, W chains (consecutive, >= 2 listed bonds by a, b, c): 3 of 3
+  W0: 40..51  listed bonds 6
+  W1: 144..155  listed bonds 6
+  W2: 3..14  listed bonds 5

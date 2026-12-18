@@ -1,0 +1,61 @@
+1. decimals in the text (abstract to section 8): 141; not found in numbers.md: none
+   sample traced to the records (text, own):
+   agree  twirl A share taken away: text 1.06, own 1.06
+   agree  twirl B share taken away: text 0.83, own 0.83
+   agree  arrow A s2 D (quoted beside the twirl): text -0.099, own -0.099
+   agree  arrow B s2 D (quoted beside the twirl): text -0.199, own -0.199
+   agree  avoid-pays D: text +0.0411, own +0.0411
+   agree  avoid-pays D (3 places, abstract): text +0.041, own +0.041
+   agree  edge scan ES-1 102-103 d: text +1.112, own +1.112
+2. upper-case runs in the text: 24
+   'B, 16': 3 prereg file(s) ['ohm_ruler_night_2026-11-24.md', 'ohm_ruler_night_DRAFT.md', 'split_101_104_2026-12-04.md']
+   'BACKWARD FIRST RETURNS MORE': 6 prereg file(s) ['arrow_night.md', 'arrow_night_2026-12-07.md', 'arrow_phase.md', 'arrow_phase_2026-12-11.md', 'twirl_arrow.md', 'twirl_arrow_2026-12-17.md']
+   'BELOW THE': 3 prereg file(s) ['echo_night.md', 'return_night.md', 'return_night_2026-12-07.md']
+   'D DOES NOT MOVE WITH THE PHASE, THE SIGN DOES NOT TURN': 2 prereg file(s) ['arrow_phase.md', 'arrow_phase_2026-12-11.md']
+   'D MOVES WITH THE PHASE': 2 prereg file(s) ['arrow_phase.md', 'arrow_phase_2026-12-11.md']
+   'D MOVES WITH THE PHASE, THE SIGN DOES NOT TURN': 0 prereg file(s) []
+   'FALLS WITH CZ': 4 prereg file(s) ['edge_scan.md', 'edge_scan_2026-12-07.md', 'split_101_104.md', 'split_101_104_2026-12-04.md']
+   'FALLS WITH CZ, 102-103': 0 prereg file(s) []
+   'G 0': 0 prereg file(s) []
+   'G KEEPS MORE': 7 prereg file(s) ['avoid_pays.md', 'avoid_pays_2026-12-14.md', 'avoid_pays_2026-12-18.md', 'avoid_pays_repeat.md', 'packing_night_2026-11-17.md', 'parallel_night_2026-11-18.md']
+   'MORE LOSS AT LARGER': 2 prereg file(s) ['size_night.md', 'size_night_2026-12-07.md']
+   'MOVES WITH THE WAIT': 2 prereg file(s) ['split_101_104.md', 'split_101_104_2026-12-04.md']
+   'NEGATIVE AT K': 13 prereg file(s) ['arrow_night_2026-12-07.md', 'arrow_phase.md', 'arrow_phase_2026-12-11.md', 'echo_night.md', 'edge_scan.md', 'edge_scan_2026-12-07.md']
+   'NO CHANGE': 6 prereg file(s) ['ohm_ruler_dd_night_2026-12-03.md', 'ohm_ruler_dd_night_2026-12-03b.md', 'split_101_104.md', 'split_101_104_2026-12-04.md', 'wait2x_t3.md', 'xtalk_note_DRAFT.md']
+   'NO CHANGE SEEN': 5 prereg file(s) ['ohm_ruler_dd_night_2026-12-03.md', 'ohm_ruler_dd_night_2026-12-03b.md', 'split_101_104.md', 'split_101_104_2026-12-04.md', 'wait2x_t3.md']
+   'PLAIN D NEGATIVE': 3 prereg file(s) ['twirl_arrow.md', 'twirl_arrow2.md', 'twirl_arrow_2026-12-17.md']
+   'RAISED BY DD': 4 prereg file(s) ['ohm_ruler_dd_night_2026-12-03.md', 'ohm_ruler_dd_night_2026-12-03b.md', 'split_101_104.md', 'split_101_104_2026-12-04.md']
+   'SAME BOTH WAYS': 2 prereg file(s) ['arrow_night.md', 'arrow_night_2026-12-07.md']
+   'SAME PER QUBIT': 2 prereg file(s) ['size_night.md', 'size_night_2026-12-07.md']
+   'TWIRL SHRINKS D TO NEAR 0': 3 prereg file(s) ['twirl_arrow.md', 'twirl_arrow2.md', 'twirl_arrow_2026-12-17.md']
+   'TWIRL SHRINKS D, NOT TO 0': 3 prereg file(s) ['twirl_arrow.md', 'twirl_arrow2.md', 'twirl_arrow_2026-12-17.md']
+   'U, U': 2 prereg file(s) ['twirl_arrow.md', 'twirl_arrow_2026-12-17.md']
+   'W 0': 6 prereg file(s) ['ohm_2026-11-12.md', 'ohm_DRAFT.md', 'ohm_ruler4_night_2026-11-26.md', 'ohm_ruler4_night_DRAFT.md', 'ohm_ruler5_night_2026-11-27.md', 'ohm_ruler5_night_DRAFT.md']
+   'WITH CZ': 4 prereg file(s) ['edge_scan.md', 'edge_scan_2026-12-07.md', 'split_101_104.md', 'split_101_104_2026-12-04.md']
+4. first mention order in draft.md: tables [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; figures [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+   tables in order 1..11: True; figures in order 1..10: True
+   tex floats (label, number, file number): 21; every file number equals its label number: True
+   tex float order: tables [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; figures [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+   first mention order in paper13.tex: tables [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; figures [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+   caption of table 10 does not start as tables.md's title: 'Part F, ibm_fez again' / 'Part F, ibm\\_fez again (2026-12-12). Mad'
+   tex table captions start with tables.md titles (up to the first bracket): False
+charged seconds (text / record metrics.usage.qpu_charge_time_seconds):
+   agree  18 / 18  edge-scan-2026-12-07/edges/job/raw_counts.json
+   agree  39 / 39  split-2026-12-04/split/job/raw_counts.json
+   agree  18 / 18  edge-scan-2026-12-07/edges/job/raw_counts.json
+   agree  15 / 15  arrow-night-2026-12-09/arrow/job/raw_counts.json
+   agree  24 / 24  arrow-phase-2026-12-11/phase/job/raw_counts.json
+   agree  21 / 21  return-night-2026-12-10/ret/job/raw_counts.json
+   agree  29 / 29  size-night-2026-12-11/size/job/raw_counts.json
+   agree  20 / 20  twirl-arrow-2026-12-17/twirl/job/raw_counts.json
+   agree  18 / 18  edge-repeat-K-2026-12-09/edges_kingston/job/raw_counts.json
+   agree  18 / 18  edge-repeat-F-2026-12-12/edges/job/raw_counts.json
+   agree  4 / 4  avoid-pays-2026-12-14/pre/job/raw_counts.json
+   agree  21 / 21  avoid-pays-2026-12-14/pays/job/raw_counts.json
+   records not quoted with a charge in the text (beside):
+   dd-night-2026-12-03b/dd/job/raw_counts.json: 94
+   twirl-arrow-2026-12-17/pre/job/raw_counts.json: 5
+names:
+   draft.md body: listed product words found: {'IBM': 2, 'Heron': 3}
+   paper13.tex: listed product words found: {'IBM': 4, 'Heron': 5, 'proton': 1}
+   capitalised words in the text (abstract to section 8), unique: ['Abstract', 'All', 'Delta', 'Does', 'Every', 'Harris', 'Heron', 'Ising', 'Liu', 'Martiel', 'Ohm', 'Part', 'Pauli', 'Per', 'Peters', 'Question', 'The', 'Trotter', 'Two', 'Zhang']

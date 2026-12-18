@@ -1,0 +1,19 @@
+CZ form of exp(-i +0.25 sum ZZ) equals the direct one up to a phase: True
+CZ form of exp(-i -0.25 sum ZZ) equals the direct one up to a phase: True
+each of the 16 Pauli pairs with its image gives +-CZ: True
+
+plain D (explicit CZ), s = 1, 2, 4:
+  relaxation only                  s1 D=+0.0000 s2 D=+0.0000 s4 D=+0.0000
+  Z turn only                      s1 D=+0.0000 s2 D=+0.0000 s4 D=-0.0000
+  relaxation + Z turn              s1 D=+0.0000 s2 D=+0.0023 s4 D=+0.0305
+  relaxation + Z turn, other sign  s1 D=-0.0000 s2 D=-0.0023 s4 D=-0.0305
+
+twirled D over 200 random twirls (the same pairs in F and B, as the night did):
+  relaxation + Z turn              s1: mean +0.0000 (SE 0.0e+00), plain +0.0000, largest |twirl - plain| 0.0e+00
+  relaxation + Z turn              s2: mean +0.0023 (SE 0.0e+00), plain +0.0023, largest |twirl - plain| 0.0e+00
+  relaxation + Z turn              s4: mean +0.0305 (SE 0.0e+00), plain +0.0305, largest |twirl - plain| 0.0e+00
+  relaxation + Z turn, other sign  s1: mean -0.0000 (SE 0.0e+00), plain -0.0000, largest |twirl - plain| 0.0e+00
+  relaxation + Z turn, other sign  s2: mean -0.0023 (SE 0.0e+00), plain -0.0023, largest |twirl - plain| 0.0e+00
+  relaxation + Z turn, other sign  s4: mean -0.0305 (SE 0.0e+00), plain -0.0305, largest |twirl - plain| 0.0e+00
+  check, image left out, one draw, relaxation + Z turn, s2: D=+0.00049
+  check, image left out, one draw, relaxation + Z turn, other sign, s2: D=-0.00003

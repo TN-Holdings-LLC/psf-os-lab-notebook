@@ -1,0 +1,119 @@
+{
+ "max_abs_diff": {
+  "exact Z vs answers.json": 1.2212453270876722e-15,
+  "exact M vs answers.json": 2.220446049250313e-15,
+  "WQ-1 d": 0.0,
+  "WQ-1 SE": 3.469446951953614e-18,
+  "WQ-1 exact d": 1.9984014443252818e-15,
+  "device M": 0.0,
+  "device SE": 3.469446951953614e-18,
+  "exact M vs score.json": 2.220446049250313e-15,
+  "READS mse": 2.0469737016526324e-16,
+  "READS exact mean square": 1.4432899320127035e-15,
+  "score_exact d": 0.0,
+  "score_exact SE": 3.469446951953614e-18,
+  "readout P(0|0)": 0.0,
+  "readout P(1|1)": 0.0,
+  "beside_readout.txt (3 decimals)": 0.0
+ },
+ "words": [
+  {
+   "item": "t1",
+   "mine": "NO DIFFERENCE SEEN",
+   "record": "NO DIFFERENCE SEEN",
+   "same": true
+  },
+  {
+   "item": "wall_xx_t1 READS",
+   "mine": "READS",
+   "record": "READS",
+   "same": true
+  },
+  {
+   "item": "wall_xxz_t1 READS",
+   "mine": "READS",
+   "record": "READS",
+   "same": true
+  },
+  {
+   "item": "t2",
+   "mine": "CHAINS DIFFER (+)",
+   "record": "CHAINS DIFFER (+)",
+   "same": true
+  },
+  {
+   "item": "wall_xx_t2 READS",
+   "mine": "READS",
+   "record": "READS",
+   "same": true
+  },
+  {
+   "item": "wall_xxz_t2 READS",
+   "mine": "READS",
+   "record": "READS",
+   "same": true
+  },
+  {
+   "item": "t3",
+   "mine": "CHAINS DIFFER (+)",
+   "record": "CHAINS DIFFER (+)",
+   "same": true
+  },
+  {
+   "item": "wall_xx_t3 READS",
+   "mine": "READS",
+   "record": "READS",
+   "same": true
+  },
+  {
+   "item": "wall_xxz_t3 READS",
+   "mine": "READS",
+   "record": "READS",
+   "same": true
+  },
+  {
+   "item": "score_exact t1",
+   "mine": "NO DIFFERENCE SEEN",
+   "record": "NO DIFFERENCE SEEN",
+   "same": true
+  },
+  {
+   "item": "score_exact t2",
+   "mine": "CHAINS DIFFER",
+   "record": "CHAINS DIFFER",
+   "same": true
+  },
+  {
+   "item": "score_exact t3",
+   "mine": "CHAINS DIFFER",
+   "record": "CHAINS DIFFER",
+   "same": true
+  }
+ ],
+ "below_0_9": {
+  "mine": [
+   23,
+   43,
+   83,
+   90,
+   102,
+   113,
+   141,
+   148
+  ],
+  "record": [
+   23,
+   43,
+   83,
+   90,
+   102,
+   113,
+   141,
+   148
+  ],
+  "same": true
+ },
+ "answers_sha256": "4b3bdf1de4232f50c73dd1f3fd6e438af5c7d471e181a63e81a12b7b3124b482",
+ "answers_sha256_expected_prefix": "4b3bdf1d",
+ "sha_ok": true
+}

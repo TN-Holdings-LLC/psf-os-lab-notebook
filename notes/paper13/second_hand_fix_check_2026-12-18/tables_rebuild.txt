@@ -1,0 +1,26 @@
+Table 1: 7 rows; differ 0; exact half rounded the Python way 0
+Table 2: 12 rows; differ 0; exact half rounded the Python way 0
+Table 3: 7 rows; differ 0; exact half rounded the Python way 0
+Table 4: 6 rows; differ 0; exact half rounded the Python way 0
+Table 5: 10 rows; differ 0; exact half rounded the Python way 0
+Table 6: 18 rows; differ 0; exact half rounded the Python way 0
+Table 7: 10 rows; differ 0; exact half rounded the Python way 0
+Table 8: 4 rows; differ 0; exact half rounded the Python way 0
+Table 9: 7 rows; differ 0; exact half rounded the Python way 0
+Table 10: 6 rows; differ 0; exact half rounded the Python way 0
+Table 11: 6 rows; differ 0; exact half rounded the Python way 0
+Table 11 note line equals own: True
+
+tab1.tex decimals same as tables.md table 1: True (14 / 14)
+tab2.tex decimals same as tables.md table 2: True (24 / 24)
+tab3.tex decimals same as tables.md table 3: True (8 / 8)
+tab4.tex decimals same as tables.md table 4: True (24 / 24)
+tab5.tex decimals same as tables.md table 5: True (39 / 39)
+tab6.tex decimals same as tables.md table 6: True (81 / 81)
+tab7.tex decimals same as tables.md table 7: True (36 / 36)
+tab8.tex decimals same as tables.md table 8: True (20 / 20)
+tab9.tex decimals same as tables.md table 9: False (10 / 8)
+   md only ['0.181']  tex only []
+tab10.tex decimals same as tables.md table 10: True (8 / 8)
+tab11.tex decimals same as tables.md table 11: False (23 / 18)
+   md only ['0.0012', '0.0411', '0.081', '0.8732', '0.9143']  tex only []

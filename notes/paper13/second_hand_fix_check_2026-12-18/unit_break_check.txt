@@ -1,0 +1,12 @@
+../paper13.pdf number | line end | s: [(1, 'job of 15 circuits, charged 18', 's, found it again am')]
+   page 3 ['Figure 2:']
+   page 6 ['Figure 5:', 'Figure 6:']
+   page 7 ['Figure 7:']
+   page 10 ['Figure 9:']
+   page 12 ['References']
+../paper13_v2.pdf number | line end | s: none
+   page 3 ['Figure 2:']
+   page 6 ['Figure 5:', 'Figure 6:']
+   page 7 ['Figure 7:']
+   page 9 ['Figure 9:']
+   page 11 ['References']

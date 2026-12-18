@@ -1,0 +1,6 @@
+qubit markers in the SVG: 156; device num_qubits: 156
+line segments drawn: 176; distinct marker pairs: 176; largest end-to-marker distance: 0.000 pt
+couplers in the device record (undirected): 176
+drawn graph isomorphic to the coupler graph: True
+drawn in colour (scored): 173; dotted grey: 3; scored edges in score.json: 173
+scored edges that are couplers: 173 of 173

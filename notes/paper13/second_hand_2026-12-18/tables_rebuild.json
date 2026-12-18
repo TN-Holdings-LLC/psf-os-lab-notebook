@@ -1,0 +1,90 @@
+{
+ "1": {
+  "rows": 7,
+  "differ": [],
+  "exact_half_python_rounding": []
+ },
+ "2": {
+  "rows": 12,
+  "differ": [],
+  "exact_half_python_rounding": [
+   "SQ-A q101: paper '+0.170 (0.013)', rule '+0.171 (0.013)'",
+   "SQ-A' q101: paper '+0.031 (0.013)', rule '+0.032 (0.013)'"
+  ]
+ },
+ "3": {
+  "rows": 7,
+  "differ": [],
+  "exact_half_python_rounding": []
+ },
+ "4": {
+  "rows": 6,
+  "differ": [],
+  "exact_half_python_rounding": [
+   "A, s = 2: paper '0.3922', rule '0.3923'",
+   "A, s = 4: paper '-0.084 (0.010)', rule '-0.085 (0.010)'",
+   "B, s = 4: paper '0.1062', rule '0.1063'",
+   "B, s = 4: paper '0.2542', rule '0.2543'"
+  ]
+ },
+ "5": {
+  "rows": 10,
+  "differ": [],
+  "exact_half_python_rounding": []
+ },
+ "6": {
+  "rows": 18,
+  "differ": [],
+  "exact_half_python_rounding": [
+   "0101...: paper '0.776 (0.007)', rule '0.777 (0.007)'",
+   "0101...: paper '0.021 (0.002)', rule '0.022 (0.002)'",
+   "1010...: paper '0.035 (0.003)', rule '0.036 (0.003)'",
+   "00...0: paper '0.117 (0.005)', rule '0.118 (0.005)'",
+   "00...0: paper '0.036 (0.003)', rule '0.037 (0.003)'"
+  ]
+ },
+ "7": {
+  "rows": 10,
+  "differ": [],
+  "exact_half_python_rounding": [
+   "B: paper '0.9607 (0.0022)', rule '0.9608 (0.0022)'"
+  ]
+ },
+ "8": {
+  "rows": 4,
+  "differ": [],
+  "exact_half_python_rounding": [
+   "B: paper '0.3427', rule '0.3428'",
+   "B: paper '-0.0347 (0.0123)', rule '-0.0348 (0.0123)'"
+  ]
+ },
+ "9": {
+  "rows": 7,
+  "differ": [],
+  "exact_half_python_rounding": []
+ },
+ "10": {
+  "rows": 6,
+  "differ": [],
+  "exact_half_python_rounding": [
+   "ER-1 (27-28, 63-64, 102-103 in the new top quarter): paper 'HOLDS: 63-64 d +1.177, 102-103 d +1.105, 27-28 d +0.775', rule 'HOLDS: 63-64 d +1.177, 102-103 d +1.105, 27-28 d +0.776'"
+  ]
+ },
+ "11": {
+  "rows": 6,
+  "differ": [],
+  "exact_half_python_rounding": []
+ },
+ "11_note_equal": true,
+ "tex1_same_numbers": true,
+ "tex2_same_numbers": true,
+ "tex3_same_numbers": true,
+ "tex4_same_numbers": true,
+ "tex5_same_numbers": true,
+ "tex6_same_numbers": true,
+ "tex7_same_numbers": true,
+ "tex8_same_numbers": true,
+ "tex9_same_numbers": false,
+ "tex10_same_numbers": true,
+ "tex11_same_numbers": false
+}

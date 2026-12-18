@@ -1,0 +1,41 @@
+Table 1: 7 rows; differ 0; exact half rounded the Python way 0
+Table 2: 12 rows; differ 0; exact half rounded the Python way 2
+   half  SQ-A q101: paper '+0.170 (0.013)', rule '+0.171 (0.013)'
+   half  SQ-A' q101: paper '+0.031 (0.013)', rule '+0.032 (0.013)'
+Table 3: 7 rows; differ 0; exact half rounded the Python way 0
+Table 4: 6 rows; differ 0; exact half rounded the Python way 4
+   half  A, s = 2: paper '0.3922', rule '0.3923'
+   half  A, s = 4: paper '-0.084 (0.010)', rule '-0.085 (0.010)'
+   half  B, s = 4: paper '0.1062', rule '0.1063'
+   half  B, s = 4: paper '0.2542', rule '0.2543'
+Table 5: 10 rows; differ 0; exact half rounded the Python way 0
+Table 6: 18 rows; differ 0; exact half rounded the Python way 5
+   half  0101...: paper '0.776 (0.007)', rule '0.777 (0.007)'
+   half  0101...: paper '0.021 (0.002)', rule '0.022 (0.002)'
+   half  1010...: paper '0.035 (0.003)', rule '0.036 (0.003)'
+   half  00...0: paper '0.117 (0.005)', rule '0.118 (0.005)'
+   half  00...0: paper '0.036 (0.003)', rule '0.037 (0.003)'
+Table 7: 10 rows; differ 0; exact half rounded the Python way 1
+   half  B: paper '0.9607 (0.0022)', rule '0.9608 (0.0022)'
+Table 8: 4 rows; differ 0; exact half rounded the Python way 2
+   half  B: paper '0.3427', rule '0.3428'
+   half  B: paper '-0.0347 (0.0123)', rule '-0.0348 (0.0123)'
+Table 9: 7 rows; differ 0; exact half rounded the Python way 0
+Table 10: 6 rows; differ 0; exact half rounded the Python way 1
+   half  ER-1 (27-28, 63-64, 102-103 in the new top quarter): paper 'HOLDS: 63-64 d +1.177, 102-103 d +1.105, 27-28 d +0.775', rule 'HOLDS: 63-64 d +1.177, 102-103 d +1.105, 27-28 d +0.776'
+Table 11: 6 rows; differ 0; exact half rounded the Python way 0
+Table 11 note line equals own: True
+
+tab1.tex decimals same as tables.md table 1: True (14 / 14)
+tab2.tex decimals same as tables.md table 2: True (24 / 24)
+tab3.tex decimals same as tables.md table 3: True (8 / 8)
+tab4.tex decimals same as tables.md table 4: True (24 / 24)
+tab5.tex decimals same as tables.md table 5: True (39 / 39)
+tab6.tex decimals same as tables.md table 6: True (81 / 81)
+tab7.tex decimals same as tables.md table 7: True (36 / 36)
+tab8.tex decimals same as tables.md table 8: True (20 / 20)
+tab9.tex decimals same as tables.md table 9: False (10 / 8)
+   md only ['0.181']  tex only []
+tab10.tex decimals same as tables.md table 10: True (8 / 8)
+tab11.tex decimals same as tables.md table 11: False (23 / 18)
+   md only ['0.0012', '0.0411', '0.081', '0.8732', '0.9143']  tex only []

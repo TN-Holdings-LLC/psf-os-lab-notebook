@@ -19,6 +19,8 @@ NIGHT_MACHINE=home; OpenBLAS kernel Haswell. Log: `run_log.txt`.
   the readout folder's name inside it); the main build rerun from the record stops with the same line. `reproduce.py`
   entries `avoid-pays-2026-12-18-pre` and `avoid-pays-2026-12-18-list`: SAME. The `.qpy` files under `pre/runs/` are
   stored gzipped (`gzip -n`).
+- Second hand (home VS, 2026-12-18; `results/wall-night-2026-12-18/second_hand/avoid/`): the readout qubits, the
+  list of 59 edges and the stop (2 of the 3 G chains found) the same, computed with its own code.
 
 ## Beside, not declared
 

@@ -1,0 +1,36 @@
+largest difference, mine vs record:
+  readout P(0|0)                     0.00e+00
+  readout P(1|1)                     0.00e+00
+words:
+rule e low: mine [43, 83, 90, 102, 113, 148] record [43, 83, 90, 102, 113, 148] same
+list: mine 59 {'a': 3, 'b': 43, 'c': 15, 'e': 15} / record 59 {'a': 3, 'b': 43, 'c': 15, 'edges': 59, 'scored': 173, 'e': 15, 'e_only': 8} same edges and reasons
+--- record build.txt:
+    STOP: only 2 G chains of 12 avoid the listed edges
+--- record list_e.txt:
+    avoid_edges_e: 59 edges avoided ((a) 3, (b) 43, (c) 15, (e) 15, of them 8 by (e) alone); readout below 0.9: qubits [43, 83, 90, 102, 113, 148] (of 155 judged)
+--- record score_pre.txt:
+    readout_pre score: 155 qubits; the smaller share P(0 | |0>), P(1 | |1>) per qubit: lowest 0.691, median 0.986, highest 0.996
+      below 0.9: [43, 83, 90, 102, 113, 148]
+      qubit 43: P(0 | |0>) 0.879 (0.005), P(1 | |1>) 0.860 (0.005)
+      qubit 83: P(0 | |0>) 0.892 (0.005), P(1 | |1>) 0.879 (0.005)
+      qubit 90: P(0 | |0>) 1.000 (0.000), P(1 | |1>) 0.868 (0.005)
+      qubit 102: P(0 | |0>) 0.948 (0.004), P(1 | |1>) 0.855 (0.006)
+      qubit 113: P(0 | |0>) 0.888 (0.005), P(1 | |1>) 0.900 (0.005)
+      qubit 148: P(0 | |0>) 0.934 (0.004), P(1 | |1>) 0.691 (0.007)
+--- record pre/score.txt:
+    readout_pre score: 155 qubits; the smaller share P(0 | |0>), P(1 | |1>) per qubit: lowest 0.691, median 0.986, highest 0.996
+      below 0.9: [43, 83, 90, 102, 113, 148]
+      qubit 43: P(0 | |0>) 0.879 (0.005), P(1 | |1>) 0.860 (0.005)
+      qubit 83: P(0 | |0>) 0.892 (0.005), P(1 | |1>) 0.879 (0.005)
+      qubit 90: P(0 | |0>) 1.000 (0.000), P(1 | |1>) 0.868 (0.005)
+      qubit 102: P(0 | |0>) 0.948 (0.004), P(1 | |1>) 0.855 (0.006)
+      qubit 113: P(0 | |0>) 0.888 (0.005), P(1 | |1>) 0.900 (0.005)
+      qubit 148: P(0 | |0>) 0.934 (0.004), P(1 | |1>) 0.691 (0.007)
+--- record build_pre.txt:
+    readout_pre build: 155 working qubits of 156 (failed [72]); 2 circuits x 4000 shots; formula 4.8 s, with the delays' term 4.8 s; psf-os model 5.2 s
+    readout_pre check 2 of 2 PASS
+    readout_pre check ALL PASS
+--- record check_pre.txt:
+    readout_pre check 2 of 2 PASS
+    readout_pre check ALL PASS
+mine: G chains found 2 of 3; W chains 3 of 3
