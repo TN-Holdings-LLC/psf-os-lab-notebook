@@ -202,7 +202,7 @@ def main():
 
 \title{""" + TITLE + r"""}
 \author{TN Holdings\\ \small contact: \texttt{love.os.architect@proton.me}}
-\date{Version 1 (draft), December 2026}
+\date{Version 1, December 2026}
 
 \begin{document}
 \maketitle

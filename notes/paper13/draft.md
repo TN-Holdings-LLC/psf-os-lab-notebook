@@ -168,6 +168,11 @@ is G 0.980, W 0.988). Qubits 149 and 150 (W1) and 49 (W0) carry about a third of
 1.00 (0.979, 1.000, 0.990). 49 and 149 were below 0.5 at k = 0 on both earlier scans; W2, holding no low qubit, reads
 0.905, near G0's 0.907.
 
+**The same declaration again (ibm_fez, 2026-12-18).** The readout job (charged 5 s) marked six qubits again, 43, 83,
+90, 102, 113 and 148, and the list became 59 edges; only 2 of the 3 G chains the declaration asks for avoided it, so
+the main build stopped and nothing more was sent. No word of AV-1 is given for that night. Whether the rule can be met
+depends on which qubits the night's readout marks, not only on how many.
+
 ## 8. Limits
 
 One device for most nights, one night each. d mixes an edge's two ends (82-83), and the scan reads an edge's own CZ on

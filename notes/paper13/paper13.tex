@@ -23,7 +23,7 @@
 
 \title{Where the Loss Sits: A User-Side Diagnosis\\ on IBM Heron Without the Calibration Map}
 \author{TN Holdings\\ \small contact: \texttt{love.os.architect@proton.me}}
-\date{Version 1 (draft), December 2026}
+\date{Version 1, December 2026}
 
 \begin{document}
 \maketitle
@@ -184,6 +184,8 @@ For users of mirror circuits. The two orders took the same CZ count, gate counts
 \includegraphics[width=0.62\textwidth]{figures/figure10_avoid_pays.pdf}
 \caption{Does avoiding pay: m per chain (2 SE); G avoids the list, W runs through it. From \texttt{results/avoid-pays-2026-12-14/pays/score.json}.}\label{fig:10}
 \end{figure}
+
+\textbf{The same declaration again (ibm\_fez, 2026-12-18).} The readout job (charged 5~s) marked six qubits again, 43, 83, 90, 102, 113 and 148, and the list became 59 edges; only 2 of the 3 G chains the declaration asks for avoided it, so the main build stopped and nothing more was sent. No word of AV-1 is given for that night. Whether the rule can be met depends on which qubits the night's readout marks, not only on how many.
 
 \section{Limits}\label{sec:8}
 
