@@ -26,3 +26,16 @@ The pass conditions below were written and committed before anything was changed
   on both. Run scripts for the two (in the form of the repeat scripts, with the Haswell export) run dry.
 - **H5 (beside).** The echo and demon run scripts of 2026-12-17 f get the same Haswell lines, so that every coming night
   builds with the same kernel; each runs dry.
+
+## Results (run after the conditions above were committed)
+
+| condition | result | file |
+|---|---|---|
+| H1 run scripts | `run_wall_repeat.sh` and `run_avoid_pays_repeat.sh` export `OPENBLAS_CORETYPE=Haswell` right after PYTHONPATH (before the first Python line), read the kernel numpy reports and stop if it is not Haswell ("could not be read" goes on and says so); `versions.txt` gets `openblas_coretype:` and `openblas_kernel:`. A copy exporting SkylakeX stops before anything is built. **PASS** | the scripts; `dry_run_scripts_2026-12-18c.txt` |
+| H2 dry runs | both stopped before sending at DECL 0838a12c, the kernel line "Haswell", the notebook put back; the dry wall build's answers sha256 **4b3bdf1de4232f50** (home's). **PASS** | `dry_run_scripts_2026-12-18c.txt` |
+| H3 `wall_repeat.md` | the answers paragraph: 4b3bdf1de4232f50 with the Haswell kernel, set by the run script; 754ec3432b96480f beside as the SkylakeX value. Rule 6: PASS 7, FAIL 0, SKIPPED 6 (avoid-pays repeat: PASS 7, FAIL 0, SKIPPED 7). **PASS** | the draft; `procedure_dry_2026-12-18c.txt` |
+| H4 deep wall, twirl 2 | `deep_wall.md`: DW-1 "at t = 4 and at t = 5, WQ-1 reads CHAINS DIFFER (+)" with its ground (0.86 and 0.84 of the exact d on 2026-12-17); answers with the Haswell kernel 18938eb3187e3646 (beside, SkylakeX 412e1fb34af16a57); 12 of 12 PASS. `twirl_arrow2.md`: K = 32 x 250 (28.4 s, 30.4 s with the margin), TW-3a and TW-3b as words (the tool prints them as words now), the K = 32 beside line kept; 384 of 384 PASS, identity = twirled in length on 128 of 128; the same gate hash as the SkylakeX build (6e18686a2a25ac59). No [OWNER] mark left in either. Rule 6 PASS 7, FAIL 0, SKIPPED 6 on both. New run scripts `run_deep_wall.sh`, `run_twirl_arrow2.sh` run dry. **PASS** | the drafts; `try_build_2026-12-18c.txt`; `dry_run_scripts_2026-12-18c.txt` |
+| H5 echo, demon | the same Haswell lines, and the machine line, in `notes/drafts_2026-12-17f/run_echo.sh` and `run_demon.sh`; both run dry. **PASS** | `dry_run_scripts_2026-12-18c.txt` |
+
+Correction to a line written today in `twirl_arrow2.md` before it was committed: with K = 32 only place A's first 16
+blocks repeat the K = 16 draws; place B's are new (the draws run place by place). The draft says so.

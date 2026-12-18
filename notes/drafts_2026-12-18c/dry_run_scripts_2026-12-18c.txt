@@ -1,0 +1,106 @@
+# run_wall_repeat.sh run dry (2026-12-18 c): DECL = 0838a12c, DRY_FETCH_IN = results/wall-night-2026-12-17/fetch_in; the shell had no OPENBLAS_CORETYPE set (the script sets it); paths shortened
+OpenBLAS kernel: Haswell (OPENBLAS_CORETYPE=Haswell)
+notebook at 0838a12c (declaration 0838a12c); psf-os 0.4.1; qiskit 2.6.2; device ibm_fez
+DRY RUN: the recorded fetch_in was copied (daily_fetch not run)
+queue: ibm_fez 2 pending (read 2026-12-17T11:05:36.132127+00:00); at most 3: run
+readout_pre build: 155 working qubits of 156 (failed [72]); 2 circuits x 4000 shots; formula 4.8 s, with the delays' term 4.8 s; psf-os model 5.2 s
+readout_pre check 2 of 2 PASS
+readout_pre check ALL PASS
+wall_night build: chain 84..95 (12 qubits), steps [1, 2, 3], J dt 0.7854, Delta 1.0; 6 circuits x 4000 shots; CZ {'wall_xx_t1': 44, 'wall_xxz_t1': 66, 'wall_xx_t2': 88, 'wall_xxz_t2': 132, 'wall_xx_t3': 132, 'wall_xxz_t3': 198}; formula 9.1 s, with the delays' term 9.1 s; psf-os model 9.7 s
+wall_night check 6 of 6 PASS
+wall_night check ALL PASS
+DRY RUN: stopped before sending. Both jobs built and checked in OUT_ROOT/wall_repeat_2026-12-18
+notebook back at work-2026-12-18c
+(the dry build's answers.json sha256: 4b3bdf1de4232f50c73dd1f3fd6e438af5c7d471e181a63e81a12b7b3124b482)
+
+# run_avoid_pays_repeat.sh run dry (2026-12-18 c): DECL = 0838a12c, DRY_FETCH_IN = results/wall-night-2026-12-17/fetch_in, DRY_PRE = results/avoid-pays-2026-12-14/pre; the shell had no OPENBLAS_CORETYPE set (the script sets it); paths shortened
+OpenBLAS kernel: Haswell (OPENBLAS_CORETYPE=Haswell)
+notebook at 0838a12c (declaration 0838a12c); psf-os 0.4.1; qiskit 2.6.2; device ibm_fez
+DRY RUN: the recorded fetch_in was copied (daily_fetch not run)
+queue: ibm_fez 2 pending (read 2026-12-17T11:05:36.132127+00:00); at most 3: run
+readout_pre build: 155 working qubits of 156 (failed [72]); 2 circuits x 4000 shots; formula 4.8 s, with the delays' term 4.8 s; psf-os model 5.2 s
+readout_pre check 2 of 2 PASS
+readout_pre check ALL PASS
+DRY RUN: reason e from the recorded readout job results/avoid-pays-2026-12-14/pre (stand-in, never a result)
+avoid_edges_e: 61 edges avoided ((a) 3, (b) 43, (c) 15, (e) 16, of them 10 by (e) alone); readout below 0.9: qubits [25, 81, 83, 102, 113, 148] (of 155 judged)
+avoid_pays build: G [50, 64, 97].., W [40, 144, 3].. (listed bonds per W chain [6, 6, 5]; low qubits per chain {'W0': [41, 49], 'W1': [148, 149, 154]}; readout-rule qubits per chain {'W1': [148]}); G by a,b,c,e, W by a,b,c; 18 circuits x 4000 shots; formula 22.0 s, with the delays' term 22.0 s; psf-os model 23.1 s
+avoid_pays model (from results/edge-repeat-F-2026-12-12/edges/score.json): m(G) [0.987, 0.987, 0.981], m(W) [0.911, 0.962, 0.839], D +0.081
+avoid_pays check 18 of 18 PASS
+avoid_pays check ALL PASS
+DRY RUN: stopped before sending. Both jobs built and checked in OUT_ROOT/avoid_pays_repeat_2026-12-18
+notebook back at work-2026-12-18c
+
+# run_deep_wall.sh run dry (2026-12-18 c): DECL = 0838a12c, DRY_FETCH_IN = results/wall-night-2026-12-17/fetch_in; the shell had no OPENBLAS_CORETYPE set (the script sets it); paths shortened
+OpenBLAS kernel: Haswell (OPENBLAS_CORETYPE=Haswell)
+notebook at 0838a12c (declaration 0838a12c); psf-os 0.4.1; qiskit 2.6.2; device ibm_fez
+DRY RUN: the recorded fetch_in was copied (daily_fetch not run)
+queue: ibm_fez 2 pending (read 2026-12-17T11:05:36.132127+00:00); at most 3: run
+readout_pre build: 155 working qubits of 156 (failed [72]); 2 circuits x 4000 shots; formula 4.8 s, with the delays' term 4.8 s; psf-os model 5.2 s
+readout_pre check 2 of 2 PASS
+readout_pre check ALL PASS
+wall_night build: chain 84..95 (12 qubits), steps [0, 1, 2, 3, 4, 5], J dt 0.7854, Delta 1.0; 12 circuits x 4000 shots; CZ {'wall_xx_t0': 0, 'wall_xxz_t0': 0, 'wall_xx_t1': 44, 'wall_xxz_t1': 66, 'wall_xx_t2': 88, 'wall_xxz_t2': 132, 'wall_xx_t3': 132, 'wall_xxz_t3': 198, 'wall_xx_t4': 176, 'wall_xxz_t4': 264, 'wall_xx_t5': 220, 'wall_xxz_t5': 330}; formula 15.5 s, with the delays' term 15.5 s; psf-os model 16.4 s
+wall_night check 12 of 12 PASS
+wall_night check ALL PASS
+DRY RUN: stopped before sending. Both jobs built and checked in OUT_ROOT/deep_wall_2026-12-18
+notebook back at work-2026-12-18c
+(the dry build's answers.json sha256: 18938eb3187e3646a1083b3ed5aad9d15b87ac178271a462fe79d0da53654d8c)
+
+# run_twirl_arrow2.sh run dry (2026-12-18 c): DECL = 0838a12c, DRY_FETCH_IN = results/wall-night-2026-12-17/fetch_in; the shell had no OPENBLAS_CORETYPE set (the script sets it); paths shortened
+OpenBLAS kernel: Haswell (OPENBLAS_CORETYPE=Haswell)
+notebook at 0838a12c (declaration 0838a12c); psf-os 0.4.1; qiskit 2.6.2; device ibm_fez
+DRY RUN: the recorded fetch_in was copied (daily_fetch not run)
+queue: ibm_fez 2 pending (read 2026-12-17T11:05:36.132127+00:00); at most 3: run
+readout_pre build: 155 working qubits of 156 (failed [72]); 2 circuits x 4000 shots; formula 4.8 s, with the delays' term 4.8 s; psf-os model 5.2 s
+readout_pre check 2 of 2 PASS
+readout_pre check ALL PASS
+twirl_arrow2 build: places A [50, 51, 52, 53, 54, 55, 59, 75, 74, 73, 79, 93] and B [155, 139, 135, 134, 133, 119, 113, 114, 115, 99, 95, 94] (12 qubits), steps [2], K 32, seed 20261217; arms plain, identity, twirled; 384 circuits x 250 shots; formula 28.4 s, with the delays' term 28.4 s; psf-os model 42.7 s
+lengths (dt): plain 1875 .. 1875, identity 1803 .. 1803, twirled 1803 .. 1803; identity = twirled in length on 128 of 128 circuits
+twirl_arrow2 check 384 of 384 PASS
+twirl_arrow2 check ALL PASS
+lengths (dt): plain 1875 .. 1875, identity 1803 .. 1803, twirled 1803 .. 1803; identity = twirled in length on 128 of 128 circuits
+DRY RUN: stopped before sending. Both jobs built and checked in OUT_ROOT/twirl_arrow2_2026-12-18
+notebook back at work-2026-12-18c
+
+# run_echo.sh run dry (2026-12-18 c): DECL = 0838a12c, DRY_FETCH_IN = results/wall-night-2026-12-17/fetch_in; the shell had no OPENBLAS_CORETYPE set (the script sets it); paths shortened
+OpenBLAS kernel: Haswell (OPENBLAS_CORETYPE=Haswell)
+notebook at 0838a12c (declaration 0838a12c); psf-os 0.4.1; qiskit 2.6.2; device ibm_fez
+DRY RUN: the recorded fetch_in was copied (daily_fetch not run)
+queue: ibm_fez 2 pending (read 2026-12-17T11:05:36.132127+00:00); at most 3: run
+readout_pre build: 155 working qubits of 156 (failed [72]); 2 circuits x 4000 shots; formula 4.8 s, with the delays' term 4.8 s; psf-os model 5.2 s
+readout_pre check 2 of 2 PASS
+readout_pre check ALL PASS
+echo_night build: chain 84..95 (12 qubits), depths [1, 3], 50 circuits x 2000 shots; formula 29.5 s, with the delays' term 29.5 s; psf-os model 31.8 s
+echo_night check 50 of 50 PASS
+echo_night check ALL PASS
+DRY RUN: stopped before sending. Both jobs built and checked in OUT_ROOT/echo_night_2026-12-18
+notebook back at work-2026-12-18c
+
+# run_demon.sh run dry (2026-12-18 c): DECL = 0838a12c, DRY_FETCH_IN = results/wall-night-2026-12-17/fetch_in; the shell had no OPENBLAS_CORETYPE set (the script sets it); paths shortened
+OpenBLAS kernel: Haswell (OPENBLAS_CORETYPE=Haswell)
+notebook at 0838a12c (declaration 0838a12c); psf-os 0.4.1; qiskit 2.6.2; device ibm_fez
+DRY RUN: the recorded fetch_in was copied (daily_fetch not run)
+queue: ibm_fez 2 pending (read 2026-12-17T11:05:36.132127+00:00); at most 3: run
+readout_pre build: 155 working qubits of 156 (failed [72]); 2 circuits x 4000 shots; formula 4.8 s, with the delays' term 4.8 s; psf-os model 5.2 s
+readout_pre check 2 of 2 PASS
+readout_pre check ALL PASS
+demon_night build: B, A, C = [1, 2, 3]; thetas [0.25, 0.5, 0.75, 1.0] pi, phi 1.0 pi; 8 circuits x 4000 shots; formula 11.2 s, with the delays' term 11.2 s; psf-os model 11.9 s
+bit order, noise-free demon_th1o2_ff (aer): P(C=0) 1.000 (exact 1.000), P(B=1) 0.498 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_ff (join_data): P(C=0) 1.000 (exact 1.000), P(B=1) 0.498 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_ff (join_data read backwards, must not read as exact): P(C=0) 0.502, P(B=1) 0.000: PASS
+bit order, noise-free demon_th1o2_rec (aer): P(C=0) 0.494 (exact 0.500), P(B=1) 0.506 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_rec (join_data): P(C=0) 0.494 (exact 0.500), P(B=1) 0.506 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_rec (join_data read backwards, not decisive on this arm): P(C=0) 0.494, P(B=1) 0.506: PASS
+demon_night check 8 of 8 PASS
+demon_night check ALL PASS
+bit order, noise-free demon_th1o2_ff (aer): P(C=0) 1.000 (exact 1.000), P(B=1) 0.498 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_ff (join_data): P(C=0) 1.000 (exact 1.000), P(B=1) 0.498 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_ff (join_data read backwards, must not read as exact): P(C=0) 0.502, P(B=1) 0.000: PASS
+bit order, noise-free demon_th1o2_rec (aer): P(C=0) 0.494 (exact 0.500), P(B=1) 0.506 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_rec (join_data): P(C=0) 0.494 (exact 0.500), P(B=1) 0.506 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_rec (join_data read backwards, not decisive on this arm): P(C=0) 0.494, P(B=1) 0.506: PASS
+DRY RUN: stopped before sending. Both jobs built and checked in OUT_ROOT/demon_night_2026-12-18
+notebook back at work-2026-12-18c
+
+# the stop: a copy of run_wall_repeat.sh exporting OPENBLAS_CORETYPE=SkylakeX in place of Haswell
+STOP: OpenBLAS reports the kernel SkylakeX, not Haswell: the bytes would differ from the other machine
+(exit 1; nothing was built, the notebook was not moved)
