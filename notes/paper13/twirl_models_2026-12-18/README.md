@@ -23,3 +23,18 @@ The conditions below were written and committed before the computation was run.
   mean, its SE, and the largest distance of one twirl's D from the plain D. The exact mean over all twirls is written
   too if it can be had (or why the random mean stands for it). Nothing in this folder is a pass or fail of the model;
   the numbers are set beside the device's and (ii)'s.
+
+## Results (after the conditions above were committed)
+
+- **M1 PASS.** With no Pauli, the explicit-CZ circuits give the model's D: relaxation alone and the turn alone 0;
+  with both +0.0023 (s = 2) and +0.0305 (s = 4), the opposite with the turn reversed (`model_i_twirl_2026-12-18.txt`).
+- **M2.** Over 200 random twirls every twirled D equals the plain D (largest distance 0 to the printed digits; the
+  SE 0): (i)'s twirled D is +0.0023 at s = 2 and +0.0305 at s = 4 (and the opposite with the turn reversed), the
+  same as its plain D. Why exactly: each Pauli pair sits next to its CZ with no error between them, so
+  p' CZ p = +-CZ and the twirled circuit is the plain one up to a global phase; (i)'s errors sit after the step, where
+  the twirl does not reach. So the exact mean over all twirls is the plain D. A check that the Paulis act: dropping
+  the image after the CZ moves D (from +0.0023 to +0.00006 for one draw at s = 2).
+- Beside, (ii) at s = 2 (12 qubits): plain -0.077465, twirled -0.002883 (turn 0.05); plain -0.112768, twirled
+  -0.009349 (turn 0.1).
+- Read as numbers only (computations, not measurements): under (i) the twirl leaves D where it was, and (i)'s D at
+  s = 2 is +0.0023 or -0.0023 for these sizes; under (ii) the twirl takes away about 0.96 (0.05) and 0.92 (0.1) of D.

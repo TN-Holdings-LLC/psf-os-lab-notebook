@@ -1,0 +1,16 @@
+# explanation (i), explicit CZ, 6 qubits, density matrix (a computation, not a measurement)
+M1: no Pauli (the model's D again):
+  relaxation only                  s1 D=+0.0000 s2 D=+0.0000 s4 D=+0.0000
+  Z turn only                      s1 D=+0.0000 s2 D=+0.0000 s4 D=-0.0000
+  relaxation + Z turn              s1 D=+0.0000 s2 D=+0.0023 s4 D=+0.0305
+  relaxation + Z turn, other sign  s1 D=-0.0000 s2 D=-0.0023 s4 D=-0.0305
+M2: twirled, 200 random twirls (a Pauli pair before every CZ, its image after):
+  relaxation + Z turn              s1 D=+0.0000 (SE 0.0e+00; largest |twirl - plain| 0.0e+00); s2 D=+0.0023 (SE 0.0e+00; largest |twirl - plain| 0.0e+00); s4 D=+0.0305 (SE 0.0e+00; largest |twirl - plain| 0.0e+00)
+  relaxation + Z turn, other sign  s1 D=-0.0000 (SE 0.0e+00; largest |twirl - plain| 0.0e+00); s2 D=-0.0023 (SE 0.0e+00; largest |twirl - plain| 0.0e+00); s4 D=-0.0305 (SE 0.0e+00; largest |twirl - plain| 0.0e+00)
+Exact mean over all twirls: every twirled circuit is the plain circuit up to a global phase, because each
+Pauli pair sits right before and after its CZ with no error between them (CZ (p x q) CZ = +-(p' x q')),
+and (i)'s errors sit after the step; so the exact mean is the plain D, which the largest |twirl - plain|
+above shows to rounding.
+Beside, explanation (ii) (notes/coherent_cz_2026-12-17/exact_twirl_2026-12-17.json, 12 qubits, s = 2):
+  Z turn 0.05 on both qubits of every CZ: plain D -0.077465, twirled D (exact mean) -0.002883
+  Z turn 0.1 on both qubits of every CZ: plain D -0.112768, twirled D (exact mean) -0.009349
