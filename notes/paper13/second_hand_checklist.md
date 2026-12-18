@@ -7,6 +7,11 @@ draft corrected). Words of declarations are checked separately (the list below t
 | section | number | in numbers.md |
 |---|---|---|
 | Abstract | -0.199 | found |
+| Abstract | 1.06 | found |
+| Abstract | 0.83 | found |
+| Abstract | 0.96 | found |
+| Abstract | 0.92 | found |
+| Abstract | -0.0347 | found |
 | Abstract | +0.041 | found |
 | Abstract | 0.0012 | found |
 | 3. The DD night (2026-12-03): idle time is not the cause | +0.033 | found |
@@ -77,6 +82,26 @@ draft corrected). Words of declarations are checked separately (the list below t
 | 6. The three questions and the arrow-phase test | 0.20 | found |
 | 6. The three questions and the arrow-phase test | 0.3305 | found |
 | 6. The three questions and the arrow-phase test | 0.5295 | found |
+| 6. The three questions and the arrow-phase test | -0.0876 | found |
+| 6. The three questions and the arrow-phase test | 0.0086 | found |
+| 6. The three questions and the arrow-phase test | -0.2005 | found |
+| 6. The three questions and the arrow-phase test | 0.0073 | found |
+| 6. The three questions and the arrow-phase test | +0.0055 | found |
+| 6. The three questions and the arrow-phase test | 0.0105 | found |
+| 6. The three questions and the arrow-phase test | +0.0931 | found |
+| 6. The three questions and the arrow-phase test | 0.0136 | found |
+| 6. The three questions and the arrow-phase test | -0.0347 | found |
+| 6. The three questions and the arrow-phase test | 0.0123 | found |
+| 6. The three questions and the arrow-phase test | +0.1658 | found |
+| 6. The three questions and the arrow-phase test | 0.0143 | found |
+| 6. The three questions and the arrow-phase test | -0.099 | found |
+| 6. The three questions and the arrow-phase test | 1.06 | found |
+| 6. The three questions and the arrow-phase test | 0.83 | found |
+| 6. The three questions and the arrow-phase test | -0.0023 | found |
+| 6. The three questions and the arrow-phase test | 0.96 | found |
+| 6. The three questions and the arrow-phase test | 0.92 | found |
+| 6. The three questions and the arrow-phase test | -0.0029 | found |
+| 6. The three questions and the arrow-phase test | -0.0093 | found |
 | 7. Two follow-up tests | +1.236 | found |
 | 7. Two follow-up tests | 0.010 | found |
 | 7. Two follow-up tests | +1.177 | found |
@@ -122,7 +147,10 @@ draft corrected). Words of declarations are checked separately (the list below t
 - NEGATIVE AT K: in prereg/
 - NO CHANGE: in prereg/
 - NO CHANGE SEEN: in prereg/
+- PLAIN D NEGATIVE: in prereg/
 - RAISED BY DD: in prereg/
 - SAME BOTH WAYS: in prereg/
 - SAME PER QUBIT: in prereg/
 - THE SIGN DOES NOT TURN: in prereg/
+- TWIRL SHRINKS D: in prereg/
+- TWIRL SHRINKS D TO NEAR: in prereg/

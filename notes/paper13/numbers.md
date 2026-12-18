@@ -209,6 +209,30 @@ night's B, the same qubits followed across n, quoted from the README as -0.0119)
 | 149, 150 and 49: their drop beyond G's mean drop, on W's mean, against D | 0.032 of D 0.041 (about 79%) | `results/avoid-pays-2026-12-14/beside/per_qubit.txt; D from pays/score.json` |
 | 149, 150 and 49: readout0 (mirror / readout0) | 49 0.664 / 0.990, 149 0.411 / 0.979, 150 0.724 / 1.000 | `results/avoid-pays-2026-12-14/beside/per_qubit.txt` |
 
+## the twirl test
+
+| number | value | read from |
+|---|---|---|
+| A, s = 2: plain D (SE), twirled D (SE), twirled - plain (SE) | -0.0876 (0.0086), +0.0055 (0.0105), +0.0931 (0.0136) | `results/twirl-arrow-2026-12-17/twirl/score.json, A_s2` |
+| A: TW-1, TW-2 (declared words) | PLAIN D NEGATIVE; TWIRL SHRINKS D TO NEAR 0 | `results/twirl-arrow-2026-12-17/twirl/score.json, A_s2.word_TW1, word_TW2` |
+| A: plain P_F, P_B; twirled P_F, P_B | 0.4158, 0.5034; 0.4064, 0.4009 | `results/twirl-arrow-2026-12-17/twirl/score.json, A_s2` |
+| beside, not declared: A, the share of the plain D taken away, (twirled - plain) / -plain (computed from the row) | 1.06 | `results/twirl-arrow-2026-12-17/twirl/score.json, A_s2.diff, plain.D` |
+| B, s = 2: plain D (SE), twirled D (SE), twirled - plain (SE) | -0.2005 (0.0073), -0.0347 (0.0123), +0.1658 (0.0143) | `results/twirl-arrow-2026-12-17/twirl/score.json, B_s2` |
+| B: TW-1, TW-2 (declared words) | PLAIN D NEGATIVE; TWIRL SHRINKS D, NOT TO 0 | `results/twirl-arrow-2026-12-17/twirl/score.json, B_s2.word_TW1, word_TW2` |
+| B: plain P_F, P_B; twirled P_F, P_B | 0.3427, 0.5433; 0.3990, 0.4338 | `results/twirl-arrow-2026-12-17/twirl/score.json, B_s2` |
+| beside, not declared: B, the share of the plain D taken away, (twirled - plain) / -plain (computed from the row) | 0.83 | `results/twirl-arrow-2026-12-17/twirl/score.json, B_s2.diff, plain.D` |
+| main job: 128 circuits x 500 shots; charged seconds | 20 s | `results/twirl-arrow-2026-12-17/twirl/job/raw_counts.json, metrics.usage.qpu_charge_time_seconds` |
+| second hand (home VS, own code, record opened last): agreement | all agree | `results/twirl-arrow-2026-12-17/README.md, line 49` |
+
+## the twirl test: the two explanations under the twirl (computations, no device)
+
+| number | value | read from |
+|---|---|---|
+| (i) per step, 6 qubits, relaxation 0.02 and Z turn +0.1, s = 2: plain D, twirled D (200 twirls, every one equal) | +0.0023, +0.0023 | `notes/paper13/twirl_models_2026-12-18/model_i_twirl_2026-12-18.json, plain/twirled.relaxation + Z turn.2` |
+| (i) per step, 6 qubits, relaxation 0.02 and Z turn -0.1, s = 2: plain D, twirled D (200 twirls, every one equal) | -0.0023, -0.0023 | `notes/paper13/twirl_models_2026-12-18/model_i_twirl_2026-12-18.json, plain/twirled.relaxation + Z turn, other sign.2` |
+| (ii) per CZ, 12 qubits, Z turn 0.05, s = 2: plain D, twirled D (exact mean), share taken away | -0.0775, -0.0029, 0.96 | `notes/paper13/twirl_models_2026-12-18/model_i_twirl_2026-12-18.json, ii.0.05` |
+| (ii) per CZ, 12 qubits, Z turn 0.1, s = 2: plain D, twirled D (exact mean), share taken away | -0.1128, -0.0093, 0.92 | `notes/paper13/twirl_models_2026-12-18/model_i_twirl_2026-12-18.json, ii.0.1` |
+
 ## works cited (not from the records)
 
 | number | value | read from |

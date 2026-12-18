@@ -22,12 +22,12 @@ from the records; each tool gives the same files when run twice). Fill the DOI l
     references [1] to [5]).
 - Description (the abstract as plain text, from `draft.md`):
 
-On ibm_fez (IBM Heron), with only the coupling graph and the lists of failed qubits and couplers, we placed a loss seen on a mirror circuit by a sequence of declared nights, each fixed in git before its data. Idle time did not explain it (DD changed nothing on the mirror while it did act on the same qubits); one coupler, 102-103, stood apart; a scan of every working coupler in one job of 15 circuits, charged 18 s, found it again among 173 edges, and found it again on a second night with 37 of the 43 most-falling edges kept. Running a 12-qubit mirror in its two orders, U then U-dagger and U-dagger then U, gave a difference at all six places and depths, up to -0.199, although the two orders take the same gates and length; two explanations are set side by side and neither is chosen. Avoiding the listed edges kept more than running through them (D +0.041, SE 0.0012), about half of what a model gave. No calibration number was read.
+On ibm_fez (IBM Heron), with only the coupling graph and the lists of failed qubits and couplers, we placed a loss seen on a mirror circuit by a sequence of declared nights, each fixed in git before its data. Idle time did not explain it (DD changed nothing on the mirror while it did act on the same qubits); one coupler, 102-103, stood apart; a scan of every working coupler in one job of 15 circuits, charged 18 s, found it again among 173 edges, and found it again on a second night with 37 of the 43 most-falling edges kept. Running a 12-qubit mirror in its two orders, U then U-dagger and U-dagger then U, gave a difference at all six places and depths, up to -0.199, although the two orders take the same gates and length; two explanations are set side by side and neither is chosen. The same mirrors run with and without a Pauli twirl around every CZ, in one job, lost 1.06 and 0.83 of that difference at the two places (beside, not declared), near a computation with a coherent turn on every CZ (0.96, 0.92) and unlike one with errors per step, which the twirl does not touch; one place kept -0.0347. Avoiding the listed edges kept more than running through them (D +0.041, SE 0.0012), about half of what a model gave. No calibration number was read.
 
 ## Checks done on the draft PDF (2026-12-17)
 
-- `latexmk -pdf paper13.tex`: 10 pages, no overfull box, no undefined reference.
-- `check_draft_numbers.py`: every decimal of the text (102 after 2026-12-17 f) is in `numbers.md`; every declared word quoted (15) is in
+- `latexmk -pdf paper13.tex`: 12 pages (10 before the twirl test), no overfull box, no undefined reference.
+- `check_draft_numbers.py`: every decimal of the text (127 after 2026-12-18 d, with the twirl test) is in `numbers.md`; every declared word quoted (15) is in
   `prereg/`.
 - No product name, no personal name other than cited authors, no local path (grep on `draft.md`, `paper13.tex`, the
   tables and the PDF's text).

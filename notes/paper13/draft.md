@@ -5,7 +5,7 @@ Author: TN Holdings (as papers 11 and 12; the owner's decision 9 of 2026-12-16).
 DRAFT (body text, from `outline.md`), workplace 2026-12-16, revised 2026-12-17 (twice). Every
 number below is in `numbers.md`, which `extract_numbers.py` makes from the committed records; declared words are quoted
 as declared; what lies outside a declaration is marked "beside, not declared"; guesses are marked "guess, not
-measured". Figures 1 to 9 come from `make_figures.py` and tables 1 to 10 from `make_tables.py`, numbered in the order
+measured". Figures 1 to 10 come from `make_figures.py` and tables 1 to 11 from `make_tables.py`, numbered in the order
 the text first names them; `make_tex.py` builds `paper13.tex` from this file (the lines above the abstract are not
 part of the paper).
 
@@ -17,8 +17,10 @@ on a mirror circuit by a sequence of declared nights, each fixed in git before i
 every working coupler in one job of 15 circuits, charged 18 s, found it again among 173 edges, and found it again on a
 second night with 37 of the 43 most-falling edges kept. Running a 12-qubit mirror in its two orders, U then U-dagger and
 U-dagger then U, gave a difference at all six places and depths, up to -0.199, although the two orders take the same
-gates and length; two explanations are set side by side and neither is chosen. Avoiding the listed edges kept more
-than running through them (D +0.041, SE 0.0012), about half of what a model gave. No calibration number was read.
+gates and length; two explanations are set side by side and neither is chosen. The same mirrors run with and without
+a Pauli twirl around every CZ, in one job, lost 1.06 and 0.83 of that difference at the two places (beside, not
+declared), near a computation with a coherent turn on every CZ (0.96, 0.92) and unlike one with errors per step, which
+the twirl does not touch; one place kept -0.0347. Avoiding the listed edges kept more than running through them (D +0.041, SE 0.0012), about half of what a model gave. No calibration number was read.
 
 ## 1. Introduction
 
@@ -93,8 +95,9 @@ Two explanations, side by side; neither is chosen (figure 5 for (i), figure 6 fo
   the Pauli pairs (no sampling) is -0.002883 at 0.05 and -0.009349 at 0.1.
 
 Either breaks the circuits' symmetry under time reversal; which one, if either, acts on the device is not settled
-here (guess, not measured). The text does not say that time itself has a direction. The test that tells (i) from (ii),
-the same circuits with and without twirling in one job, is left to the next paper.
+here by the computations alone (guess, not measured). The text does not say that time itself has a direction. The
+test that tells (i) from (ii) apart as computations, the same circuits with and without twirling in one job, was run on
+2026-12-17; it closes this section.
 
 **The arrow-phase test (2026-12-11; 28 circuits x 3 000 shots, charged 24 s; figure 7, table 5).** An added rz(phi) on
 question 3's s = 2 mirrors. A: slope -0.255 (0.080) per radian, D MOVES WITH THE PHASE, THE SIGN DOES NOT TURN. B:
@@ -126,19 +129,34 @@ a mirror measures a device, both orders can run side by side in one job and the 
 This touches mirror-circuit benchmarks [5], folding run in one order on the same device [2] and the rulers of paper 12;
 they are cited as reasons to run both orders, not as claims about those works' results.
 
+**The twirl test (2026-12-17; declared at e7c78eba; a small readout job first, then 128 circuits x 500 shots, charged
+20 s; table 8, figure 9).** Question 3's s = 2 mirrors at places A and B, plain and twirled (a random Pauli pair before
+every CZ and its image after, the same pairs in F and B, 16 twirls), alternating in one job. TW-1 read PLAIN D NEGATIVE
+at both places (A -0.0876 (0.0086), B -0.2005 (0.0073)). TW-2 read TWIRL SHRINKS D TO NEAR 0 at A (twirled +0.0055
+(0.0105); twirled minus plain +0.0931 (0.0136)) and TWIRL SHRINKS D, NOT TO 0 at B (twirled -0.0347 (0.0123); +0.1658
+(0.0143)). The second hand, with its own code and the record opened last, agreed on every number and word. Beside, not
+declared: the plain D stood where question 3 had it (A -0.099, B -0.199 on 2026-12-09), and the twirl took away 1.06 of
+the plain D at A and 0.83 at B. Beside, the two explanations as computations, not measurements (figure 9): under (i)
+the twirl leaves D as it was, because each Pauli pair sits next to its CZ while (i)'s errors sit after the step (6
+qubits: +0.0023 plain and twirled, -0.0023 with the turn reversed); under (ii) it takes away 0.96 (turn 0.05) and 0.92
+(turn 0.1) of D, leaving -0.0029 and -0.0093. In these numbers the device's shares taken away (1.06, 0.83) lie near
+(ii)'s and far from (i)'s 0. B's remaining -0.0347 is larger than what (ii) leaves at either size and is not accounted
+for by either computation. The text does not choose an explanation: the twirl also turns other coherent errors around
+the CZ into random ones, and TW-2 cannot say which one it removed (the declaration's limit).
+
 ## 7. Two follow-up tests
 
-**The edge scan again, part K (ibm_kingston, 2026-12-09; 15 circuits, charged 18 s; no prediction; table 8).** FALLS
+**The edge scan again, part K (ibm_kingston, 2026-12-09; 15 circuits, charged 18 s; no prediction; table 9).** FALLS
 WITH CZ on 148 of 167; NEGATIVE AT K on 37-45 (d +1.236 (0.010)); the list 44 edges ((a) 1, (b) 42, (c) 2).
 
-**Part F (ibm_fez, 2026-12-12; 15 circuits x 4 000 shots, charged 18 s; table 9).** ER-1 held (63-64 +1.177, 102-103
+**Part F (ibm_fez, 2026-12-12; 15 circuits x 4 000 shots, charged 18 s; table 10).** ER-1 held (63-64 +1.177, 102-103
 +1.105, 27-28 +0.775, all in the new top quarter). ER-2 held: 37 of the 43 edges kept, p = 0.860 (0.053). FALLS WITH CZ
 on 146 of 173; NEGATIVE AT K on 63-64, 102-103, 0-1; the new list 51 edges ((a) 3, (b) 43, (c) 15). Beside, declared:
 the qubits below 0.5 at k = 0 moved between the nights (on both: 49, 82, 149). Beside, not declared: the rank
 correlation of d between the two nights is 0.73; the two lists share 44 edges, and of the 12 edges in one list only,
 5 carry rule (c) alone, 6 rule (b) alone and 1 both (96-103).
 
-**Does avoiding pay (ibm_fez, 2026-12-14; table 10, figure 9).** A small readout job first (2 circuits, charged 4 s):
+**Does avoiding pay (ibm_fez, 2026-12-14; table 11, figure 10).** A small readout job first (2 circuits, charged 4 s):
 rule (e) at 0.90 marked 25, 81, 83, 102, 113, 148, and the list became 61 edges ((a) 3, (b) 43, (c) 15, (e) 16, 10 by
 (e) alone). The main job (18 circuits x 4 000 shots, charged 21 s) ran the same mirror on three chains avoiding the list
 (G) and three running through it (W): m(G) 0.9143, m(W) 0.8732, D = +0.0411 (SE 0.0012): G KEEPS MORE; AV-1 held.
@@ -156,7 +174,9 @@ One device for most nights, one night each. d mixes an edge's two ends (82-83), 
 an idle background, not inside a user's circuit. Quartiles are taken at positions int(p x (n - 1)) of the sorted d;
 with 167 edges other methods give 0.179 to 0.181 at three quarters. Question 3 ran on one device; its declaration names
 a second device as the control for a device-wide error with a fixed sign. The two explanations of question 3 are
-computations, not measurements. Rules (c) and (e) were written after data were seen and only place circuits. No
+computations, not measurements. The twirl test is one depth (s = 2), one device and one day, and its twirled circuits
+are 72 dt shorter than the plain ones, so a D that followed the length would move too (guess, not measured). Rules (c)
+and (e) were written after data were seen and only place circuits. No
 calibration number was read, so nothing is compared with the device's published columns.
 
 ## References

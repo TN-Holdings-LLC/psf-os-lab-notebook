@@ -32,3 +32,24 @@ the PDF adds. Nothing here is a new claim; the paper uses the records only.
    `notes/coherent_cz_2026-12-17/exact_twirl_2026-12-17.json`; the text's decimals are now 102, all found). The
    figure 4 caption no longer names a notebook folder: "checked by the project's second hand (files in the notebook's
    notes)". The PDF's date line stays "Version 1 (draft)".
+10. **Added on 2026-12-18 (handover d; the owner's decision of 2026-12-18 01:47 CET: paper 13 takes the twirl night).**
+    - Section 6 ends with "The twirl test (2026-12-17)": TW-1 and TW-2 quoted as declared (A PLAIN D NEGATIVE, TWIRL
+      SHRINKS D TO NEAR 0; B PLAIN D NEGATIVE, TWIRL SHRINKS D, NOT TO 0), D, SE, the difference and its SE, the
+      charged 20 s, the home VS's agreement; beside, not declared: the plain D against question 3's (-0.099, -0.199)
+      and the shares taken away (1.06 at A, 0.83 at B, computed from the score rows).
+    - **Table 8** (the twirl test, from `results/twirl-arrow-2026-12-17/twirl/score.json`) and **figure 9** (the
+      device's D plain and twirled at A and B with the two explanations' computations beside). Tables and figures are
+      still numbered in the order the text first names them, so the kingston scan, part F and avoid-pays are now
+      tables 9, 10, 11 and avoid-pays' figure is figure 10 (`outline.md` says the same).
+    - **Explanation (i) under the twirl** (`notes/paper13/twirl_models_2026-12-18/`): the step of
+      `notes/arrow_night_2026-12-09/model_check_density.py` written with explicit CZ (M1: the model's +0.0023 and
+      +0.0305 again), twirled with the night's Pauli rule: over 200 twirls every twirled D equals the plain D, and the
+      exact mean is the plain D (each pair next to its CZ, (i)'s errors after the step). Rebuild it with your own code.
+    - The sentences changed: the abstract (one sentence on the twirl test added); section 6's "is left to the next
+      paper" replaced by "was run on 2026-12-17; it closes this section" (with "by the computations alone" added to
+      "not settled here"); section 8 (the twirl test's limits: one depth, one device, one day, 72 dt shorter). The text
+      does not choose between (i) and (ii); B's remaining -0.0347 is said to be accounted for by neither computation.
+    - `numbers.md` 161 rows (14 new, sections "the twirl test" and "the two explanations under the twirl");
+      `check_draft_numbers.py`: 127 decimals, all found; 18 declared words, all in `prereg/`. PDF 12 pages, no overfull
+      box, no undefined reference; the tools give the same files twice (built with `OPENBLAS_CORETYPE=Haswell`).
+

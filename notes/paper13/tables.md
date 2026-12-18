@@ -133,7 +133,20 @@ From `results/size-night-2026-12-11/size/score.json`.
 
 Binomial SEs; words at 2 SE as declared.
 
-## Table 8. The edge scan again, part K (ibm_kingston, 2026-12-09; no prediction)
+## Table 8. The twirl test (ibm_fez, 2026-12-17): plain and twirled at s = 2, D = P_F - P_B over 16 blocks (SE)
+
+From `results/twirl-arrow-2026-12-17/twirl/score.json`.
+
+| place | arm | P_F | P_B | D (SE) | twirled - plain (SE) | word |
+|---|---|---|---|---|---|---|
+| A | plain | 0.4158 | 0.5034 | -0.0876 (0.0086) |  | TW-1: PLAIN D NEGATIVE |
+| A | twirled | 0.4064 | 0.4009 | +0.0055 (0.0105) | +0.0931 (0.0136) | TW-2: TWIRL SHRINKS D TO NEAR 0 |
+| B | plain | 0.3427 | 0.5433 | -0.2005 (0.0073) |  | TW-1: PLAIN D NEGATIVE |
+| B | twirled | 0.3990 | 0.4338 | -0.0347 (0.0123) | +0.1658 (0.0143) | TW-2: TWIRL SHRINKS D, NOT TO 0 |
+
+SE = the spread of the 16 block values / 4; the difference's SE in quadrature. Words as declared (e7c78eba).
+
+## Table 9. The edge scan again, part K (ibm_kingston, 2026-12-09; no prediction)
 
 From `results/edge-repeat-K-2026-12-09/edges_kingston/score.json`, `results/edge-repeat-K-2026-12-09/edges_kingston/avoid_edges.json`.
 
@@ -149,7 +162,7 @@ From `results/edge-repeat-K-2026-12-09/edges_kingston/score.json`, `results/edge
 
 Quartiles at positions int(p x (n - 1)); with 167 edges other methods give 0.179 to 0.181 at three quarters.
 
-## Table 9. Part F, ibm_fez again (2026-12-12): ER-1, ER-2, the scan, the list
+## Table 10. Part F, ibm_fez again (2026-12-12): ER-1, ER-2, the scan, the list
 
 From `results/edge-repeat-F-2026-12-12/edges/repeat.json`, `results/edge-repeat-F-2026-12-12/edges/score.json`, `results/edge-repeat-F-2026-12-12/edges/avoid_edges.json`.
 
@@ -162,7 +175,7 @@ From `results/edge-repeat-F-2026-12-12/edges/repeat.json`, `results/edge-repeat-
 | the list: edges (a, b, c) | 51 (3, 43, 15) |
 | low qubits (c, added after the data) | 41, 49, 82, 96, 148, 149, 154 |
 
-## Table 10. Does avoiding pay (ibm_fez, 2026-12-14): the six chains, D and AV-1
+## Table 11. Does avoiding pay (ibm_fez, 2026-12-14): the six chains, D and AV-1
 
 From `results/avoid-pays-2026-12-14/pays/score.json`.
 
