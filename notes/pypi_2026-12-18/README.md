@@ -17,3 +17,13 @@ any venv. The branches: psf-verify `pypi-0.1.x` (6ada07f, from main c2c88d8), ps
 
 The tests were run from a copy of `tests/` outside the repository, with `python -m pytest`, so that `psf_os` came from
 the venv's site-packages and not from the source tree.
+
+## 2026-12-18 i: psf-verify 0.1.1, absolute README links (the owner's decisions of 04:22 CET)
+
+psf-verify `pypi-0.1.x` b8a30ed (0.1.1; CHANGELOG "only changes for distributing on PyPI"; `psf_verify/` unchanged
+since 0.1.0's release checks), psf-os `pypi-0.4.2` e691f25 (README links absolute, `tests.yml` installs psf-verify
+v0.1.1); on both, the workplace VS's one sentence "... is not affiliated with or endorsed by the Python Software
+Foundation" picked onto the branch. Checked again: `python -m build` and `twine check --strict` PASSED for the four
+files; no link into the repository left relative in either README (grep; psf-os's 5 in-page anchors made absolute too);
+a new venv with the psf-verify 0.1.1 wheel and then the psf-os wheel: psf-os's tests as `tests.yml` runs them 408
+passed, 26 skipped, 23 deselected; psf-verify's tests 39 passed, 44 skipped (no notebook).
