@@ -1,0 +1,12 @@
+# R3: avoid-pays rebuilt from results/avoid-pays-2026-12-14/fetch_in with the night's own list and the declared options,
+# psf-os 0.4.1 (e617126) and qiskit 2.6.2, against the night's job (built with psf-os 0.3.3 and qiskit 2.5.2)
+night's build: {'version': '0.3.3'} 2.5.2
+chains the same: True
+circuits: night 18, 0.4.1 18
+gate hash: night c6c19343186fcd28e2b70eecaa4a59f21705314f49fa30b8c01bf1f227152815, 0.4.1 c6c19343186fcd28e2b70eecaa4a59f21705314f49fa30b8c01bf1f227152815: SAME
+the chains compared: the manifests' avoid_pays.chains (G0..G2, W0..W2, every qubit)
+build line and model, night (results/avoid-pays-2026-12-14/build.txt) and 0.4.1 (the same characters):
+  avoid_pays build: G [50, 64, 97].., W [40, 144, 3].. (listed bonds per W chain [6, 6, 5]; low qubits per chain {'W0': [41, 49], 'W1': [148, 149, 154]}; readout-rule qubits per chain {'W1': [148]}); G by a,b,c,e, W by a,b,c; 18 circuits x 4000 shots; formula 22.0 s, with the delays' term 22.0 s; psf-os model 23.1 s
+  avoid_pays model (from results/edge-repeat-F-2026-12-12/edges/score.json): m(G) [0.987, 0.987, 0.981], m(W) [0.911, 0.962, 0.839], D +0.081
+0.4.1 check: 18 of 18 PASS
+R3: PASS (the same six chains, the same gate hash, nothing to list)
