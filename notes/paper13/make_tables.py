@@ -5,7 +5,7 @@ usage: python notes/paper13/make_tables.py [OUT.md] [--tex DIR]
 The markdown and the LaTeX come from the same rows. Numbers are written as numbers.md writes them (SEs in brackets).
 Author: The Architect (workplace, 2026-12-17; home's instruction of 2026-12-17, item 5: tables 7 to 10; extended the
 same day by home's instruction of 2026-12-17 (handover), item 2: tables 1 to 6 and the LaTeX files for the PDF).
-Numbering (2026-12-17, handover): tables in the order the text first names them; the arrow-phase test is table 5 and
+Table 8 (the twirl test) added 2026-12-18 d; the kingston scan, part F and avoid-pays became 9, 10 and 11. Numbering (2026-12-17, handover): tables in the order the text first names them; the arrow-phase test is table 5 and
 the kingston scan table 8 (before: 8 and 5; outline.md's list says the same).
 """
 import json
@@ -149,7 +149,7 @@ def tables():
     rows += [["d: lowest, quarter, median, three quarters, highest", quartiles(ks["rows"])],
              ["the list: edges (a, b, c)", f"{ck['edges']} ({ck['a']}, {ck['b']}, {ck['c']})"],
              ["low qubits (c, added after the data)", ", ".join(map(str, avk["low_qubits"]))]]
-    add(8, "The edge scan again, part K (ibm_kingston, 2026-12-09; no prediction)",
+    add(9, "The edge scan again, part K (ibm_kingston, 2026-12-09; no prediction)",
         [rel, "results/edge-repeat-K-2026-12-09/edges_kingston/avoid_edges.json"], ["item", "value"], rows,
         ["Quartiles at positions int(p x (n - 1)); with 167 edges other methods give 0.179 to 0.181 at three quarters."])
 
@@ -159,7 +159,7 @@ def tables():
     sf = load("results/edge-repeat-F-2026-12-12/edges/score.json")
     avf = load("results/edge-repeat-F-2026-12-12/edges/avoid_edges.json")
     e2 = rp["ER2"]
-    add(9, "Part F, ibm_fez again (2026-12-12): ER-1, ER-2, the scan, the list",
+    add(10, "Part F, ibm_fez again (2026-12-12): ER-1, ER-2, the scan, the list",
         [rel, "results/edge-repeat-F-2026-12-12/edges/score.json", "results/edge-repeat-F-2026-12-12/edges/avoid_edges.json"],
         ["item", "value"],
         [["ER-1 (27-28, 63-64, 102-103 in the new top quarter)",
@@ -175,11 +175,25 @@ def tables():
     # Table 10: does avoiding pay
     rel = "results/avoid-pays-2026-12-14/pays/score.json"
     ap = load(rel)
-    add(10, "Does avoiding pay (ibm_fez, 2026-12-14): the six chains, D and AV-1", [rel], ["chain", "m (SE)", "P(all 0)"],
+    add(11, "Does avoiding pay (ibm_fez, 2026-12-14): the six chains, D and AV-1", [rel], ["chain", "m (SE)", "P(all 0)"],
         [[k, f"{ap['chains'][k]['m']:.4f} ({ap['chains'][k]['se']:.4f})", f"{ap['chains'][k]['p_all']:.3f}"]
          for k in ("G0", "G1", "G2", "W0", "W1", "W2")],
         [f"m(G) {ap['G'][0]:.4f}, m(W) {ap['W'][0]:.4f}, D = {ap['D']:+.4f} (SE {ap['se']:.4f}): {ap['word']}; "
          f"AV-1 (G KEEPS MORE): {ap['av1']}. Beside, declared: the model's D {ap['model']['D']:+.3f}."])
+    # Table 8: the twirl test (added 2026-12-18 d; the kingston scan, part F and avoid-pays move to 9, 10, 11)
+    rel = "results/twirl-arrow-2026-12-17/twirl/score.json"
+    tw = load(rel)
+    rows = []
+    for pl in ("A", "B"):
+        r = tw[f"{pl}_s2"]
+        rows.append([pl, "plain", f"{r['plain']['p_F']:.4f}", f"{r['plain']['p_B']:.4f}",
+                     f"{r['plain']['D']:+.4f} ({r['plain']['se']:.4f})", "", f"TW-1: {r['word_TW1']}"])
+        rows.append([pl, "twirled", f"{r['twirled']['p_F']:.4f}", f"{r['twirled']['p_B']:.4f}",
+                     f"{r['twirled']['D']:+.4f} ({r['twirled']['se']:.4f})", f"{r['diff']:+.4f} ({r['se_diff']:.4f})",
+                     f"TW-2: {r['word_TW2']}"])
+    add(8, "The twirl test (ibm_fez, 2026-12-17): plain and twirled at s = 2, D = P_F - P_B over 16 blocks (SE)", [rel],
+        ["place", "arm", "P_F", "P_B", "D (SE)", "twirled - plain (SE)", "word"], rows,
+        ["SE = the spread of the 16 block values / 4; the difference's SE in quadrature. Words as declared (e7c78eba)."])
     return T
 
 
@@ -232,7 +246,7 @@ def main(argv):
         del args[i:i + 2]
     if args:
         out = args[0]
-    T = tables()
+    T = sorted(tables(), key=lambda t: t["num"])
     with open(out, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(to_md(T))
     os.makedirs(texdir, exist_ok=True)

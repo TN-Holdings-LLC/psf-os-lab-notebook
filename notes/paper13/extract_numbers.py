@@ -355,6 +355,41 @@ def main(out):
     add("does avoiding pay", "149, 150 and 49: readout0 (mirror / readout0)",
         ", ".join(f"{q} {m:.3f} / {r0:.3f}" for q, (m, r0) in sorted(three.items())), rel)
 
+    # 5d. The twirl test (results/twirl-arrow-2026-12-17, declared e7c78eba); added 2026-12-18 d (the owner's decision
+    #     of 2026-12-18 01:47 CET: paper 13 takes the twirl night)
+    rel = "results/twirl-arrow-2026-12-17/twirl/score.json"
+    tw = load(rel)
+    for pl in ("A", "B"):
+        r = tw[f"{pl}_s2"]
+        add("the twirl test", f"{pl}, s = 2: plain D (SE), twirled D (SE), twirled - plain (SE)",
+            f"{r['plain']['D']:+.4f} ({r['plain']['se']:.4f}), {r['twirled']['D']:+.4f} ({r['twirled']['se']:.4f}), "
+            f"{r['diff']:+.4f} ({r['se_diff']:.4f})", f"{rel}, {pl}_s2")
+        add("the twirl test", f"{pl}: TW-1, TW-2 (declared words)", f"{r['word_TW1']}; {r['word_TW2']}",
+            f"{rel}, {pl}_s2.word_TW1, word_TW2")
+        add("the twirl test", f"{pl}: plain P_F, P_B; twirled P_F, P_B",
+            f"{r['plain']['p_F']:.4f}, {r['plain']['p_B']:.4f}; {r['twirled']['p_F']:.4f}, {r['twirled']['p_B']:.4f}",
+            f"{rel}, {pl}_s2")
+        add("the twirl test", f"beside, not declared: {pl}, the share of the plain D taken away, (twirled - plain) / -plain "
+            "(computed from the row)", f"{r['diff'] / -r['plain']['D']:.2f}", f"{rel}, {pl}_s2.diff, plain.D")
+    rel = "results/twirl-arrow-2026-12-17/twirl/job/raw_counts.json"
+    m = load(rel)["metrics"]["usage"]
+    add("the twirl test", "main job: 128 circuits x 500 shots; charged seconds", f"{m['qpu_charge_time_seconds']} s",
+        f"{rel}, metrics.usage.qpu_charge_time_seconds")
+    rel = "results/twirl-arrow-2026-12-17/README.md"
+    n, ln = line_of(rel, "**All agree**")
+    add("the twirl test", "second hand (home VS, own code, record opened last): agreement", "all agree", f"{rel}, line {n}")
+    rel = "notes/paper13/twirl_models_2026-12-18/model_i_twirl_2026-12-18.json"
+    mi = load(rel)
+    for nm, key in (("turn +0.1", "relaxation + Z turn"), ("turn -0.1", "relaxation + Z turn, other sign")):
+        add("the twirl test: the two explanations under the twirl (computations, no device)",
+            f"(i) per step, 6 qubits, relaxation 0.02 and Z {nm}, s = 2: plain D, twirled D (200 twirls, every one equal)",
+            f"{mi['plain'][key]['2']:+.4f}, {mi['twirled'][key]['2']['mean']:+.4f}", f"{rel}, plain/twirled.{key}.2")
+    for e in ("0.05", "0.1"):
+        add("the twirl test: the two explanations under the twirl (computations, no device)",
+            f"(ii) per CZ, 12 qubits, Z turn {e}, s = 2: plain D, twirled D (exact mean), share taken away",
+            f"{mi['ii'][e]['plain']:+.4f}, {mi['ii'][e]['twirled']:+.4f}, "
+            f"{(mi['ii'][e]['twirled'] - mi['ii'][e]['plain']) / -mi['ii'][e]['plain']:.2f}", f"{rel}, ii.{e}")
+
     # 6. Works cited and where (outside the records: written here, not read from a file); added 2026-12-10 b
     for key, where, what, ref in (
             ("[1] Peters et al. 2022", "introduction (related work); section 5",

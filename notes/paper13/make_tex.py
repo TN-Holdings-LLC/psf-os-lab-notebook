@@ -44,15 +44,21 @@ CAP = {
     ("table", 7): "Question 2, the size night (ibm\\_fez, 2026-12-11).",
     ("figure", 8): "Question 2: the interior mean on the mirror against n, arrangements A and B (2 SE); open markers: "
                    "n = 16 in blocks of 4. From \\texttt{results/size-night-2026-12-11/size/score.json}.",
-    ("table", 8): "The edge scan again, part K (ibm\\_kingston, 2026-12-09; no prediction).",
-    ("table", 9): "Part F, ibm\\_fez again (2026-12-12).",
-    ("table", 10): "Does avoiding pay (ibm\\_fez, 2026-12-14).",
-    ("figure", 9): "Does avoiding pay: m per chain (2 SE); G avoids the list, W runs through it. From "
+    ("table", 9): "The edge scan again, part K (ibm\\_kingston, 2026-12-09; no prediction).",
+    ("table", 10): "Part F, ibm\\_fez again (2026-12-12).",
+    ("table", 11): "Does avoiding pay (ibm\\_fez, 2026-12-14).",
+    ("table", 8): "The twirl test (ibm\\_fez, 2026-12-17).",
+    ("figure", 9): "The twirl test: the device's D at places A and B, plain and twirled (2 SE), with the two "
+                    "explanations' computations beside: (ii) a fixed Z turn on both qubits after every CZ (12 qubits; the "
+                    "twirled value is the exact mean over the Pauli pairs) and (i) a Z turn and relaxation once per step "
+                    "(6 qubits; the twirl leaves it as it was). Computations, not measurements "
+                    "(\\texttt{notes/paper13/twirl\\_models\\_2026-12-18/}).",
+    ("figure", 10): "Does avoiding pay: m per chain (2 SE); G avoids the list, W runs through it. From "
                    "\\texttt{results/avoid-pays-2026-12-14/pays/score.json}.",
 }
 FIGFILE = {1: "figure1_split_edges", 2: "figure2_scan_sorted", 3: "figure3_scan_graph", 4: "figure4_82_83",
            5: "figure5_q3_per_step", 6: "figure6_q3_two_explanations", 7: "figure7_arrow_phase", 8: "figure8_size",
-           9: "figure9_avoid_pays"}
+           9: "figure9_twirl_test", 10: "figure10_avoid_pays"}
 FIGWIDTH = {2: "0.9", 3: "0.95"}
 # floats placed after the paragraph that starts with this text (in the order the text first names them)
 AFTER = [
@@ -64,9 +70,10 @@ AFTER = [
     ("**The arrow-phase test", [(T, 5), (F, 7)]),
     ("**Question 1, the return night", [(T, 6)]),
     ("**Question 2, the size night", [(T, 7), (F, 8)]),
-    ("**The edge scan again, part K", [(T, 8)]),
-    ("**Part F", [(T, 9)]),
-    ("**Does avoiding pay", [(T, 10), (F, 9)]),
+    ("**The edge scan again, part K", [(T, 9)]),
+    ("**Part F", [(T, 10)]),
+    ("**The twirl test", [(T, 8), (F, 9)]),
+    ("**Does avoiding pay", [(T, 11), (F, 10)]),
 ]
 
 MATH = [  # literal replacements before escaping (order matters)

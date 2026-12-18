@@ -1,4 +1,4 @@
-"""Paper 13: figures 1 to 9, made from the committed records only (no number typed in).
+"""Paper 13: figures 1 to 10, made from the committed records only (no number typed in).
 
 usage: python notes/paper13/make_figures.py [OUT_DIR]      (default: notes/paper13/figures)
 Needs matplotlib. Author: The Architect (workplace, 2026-12-16; home's instruction of 2026-12-16d, paper 13 item 4).
@@ -80,7 +80,7 @@ def main(out):
     made.append(_save(fig, out, "figure8_size"))
     plt.close(fig)
 
-    # Figure 9: does avoiding pay, m per chain
+    # Figure 10 (figure 9 before 2026-12-18 d): does avoiding pay, m per chain
     ap = load("results/avoid-pays-2026-12-14/pays/score.json")
     ks = ["G0", "G1", "G2", "W0", "W1", "W2"]
     fig, ax = plt.subplots(figsize=(4.2, 3.0))
@@ -91,7 +91,31 @@ def main(out):
     ax.set_ylabel("m: interior mean P(0) on the mirror (2 SE)")
     ax.set_xlabel("chain (G avoids the list, W runs through it)")
     fig.tight_layout()
-    made.append(_save(fig, out, "figure9_avoid_pays"))
+    made.append(_save(fig, out, "figure10_avoid_pays"))
+    plt.close(fig)
+    # Figure 9 (2026-12-18 d): the twirl test, the device beside the two explanations' computations
+    tw = load("results/twirl-arrow-2026-12-17/twirl/score.json")
+    mi = load("notes/paper13/twirl_models_2026-12-18/model_i_twirl_2026-12-18.json")
+    fig, ax = plt.subplots(figsize=(4.6, 3.2))
+    for j, (pl, mk) in enumerate((("A", "o"), ("B", "s"))):
+        r = tw[f"{pl}_s2"]
+        ax.errorbar([0 + 0.06 * j, 1 + 0.06 * j], [r["plain"]["D"], r["twirled"]["D"]],
+                    yerr=[2 * r["plain"]["se"], 2 * r["twirled"]["se"]], marker=mk, capsize=3,
+                    label=f"device, place {pl} (2 SE)")
+    for e, ls in (("0.05", "--"), ("0.1", ":")):
+        ax.plot([0, 1], [mi["ii"][e]["plain"], mi["ii"][e]["twirled"]], ls, color="grey",
+                label=f"(ii) Z turn {e} on every CZ (computation)")
+    for key, ls in (("relaxation + Z turn", "-."), ("relaxation + Z turn, other sign", "-.")):
+        ax.plot([0, 1], [mi["plain"][key]["2"], mi["twirled"][key]["2"]["mean"]], ls, color="silver", lw=1)
+    ax.plot([], [], "-.", color="silver", lw=1, label="(i) per step, both turn signs (computation)")
+    ax.axhline(0, color="black", lw=0.6)
+    ax.set_xticks([0, 1])
+    ax.set_xticklabels(["plain", "twirled"])
+    ax.set_xlim(-0.3, 1.3)
+    ax.set_ylabel("D = P_F - P_B (s = 2)")
+    ax.legend(fontsize=6.2, loc="lower right")
+    fig.tight_layout()
+    made.append(_save(fig, out, "figure9_twirl_test"))
     plt.close(fig)
     print("make_figures: " + ", ".join(made))
     return 0

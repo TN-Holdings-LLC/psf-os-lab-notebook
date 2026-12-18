@@ -29,7 +29,7 @@
 \maketitle
 
 \begin{abstract}
-On ibm\_fez (IBM Heron), with only the coupling graph and the lists of failed qubits and couplers, we placed a loss seen on a mirror circuit by a sequence of declared nights, each fixed in git before its data. Idle time did not explain it (DD changed nothing on the mirror while it did act on the same qubits); one coupler, 102-103, stood apart; a scan of every working coupler in one job of 15 circuits, charged 18 s, found it again among 173 edges, and found it again on a second night with 37 of the 43 most-falling edges kept. Running a 12-qubit mirror in its two orders, U then $U^{\dagger}$ and $U^{\dagger}$ then U, gave a difference at all six places and depths, up to -0.199, although the two orders take the same gates and length; two explanations are set side by side and neither is chosen. Avoiding the listed edges kept more than running through them (D +0.041, SE 0.0012), about half of what a model gave. No calibration number was read.
+On ibm\_fez (IBM Heron), with only the coupling graph and the lists of failed qubits and couplers, we placed a loss seen on a mirror circuit by a sequence of declared nights, each fixed in git before its data. Idle time did not explain it (DD changed nothing on the mirror while it did act on the same qubits); one coupler, 102-103, stood apart; a scan of every working coupler in one job of 15 circuits, charged 18 s, found it again among 173 edges, and found it again on a second night with 37 of the 43 most-falling edges kept. Running a 12-qubit mirror in its two orders, U then $U^{\dagger}$ and $U^{\dagger}$ then U, gave a difference at all six places and depths, up to -0.199, although the two orders take the same gates and length; two explanations are set side by side and neither is chosen. The same mirrors run with and without a Pauli twirl around every CZ, in one job, lost 1.06 and 0.83 of that difference at the two places (beside, not declared), near a computation with a coherent turn on every CZ (0.96, 0.92) and unlike one with errors per step, which the twirl does not touch; one place kept -0.0347. Avoiding the listed edges kept more than running through them (D +0.041, SE 0.0012), about half of what a model gave. No calibration number was read.
 \end{abstract}
 
 \section{Introduction}\label{sec:1}
@@ -103,7 +103,7 @@ Two explanations, side by side; neither is chosen (figure 5 for (i), figure 6 fo
 \item (ii) Per CZ (reproduced in the notebook, 12 qubits, exact state vectors): with a fixed Z turn on both qubits right after every CZ and no relaxation at all, D is below 0 at every s, largest at s = 2, the same for either sign of the turn (0.05: -0.0206, -0.0775, -0.0193; 0.1: -0.0558, -0.1128, -0.0010 at s = 1, 2, 4). At s = 4 its size does not fit the night (-0.084 at A, -0.148 at B). Twirled, D at 0.05, s = 2 goes to -0.0050 (SE 0.0015) over 200 random twirls; beside, the exact average over the Pauli pairs (no sampling) is -0.002883 at 0.05 and -0.009349 at 0.1.
 \end{itemize}
 
-Either breaks the circuits' symmetry under time reversal; which one, if either, acts on the device is not settled here (guess, not measured). The text does not say that time itself has a direction. The test that tells (i) from (ii), the same circuits with and without twirling in one job, is left to the next paper.
+Either breaks the circuits' symmetry under time reversal; which one, if either, acts on the device is not settled here by the computations alone (guess, not measured). The text does not say that time itself has a direction. The test that tells (i) from (ii) apart as computations, the same circuits with and without twirling in one job, was run on 2026-12-17; it closes this section.
 
 \begin{figure}[htbp]\centering
 \includegraphics[width=0.62\textwidth]{figures/figure5_q3_per_step.pdf}
@@ -147,36 +147,47 @@ Read apart: the existing theory's plain prediction failed in question 3 only; in
 
 For users of mirror circuits. The two orders took the same CZ count, gate counts and length, yet P(all 0) differed by up to 0.20 (B, s = 2: 0.3305 against 0.5295). A reading made with one order alone carries this difference inside it. If a mirror measures a device, both orders can run side by side in one job and the difference be read beside the mean. This touches mirror-circuit benchmarks~\cite{r5}, folding run in one order on the same device~\cite{r2} and the rulers of paper 12; they are cited as reasons to run both orders, not as claims about those works' results.
 
-\section{Two follow-up tests}\label{sec:7}
-
-\textbf{The edge scan again, part K (ibm\_kingston, 2026-12-09; 15 circuits, charged 18 s; no prediction; table 8).} FALLS WITH CZ on 148 of 167; NEGATIVE AT K on 37-45 (d +1.236 (0.010)); the list 44 edges ((a) 1, (b) 42, (c) 2).
+\textbf{The twirl test (2026-12-17; declared at e7c78eba; a small readout job first, then 128 circuits x 500 shots, charged 20 s; table 8, figure 9).} Question 3's s = 2 mirrors at places A and B, plain and twirled (a random Pauli pair before every CZ and its image after, the same pairs in F and B, 16 twirls), alternating in one job. TW-1 read PLAIN D NEGATIVE at both places (A -0.0876 (0.0086), B -0.2005 (0.0073)). TW-2 read TWIRL SHRINKS D TO NEAR 0 at A (twirled +0.0055 (0.0105); twirled minus plain +0.0931 (0.0136)) and TWIRL SHRINKS D, NOT TO 0 at B (twirled -0.0347 (0.0123); +0.1658 (0.0143)). The second hand, with its own code and the record opened last, agreed on every number and word. Beside, not declared: the plain D stood where question 3 had it (A -0.099, B -0.199 on 2026-12-09), and the twirl took away 1.06 of the plain D at A and 0.83 at B. Beside, the two explanations as computations, not measurements (figure 9): under (i) the twirl leaves D as it was, because each Pauli pair sits next to its CZ while (i)'s errors sit after the step (6 qubits: +0.0023 plain and twirled, -0.0023 with the turn reversed); under (ii) it takes away 0.96 (turn 0.05) and 0.92 (turn 0.1) of D, leaving -0.0029 and -0.0093. In these numbers the device's shares taken away (1.06, 0.83) lie near (ii)'s and far from (i)'s 0. B's remaining -0.0347 is larger than what (ii) leaves at either size and is not accounted for by either computation. The text does not choose an explanation: the twirl also turns other coherent errors around the CZ into random ones, and TW-2 cannot say which one it removed (the declaration's limit).
 
 \begin{table}[htbp]\centering\footnotesize
 \adjustbox{max width=\textwidth}{\input{tables/tab8.tex}}
-\caption{The edge scan again, part K (ibm\_kingston, 2026-12-09; no prediction). Quartiles at positions $\lfloor p(n-1)\rfloor$; with 167 edges other methods give 0.179 to 0.181 at three quarters. Made from the records by \texttt{make\_tables.py}.}\label{tab:8}
+\caption{The twirl test (ibm\_fez, 2026-12-17). SE = the spread of the 16 block values / 4; the difference's SE in quadrature. Words as declared (e7c78eba). Made from the records by \texttt{make\_tables.py}.}\label{tab:8}
 \end{table}
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.62\textwidth]{figures/figure9_twirl_test.pdf}
+\caption{The twirl test: the device's D at places A and B, plain and twirled (2 SE), with the two explanations' computations beside: (ii) a fixed Z turn on both qubits after every CZ (12 qubits; the twirled value is the exact mean over the Pauli pairs) and (i) a Z turn and relaxation once per step (6 qubits; the twirl leaves it as it was). Computations, not measurements (\texttt{notes/paper13/twirl\_models\_2026-12-18/}).}\label{fig:9}
+\end{figure}
 
-\textbf{Part F (ibm\_fez, 2026-12-12; 15 circuits x 4 000 shots, charged 18 s; table 9).} ER-1 held (63-64 +1.177, 102-103 +1.105, 27-28 +0.775, all in the new top quarter). ER-2 held: 37 of the 43 edges kept, p = 0.860 (0.053). FALLS WITH CZ on 146 of 173; NEGATIVE AT K on 63-64, 102-103, 0-1; the new list 51 edges ((a) 3, (b) 43, (c) 15). Beside, declared: the qubits below 0.5 at k = 0 moved between the nights (on both: 49, 82, 149). Beside, not declared: the rank correlation of d between the two nights is 0.73; the two lists share 44 edges, and of the 12 edges in one list only, 5 carry rule (c) alone, 6 rule (b) alone and 1 both (96-103).
+\section{Two follow-up tests}\label{sec:7}
+
+\textbf{The edge scan again, part K (ibm\_kingston, 2026-12-09; 15 circuits, charged 18 s; no prediction; table 9).} FALLS WITH CZ on 148 of 167; NEGATIVE AT K on 37-45 (d +1.236 (0.010)); the list 44 edges ((a) 1, (b) 42, (c) 2).
 
 \begin{table}[htbp]\centering\footnotesize
 \adjustbox{max width=\textwidth}{\input{tables/tab9.tex}}
-\caption{Part F, ibm\_fez again (2026-12-12). Made from the records by \texttt{make\_tables.py}.}\label{tab:9}
+\caption{The edge scan again, part K (ibm\_kingston, 2026-12-09; no prediction). Quartiles at positions $\lfloor p(n-1)\rfloor$; with 167 edges other methods give 0.179 to 0.181 at three quarters. Made from the records by \texttt{make\_tables.py}.}\label{tab:9}
 \end{table}
 
-\textbf{Does avoiding pay (ibm\_fez, 2026-12-14; table 10, figure 9).} A small readout job first (2 circuits, charged 4 s): rule (e) at 0.90 marked 25, 81, 83, 102, 113, 148, and the list became 61 edges ((a) 3, (b) 43, (c) 15, (e) 16, 10 by (e) alone). The main job (18 circuits x 4 000 shots, charged 21 s) ran the same mirror on three chains avoiding the list (G) and three running through it (W): m(G) 0.9143, m(W) 0.8732, D = +0.0411 (SE 0.0012): G KEEPS MORE; AV-1 held. Beside, declared: the model's D +0.081, about twice the measured. On the SE (the second hand): read literally, ``the chains' SEs in quadrature'' gives 0.0036; the 0.0012 recorded is the SE of the difference of the two arm means; the word is the same either way. Beside, not declared: readout does not carry the difference (the interior readout of $\ket{0\cdots0}$ is G 0.980, W 0.988). Qubits 149 and 150 (W1) and 49 (W0) carry about a third of W's drop from readout0 to the mirror (0.039 of 0.115) and, beyond a G qubit's mean drop, about four fifths of D (0.032 of 0.041); their readout0 is 0.98 to 1.00 (0.979, 1.000, 0.990). 49 and 149 were below 0.5 at k = 0 on both earlier scans; W2, holding no low qubit, reads 0.905, near G0's 0.907.
+\textbf{Part F (ibm\_fez, 2026-12-12; 15 circuits x 4 000 shots, charged 18 s; table 10).} ER-1 held (63-64 +1.177, 102-103 +1.105, 27-28 +0.775, all in the new top quarter). ER-2 held: 37 of the 43 edges kept, p = 0.860 (0.053). FALLS WITH CZ on 146 of 173; NEGATIVE AT K on 63-64, 102-103, 0-1; the new list 51 edges ((a) 3, (b) 43, (c) 15). Beside, declared: the qubits below 0.5 at k = 0 moved between the nights (on both: 49, 82, 149). Beside, not declared: the rank correlation of d between the two nights is 0.73; the two lists share 44 edges, and of the 12 edges in one list only, 5 carry rule (c) alone, 6 rule (b) alone and 1 both (96-103).
 
 \begin{table}[htbp]\centering\footnotesize
 \adjustbox{max width=\textwidth}{\input{tables/tab10.tex}}
-\caption{Does avoiding pay (ibm\_fez, 2026-12-14). m(G) 0.9143, m(W) 0.8732, D = +0.0411 (SE 0.0012): G KEEPS MORE; AV-1 (G KEEPS MORE): HOLDS. Beside, declared: the model's D +0.081. Made from the records by \texttt{make\_tables.py}.}\label{tab:10}
+\caption{Part F, ibm\_fez again (2026-12-12). Made from the records by \texttt{make\_tables.py}.}\label{tab:10}
+\end{table}
+
+\textbf{Does avoiding pay (ibm\_fez, 2026-12-14; table 11, figure 10).} A small readout job first (2 circuits, charged 4 s): rule (e) at 0.90 marked 25, 81, 83, 102, 113, 148, and the list became 61 edges ((a) 3, (b) 43, (c) 15, (e) 16, 10 by (e) alone). The main job (18 circuits x 4 000 shots, charged 21 s) ran the same mirror on three chains avoiding the list (G) and three running through it (W): m(G) 0.9143, m(W) 0.8732, D = +0.0411 (SE 0.0012): G KEEPS MORE; AV-1 held. Beside, declared: the model's D +0.081, about twice the measured. On the SE (the second hand): read literally, ``the chains' SEs in quadrature'' gives 0.0036; the 0.0012 recorded is the SE of the difference of the two arm means; the word is the same either way. Beside, not declared: readout does not carry the difference (the interior readout of $\ket{0\cdots0}$ is G 0.980, W 0.988). Qubits 149 and 150 (W1) and 49 (W0) carry about a third of W's drop from readout0 to the mirror (0.039 of 0.115) and, beyond a G qubit's mean drop, about four fifths of D (0.032 of 0.041); their readout0 is 0.98 to 1.00 (0.979, 1.000, 0.990). 49 and 149 were below 0.5 at k = 0 on both earlier scans; W2, holding no low qubit, reads 0.905, near G0's 0.907.
+
+\begin{table}[htbp]\centering\footnotesize
+\adjustbox{max width=\textwidth}{\input{tables/tab11.tex}}
+\caption{Does avoiding pay (ibm\_fez, 2026-12-14). m(G) 0.9143, m(W) 0.8732, D = +0.0411 (SE 0.0012): G KEEPS MORE; AV-1 (G KEEPS MORE): HOLDS. Beside, declared: the model's D +0.081. Made from the records by \texttt{make\_tables.py}.}\label{tab:11}
 \end{table}
 \begin{figure}[htbp]\centering
-\includegraphics[width=0.62\textwidth]{figures/figure9_avoid_pays.pdf}
-\caption{Does avoiding pay: m per chain (2 SE); G avoids the list, W runs through it. From \texttt{results/avoid-pays-2026-12-14/pays/score.json}.}\label{fig:9}
+\includegraphics[width=0.62\textwidth]{figures/figure10_avoid_pays.pdf}
+\caption{Does avoiding pay: m per chain (2 SE); G avoids the list, W runs through it. From \texttt{results/avoid-pays-2026-12-14/pays/score.json}.}\label{fig:10}
 \end{figure}
 
 \section{Limits}\label{sec:8}
 
-One device for most nights, one night each. d mixes an edge's two ends (82-83), and the scan reads an edge's own CZ on an idle background, not inside a user's circuit. Quartiles are taken at positions $\lfloor p(n-1)\rfloor$ of the sorted d; with 167 edges other methods give 0.179 to 0.181 at three quarters. Question 3 ran on one device; its declaration names a second device as the control for a device-wide error with a fixed sign. The two explanations of question 3 are computations, not measurements. Rules (c) and (e) were written after data were seen and only place circuits. No calibration number was read, so nothing is compared with the device's published columns.
+One device for most nights, one night each. d mixes an edge's two ends (82-83), and the scan reads an edge's own CZ on an idle background, not inside a user's circuit. Quartiles are taken at positions $\lfloor p(n-1)\rfloor$ of the sorted d; with 167 edges other methods give 0.179 to 0.181 at three quarters. Question 3 ran on one device; its declaration names a second device as the control for a device-wide error with a fixed sign. The two explanations of question 3 are computations, not measurements. The twirl test is one depth (s = 2), one device and one day, and its twirled circuits are 72 dt shorter than the plain ones, so a D that followed the length would move too (guess, not measured). Rules (c) and (e) were written after data were seen and only place circuits. No calibration number was read, so nothing is compared with the device's published columns.
 
 
 

@@ -21,10 +21,13 @@
   "Binomial SEs; words at 2 SE as declared."
  ],
  "8": [
+  "SE = the spread of the 16 block values / 4; the difference's SE in quadrature. Words as declared (e7c78eba)."
+ ],
+ "9": [
   "Quartiles at positions int(p x (n - 1)); with 167 edges other methods give 0.179 to 0.181 at three quarters."
  ],
- "9": [],
- "10": [
+ "10": [],
+ "11": [
   "m(G) 0.9143, m(W) 0.8732, D = +0.0411 (SE 0.0012): G KEEPS MORE; AV-1 (G KEEPS MORE): HOLDS. Beside, declared: the model's D +0.081."
  ]
 }
