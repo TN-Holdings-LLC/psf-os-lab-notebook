@@ -20,7 +20,7 @@ U-dagger then U, gave a difference at all six places and depths, up to -0.199, a
 gates and length; two explanations are set side by side and neither is chosen. The same mirrors run with and without
 a Pauli twirl around every CZ, in one job, lost 1.06 and 0.83 of that difference at the two places (beside, not
 declared), near a computation with a coherent turn on every CZ (0.96, 0.92) and unlike one with errors per step, which
-the twirl does not touch; one place kept -0.0347. Avoiding the listed edges kept more than running through them (D +0.041, SE 0.0012), about half of what a model gave. No calibration number was read.
+the twirl does not touch; one place kept -0.0348. Avoiding the listed edges kept more than running through them (D +0.041, SE 0.0012), about half of what a model gave. No calibration number was read.
 
 ## 1. Introduction
 
@@ -91,7 +91,7 @@ Two explanations, side by side; neither is chosen (figure 5 for (i), figure 6 fo
 - (ii) Per CZ (reproduced in the notebook, 12 qubits, exact state vectors): with a fixed Z turn on both qubits right
   after every CZ and no relaxation at all, D is below 0 at every s, largest at s = 2, the same for either sign of the
   turn (0.05: -0.0206, -0.0775, -0.0193; 0.1: -0.0558, -0.1128, -0.0010 at s = 1, 2, 4). At s = 4 its size does not fit
-  the night (-0.084 at A, -0.148 at B). Twirled, D at 0.05, s = 2 goes to -0.0050 (SE 0.0015) over 200 random twirls; beside, the exact average over
+  the night (-0.085 at A, -0.148 at B). Twirled, D at 0.05, s = 2 goes to -0.0050 (SE 0.0015) over 200 random twirls; beside, the exact average over
   the Pauli pairs (no sampling) is -0.002883 at 0.05 and -0.009349 at 0.1.
 
 Either breaks the circuits' symmetry under time reversal; which one, if either, acts on the device is not settled
@@ -133,14 +133,14 @@ they are cited as reasons to run both orders, not as claims about those works' r
 20 s; table 8, figure 9).** Question 3's s = 2 mirrors at places A and B, plain and twirled (a random Pauli pair before
 every CZ and its image after, the same pairs in F and B, 16 twirls), alternating in one job. TW-1 read PLAIN D NEGATIVE
 at both places (A -0.0876 (0.0086), B -0.2005 (0.0073)). TW-2 read TWIRL SHRINKS D TO NEAR 0 at A (twirled +0.0055
-(0.0105); twirled minus plain +0.0931 (0.0136)) and TWIRL SHRINKS D, NOT TO 0 at B (twirled -0.0347 (0.0123); +0.1658
+(0.0105); twirled minus plain +0.0931 (0.0136)) and TWIRL SHRINKS D, NOT TO 0 at B (twirled -0.0348 (0.0123); +0.1658
 (0.0143)). The second hand, with its own code and the record opened last, agreed on every number and word. Beside, not
 declared: the plain D stood where question 3 had it (A -0.099, B -0.199 on 2026-12-09), and the twirl took away 1.06 of
 the plain D at A and 0.83 at B. Beside, the two explanations as computations, not measurements (figure 9): under (i)
 the twirl leaves D as it was, because each Pauli pair sits next to its CZ while (i)'s errors sit after the step (6
 qubits: +0.0023 plain and twirled, -0.0023 with the turn reversed); under (ii) it takes away 0.96 (turn 0.05) and 0.92
 (turn 0.1) of D, leaving -0.0029 and -0.0093. In these numbers the device's shares taken away (1.06, 0.83) lie near
-(ii)'s and far from (i)'s 0. B's remaining -0.0347 is larger than what (ii) leaves at either size and is not accounted
+(ii)'s and far from (i)'s 0. B's remaining -0.0348 is larger than what (ii) leaves at either size and is not accounted
 for by either computation. The text does not choose an explanation: the twirl also turns other coherent errors around
 the CZ into random ones, and TW-2 cannot say which one it removed (the declaration's limit).
 
@@ -150,7 +150,7 @@ the CZ into random ones, and TW-2 cannot say which one it removed (the declarati
 WITH CZ on 148 of 167; NEGATIVE AT K on 37-45 (d +1.236 (0.010)); the list 44 edges ((a) 1, (b) 42, (c) 2).
 
 **Part F (ibm_fez, 2026-12-12; 15 circuits x 4 000 shots, charged 18 s; table 10).** ER-1 held (63-64 +1.177, 102-103
-+1.105, 27-28 +0.775, all in the new top quarter). ER-2 held: 37 of the 43 edges kept, p = 0.860 (0.053). FALLS WITH CZ
++1.105, 27-28 +0.776, all in the new top quarter). ER-2 held: 37 of the 43 edges kept, p = 0.860 (0.053). FALLS WITH CZ
 on 146 of 173; NEGATIVE AT K on 63-64, 102-103, 0-1; the new list 51 edges ((a) 3, (b) 43, (c) 15). Beside, declared:
 the qubits below 0.5 at k = 0 moved between the nights (on both: 49, 82, 149). Beside, not declared: the rank
 correlation of d between the two nights is 0.73; the two lists share 44 edges, and of the 12 edges in one list only,

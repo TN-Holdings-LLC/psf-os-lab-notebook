@@ -11,7 +11,7 @@ draft corrected). Words of declarations are checked separately (the list below t
 | Abstract | 0.83 | found |
 | Abstract | 0.96 | found |
 | Abstract | 0.92 | found |
-| Abstract | -0.0347 | found |
+| Abstract | -0.0348 | found |
 | Abstract | +0.041 | found |
 | Abstract | 0.0012 | found |
 | 3. The DD night (2026-12-03): idle time is not the cause | +0.033 | found |
@@ -45,7 +45,7 @@ draft corrected). Words of declarations are checked separately (the list below t
 | 6. The three questions and the arrow-phase test | -0.0558 | found |
 | 6. The three questions and the arrow-phase test | -0.1128 | found |
 | 6. The three questions and the arrow-phase test | -0.0010 | found |
-| 6. The three questions and the arrow-phase test | -0.084 | found |
+| 6. The three questions and the arrow-phase test | -0.085 | found |
 | 6. The three questions and the arrow-phase test | -0.148 | found |
 | 6. The three questions and the arrow-phase test | -0.0050 | found |
 | 6. The three questions and the arrow-phase test | 0.0015 | found |
@@ -90,7 +90,7 @@ draft corrected). Words of declarations are checked separately (the list below t
 | 6. The three questions and the arrow-phase test | 0.0105 | found |
 | 6. The three questions and the arrow-phase test | +0.0931 | found |
 | 6. The three questions and the arrow-phase test | 0.0136 | found |
-| 6. The three questions and the arrow-phase test | -0.0347 | found |
+| 6. The three questions and the arrow-phase test | -0.0348 | found |
 | 6. The three questions and the arrow-phase test | 0.0123 | found |
 | 6. The three questions and the arrow-phase test | +0.1658 | found |
 | 6. The three questions and the arrow-phase test | 0.0143 | found |
@@ -106,7 +106,7 @@ draft corrected). Words of declarations are checked separately (the list below t
 | 7. Two follow-up tests | 0.010 | found |
 | 7. Two follow-up tests | +1.177 | found |
 | 7. Two follow-up tests | +1.105 | found |
-| 7. Two follow-up tests | +0.775 | found |
+| 7. Two follow-up tests | +0.776 | found |
 | 7. Two follow-up tests | 0.860 | found |
 | 7. Two follow-up tests | 0.053 | found |
 | 7. Two follow-up tests | 0.5 | found |

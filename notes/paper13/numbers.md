@@ -1,14 +1,19 @@
 # Paper 13: the numbers the text quotes (made by `extract_numbers.py`; do not edit by hand)
 
 Each value is read from the committed record named beside it. "Beside" rows are not declared words.
-Values are rounded to 3 decimals here; a page that rounds 0.0315 up (the split night's README: +0.032 for SQ-A'
-q101) can differ in the last digit.
+Values are rounded at the place shown by the paper's rounding below (`halfaway.py`).
 
 **The paper's rounding (2026-12-17, after the second hand):** a number computed from a record is rounded at the
 place shown, an exact half away from zero, as the records' READMEs do (so -0.011875 is written -0.0119); a number
 quoted from a README is quoted as written. Python's own formatting rounds the binary value, so a value computed
 here can differ from that rule only at an exact decimal half; the second hand found one such row (the size
 night's B, the same qubits followed across n, quoted from the README as -0.0119).
+
+**Since 2026-12-18 (home, after the last second hand):** the tables and this file read every record value
+through `halfaway.py`, which takes a float to 12 significant digits and rounds that decimal half away from
+zero; the second hand had found 15 table cells written by Python's rounding (for example the twirl night's B
+twirled D, stored as -0.034749999999999996, the binary form of -0.03475: -0.0348 here and in the paper; the
+twirl night's own `score.txt` and README print -0.0347).
 
 
 ## DD night
@@ -31,14 +36,14 @@ night's B, the same qubits followed across n, quoted from the README as -0.0119)
 
 | number | value | read from |
 |---|---|---|
-| SQ-A q101: \|1> change over 2 tau_M (SE), word | +0.170 (0.013), MOVES WITH THE WAIT | `results/split-2026-12-04/split/score.json, SQ_A.101` |
+| SQ-A q101: \|1> change over 2 tau_M (SE), word | +0.171 (0.013), MOVES WITH THE WAIT | `results/split-2026-12-04/split/score.json, SQ_A.101` |
 | SQ-A q102: \|1> change over 2 tau_M (SE), word | +0.169 (0.017), MOVES WITH THE WAIT | `results/split-2026-12-04/split/score.json, SQ_A.102` |
 | SQ-A q103: \|1> change over 2 tau_M (SE), word | +0.397 (0.014), MOVES WITH THE WAIT | `results/split-2026-12-04/split/score.json, SQ_A.103` |
 | SQ-A q104: \|1> change over 2 tau_M (SE), word | +0.213 (0.011), MOVES WITH THE WAIT | `results/split-2026-12-04/split/score.json, SQ_A.104` |
 | SQ-B 101-102: d over 16 CZ (SE), word | +0.090 (0.009), FALLS WITH CZ | `results/split-2026-12-04/split/score.json, SQ_B.101-102` |
 | SQ-B 102-103: d over 16 CZ (SE), word | +1.163 (0.012), FALLS WITH CZ | `results/split-2026-12-04/split/score.json, SQ_B.102-103` |
 | SQ-B 103-104: d over 16 CZ (SE), word | +0.028 (0.006), FALLS WITH CZ | `results/split-2026-12-04/split/score.json, SQ_B.103-104` |
-| SQ-A' q101: DD minus no DD (SE), word | +0.031 (0.013), RAISED BY DD | `results/split-2026-12-04/split/score.json, SQ_A2.101` |
+| SQ-A' q101: DD minus no DD (SE), word | +0.032 (0.013), RAISED BY DD | `results/split-2026-12-04/split/score.json, SQ_A2.101` |
 | SQ-A' q102: DD minus no DD (SE), word | +0.013 (0.013), NO CHANGE SEEN | `results/split-2026-12-04/split/score.json, SQ_A2.102` |
 | SQ-A' q103: DD minus no DD (SE), word | +0.097 (0.012), RAISED BY DD | `results/split-2026-12-04/split/score.json, SQ_A2.103` |
 | SQ-A' q104: DD minus no DD (SE), word | +0.159 (0.012), RAISED BY DD | `results/split-2026-12-04/split/score.json, SQ_A2.104` |
@@ -52,7 +57,7 @@ night's B, the same qubits followed across n, quoted from the README as -0.0119)
 | NEGATIVE AT K | 63-64, 102-103, 27-28 | `results/edge-scan-2026-12-07/edges/score.json, negative_at_kmax` |
 | ES-1 102-103: d (SE), word, mean at k = 16 | +1.112 (0.012), FALLS WITH CZ, -0.2015 | `results/edge-scan-2026-12-07/edges/score.json, rows[edge=102-103]` |
 | d over the edges: lowest, quarter, median, three quarters, highest (computed from the d column) | -0.491, 0.017, 0.035, 0.109, 1.218 | `results/edge-scan-2026-12-07/edges/score.json, rows[].d` |
-| beside: edges with d below 0 by more than 2 SE (computed from the rows) | 81-82 -0.491, 57-67 -0.217, 47-57 -0.177, 82-83 -0.089, 96-103 -0.037, 98-111 -0.022 | `results/edge-scan-2026-12-07/edges/score.json, rows[].d, se` |
+| beside: edges with d below 0 by more than 2 SE (computed from the rows) | 81-82 -0.491, 57-67 -0.217, 47-57 -0.177, 82-83 -0.090, 96-103 -0.037, 98-111 -0.022 | `results/edge-scan-2026-12-07/edges/score.json, rows[].d, se` |
 | charged seconds | 18 s | `results/edge-scan-2026-12-07/edges/job/raw_counts.json, metrics.usage.qpu_charge_time_seconds` |
 | avoid list: edges (a, b, c); low qubits (c, added after the data) | 49 (3, 43, 10); [20, 49, 57, 82, 149] | `results/edge-scan-2026-12-07/avoid_edges.json, counts, low_qubits` |
 | beside: own <Z> of 82 and 83 on 82-83, k= 0 (second hand) | 82 -0.414, 83 +0.707 | `notes/workplace_vs_2026-12-08/vs_30/out_q83.txt, line 1` |
@@ -64,11 +69,11 @@ night's B, the same qubits followed across n, quoted from the README as -0.0119)
 | number | value | read from |
 |---|---|---|
 | A, s = 1: P_F, P_B, D = P_F - P_B (SE), word | 0.4880, 0.5180, -0.030 (0.011), BACKWARD FIRST RETURNS MORE | `results/arrow-night-2026-12-09/arrow/score.json, A_s1` |
-| A, s = 2: P_F, P_B, D = P_F - P_B (SE), word | 0.3922, 0.4910, -0.099 (0.011), BACKWARD FIRST RETURNS MORE | `results/arrow-night-2026-12-09/arrow/score.json, A_s2` |
-| A, s = 4: P_F, P_B, D = P_F - P_B (SE), word | 0.2735, 0.3580, -0.084 (0.010), BACKWARD FIRST RETURNS MORE | `results/arrow-night-2026-12-09/arrow/score.json, A_s4` |
+| A, s = 2: P_F, P_B, D = P_F - P_B (SE), word | 0.3923, 0.4910, -0.099 (0.011), BACKWARD FIRST RETURNS MORE | `results/arrow-night-2026-12-09/arrow/score.json, A_s2` |
+| A, s = 4: P_F, P_B, D = P_F - P_B (SE), word | 0.2735, 0.3580, -0.085 (0.010), BACKWARD FIRST RETURNS MORE | `results/arrow-night-2026-12-09/arrow/score.json, A_s4` |
 | B, s = 1: P_F, P_B, D = P_F - P_B (SE), word | 0.5178, 0.5875, -0.070 (0.011), BACKWARD FIRST RETURNS MORE | `results/arrow-night-2026-12-09/arrow/score.json, B_s1` |
 | B, s = 2: P_F, P_B, D = P_F - P_B (SE), word | 0.3305, 0.5295, -0.199 (0.011), BACKWARD FIRST RETURNS MORE | `results/arrow-night-2026-12-09/arrow/score.json, B_s2` |
-| B, s = 4: P_F, P_B, D = P_F - P_B (SE), word | 0.1062, 0.2542, -0.148 (0.008), BACKWARD FIRST RETURNS MORE | `results/arrow-night-2026-12-09/arrow/score.json, B_s4` |
+| B, s = 4: P_F, P_B, D = P_F - P_B (SE), word | 0.1063, 0.2543, -0.148 (0.008), BACKWARD FIRST RETURNS MORE | `results/arrow-night-2026-12-09/arrow/score.json, B_s4` |
 | beside (declared, no word): sign of D at A and B, s = 1, 2, 4 | same, same, same | `results/arrow-night-2026-12-09/arrow/score.json, sign_s1, sign_s2, sign_s4` |
 | charged seconds | 15 s | `results/arrow-night-2026-12-09/arrow/job/raw_counts.json, metrics.usage.qpu_charge_time_seconds` |
 | beside, model (home, no device, 6 qubits): relaxation only | s1 D=+0.0000 s2 D=+0.0000 s4 D=+0.0000 | `notes/arrow_night_2026-12-09/model_check_out.txt, line 16` |
@@ -94,19 +99,19 @@ night's B, the same qubits followed across n, quoted from the README as -0.0119)
 |---|---|---|
 | 0101..., s = 1: P (SE), P_exact, model low..high, word | 0.301 (0.007), 0.551, 0.409..0.507, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt01_s1` |
 | 0101..., s = 2: P (SE), P_exact, model low..high, word | 0.086 (0.004), 0.157, 0.087..0.133, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt01_s2` |
-| 0101..., s = 4: P (SE), P_exact, model low..high, word | 0.021 (0.002), 0.052, 0.016..0.037, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt01_s4` |
+| 0101..., s = 4: P (SE), P_exact, model low..high, word | 0.022 (0.002), 0.052, 0.016..0.037, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt01_s4` |
 | 0101..., s = 6: P (SE), P_exact, model low..high, word | 0.012 (0.002), 0.030, 0.005..0.019, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt01_s6` |
 | 0101..., s = 8: P (SE), P_exact, model low..high, word | 0.013 (0.002), 0.026, 0.003..0.014, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt01_s8` |
-| 0101..., readout circuit (s = 0): P (SE) | 0.776 (0.007) | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt01_readout` |
+| 0101..., readout circuit (s = 0): P (SE) | 0.777 (0.007) | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt01_readout` |
 | 1010..., s = 1: P (SE), P_exact, model low..high, word | 0.334 (0.007), 0.551, 0.409..0.507, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt10_s1` |
 | 1010..., s = 2: P (SE), P_exact, model low..high, word | 0.113 (0.005), 0.157, 0.087..0.133, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt10_s2` |
-| 1010..., s = 4: P (SE), P_exact, model low..high, word | 0.035 (0.003), 0.052, 0.016..0.037, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt10_s4` |
+| 1010..., s = 4: P (SE), P_exact, model low..high, word | 0.036 (0.003), 0.052, 0.016..0.037, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt10_s4` |
 | 1010..., s = 6: P (SE), P_exact, model low..high, word | 0.020 (0.002), 0.030, 0.005..0.019, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt10_s6` |
 | 1010..., s = 8: P (SE), P_exact, model low..high, word | 0.017 (0.002), 0.026, 0.003..0.014, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt10_s8` |
 | 1010..., readout circuit (s = 0): P (SE) | 0.746 (0.007) | `results/return-night-2026-12-10/ret/score.json, rows.ret_alt10_readout` |
 | 00...0, s = 1: P (SE), P_exact, model low..high, word | 0.402 (0.008), 0.551, 0.409..0.507, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_zeros_s1` |
-| 00...0, s = 2: P (SE), P_exact, model low..high, word | 0.117 (0.005), 0.157, 0.087..0.133, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_zeros_s2` |
-| 00...0, s = 4: P (SE), P_exact, model low..high, word | 0.036 (0.003), 0.052, 0.016..0.037, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_zeros_s4` |
+| 00...0, s = 2: P (SE), P_exact, model low..high, word | 0.118 (0.005), 0.157, 0.087..0.133, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_zeros_s2` |
+| 00...0, s = 4: P (SE), P_exact, model low..high, word | 0.037 (0.003), 0.052, 0.016..0.037, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_zeros_s4` |
 | 00...0, s = 6: P (SE), P_exact, model low..high, word | 0.024 (0.002), 0.030, 0.005..0.019, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_zeros_s6` |
 | 00...0, s = 8: P (SE), P_exact, model low..high, word | 0.021 (0.002), 0.026, 0.003..0.014, BELOW THE EXACT | `results/return-night-2026-12-10/ret/score.json, rows.ret_zeros_s8` |
 | 00...0, readout circuit (s = 0): P (SE) | 0.821 (0.006) | `results/return-night-2026-12-10/ret/score.json, rows.ret_zeros_readout` |
@@ -137,7 +142,7 @@ night's B, the same qubits followed across n, quoted from the README as -0.0119)
 | A, n = 12: interior mean (SE), Delta vs n = 4 (SE), word | 0.9167 (0.0014), -0.0253 (0.0029), MORE LOSS AT LARGER n | `results/size-night-2026-12-11/size/score.json, size_A_n12_mirror` |
 | A, n = 16: interior mean (SE), Delta vs n = 4 (SE), word | 0.8744 (0.0013), -0.0676 (0.0029), MORE LOSS AT LARGER n | `results/size-night-2026-12-11/size/score.json, size_A_n16_mirror` |
 | A, n = 16 in blocks of 4: interior mean (SE), Delta vs n = 4 (SE), word | 0.8840 (0.0016), -0.0580 (0.0031), MORE LOSS AT LARGER n | `results/size-night-2026-12-11/size/score.json, size_A_n16_blocks4` |
-| B, n = 4: interior mean (SE) | 0.9607 (0.0022) | `results/size-night-2026-12-11/size/score.json, size_B_n4_mirror` |
+| B, n = 4: interior mean (SE) | 0.9608 (0.0022) | `results/size-night-2026-12-11/size/score.json, size_B_n4_mirror` |
 | B, n = 8: interior mean (SE), Delta vs n = 4 (SE), word | 0.9192 (0.0017), -0.0416 (0.0028), MORE LOSS AT LARGER n | `results/size-night-2026-12-11/size/score.json, size_B_n8_mirror` |
 | B, n = 12: interior mean (SE), Delta vs n = 4 (SE), word | 0.9138 (0.0014), -0.0470 (0.0026), MORE LOSS AT LARGER n | `results/size-night-2026-12-11/size/score.json, size_B_n12_mirror` |
 | B, n = 16: interior mean (SE), Delta vs n = 4 (SE), word | 0.8941 (0.0013), -0.0666 (0.0025), MORE LOSS AT LARGER n | `results/size-night-2026-12-11/size/score.json, size_B_n16_mirror` |
@@ -170,7 +175,7 @@ night's B, the same qubits followed across n, quoted from the README as -0.0119)
 
 | number | value | read from |
 |---|---|---|
-| ER-1 (27-28, 63-64, 102-103 in the new top quarter): word; their d | HOLDS; 63-64 +1.177, 102-103 +1.105, 27-28 +0.775 | `results/edge-repeat-F-2026-12-12/edges/repeat.json, ER1, ER1_c` |
+| ER-1 (27-28, 63-64, 102-103 in the new top quarter): word; their d | HOLDS; 63-64 +1.177, 102-103 +1.105, 27-28 +0.776 | `results/edge-repeat-F-2026-12-12/edges/repeat.json, ER1, ER1_c` |
 | ER-2: kept of the 2026-12-07 top quarter, p (SE), words at 0.4, 0.5, 0.6 | 37 of 43, 0.860 (0.053), {'0.4': 'STAYS', '0.5': 'STAYS', '0.6': 'STAYS'} | `results/edge-repeat-F-2026-12-12/edges/repeat.json, ER2` |
 | FALLS WITH CZ; NEGATIVE AT K | 146 of 173; ['63-64', '102-103', '0-1'] | `results/edge-repeat-F-2026-12-12/edges/score.json, falls, edges, negative_at_kmax` |
 | charged seconds | 18 s | `results/edge-repeat-F-2026-12-12/edges/job/raw_counts.json, metrics.usage.qpu_charge_time_seconds` |
@@ -217,9 +222,9 @@ night's B, the same qubits followed across n, quoted from the README as -0.0119)
 | A: TW-1, TW-2 (declared words) | PLAIN D NEGATIVE; TWIRL SHRINKS D TO NEAR 0 | `results/twirl-arrow-2026-12-17/twirl/score.json, A_s2.word_TW1, word_TW2` |
 | A: plain P_F, P_B; twirled P_F, P_B | 0.4158, 0.5034; 0.4064, 0.4009 | `results/twirl-arrow-2026-12-17/twirl/score.json, A_s2` |
 | beside, not declared: A, the share of the plain D taken away, (twirled - plain) / -plain (computed from the row) | 1.06 | `results/twirl-arrow-2026-12-17/twirl/score.json, A_s2.diff, plain.D` |
-| B, s = 2: plain D (SE), twirled D (SE), twirled - plain (SE) | -0.2005 (0.0073), -0.0347 (0.0123), +0.1658 (0.0143) | `results/twirl-arrow-2026-12-17/twirl/score.json, B_s2` |
+| B, s = 2: plain D (SE), twirled D (SE), twirled - plain (SE) | -0.2005 (0.0073), -0.0348 (0.0123), +0.1658 (0.0143) | `results/twirl-arrow-2026-12-17/twirl/score.json, B_s2` |
 | B: TW-1, TW-2 (declared words) | PLAIN D NEGATIVE; TWIRL SHRINKS D, NOT TO 0 | `results/twirl-arrow-2026-12-17/twirl/score.json, B_s2.word_TW1, word_TW2` |
-| B: plain P_F, P_B; twirled P_F, P_B | 0.3427, 0.5433; 0.3990, 0.4338 | `results/twirl-arrow-2026-12-17/twirl/score.json, B_s2` |
+| B: plain P_F, P_B; twirled P_F, P_B | 0.3428, 0.5433; 0.3990, 0.4338 | `results/twirl-arrow-2026-12-17/twirl/score.json, B_s2` |
 | beside, not declared: B, the share of the plain D taken away, (twirled - plain) / -plain (computed from the row) | 0.83 | `results/twirl-arrow-2026-12-17/twirl/score.json, B_s2.diff, plain.D` |
 | main job: 128 circuits x 500 shots; charged seconds | 20 s | `results/twirl-arrow-2026-12-17/twirl/job/raw_counts.json, metrics.usage.qpu_charge_time_seconds` |
 | second hand (home VS, own code, record opened last): agreement | all agree | `results/twirl-arrow-2026-12-17/README.md, line 49` |

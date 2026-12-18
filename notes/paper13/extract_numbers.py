@@ -10,12 +10,15 @@ import json
 import os
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from halfaway import parse_float  # noqa: E402
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 
 
 def load(rel):
-    return json.load(open(os.path.join(ROOT, rel)))
+    return json.load(open(os.path.join(ROOT, rel)), parse_float=parse_float)
 
 
 def line_of(rel, needle):
@@ -404,13 +407,17 @@ def main(out):
 
     lines = ["# Paper 13: the numbers the text quotes (made by `extract_numbers.py`; do not edit by hand)", "",
              "Each value is read from the committed record named beside it. \"Beside\" rows are not declared words.",
-             "Values are rounded to 3 decimals here; a page that rounds 0.0315 up (the split night's README: +0.032 for SQ-A'",
-             "q101) can differ in the last digit.", "",
+             "Values are rounded at the place shown by the paper's rounding below (`halfaway.py`).", "",
              "**The paper's rounding (2026-12-17, after the second hand):** a number computed from a record is rounded at the",
              "place shown, an exact half away from zero, as the records' READMEs do (so -0.011875 is written -0.0119); a number",
              "quoted from a README is quoted as written. Python's own formatting rounds the binary value, so a value computed",
              "here can differ from that rule only at an exact decimal half; the second hand found one such row (the size",
-             "night's B, the same qubits followed across n, quoted from the README as -0.0119).", ""]
+             "night's B, the same qubits followed across n, quoted from the README as -0.0119).", "",
+             "**Since 2026-12-18 (home, after the last second hand):** the tables and this file read every record value",
+             "through `halfaway.py`, which takes a float to 12 significant digits and rounds that decimal half away from",
+             "zero; the second hand had found 15 table cells written by Python's rounding (for example the twirl night's B",
+             "twirled D, stored as -0.034749999999999996, the binary form of -0.03475: -0.0348 here and in the paper; the",
+             "twirl night's own `score.txt` and README print -0.0347).", ""]
     sec = None
     for s, label, value, src in rows:
         if s != sec:

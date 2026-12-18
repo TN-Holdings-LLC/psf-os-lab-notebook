@@ -112,6 +112,8 @@ def inline(s):
             s = s.replace(a, f"\x00{len(codes) - 1}\x00")
     s = esc(s)
     s = re.sub(r'"([^"]+)"', r"``\1''", s)
+    # 2026-12-18 (home): keep a number and its unit "s" on one line (not "s = ...", the step count)
+    s = re.sub(r"(\d) s(?=[,.;:)]|$| (?!=))", r"\1~s", s, flags=re.M)
     s = re.sub(r"\*\*([^*]+)\*\*", r"\\textbf{\1}", s)
     s = re.sub(r"\x00(\d+)\x00", lambda m: codes[int(m.group(1))], s)
     return s
@@ -166,7 +168,7 @@ def refs(md):
     entries = re.findall(r"^(\d+)\. (.*?)(?=^\d+\. |\Z)", block, flags=re.S | re.M)
     lines = ["\\begin{thebibliography}{9}\\footnotesize"]
     for n, text in entries:
-        lines.append(f"\\bibitem{{r{n}}} " + esc(re.sub(r"\s*\n\s*", " ", text.strip())).replace('"', "''"))
+        lines.append(f"\\bibitem{{r{n}}} " + re.sub(r'"([^"]+)"', r"``\1''", esc(re.sub(r"\s*\n\s*", " ", text.strip()))))
     lines.append("\\end{thebibliography}")
     return "\n".join(lines)
 
