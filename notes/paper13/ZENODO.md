@@ -2,7 +2,7 @@
 
 Published 2026-12-19 (the owner). The uploaded files' md5 (Zenodo's page) match this commit's `paper13.pdf`
 (fc8588b0ef1d65ca792fcd04806bfde3) and `tables.md` (667608d354d439223b8e7915f4914ca1). Two slips on the Zenodo page
-(home, 2026-12-19, to be fixed with Zenodo's Edit, which keeps the DOI): the description's "U then U-dagger and U-dagger
+(home, 2026-12-19; fixed by the owner the same day with Zenodo's Edit, which keeps the DOI): the description's "U then U-dagger and U-dagger
 then U" lost its "-dagger" ("U then Uand U then U"), and the reference arXiv:2603.10224 reads arXiv:2603.1022.
 The text below is as it stood before publishing.
 
