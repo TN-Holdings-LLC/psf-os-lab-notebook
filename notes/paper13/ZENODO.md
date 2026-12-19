@@ -1,4 +1,10 @@
-# Paper 13, version 1: Zenodo input (workplace draft, 2026-12-17; whether and when to publish is the owner's)
+# Paper 13, version 1: Zenodo input (workplace draft, 2026-12-17; published by the owner on 2026-12-19, DOI 10.5281/zenodo.25402921, all versions 10.5281/zenodo.25402920)
+
+Published 2026-12-19 (the owner). The uploaded files' md5 (Zenodo's page) match this commit's `paper13.pdf`
+(fc8588b0ef1d65ca792fcd04806bfde3) and `tables.md` (667608d354d439223b8e7915f4914ca1). Two slips on the Zenodo page
+(home, 2026-12-19, to be fixed with Zenodo's Edit, which keeps the DOI): the description's "U then U-dagger and U-dagger
+then U" lost its "-dagger" ("U then Uand U then U"), and the reference arXiv:2603.10224 reads arXiv:2603.1022.
+The text below is as it stood before publishing.
 
 Not published. Built from `draft.md` by `make_tex.py` (tables by `make_tables.py`, figures by `make_figures.py`, all
 from the records; each tool gives the same files when run twice). Fill the DOI lines after publishing, as for papers
