@@ -356,6 +356,12 @@ RESULTS = {
                                   "pre/readout.json"),
     "wall-night-2026-12-18": ("results/wall-night-2026-12-18", ["wall"], ["gpu/wall_night.py", "score", "{T}/wall"],
                               "wall/score.json"),
+    # added 2026-12-20 at home: the G and Q night (6e2a8220), by the declaration's two score lines
+    "qubit-first-2026-12-20-pre": ("results/qubit-first-2026-12-20", ["pre"], ["gpu/readout_pre.py", "score", "{T}/pre"],
+                                   "pre/readout.json"),
+    "qubit-first-2026-12-20": ("results/qubit-first-2026-12-20", ["pre", "qf"],
+                               ["gpu/qubit_first.py", "score", "{T}/qf", "--readout", "{T}/pre/readout.json"],
+                               "qf/score.json"),
 }
 
 

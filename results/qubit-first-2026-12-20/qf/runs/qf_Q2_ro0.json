@@ -1,0 +1,87 @@
+{
+ "kind": "qubit_first",
+ "draft": "prereg/drafts-2026-12-17/qubit_first.md",
+ "psfos_role": "user",
+ "device": "ibm_fez",
+ "valid": true,
+ "shots": 4000,
+ "export": {
+  "qpy": "qf_Q2_ro0.qpy",
+  "circuits": 1,
+  "sha256": "a756a9eed45a8ba3efa59fca512294633d45ddea94de6c31206c5d24f6b86ca5"
+ },
+ "arm": "Q",
+ "index": 2,
+ "n": 12,
+ "steps": 2,
+ "chain": [
+  16,
+  23,
+  22,
+  21,
+  36,
+  41,
+  42,
+  43,
+  44,
+  45,
+  37,
+  25
+ ],
+ "measured": [
+  16,
+  23,
+  22,
+  21,
+  36,
+  41,
+  42,
+  43,
+  44,
+  45,
+  37,
+  25
+ ],
+ "listed": [
+  [
+   38,
+   49
+  ],
+  [
+   48,
+   49
+  ],
+  [
+   49,
+   50
+  ],
+  [
+   81,
+   82
+  ],
+  [
+   82,
+   83
+  ],
+  [
+   147,
+   148
+  ],
+  [
+   148,
+   149
+  ],
+  [
+   149,
+   150
+  ]
+ ],
+ "low_q": [
+  49,
+  82,
+  148,
+  149
+ ],
+ "role": "readout0",
+ "cz_planned": 0
+}

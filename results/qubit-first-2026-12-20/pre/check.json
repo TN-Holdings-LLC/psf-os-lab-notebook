@@ -1,0 +1,16 @@
+{
+ "readout_pre_ro0": {
+  "gates": "PASS",
+  "measured": "PASS",
+  "prepared": "PASS",
+  "failed_qubits": "PASS",
+  "ok": true
+ },
+ "readout_pre_ro1": {
+  "gates": "PASS",
+  "measured": "PASS",
+  "prepared": "PASS",
+  "failed_qubits": "PASS",
+  "ok": true
+ }
+}
