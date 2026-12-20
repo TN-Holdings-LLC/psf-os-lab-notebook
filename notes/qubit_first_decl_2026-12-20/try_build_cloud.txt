@@ -1,0 +1,5 @@
+# Home's try-build, 2026-12-20: psf-os 0.4.1, psf-verify 0.1.0, qiskit 2.6.2, OPENBLAS_CORETYPE=Haswell, cloud workspace; on the 2026-12-18 ibm_fez record (results/wall-night-2026-12-18/fetch_in)
+readout_pre check ALL PASS
+readout_pre check ALL PASS
+qubit_first check ALL PASS
+qubit_first check ALL PASS

@@ -1,0 +1,14 @@
+SKIPPED     python gpu/daily_fetch.py OUT/fetch_in   (reads IBM: the recorded device folder is copied instead)
+PASS        DEV=ibm_fez
+PASS        python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
+PASS        python gpu/readout_pre.py build OUT/fetch_in/$DEV/dev OUT/pre
+PASS        python gpu/readout_pre.py check OUT/pre OUT/fetch_in/$DEV/dev
+SKIPPED     python -m psf_os submit --job OUT/pre/job ; python -m psf_os collect --job OUT/pre/job --wait-min 20   (reaches IBM: not run)
+SKIPPED     python gpu/readout_pre.py score OUT/pre   (needs the device's counts: not run)
+SKIPPED     python gpu/daily_fetch.py OUT/fetch_in_main   (reads IBM: the recorded device folder is copied instead)
+PASS        python gpu/ohm_ruler_dd.py queue OUT/fetch_in_main/queue.json $DEV --max-pending 3
+PASS        python gpu/qubit_first.py build OUT/fetch_in/$DEV/dev OUT/qf --list results/avoid-pays-2026-12-14/avoid_edges_e.json --q-list proto/avoid-qubit-first/q_list_2026-12-16.json
+PASS        python gpu/qubit_first.py check OUT/qf OUT/fetch_in/$DEV/dev
+SKIPPED     python -m psf_os submit --job OUT/qf/job ; python -m psf_os collect --job OUT/qf/job --wait-min 20   (reaches IBM: not run)
+SKIPPED     python gpu/qubit_first.py score OUT/qf --readout OUT/pre/readout.json   (needs the device's counts: not run)
+procedure_dry: 13 lines, PASS 7, FAIL 0, SKIPPED 6, NOT REACHED 0
