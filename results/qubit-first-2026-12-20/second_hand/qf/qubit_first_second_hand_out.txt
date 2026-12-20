@@ -1,0 +1,48 @@
+nightly sets: {'2026-12-07 c': [20, 49, 57, 82, 149], '2026-12-12 c': [41, 49, 82, 96, 148, 149, 154], '2026-12-14 e': [25, 81, 83, 102, 113, 148]}
+low on 2 or more nights: [49, 82, 148, 149] (49, 82, 148, 149 expected: True)
+Q edges (couplers touching them): 8 ['147-148', '148-149', '149-150', '38-49', '48-49', '49-50', '81-82', '82-83']; working 8
+G list (avoid-pays 2026-12-14 avoid_edges_e.json): 61 edges
+
+sent job: 18 circuits x 4000 shots; every check true: True
+  qf_G0_mirror   mirror    CZ  88  ok
+  qf_G0_ro0      readout0  CZ   0  ok
+  qf_G0_ro1      readout1  CZ   0  ok
+  qf_G1_mirror   mirror    CZ  88  ok
+  qf_G1_ro0      readout0  CZ   0  ok
+  qf_G1_ro1      readout1  CZ   0  ok
+  qf_G2_mirror   mirror    CZ  88  ok
+  qf_G2_ro0      readout0  CZ   0  ok
+  qf_G2_ro1      readout1  CZ   0  ok
+  qf_Q0_mirror   mirror    CZ  88  ok
+  qf_Q0_ro0      readout0  CZ   0  ok
+  qf_Q0_ro1      readout1  CZ   0  ok
+  qf_Q1_mirror   mirror    CZ  88  ok
+  qf_Q1_ro0      readout0  CZ   0  ok
+  qf_Q1_ro1      readout1  CZ   0  ok
+  qf_Q2_mirror   mirror    CZ  88  ok
+  qf_Q2_ro0      readout0  CZ   0  ok
+  qf_Q2_ro1      readout1  CZ   0  ok
+  G0: 50-51-52-53-54-55-59-75-74-73-79-93  = mine
+  G1: 64-65-77-85-86-87-88-89-90-91-98-111  = mine
+  G2: 97-107-108-109-118-129-130-131-132-133-134-135  = mine
+  Q0: 0-1-2-3-4-5-6-7-8-9-10-11  = mine
+  Q1: 12-13-14-15-19-35-34-33-39-53-52-51  = mine
+  Q2: 16-23-22-21-36-41-42-43-44-45-37-25  = mine
+
+chain  m (SE)            P(all 0)  readout below 0.9 on the chain   G-listed bonds
+G0     0.9119 (0.0014)   0.379     []                               0
+G1     0.8991 (0.0015)   0.346     [87]                             0
+G2     0.9349 (0.0012)   0.419     []                               0
+Q0     0.9082 (0.0014)   0.265     [1]                              4
+Q1     0.9044 (0.0014)   0.351     []                               5
+Q2     0.9180 (0.0013)   0.414     []                               6
+m(G) 0.9153 (0.0008)  m(Q) 0.9102 (0.0008)
+D = m(Q) - m(G) = -0.0051, SE 0.0011, D/SE -4.49: QG-1 G KEEPS MORE
+beside: the six chain SEs in quadrature without the thirds: 0.0034
+
+readout job: 155 qubits; below 0.9: 1 (0.528), 83 (0.862), 87 (0.856), 113 (0.885), 148 (0.722)
+  1: P(0|0) 0.8605  P(1|1) 0.5280
+  83: P(0|0) 0.8620  P(1|1) 0.8825
+  87: P(0|0) 0.8760  P(1|1) 0.8555
+  113: P(0|0) 0.8852  P(1|1) 0.8960
+  148: P(0|0) 0.9117  P(1|1) 0.7220

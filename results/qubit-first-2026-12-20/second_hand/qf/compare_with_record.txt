@@ -1,0 +1,58 @@
+largest difference, mine vs record:
+  chain m                            0.00e+00
+  chain se                           2.17e-19
+  chain p_all0                       0.00e+00
+  arm m                              0.00e+00
+  arm se                             0.00e+00
+  D                                  0.00e+00
+  se                                 0.00e+00
+  readout P(0|0)                     0.00e+00
+  readout P(1|1)                     0.00e+00
+words:
+  QG-1                   mine G KEEPS MORE           record G KEEPS MORE           same
+readout below 0.9: mine [1, 83, 87, 113, 148] record [1, 83, 87, 113, 148] same
+--- record qf/placement.json (keys): source, chains, same_chains
+--- record build.txt:
+    qubit_first build: G [50, 64, 97].., Q [0, 12, 16].. (G-listed bonds per Q chain [4, 5, 6]; Q-low qubits [49, 82, 148, 149]); G and Q the same chains: False; 18 circuits x 4000 shots; formula 22.0 s, with the delays' term 22.0 s; psf-os model 23.1 s
+    qubit_first check 18 of 18 PASS
+    qubit_first check ALL PASS
+--- record score.txt:
+    qubit_first score: interior qubits' return on the mirror, Q against G (2 SE)
+      G0 50..: m 0.9119 (0.0014), P(all 0) 0.3790
+      G1 64..: m 0.8991 (0.0015), P(all 0) 0.3460
+      G2 97..: m 0.9349 (0.0012), P(all 0) 0.4188
+      Q0 0..: m 0.9082 (0.0014), P(all 0) 0.2652
+      Q1 12..: m 0.9044 (0.0014), P(all 0) 0.3513
+      Q2 16..: m 0.9180 (0.0013), P(all 0) 0.4138
+      D = m(Q) - m(G) = 0.9102 - 0.9153 = -0.0051 (SE 0.0011): G KEEPS MORE
+      beside, no word: each chain's readout shares from the small readout job (P(0 | |0>), P(1 | |1>))
+        G0: below 0.90 on the chain: none
+        G1: below 0.90 on the chain: [87]
+        G2: below 0.90 on the chain: none
+        Q0: below 0.90 on the chain: [1]
+        Q1: below 0.90 on the chain: none
+        Q2: below 0.90 on the chain: none
+--- record qf/score.txt:
+    qubit_first score: interior qubits' return on the mirror, Q against G (2 SE)
+      G0 50..: m 0.9119 (0.0014), P(all 0) 0.3790
+      G1 64..: m 0.8991 (0.0015), P(all 0) 0.3460
+      G2 97..: m 0.9349 (0.0012), P(all 0) 0.4188
+      Q0 0..: m 0.9082 (0.0014), P(all 0) 0.2652
+      Q1 12..: m 0.9044 (0.0014), P(all 0) 0.3513
+      Q2 16..: m 0.9180 (0.0013), P(all 0) 0.4138
+      D = m(Q) - m(G) = 0.9102 - 0.9153 = -0.0051 (SE 0.0011): G KEEPS MORE
+      beside, no word: each chain's readout shares from the small readout job (P(0 | |0>), P(1 | |1>))
+        G0: below 0.90 on the chain: none
+        G1: below 0.90 on the chain: [87]
+        G2: below 0.90 on the chain: none
+        Q0: below 0.90 on the chain: [1]
+        Q1: below 0.90 on the chain: none
+        Q2: below 0.90 on the chain: none
+--- record score_pre.txt:
+    readout_pre score: 155 qubits; the smaller share P(0 | |0>), P(1 | |1>) per qubit: lowest 0.528, median 0.985, highest 0.997
+      below 0.9: [1, 83, 87, 113, 148]
+      qubit 1: P(0 | |0>) 0.861 (0.005), P(1 | |1>) 0.528 (0.008)
+      qubit 83: P(0 | |0>) 0.862 (0.005), P(1 | |1>) 0.882 (0.005)
+      qubit 87: P(0 | |0>) 0.876 (0.005), P(1 | |1>) 0.856 (0.006)
+      qubit 113: P(0 | |0>) 0.885 (0.005), P(1 | |1>) 0.896 (0.005)
+      qubit 148: P(0 | |0>) 0.912 (0.004), P(1 | |1>) 0.722 (0.007)

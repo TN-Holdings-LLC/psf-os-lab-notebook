@@ -1,0 +1,18 @@
+{
+ "checked_out": "6e4b474e",
+ "folders": [
+  {
+   "common": 83,
+   "differing": [],
+   "only_notebook": [
+    "README.md",
+    "run_log.txt"
+   ],
+   "only_pc": [],
+   "notebook_second_hand": [],
+   "as_expected": true,
+   "pc": "qubit_first_2026-12-20",
+   "notebook": "results/qubit-first-2026-12-20"
+  }
+ ]
+}

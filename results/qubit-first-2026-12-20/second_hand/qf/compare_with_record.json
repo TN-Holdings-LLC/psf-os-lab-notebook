@@ -1,0 +1,31 @@
+{
+ "max_abs_diff": {
+  "chain m": 0.0,
+  "chain se": 2.168404344971009e-19,
+  "chain p_all0": 0.0,
+  "arm m": 0.0,
+  "arm se": 0.0,
+  "D": 0.0,
+  "se": 0.0,
+  "readout P(0|0)": 0.0,
+  "readout P(1|1)": 0.0
+ },
+ "words": [
+  {
+   "item": "QG-1",
+   "mine": "G KEEPS MORE",
+   "record": "G KEEPS MORE",
+   "same": true
+  }
+ ],
+ "below_same": true,
+ "score_keys": [
+  "chains",
+  "G",
+  "Q",
+  "D",
+  "se",
+  "word",
+  "beside_readout"
+ ]
+}
