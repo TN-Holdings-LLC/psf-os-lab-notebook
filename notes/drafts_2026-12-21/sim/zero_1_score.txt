@@ -1,0 +1,7 @@
+detect_night score: planted arm against clean arm (new flags only); beside, doing nothing: 0 and 0
+  coupler: detection 1 of 10 = 0.100 (SE 0.109); false alarm 2 of 120 = 0.017 (SE 0.013); location-hit 0.333 (SE 0.280); clean-arm flags 43 (planted among them 2)
+      NOT SHOWN; NO FALSE ALARM SEEN; LOCATION NOT SHOWN
+  rotation: detection 0 of 12 = 0.000 (SE 0.056); false alarm 0 of 143 = 0.000 (SE 0.005); location-hit none (SE none); clean-arm flags 0 (planted among them 0)
+      NOT SHOWN; NO FALSE ALARM SEEN; NO NEW FLAG
+  delay: detection 0 of 12 = 0.000 (SE 0.056); false alarm 0 of 138 = 0.000 (SE 0.005); location-hit none (SE none); clean-arm flags 5 (planted among them 0)
+      NOT SHOWN; NO FALSE ALARM SEEN; NO NEW FLAG

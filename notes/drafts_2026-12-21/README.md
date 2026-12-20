@@ -43,3 +43,24 @@ P6. Across P3 to P5, every word of the draft comes out at least once. A word tha
 
 If P3 to P6 fail, the failure is reported as it is; the draft's strengths are not tuned on the simulation's numbers
 without the owner's decision.
+
+## Outcome of the pre-check (added after the runs)
+
+P1 PASS (34 of 34 circuits, every working edge once per k and arm, no delay off the grid). P2: 42.0 s with fez's
+margin at the defaults. P3 PASS (FLAGS PLANTED SITES for every kind in 3 of 3 seeds). P4 PASS (NOT SHOWN for every
+kind in 3 of 3). P5 PASS (FALSE ALARMS SEEN for both readout kinds in 3 of 3). P6 PASS: every word came out at least
+once. The guard value NOT SCORED (no eligible site) never came out; it is not a word.
+
+Harness fix, before the zero scenario was run: `score` first counted the delay kind's planted sites only when the
+delay was moved, so at strength 0 the delay kind had no planted site. It now always uses the plan's sites (at
+strength 0 they are planted at strength 0). Nothing else was changed after the first run.
+
+Commands (OPENBLAS_CORETYPE=Haswell, venv of psf-os 0.4.1):
+
+    python gpu/detect_night.py build results/qubit-first-2026-12-20/fetch_in/ibm_fez/dev W/b_default
+    python gpu/detect_night.py build results/qubit-first-2026-12-20/fetch_in/ibm_fez/dev W/b_zero --r 0 --theta 0 --move-delay 0
+    # per scenario and noise seed s in 1 2 3, on a copy O of the build:
+    python notes/drafts_2026-12-21/sim_detect.py O DEV --scenario default|zero|drift --noise-seed s
+    python gpu/detect_night.py split O && python gpu/detect_night.py score O
+
+Score files: `sim/<scenario>_<seed>_score.txt` (made-up counts; never a result).
