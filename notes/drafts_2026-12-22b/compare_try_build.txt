@@ -1,0 +1,12 @@
+beside, no word: the night's plan and circuits against prereg/drafts-2026-12-22/detect_night_expected.json
+  seed: same
+  edges: same
+  rotation: same
+  delay: same
+  r: same
+  theta: same
+  delay_dt: same
+  k: same
+  shots: same
+  circuits: 34 of 34 sha256 the same
+  SAME AS THE DECLARATION'S LISTS

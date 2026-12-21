@@ -1,0 +1,30 @@
+OpenBLAS kernel: Haswell (OPENBLAS_CORETYPE=Haswell)
+notebook at 8f99b329 (declaration 8f99b3292e19fbb5593883ccaf04bcfa8a2ee419); psf-os 0.4.1; qiskit 2.6.2; device ibm_fez
+DRY RUN: the recorded fetch_in was copied (daily_fetch not run)
+queue: ibm_fez 0 pending (read 2026-12-21T11:46:23.057112+00:00); at most 3: run
+readout_pre build: 155 working qubits of 156 (failed [72]); 2 circuits x 4000 shots; formula 4.8 s, with the delays' term 4.8 s; psf-os model 5.2 s
+readout_pre check 2 of 2 PASS
+readout_pre check ALL PASS
+readout_pre check 2 of 2 PASS
+readout_pre check ALL PASS
+detect_night build: 34 circuits x 4000 shots (15 scan circuits and 2 readout circuits per arm); planted 12 edges (each CZ x3), 12 rotations (rx 0.8), 12 moved delays (10000 dt, moved: True); formula 39.2 s, with the delays' term 40.0 s, with fez's margin 42.0 s; psf-os model 41.7 s
+detect_night check: 34 of 34 PASS; every working edge once per k and arm: True; delays off the grid: 0
+detect_night check ALL PASS
+detect_night check: 34 of 34 PASS; every working edge once per k and arm: True; delays off the grid: 0
+detect_night check ALL PASS
+beside, no word: the night's plan and circuits against prereg/drafts-2026-12-22/detect_night_expected.json
+  seed: same
+  edges: same
+  rotation: same
+  delay: same
+  r: same
+  theta: same
+  delay_dt: same
+  k: same
+  shots: same
+  circuits: 34 of 34 sha256 the same
+  SAME AS THE DECLARATION'S LISTS
+readout_pre score: 155 qubits; the smaller share P(0 | |0>), P(1 | |1>) per qubit: lowest 0.951, median 0.960, highest 0.968
+  below 0.9: none
+beside, no word (the small readout job): coupler qubits [P(0 | |0>)/P(1 | |1>)]: 1 0.982/0.959, 2 0.980/0.957, 21 0.981/0.963, 26 0.979/0.964, 27 0.978/0.954, 36 0.982/0.965, 39 0.983/0.957, 53 0.977/0.958, 58 0.982/0.964, 65 0.982/0.955, 66 0.982/0.956, 71 0.978/0.961, 81 0.981/0.962, 82 0.982/0.963, 90 0.984/0.964, 91 0.979/0.962, 93 0.981/0.960, 94 0.976/0.963, 110 0.982/0.957, 111 0.978/0.960, 133 0.976/0.959, 134 0.980/0.963, 144 0.975/0.960, 145 0.982/0.964; below 0.9: none | rotation qubits [P(0 | |0>)/P(1 | |1>)]: 36 0.982/0.965, 39 0.983/0.957, 64 0.981/0.958, 68 0.982/0.962, 75 0.977/0.955, 85 0.982/0.961, 90 0.984/0.964, 91 0.979/0.962, 108 0.979/0.960, 113 0.980/0.964, 131 0.980/0.958, 154 0.979/0.961; below 0.9: none | delay qubits [P(0 | |0>)/P(1 | |1>)]: 0 0.980/0.960, 6 0.976/0.962, 28 0.980/0.960, 45 0.982/0.960, 46 0.983/0.959, 49 0.983/0.961, 70 0.984/0.961, 84 0.977/0.956, 123 0.979/0.960, 132 0.980/0.958, 139 0.981/0.968, 153 0.983/0.960; below 0.9: none
+notebook back at work-2026-12-22

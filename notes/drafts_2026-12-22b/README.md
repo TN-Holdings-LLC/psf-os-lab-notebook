@@ -16,3 +16,13 @@ C3. The try-build on the same record: check ALL PASS; the sites and all 34 circu
     into the draft (`prereg/drafts-2026-12-22/detect_night_expected.json`).
 C4. The run script `notes/drafts_2026-12-22/run_detect.sh`, dry run on the same record: kernel Haswell, both checks
     ALL PASS, the comparison with the expected lists printed (same), stopped before sending.
+
+## Outcome (added after the runs)
+
+- C1 PASS: `diff` of the two drafts shows only the header line (2026-12-21 to 2026-12-22), the two added lines of the
+  revision note, section 3b, and the procedure heading's rule-6 note.
+- C2 PASS: rule 6, 13 lines, PASS 7, FAIL 0, SKIPPED 6, NOT REACHED 0 (`procedure_dry_detect22.txt`).
+- C3 PASS: check ALL PASS; `tools/compare_detect_plan.py`: seed, edges, rotation, delay, r, theta, delay_dt, k and
+  shots the same; 34 of 34 sha256 the same; SAME AS THE DECLARATION'S LISTS (`compare_try_build.txt`).
+- C4 PASS: kernel Haswell; readout job and main job checks ALL PASS; the comparison printed SAME AS THE
+  DECLARATION'S LISTS; stopped before sending; the notebook back on its branch (`dry_run_summary.txt`).
