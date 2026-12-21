@@ -11,7 +11,8 @@ kind read by reason a alone beside, no word. No open mark is left.
 
 When a fault with a known place is put on the device, do the tools this notebook already uses flag that place, how
 often do they flag places where nothing was put, and does the flag land on the right place? Each number is written
-beside "doing nothing": running the circuits without these checks flags no site, so its detection rate is 0 and its
+beside "doing nothing". The reference is not Qiskit, nor any compiler's quality: it is a run of the same circuits
+with no per-site check, by whatever flow and compiler. Such a run flags no site, so its detection rate is 0 and its
 false-alarm rate is 0.
 
 What this night is and is not:
@@ -77,6 +78,12 @@ Words, 2 SE:
 - DN-2, per kind: FALSE ALARMS SEEN when the false-alarm rate > 2 SE; otherwise NO FALSE ALARM SEEN.
 - DN-3, per kind: LANDS ON PLANTED SITES when location-hit rate - 2 SE > 0.5 (the owner's decision 4); otherwise LOCATION NOT
   SHOWN; NO NEW FLAG when there is no new flag.
+
+How "doing nothing" enters (checked 2026-12-21c): it enters no word's formula. DN-1 sets the rule's detection
+against the same rule's false alarms, since a rule that flagged sites at random would have the two equal; beating
+0 alone would not be enough. DN-2 asks whether the false-alarm rate is above 0, which is the false-alarm rate of doing
+nothing. "Doing nothing" (0 and 0) is written beside every number, so that a reader sees what a flow without per-site
+checks would report on the same plants.
 
 Beside, no word: each rate's numbers (x of n), the clean arm's own flags per kind and how many planted sites they
 include, and the coupler false alarms on edges next to a planted edge. Also beside, no word (the owner's decision 6):
