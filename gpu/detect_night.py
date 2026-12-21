@@ -5,6 +5,7 @@ how often does a rule flag a planted site, how often an unplanted one, and does 
 
 Workplace Claude, 2026-12-21; author The Architect. Home's instruction of 2026-12-21, item 1. Draft:
 prereg/drafts-2026-12-21/detect_night.md; pass conditions of the pre-check: notes/drafts_2026-12-21/README.md.
+2026-12-21c: the coupler kind is also read by reason a alone, beside, no word (the owner's decision 6 of 2026-12-21).
 
 Three plant kinds (sites chosen by a fixed seed from the device record before any data):
   - coupler: on --m-edges working edges (no two sharing a qubit), every CZ of the edge scan is played 2r+1 times
@@ -23,7 +24,8 @@ circuits with the same delay on every qubit placed while the qubit is in |0>. Bo
   check  OUT DEV
   split  OUT        OUT/arm_C and OUT/arm_P, each with scan/ and readout/ in the shapes edge_scan, avoid_edges and
                     readout_pre read (names without the arm prefix; counts copied from OUT/job/raw_counts.json)
-  score  OUT        runs the three tools on each arm, then the rates, SEs and words (score.json, score.txt)
+  score  OUT        splits (as split), runs the three tools on each arm, then the rates, SEs and words (score.json,
+                    score.txt)
 
 Reads only the device record's couplers, failed lists and instruction lengths; no error number.
 """
@@ -366,6 +368,7 @@ def rates(universe, planted, flag_c, flag_p):
 
 
 def cmd_score(a):
+    cmd_split(a)          # 2026-12-21c: score splits first (one line in the procedure; split stays for a re-split)
     AE = _avoid_edges()
     plan = json.load(open(os.path.join(a.out, "plan.json")))
     flags = {}
@@ -381,6 +384,7 @@ def cmd_score(a):
         flags[arm] = dict(
             edges_all=sorted(tuple(AE.edge_key(r["edge"])) for r in sc["rows"]),
             edges={tuple(i["qubits"]) for i in av["edges"] if set(i["reasons"]) & {"a", "b"}},
+            edges_a={tuple(i["qubits"]) for i in av["edges"] if "a" in i["reasons"]},
             p0={int(q) for q, v in ro["qubits"].items() if v["p0_given_0"] < BELOW},
             p1={int(q) for q, v in ro["qubits"].items() if v["p1_given_1"] < BELOW},
             qubits=sorted(int(q) for q in ro["qubits"]))
@@ -389,6 +393,12 @@ def cmd_score(a):
         coupler=rates(C["edges_all"], [tuple(e) for e in plan["edges"]], C["edges"], P["edges"]),
         rotation=rates(C["qubits"], plan["rotation"], C["p0"], P["p0"]),
         delay=rates(C["qubits"], plan["delay"], C["p1"], P["p1"]))   # at strength 0 the sites are still the plan's
+    # beside, no word (the owner's decision 6 of 2026-12-21): the coupler kind read by reason a alone (no ranking)
+    ra = rates(C["edges_all"], [tuple(e) for e in plan["edges"]], C["edges_a"], P["edges_a"])
+    kinds["coupler"]["beside_reason_a_alone"] = {k: ra[k] for k in (
+        "eligible_planted", "eligible_unplanted", "detected", "false_alarms", "detection_rate", "detection_se",
+        "false_alarm_rate", "false_alarm_se", "location_hit_rate", "location_hit_se", "clean_flags",
+        "planted_arm_flags")}
     # beside, no word: false alarms on edges sharing a qubit with a planted edge (where a misplaced flag would land)
     pq = {q for e in plan["edges"] for q in e}
     kinds["coupler"]["false_alarms_next_to_planted"] = sum(1 for e in kinds["coupler"]["false_alarm_sites"]
@@ -412,6 +422,13 @@ def cmd_score(a):
                      f"{f(v['location_hit_rate'])} (SE {f(v['location_hit_se'])}); clean-arm flags {v['clean_flags']} "
                      f"(planted among them {v['planted_flagged_clean']})")
         lines.append(f"      {v['word_detection']}; {v['word_false_alarm']}; {v['word_location']}")
+        if "beside_reason_a_alone" in v:
+            b = v["beside_reason_a_alone"]
+            lines.append(f"      beside, no word, reason a alone (NEGATIVE AT K, no ranking): detection {b['detected']} of "
+                         f"{b['eligible_planted']} = {f(b['detection_rate'])} (SE {f(b['detection_se'])}); false alarm "
+                         f"{b['false_alarms']} of {b['eligible_unplanted']} = {f(b['false_alarm_rate'])} (SE "
+                         f"{f(b['false_alarm_se'])}); clean-arm flags {b['clean_flags']}, planted-arm flags "
+                         f"{b['planted_arm_flags']}")
     open(os.path.join(a.out, "score.txt"), "w").write("\n".join(lines) + "\n")
     print("\n".join(lines))
     return 0

@@ -2,7 +2,10 @@
 
 Workplace Claude, 2026-12-21; author The Architect. Home's instruction of 2026-12-21, item 1; the owner's choice of
 form B (2026-12-18). Tool: `gpu/detect_night.py`. Pre-check and its pass conditions: `notes/drafts_2026-12-21/`.
-Points marked [OWNER] are open.
+Revised 2026-12-21c (home's instruction of 2026-12-21c, item 2) with the owner's decisions 1 to 6 of 2026-12-21
+(00:56 CET): the night comes right after the echo night and before the demon night; plants, strengths and seed as
+drafted; 4 000 shots; the location line 0.5; the predictions as drafted, each a guess (推測（測っていない）); the coupler
+kind read by reason a alone beside, no word. No open mark is left.
 
 ## 1. Question
 
@@ -36,8 +39,8 @@ Two arms in one job, the same circuits apart from the plants: arm C (clean) and 
 - Readout part (2 circuits per arm): `gpu/readout_pre.py`'s readout0 and readout1 on every working qubit, with one
   delay of the same length on every qubit, placed while the qubit is in |0> (so both arms are equally long).
 
-Plants, sites chosen by `random.Random(20261221)` from the device record's working edges and qubits [OWNER: seed,
-counts, strengths]:
+Plants, sites chosen by `random.Random(20261221)` from the device record's working edges and qubits (the owner's decision 2: as
+drafted):
 
 | kind | sites | what is planted in arm P | ideal operation | rule that reads it |
 |---|---|---|---|---|
@@ -45,12 +48,12 @@ counts, strengths]:
 | rotation | 12 qubits | rx(0.8) just before readout0's measurement | P(1) = sin^2(0.4) = 0.152 | rule e, share P(0 \| \|0>) below 0.90 |
 | delay | 12 other qubits | readout1's delay of 10 000 dt (40 us) moved from before the x to after it | unchanged | rule e, share P(1 \| \|1>) below 0.90 |
 
-Shots 4 000 [OWNER]. Seconds: formula 2.6 + 2.69e-4 x 34 x 4 000 = 39.2 s, with the delays' term 40.0 s, with
-fez's 2 s margin 42.0 s (psf-os model 41.7 s). Inside the open plan's 10 min a month. At 2 000 shots: about 21 s
-plus the margin (the false alarms of reason b, which ranks edges, would grow; see 6).
+Shots 4 000 (the owner's decision 3). Seconds: formula 2.6 + 2.69e-4 x 34 x 4 000 = 39.2 s, with the delays' term 40.0 s, with
+fez's 2 s margin 42.0 s (psf-os model 41.7 s). Inside the open plan's 10 min a month.
 
-The run script exports `OPENBLAS_CORETYPE=Haswell`, checks the kernel and stops on any other, as every run script
-since 2026-12-18.
+The run script (`notes/drafts_2026-12-21c/run_detect.sh`) exports `OPENBLAS_CORETYPE=Haswell` before any Python line,
+reads the kernel numpy's OpenBLAS reports and stops on any other, and writes `openblas_coretype:`, `openblas_kernel:`
+and `machine:` into versions.txt (the owner's decision 1 of 2026-12-18), as every run script since 2026-12-18.
 
 ## 4. Reading (written before any data)
 
@@ -72,19 +75,20 @@ Words, 2 SE:
 - DN-1, per kind: FLAGS PLANTED SITES when detection rate - false-alarm rate > 2 SE (the two SEs in quadrature);
   otherwise NOT SHOWN.
 - DN-2, per kind: FALSE ALARMS SEEN when the false-alarm rate > 2 SE; otherwise NO FALSE ALARM SEEN.
-- DN-3, per kind: LANDS ON PLANTED SITES when location-hit rate - 2 SE > 0.5 [OWNER: 0.5]; otherwise LOCATION NOT
+- DN-3, per kind: LANDS ON PLANTED SITES when location-hit rate - 2 SE > 0.5 (the owner's decision 4); otherwise LOCATION NOT
   SHOWN; NO NEW FLAG when there is no new flag.
 
 Beside, no word: each rate's numbers (x of n), the clean arm's own flags per kind and how many planted sites they
-include, and the coupler false alarms on edges next to a planted edge.
+include, and the coupler false alarms on edges next to a planted edge. Also beside, no word (the owner's decision 6):
+the coupler kind read by reason a alone (NEGATIVE AT K, which does not rank edges), with the same counts and SEs. On
+the pre-check's made-up counts reason a flagged no edge in either arm (0 of 12; 0 of 161), so this line may read 0 on
+the device too; that is written as it comes.
 
-## 5. Predictions [OWNER]
+## 5. Predictions (the owner's decision 5: as drafted; each 推測（測っていない）, a guess, not measured)
 
-Proposed, each 推測 (not measured) and to be fixed or dropped by the owner before the night:
-
-- DN-1: FLAGS PLANTED SITES for all three kinds.
+- DN-1: FLAGS PLANTED SITES for all three kinds. 推測（測っていない）.
 - DN-2: NO FALSE ALARM SEEN for the rotation and delay kinds; no prediction for the coupler kind (reason b ranks
-  edges, and an edge near the cut can change sides between the arms by shot noise alone).
+  edges, and an edge near the cut can change sides between the arms by shot noise alone). 推測（測っていない）.
 - DN-3: no prediction.
 
 ## 6. Pre-check (made-up counts, never a result)
@@ -104,12 +108,36 @@ What the pre-check shows about the draft (inside the made-up model only): the re
 coupler kind's false alarms come from reason b's ranking, up to about 5 % of unplanted edges even with nothing
 planted, and they pull its location-hit rate to about 0.67. Neither is tuned here; both are for the owner.
 
-## 7. Open points [OWNER]
+## 7. Device procedure (form B, as the echo night: the small readout job first; rule 6 run 2026-12-21 on the 2026-12-20 fez record, `notes/drafts_2026-12-21c/`)
 
-1. Device and day (fez as the recent nights?), and whether this night comes before or after the echo night.
-2. Plant counts (12, 12, 12), strengths (r = 1, rx 0.8, 40 us), seed.
-3. Shots: 4 000 (42 s with margin) or 2 000 (about 23 s).
-4. The location threshold 0.5 of DN-3.
-5. The predictions of 5.
-6. Whether reason a alone (no ranking) should be read beside reason b for the coupler kind, as a number without a
-   word, to show the ranking's share of the false alarms.
+The small readout job runs first (`gpu/readout_pre.py`, unchanged): built and checked on the first fetch, sent,
+collected and scored; a second fetch reads the queue again before the main job, which is built on the first fetch's
+device record. The readout job is used for no word and no placement. No main job when the readout job did not run or
+was not collected. The night comes right after the echo night and before the demon night (the owner's decision 1).
+
+```
+python gpu/daily_fetch.py OUT/fetch_in
+DEV=ibm_fez
+python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
+python gpu/readout_pre.py build OUT/fetch_in/$DEV/dev OUT/pre
+python gpu/readout_pre.py check OUT/pre OUT/fetch_in/$DEV/dev
+python -m psf_os submit --job OUT/pre/job ; python -m psf_os collect --job OUT/pre/job --wait-min 20
+python gpu/readout_pre.py score OUT/pre
+python gpu/daily_fetch.py OUT/fetch_in_main
+python gpu/ohm_ruler_dd.py queue OUT/fetch_in_main/queue.json $DEV --max-pending 3
+python gpu/detect_night.py build OUT/fetch_in/$DEV/dev OUT/detect
+python gpu/detect_night.py check OUT/detect OUT/fetch_in/$DEV/dev
+python -m psf_os submit --job OUT/detect/job ; python -m psf_os collect --job OUT/detect/job --wait-min 20
+python gpu/detect_night.py score OUT/detect
+```
+
+Beside, no word: after the score, the run script runs `python tools/beside_shares.py OUT/pre/readout.json
+OUT/detect/job/manifest.json` (undeclared, reads only): the planted sites' readout shares from the small readout job.
+
+Seconds: readout job 4.8 s and main job 40.0 s by the formula (with the delays' term), 48.8 s with fez's 2 s margin
+per job.
+
+## 8. Limits
+
+One device, one night, one set of sites. The rates are of these rules on these plants at these strengths; they say
+nothing about faults of other kinds or sizes, and nothing about any other flow's sensitivity.
