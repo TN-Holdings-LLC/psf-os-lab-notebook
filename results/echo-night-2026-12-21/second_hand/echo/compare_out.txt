@@ -1,0 +1,14 @@
+same circuit names True, same reading names True, same readout qubits True
+answers.json sha256 equals answers.sha256: True (07d71e5c)
+exact P(all 0): 50 values, largest difference 1.6e-15
+exact <Z>: 600 values, largest difference 2.1e-15
+R: 48 values, largest difference 0.0e+00
+SE of R: 48 values, largest difference 3.5e-18
+R exact: 48 values, largest difference 1.1e-15
+dz_inside device: 48 values, largest difference 1.1e-16
+dz_inside exact: 48 values, largest difference 1.1e-15
+dz_outside device: 48 values, largest difference 6.7e-17
+dz_outside exact: 48 values, largest difference 1.1e-15
+readout shares: 310 values, largest difference 0.0e+00
+words: 48 of 48 the same; different: none
+below 0.9, mine [1, 65, 83, 102, 113, 148], from the record's shares [1, 65, 83, 102, 113, 148]

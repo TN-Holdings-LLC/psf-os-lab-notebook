@@ -1,0 +1,43 @@
+{
+ "checked_out": "d528cc1c",
+ "folders": [
+  {
+   "common": 148,
+   "differing": [],
+   "only_notebook": [
+    "README.md",
+    "run_log.txt"
+   ],
+   "only_pc": [],
+   "notebook_second_hand": [],
+   "as_expected": true,
+   "pc": "echo_night_2026-12-21",
+   "only_notebook_stopped": [
+    "stopped_2026-12-21/fetch1_stop_fez5/fetch_in/ibm_fez/dev/device.json",
+    "stopped_2026-12-21/fetch1_stop_fez5/fetch_in/ibm_fez/dt.txt",
+    "stopped_2026-12-21/fetch1_stop_fez5/fetch_in/ibm_fez/timing.json",
+    "stopped_2026-12-21/fetch1_stop_fez5/fetch_in/ibm_kingston/dev/device.json",
+    "stopped_2026-12-21/fetch1_stop_fez5/fetch_in/ibm_kingston/dt.txt",
+    "stopped_2026-12-21/fetch1_stop_fez5/fetch_in/ibm_kingston/timing.json",
+    "stopped_2026-12-21/fetch1_stop_fez5/fetch_in/queue.json",
+    "stopped_2026-12-21/fetch1_stop_fez5/queue_pre.txt",
+    "stopped_2026-12-21/fetch1_stop_fez5/run_log.txt"
+   ]
+  },
+  {
+   "common": 8,
+   "differing": [],
+   "only_notebook": [
+    "run_log.txt"
+   ],
+   "only_pc": [],
+   "notebook_second_hand": [],
+   "as_expected": false,
+   "pc": "echo_night_2026-12-21_stop1_queue5",
+   "notebook": "results/echo-night-2026-12-21/stopped_2026-12-21/fetch1_stop_fez5"
+  }
+ ],
+ "stopped_dir": [
+  "fetch1_stop_fez5"
+ ]
+}

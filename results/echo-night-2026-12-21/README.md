@@ -41,9 +41,19 @@ The words hold for chain 84..95 on this night only (the declaration's limit).
   the lowest qubit 87, P(1 | |1>) 0.905 (0.856 on the 2026-12-20 record).
 - The per-qubit <Z> changes inside and outside the light cone are in `echo/score.json` (`dz_inside`, `dz_outside`).
 
-## Second hand
+## Second hand (home VS, 2026-12-21)
 
-Not yet (home VS).
+`second_hand/` (`night_echo.py` with the shared code, outputs, `SHA256SUMS`, `report_ja.md`). Computed with its own
+code; the record's answers and scores opened only after. **All agree**: the PC folder and this record the same (148
+files; the stopped try's 8); the 50 circuits as declared (CZ 22 at t = 1, 66 at t = 3); the exact P(all 0) of the 50
+circuits and the 600 <Z> (differences at most 2.1e-15); R of the 48 readings (difference 0) and their SEs (at most
+3.5e-18); the 48 words (FOLLOWS 41, ABOVE 7, BELOW 0); the light-cone <Z> changes (at most 1.1e-15); the readout of 155
+qubits (difference 0; below 0.9: 1, 65, 83, 102, 113, 148). The middle insertion is on qubit 90.
+
+The second hand's two notes for reading the words (beside, not declared): the 24 readings of one depth share one eps = 0
+circuit as their denominator, so the 7 ABOVE are not independent (the 24 end readings share the same denominators and
+all read FOLLOWS); and, a guess not measured, at eps = pi, where the exact P(all 0) is near 0, readout errors reading 1
+as 0 alone raise the device's P(all 0), which may weigh on the 4 ABOVE at eps = pi.
 
 ## Limits
 
