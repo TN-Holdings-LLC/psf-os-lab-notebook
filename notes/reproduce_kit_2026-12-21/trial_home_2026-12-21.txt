@@ -1,0 +1,13 @@
+# The kit's network steps run once at home, 2026-12-21 ~13:00 CET (WSL Ubuntu, a fresh folder, a fresh venv)
+# The notebook checked out at 57062625 in place of [TAG] (no tag yet); psf-os v0.4.1 -> 5343b0f, psf-verify v0.1.0 ->
+# 471e79d; system Python 3.14.4; the two echo-night results of 2026-12-21 added to the README's four.
+wall-night-2026-12-17            SAME
+wall-night-2026-12-17-pre        SAME
+wall-night-2026-12-18            SAME
+wall-night-2026-12-18-pre        SAME
+echo-night-2026-12-21-pre        SAME
+echo-night-2026-12-21            SAME
+6 of 6 reproduced
+# reproduce.py: real 1.2 s. Folder after the steps: 3.6 GB.
+# git printed "warning: refs/tags/v0.1.0 34272d6... is not a commit!" while cloning psf-verify (harmless; now in the
+# README's "If something goes wrong").

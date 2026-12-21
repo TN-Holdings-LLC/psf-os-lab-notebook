@@ -11,7 +11,7 @@ Draft (2026-12-21). Written so that it can be followed with no knowledge of the 
 ## What you need
 
 - Linux, or Windows with WSL (Ubuntu). macOS should work too but has not been tried.
-- Python 3.11, 3.12 or 3.13 (`python3 --version`). Tried with 3.13.
+- Python 3.11 to 3.14 (`python3 --version`). Tried with 3.13 and 3.14.
 - git, and about 4 GB of disk (the notebook clone downloads about 450 MB and unpacks to about 3 GB; the
   packages take about 0.4 GB).
 - Time: about 10 to 20 minutes, most of it the downloads.
@@ -87,6 +87,8 @@ What the nights measured and how they were declared before the data: `results/wa
 
 ## If something goes wrong
 
+- `warning: refs/tags/v0.1.0 ... is not a commit!` while cloning psf-verify: harmless (the tag is an annotated tag;
+  git checks out the commit it points to).
 - `ModuleNotFoundError: No module named 'psf_os'` (or `psf_verify`): step 3 was not run in this terminal, or the
   clones are not in the folder you started from.
 - `ModuleNotFoundError` for another package: the virtual environment is not active (`. venv/bin/activate`).
