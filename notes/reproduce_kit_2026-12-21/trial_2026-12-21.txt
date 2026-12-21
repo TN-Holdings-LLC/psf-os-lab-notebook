@@ -1,0 +1,41 @@
+Reproduce kit v0: the desk trial, 2026-12-21 (workplace Claude; author The Architect)
+Conditions: notes/reproduce_kit_2026-12-21/CONDITIONS.md (committed before the trial, 8f7aa6d9).
+Followed: notes/reproduce_kit_2026-12-21/README.md at c360a17d, step by step, in a new folder and a new venv.
+
+== step 1 (stand-in: clone from a bundle and local copies at the same commits)
+warning: remote HEAD refers to nonexistent ref, unable to checkout
+  notebook clone rc=0 7 s
+  psf-os at 5343b0f (stand-in for tag v0.4.1) rc=0 0 s
+  psf-verify at 77f1566 (stand-in for tag v0.1.0) rc=0 0 s
+  step 1: 7 s
+  notebook checkout of the branch tip (stand-in for [TAG]) rc=0 50 s: c360a17d reproduce kit v0: README (from zero, for someone wh
+== step 2 (stand-in for the pip line: the pinned packages copied from an environment holding exactly those versions)
+  pip freeze equals requirements-pinned.txt
+  step 2: 6 s
+== step 3
+  PYTHONPATH and OPENBLAS_CORETYPE set
+== step 4
+wall-night-2026-12-17            SAME
+wall-night-2026-12-17-pre        SAME
+wall-night-2026-12-18            SAME
+wall-night-2026-12-18-pre        SAME
+4 of 4 reproduced
+  step 4: 1 s
+psf_os from psf-os/psf_os/__init__.py psf_verify from psf-verify/psf_verify/__init__.py
+
+Stand-ins (declared in CONDITIONS.md before the trial; GitHub and PyPI are not reached at the desk):
+- step 1: the notebook cloned from a bundle of the branch work-2026-12-21 (the bundle has no HEAD, so git warned and
+  the clone checked out nothing until the README's checkout line, run with the branch tip c360a17d in place of
+  [TAG]); psf-os cloned from a local copy and checked out at 5343b0f ("Release 0.4.1", in place of the tag v0.4.1);
+  psf-verify from a local copy at 77f1566 (0.1.0's release checks, in place of the tag v0.1.0).
+- step 2: python3 -m venv as written (python3 here is Python 3.13.18); in place of the pip line, the
+  packages copied from an environment holding exactly the pinned versions; pip freeze in the new venv equals
+  requirements-pinned.txt line for line.
+- the steps without a network part (python3 -m venv, activate, the two exports, cd, python reproduce.py) were run as
+  written.
+
+Stumbles: none. Knowledge from outside the README: none used (R2: 0).
+Result: 4 of 4 SAME (R1 PASS). Time: about 1 minute of commands here (step 1 7 s and the checkout 50 s, step 2 6 s,
+step 4 1 s), without the downloads, which the stand-ins skipped (R3 PASS as a guide; home's run with the network
+steps gives the real time).
+Not tried at the desk: the two GitHub clones, the tag [TAG], the Zenodo archive, and pip install from PyPI.
