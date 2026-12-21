@@ -1,0 +1,128 @@
+{
+ "note": "Sites and circuit sha256 drawn by gpu/detect_night.py build (seed 20261221, the draft's defaults) from results/echo-night-2026-12-21/fetch_in/ibm_fez/dev; the night draws again from its own record and its draw holds.",
+ "record": "results/echo-night-2026-12-21/fetch_in/ibm_fez/dev",
+ "seed": 20261221,
+ "edges": [
+  [
+   1,
+   2
+  ],
+  [
+   21,
+   36
+  ],
+  [
+   26,
+   27
+  ],
+  [
+   39,
+   53
+  ],
+  [
+   58,
+   71
+  ],
+  [
+   65,
+   66
+  ],
+  [
+   81,
+   82
+  ],
+  [
+   90,
+   91
+  ],
+  [
+   93,
+   94
+  ],
+  [
+   110,
+   111
+  ],
+  [
+   133,
+   134
+  ],
+  [
+   144,
+   145
+  ]
+ ],
+ "rotation": [
+  36,
+  39,
+  64,
+  68,
+  75,
+  85,
+  90,
+  91,
+  108,
+  113,
+  131,
+  154
+ ],
+ "delay": [
+  0,
+  6,
+  28,
+  45,
+  46,
+  49,
+  70,
+  84,
+  123,
+  132,
+  139,
+  153
+ ],
+ "r": 1,
+ "theta": 0.8,
+ "delay_dt": 10000,
+ "k": [
+  0,
+  4,
+  16
+ ],
+ "shots": 4000,
+ "circuits_sha256": {
+  "C_edges_g00_k00": "4a00d7a057c7cede0ac86d7d720a52c72c66e5d84eb9d66a32c1819bdbf00f80",
+  "C_edges_g00_k04": "c3256715b535bd10db81e6240fe07a5dcd059ac1c4edbfef2e3a943afd5e8e91",
+  "C_edges_g00_k16": "2ad90068384a412938aa4350e22838729a06e099ec1876fa20315a755cfa374a",
+  "C_edges_g01_k00": "b3b7206129d992b72b1d437bc55b155d45561821c3e5bd76af2c02c4f4bfe1ed",
+  "C_edges_g01_k04": "d4725de9eec5ac42213f301a7066c60439c9a667218dc62b8d93c0bf8920d9dd",
+  "C_edges_g01_k16": "e7113ba56a3a4d6574cd4863ef370f6cb601bf64402ee842d24f760625ce3cce",
+  "C_edges_g02_k00": "fa6777226998cf12f69fa3da937c7a83ce0737992a05aebb259858ccc3e730cc",
+  "C_edges_g02_k04": "c998b49cba4f5e8e75e30f6dcd42958870bf09b28172cec40ad7c21795d5ad1b",
+  "C_edges_g02_k16": "0354f4c701e37de3eaad88c8be6aa971ef2189d3168604caf42e358e3b191cd1",
+  "C_edges_g03_k00": "526d9bbe474888e733315cd02f5e38ef50f810542b84358e2116c3f31c6ca611",
+  "C_edges_g03_k04": "9bb720329972701f0f844ff1c087575b6441f6283638120be5ad379f8c0130dd",
+  "C_edges_g03_k16": "bd2f45b368ebeed00e3c621fb33546f1d8d7662816d3c26a4c703c1ac26e53be",
+  "C_edges_g04_k00": "a41910603ca6da53daa5c5384a8450e80620ec3a236aafea670ea5ea00c85044",
+  "C_edges_g04_k04": "d6c5c7ec5a9139400bbd993a5e8991591ae4ad4931b048d52f72686d755bc668",
+  "C_edges_g04_k16": "c16c862fb5049380d2e167fe018210d19fbeca11f19384c459fc1b3cd7b8b57d",
+  "C_readout_pre_ro0": "ba0ebc82bfaaeaf20caaf52b3ceb6cea3659bcc4b9382f7ed725d011095cff28",
+  "C_readout_pre_ro1": "caf8c90b116cf6ad662542bf153f94cec4c34de8be4d72361d7eb761e18075df",
+  "P_edges_g00_k00": "82c7273981f0ba9682287fbd3ff3561359ee3a00015887953b280a3b404ba9ca",
+  "P_edges_g00_k04": "efc7069f2b98ba51763bc5c2e17222b38c8bbd759d07235e9fac7cfc44490f80",
+  "P_edges_g00_k16": "2c7fd9ca8c836e14a5424c3911bb17a0372ad1e4c6de4c276ab98a04da84494a",
+  "P_edges_g01_k00": "69934218ab425914f8d838f9390bcbe41038973c6a3a9c0a19c715eaad80e9c7",
+  "P_edges_g01_k04": "497c3fe1e3b7365b9fde5a4fc9bff664f38b139be5cb7cd2bf64b45cae4d9843",
+  "P_edges_g01_k16": "5f347615b850b8e5697fff140b7ea44201157109484562fca0bc018853bcb1fb",
+  "P_edges_g02_k00": "af7d2f71d82e386c4e591af12489dcecbbc5d287235438082a7a092d60b177b5",
+  "P_edges_g02_k04": "7cb9249983810448bce6d5390975ad281da0fb7f0ea3a12429ea86035118728a",
+  "P_edges_g02_k16": "40b9208c4f1dcb0918a55220813558b50d966df4d3d5d7cb2884dfec861de911",
+  "P_edges_g03_k00": "126adb556462bf1f2ef4d940307a32e3f7b3bf8c50cc9e2d7495448277b6b69e",
+  "P_edges_g03_k04": "98eb64e815dd5b278c9c31136175802ceb822eda28b1230d43b2813a04f31b6d",
+  "P_edges_g03_k16": "811538b5ca4e59b38c47406a60117cae543e525ae37a89c1dccb45aff4ab7992",
+  "P_edges_g04_k00": "586494adb627a3a049a5747420b29b2a67fdebd97d636b3efc230c9ebcf945d6",
+  "P_edges_g04_k04": "bb2e6f677e29ac5d25897ac13c4438e224882ea8b6daa6a94869d5bca7d580a9",
+  "P_edges_g04_k16": "829a8febcdda2ca98247f783997b164c473aee73e618a2f5889c914fdb5c495d",
+  "P_readout_pre_ro0": "7a6a4d1fe94271d2d2fb8137c353bfcd2def675a90ce812c630fb6ce07832c82",
+  "P_readout_pre_ro1": "0974e659c9c0538a0393eacaa188d20655d0cd7cfd8fe9b6fcddf5684a99b48b"
+ }
+}
