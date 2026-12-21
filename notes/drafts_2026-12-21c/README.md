@@ -38,3 +38,15 @@ D2. `detect_night.py score` on one of the morning's made-up count sets (scenario
     plus the new beside line for reason a alone.
 D3. Rule 6 on the detection draft: no line FAIL.
 D4. The run script's dry run: kernel Haswell, both checks ALL PASS, the beside line printed, stopped before sending.
+
+## Outcome, echo night (added after the runs)
+
+- E1 PASS after one harness fix: the first rule-6 run, with `--put pre/readout.json=...`, stopped at `readout_pre.py
+  build` (`OUT/pre exists`): procedure_dry puts its stand-ins in place before the lines run. The beside line was then
+  moved out of the procedure's block into the text after it (as the 2026-12-18 drafts name `tools/night_beside.py`),
+  and rule 6 was run without `--put`: 13 lines, PASS 7, FAIL 0, SKIPPED 6, NOT REACHED 0 (`procedure_dry_echo.txt`).
+- E2 PASS: kernel Haswell; readout job 155 qubits, check 2 of 2 PASS; main job chain 84..95, 50 x 2 000 shots,
+  29.5 s, check 50 of 50 PASS; the beside line printed with all 12 chain qubits (from made-up counts, never a result:
+  `echo_dry_beside.txt`); stopped before sending; the notebook back on its branch.
+- E3 PASS: `answers.sha256` 07d71e5c... is the same as in the morning's dry run.
+- Seconds: 4.8 + 29.5 = 34.3 s by the formula, 38.3 s with fez's 2 s margin per job.

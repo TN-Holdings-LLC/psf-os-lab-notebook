@@ -1,0 +1,2 @@
+readout_pre score: 155 qubits; the smaller share P(0 | |0>), P(1 | |1>) per qubit: lowest 0.951, median 0.960, highest 0.968
+  below 0.9: none

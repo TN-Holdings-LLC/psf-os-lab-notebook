@@ -1,0 +1,2 @@
+echo_night check 50 of 50 PASS
+echo_night check ALL PASS
