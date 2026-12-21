@@ -79,8 +79,11 @@ python gpu/echo_night.py build OUT/fetch_in/$DEV/dev OUT/echo --avoid results/ed
 python gpu/echo_night.py check OUT/echo OUT/fetch_in/$DEV/dev
 python -m psf_os submit --job OUT/echo/job ; python -m psf_os collect --job OUT/echo/job --wait-min 20
 python gpu/echo_night.py score OUT/echo
-python tools/beside_shares.py OUT/pre/readout.json OUT/echo/job/manifest.json
 ```
+
+Beside, no word: after the score, the run script runs `python tools/beside_shares.py OUT/pre/readout.json
+OUT/echo/job/manifest.json` (undeclared, reads only; as the 2026-12-18 drafts name `tools/night_beside.py` outside the
+procedure's block).
 
 The run script (`notes/drafts_2026-12-21c/run_echo.sh`) exports `OPENBLAS_CORETYPE=Haswell` before any Python line,
 reads the kernel numpy's OpenBLAS reports and stops on any other, and writes `openblas_coretype:` and
