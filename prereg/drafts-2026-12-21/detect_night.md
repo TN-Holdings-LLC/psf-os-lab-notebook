@@ -108,7 +108,7 @@ What the pre-check shows about the draft (inside the made-up model only): the re
 coupler kind's false alarms come from reason b's ranking, up to about 5 % of unplanted edges even with nothing
 planted, and they pull its location-hit rate to about 0.67. Neither is tuned here; both are for the owner.
 
-## 7. Device procedure (form B, as the echo night: the small readout job first; rule 6 run 2026-12-21 on the 2026-12-20 fez record, `notes/drafts_2026-12-21c/`)
+## Device procedure (section 7; form B, as the echo night: the small readout job first; rule 6 run 2026-12-21 on the 2026-12-20 fez record, `notes/drafts_2026-12-21c/`)
 
 The small readout job runs first (`gpu/readout_pre.py`, unchanged): built and checked on the first fetch, sent,
 collected and scored; a second fetch reads the queue again before the main job, which is built on the first fetch's
