@@ -362,6 +362,10 @@ RESULTS = {
     "qubit-first-2026-12-20": ("results/qubit-first-2026-12-20", ["pre", "qf"],
                                ["gpu/qubit_first.py", "score", "{T}/qf", "--readout", "{T}/pre/readout.json"],
                                "qf/score.json"),
+    "echo-night-2026-12-21-pre": ("results/echo-night-2026-12-21", ["pre"], ["gpu/readout_pre.py", "score", "{T}/pre"],
+                                  "pre/readout.json"),
+    "echo-night-2026-12-21": ("results/echo-night-2026-12-21", ["echo"], ["gpu/echo_night.py", "score", "{T}/echo"],
+                              "echo/score.json"),
 }
 
 
