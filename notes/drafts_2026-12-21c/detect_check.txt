@@ -1,0 +1,2 @@
+detect_night check: 34 of 34 PASS; every working edge once per k and arm: True; delays off the grid: 0
+detect_night check ALL PASS

@@ -50,3 +50,20 @@ D4. The run script's dry run: kernel Haswell, both checks ALL PASS, the beside l
   `echo_dry_beside.txt`); stopped before sending; the notebook back on its branch.
 - E3 PASS: `answers.sha256` 07d71e5c... is the same as in the morning's dry run.
 - Seconds: 4.8 + 29.5 = 34.3 s by the formula, 38.3 s with fez's 2 s margin per job.
+
+## Outcome, detection night (added after the runs)
+
+- D1 PASS: check ALL PASS (34 circuits); the plan's sites are the morning's (`build_default_plan.json`).
+- D2 PASS: on the morning's made-up counts (scenario default, noise seed 1, re-made), the three kinds' lines are the
+  same as `notes/drafts_2026-12-21/sim/default_1_score.txt`; the new beside line, reason a alone: 0 of 12 detected,
+  0 of 161 false alarms, no flag in either arm (made-up counts; never a result). Run twice: before and after `score`
+  was made to split first (so that the procedure needs one line); the same both times (`detect_default_1_score.txt`).
+- D3 PASS after one fix of the draft: the first rule-6 run read 0 lines, since the heading began "7. Device
+  procedure" and the tool looks for a heading starting "Device procedure"; the heading now reads "Device procedure
+  (section 7; ...)". Then 13 lines, PASS 7, FAIL 0, SKIPPED 6, NOT REACHED 0 (`procedure_dry_detect.txt`). A split
+  line in the block would have failed in rule 6 (it needs the counts), which is why score splits first.
+- D4 PASS (run at 5eb1172b, before the heading fix, which changes no line the script runs): kernel Haswell; readout
+  job check ALL PASS; main job check ALL PASS (34 x 4 000, 40.0 s with the delays' term); the beside line printed with
+  the planted sites' shares (made-up counts: `detect_dry_beside.txt`); stopped before sending; the notebook back on
+  its branch.
+- Seconds: 4.8 + 40.0 = 44.8 s, 48.8 s with fez's 2 s margin per job.
