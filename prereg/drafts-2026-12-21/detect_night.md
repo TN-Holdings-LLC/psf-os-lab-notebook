@@ -148,3 +148,7 @@ per job.
 
 One device, one night, one set of sites. The rates are of these rules on these plants at these strengths; they say
 nothing about faults of other kinds or sizes, and nothing about any other flow's sensitivity.
+The faults are planted: finding a planted fault does not show that the rules find, as well, the faults that arise on
+the device by themselves (crosstalk, relaxation, drifts of the day) (added by home on 2026-12-21, the owner's
+approval of the same day). Beside, no word: the rules do not abstain (a site is flagged or not), so the abstention rate
+is 0 by construction; it is written so the rates can be read beside tools that answer ACCEPT / FLAG / ABSTAIN.
