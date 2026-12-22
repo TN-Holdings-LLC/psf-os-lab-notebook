@@ -1,8 +1,9 @@
 # DRAFT (not declared): what the check circuits cost, counted from the records
 
-Workplace Claude, 2026-12-22; author The Architect. Home's instruction of 2026-12-22l, item 2; the owner's direction of
-the same afternoon (the cost of checking, in numbers; against doing nothing). **Not declared.** No record has been
-counted for this draft; the skeleton was tried on made-up numbers only.
+Workplace Claude, 2026-12-22; author The Architect. Home's instruction of 2026-12-22l, item 2, changed on 2026-12-22m
+after the owner's decisions (the role table written from the build tools' code; the detection night's planted arm
+beside only; the unit price from IBM's published price). **Not declared.** No record has been counted for this draft;
+the skeleton was tried on made-up numbers only.
 
 ## Question
 
@@ -11,13 +12,16 @@ seconds, and how many QPU seconds does checking add to one user job?
 
 ## What is read from each record (nothing else)
 
-- The job's manifest (`job/manifest.json`): the circuits (`pubs`, `cells`), the shots, and each circuit's role.
-  - Where the manifest holds `roles` (psf-os user2d jobs: `user`, `floor`, `mirror`, `twin`, `sentinel`), a circuit is
-    a **check** when its role is not `user`.
-  - Where it does not (nights built by notebook tools: rulers, arms, scans), the role of each circuit family is
-    written in a table in the declaration before counting ([OWNER] 1), from the night's own declaration.
-- The charged seconds of each job: `metrics.usage.qpu_charge_time_seconds` in `job/raw_counts.json`. A job without it
-  is listed as "not charged in the record" and left out of the seconds (not estimated).
+- The job's manifest (`job/manifest.json`): the circuits (`pubs`, `cells`) and the shots.
+- Each circuit's class, from its run record (`runs/<name>.json`: `psfos_role | psfos_job.kind | kind`, written by the
+  build tool) through the role table `notes/drafts_2026-12-22m/role_table.json`: **user circuit**, **check**, **readout
+  job**, **device learning**, **planted arm**, out of scope. (The manifest's own `roles` are not used: the notebook's
+  night tools write `psfos_role="user"` for every circuit.) A circuit whose fields are not in the table stops the count
+  for that job (an owner's case).
+- The charged usage of each job, from `metrics.usage` in `job/raw_counts.json`: `value` in resource units (the current
+  field) and `qpu_charge_time_seconds` (the old field; IBM's guide "Migrate to resource units" says to disregard it and
+  read `value`). Both are written; the seconds line uses the old field where present, and the RU line the current one.
+  A job with neither is listed as "not charged in the record" and left out (not estimated).
 - The small readout job of form B (`pre/`), where the night has one: counted **whole** as checking (it serves no user
   circuit).
 
@@ -31,20 +35,37 @@ For each job with user circuits:
    splits into a fixed part per job and a part per circuit-shot. Checking adds only the second part:
    delta_s = 0.000269 x n_check x shots, plus the readout job's charged seconds where there is one. The fixed 2.6 s is
    the user job's own (a job is sent anyway).
-4. **Money:** delta_s x [UNIT PRICE PER QPU SECOND, blank]. The price is not written in this draft.
+4. **Money:** delta_s x the list price per second (below).
 
 For each night: the sums over its jobs. Beside, no word: per device, per kind of night (user2d batch, ruler night,
 detection night), and the formula's seconds next to the charged seconds of the whole job.
 
-## How the shapes of jobs differ ([OWNER] 2)
+## The unit price (IBM's published list price, read 2026-12-22)
+
+- IBM Quantum pricing page (https://www.ibm.com/quantum/pricing; the copy read was retrieved 2026-12-21 18:50 UTC; it
+  shows the "IBM Quantum products & services" page): Pay-As-You-Go "Starts at $96 USD / minute", "Billed per second of
+  usage": **USD 1.60 per second** at that rate. Flex "Starts at $72 USD / minute" (minimum 400 minutes); Premium
+  "Starts at $48 USD / minute" (minimum 5 200 minutes); Open free, up to 10 minutes a month.
+- Currency: USD on the page; IBM's guide "Manage cost on the Pay-As-You-Go Plan"
+  (https://quantum.cloud.ibm.com/docs/en/guides/manage-cost.md) says the cost limit is set in USD and the monthly bill
+  is in the local currency of the IBM Cloud account.
+- Taxes: none of the pages read says whether taxes are included.
+- Usage unit: IBM's plans overview (https://quantum.cloud.ibm.com/docs/guides/plans-overview) says "For standard QPU
+  workloads, 1 RU = 1 minute of QPU compute time" (as of November 2026); the migration guide
+  (https://quantum.cloud.ibm.com/docs/en/guides/migrate-to-resource-units) says "Do not convert RUs to time. There is no
+  fixed rate between RUs and time." The two do not agree; the money line here uses seconds x USD 1.60 and writes the
+  RU beside, without converting ([OWNER] 3).
+- "Starts at" is IBM's wording: the price a given account pays may differ.
+
+## How the shapes of jobs differ
 
 - **user2d batch jobs** (2026-11-04 to 11-14, by the scan of run-record names): each user circuit has its floor and mirror (and on 11-13 its twin) and
   the job has one ring sentinel; roles are in the manifest.
 - **Ruler and window nights** (2026-11-23 to 12-01): the rulers are inside the same job; which circuits are user
   circuits and which are rulers is written per night.
 - **Form B nights** (2026-12-17 onward): the readout job is a separate job; counted whole.
-- **Detection nights** (2026-12-22 onward): two arms (clean and planted); the planted arm is a test of the checks, not
-  a cost a user would pay. Proposed: count only the clean arm's check circuits as cost, and set the planted arm beside.
+- **Detection nights** (2026-12-22 onward): two arms (clean and planted); no user circuit. Both arms are set beside
+  (the owner, 2026-12-22m: the planted arm beside only); the readout job counted whole.
 - **Nights with no user circuit** (scans, echo, demon): no user job, so no share; their seconds are set beside as
   "the price of learning the device", not as a cost per user job.
 
@@ -54,10 +75,11 @@ None.
 
 ## [OWNER]
 
-1. Who writes the role table for nights whose manifests hold no roles, and whether a circuit whose role cannot be told
-   from the declaration is left out or counted as a check.
-2. The detection nights' planted arm: beside only (proposed), or counted.
-3. The unit price for the money line, and its source.
+1. The role table's open cases (`role_table.json`, `unresolved`): the full-floor nights (2026-11-13 to 11-16), the
+   repair circuits, and the October roles seen only in manifests.
+2. Which list price is the line's (Pay-As-You-Go USD 1.60 per second, or Flex, or Premium), and whether a line in the
+   account's own currency is wanted.
+3. Whether the RU line is converted to minutes (plans overview) or left unconverted (migration guide).
 
 ## Skeleton
 

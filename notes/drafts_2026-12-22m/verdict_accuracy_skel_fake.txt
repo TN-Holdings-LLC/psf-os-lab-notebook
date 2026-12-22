@@ -1,0 +1,137 @@
+MADE-UP ROWS (never a result):
+  c0: r_twin 0.347, floor [0.875, 0.917, 0.912, 0.921], mirror [0.239, -0.007, 0.248, 0.103], reads False
+  c1: r_twin 0.487, floor [0.936, 0.88, 0.862, 0.856], mirror [0.311, 0.054, 0.029, 0.003], reads False
+  c2: r_twin 0.178, floor [0.948, 0.976, 0.958, 0.947], mirror [0.093, 0.34, 0.284, 0.333], reads True
+  c3: r_twin 0.415, floor [0.924, 0.851, 0.851, 0.915], mirror [0.205, 0.28, 0.201, 0.18], reads True
+  c4: r_twin 0.537, floor [0.88, 0.974, 0.876, 0.938], mirror [0.205, -0.03, -0.035, -0.043], reads False
+  c5: r_twin 0.445, floor [0.917, 0.97, 0.874, 0.912], mirror [0.36, 0.394, 0.219, 0.277], reads True
+{
+ "twin": {
+  "cells": {
+   "says_reads_reads": 2,
+   "says_reads_not": 3,
+   "says_not_not": 0,
+   "says_not_reads": 1
+  },
+  "n": 6,
+  "hit": {
+   "x": 2,
+   "n": 6,
+   "rate": 0.3333333333333333,
+   "se": 0.1956151991089879
+  },
+  "trusted_wrongly": {
+   "x": 3,
+   "n": 5,
+   "rate": 0.6,
+   "se": 0.22047927592204922
+  },
+  "thrown_away_wrongly": {
+   "x": 1,
+   "n": 1,
+   "rate": 1.0,
+   "se": 0.4330127018922193
+  }
+ },
+ "mirror": {
+  "cells": {
+   "says_reads_reads": 3,
+   "says_reads_not": 1,
+   "says_not_not": 2,
+   "says_not_reads": 0
+  },
+  "n": 6,
+  "hit": {
+   "x": 5,
+   "n": 6,
+   "rate": 0.8333333333333334,
+   "se": 0.1675148485651225
+  },
+  "trusted_wrongly": {
+   "x": 1,
+   "n": 4,
+   "rate": 0.25,
+   "se": 0.229128784747792
+  },
+  "thrown_away_wrongly": {
+   "x": 0,
+   "n": 2,
+   "rate": 0.0,
+   "se": 0.26352313834736496
+  }
+ },
+ "doing_nothing_reads": {
+  "x": 3,
+  "n": 6,
+  "rate": 0.5,
+  "se": 0.2041241452319315
+ },
+ "beside_verdicts_agree": {
+  "x": 3,
+  "n": 6,
+  "rate": 0.5,
+  "se": 0.2041241452319315
+ },
+ "per_circuit": [
+  {
+   "circuit": "c0",
+   "r_twin": 0.347,
+   "mirror_shrink": 0.3102199731528842,
+   "says": {
+    "twin": true,
+    "mirror": true
+   },
+   "reads": false
+  },
+  {
+   "circuit": "c1",
+   "r_twin": 0.487,
+   "mirror_shrink": 0.24157673829292345,
+   "says": {
+    "twin": true,
+    "mirror": false
+   },
+   "reads": false
+  },
+  {
+   "circuit": "c2",
+   "r_twin": 0.178,
+   "mirror_shrink": 0.48903655423596204,
+   "says": {
+    "twin": false,
+    "mirror": true
+   },
+   "reads": true
+  },
+  {
+   "circuit": "c3",
+   "r_twin": 0.415,
+   "mirror_shrink": 0.43569475144767295,
+   "says": {
+    "twin": true,
+    "mirror": true
+   },
+   "reads": true
+  },
+  {
+   "circuit": "c4",
+   "r_twin": 0.537,
+   "mirror_shrink": 0.1061838029079765,
+   "says": {
+    "twin": true,
+    "mirror": false
+   },
+   "reads": false
+  },
+  {
+   "circuit": "c5",
+   "r_twin": 0.445,
+   "mirror_shrink": 0.5332211629019626,
+   "says": {
+    "twin": true,
+    "mirror": true
+   },
+   "reads": true
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+MADE-UP JOB (never a result): 10 circuits (3 user, 3 floor, 3 mirror, 1 sentinel), 4000 shots, 9 s / 0.15 RU charged; readout job 5 s / 0.08 RU; made-up price 1.0 per second
+{
+ "n_total": 10,
+ "n_user": 3,
+ "n_check": 7,
+ "shots": 4000,
+ "check_per_user": 2.3333333333333335,
+ "check_of_total": 0.7,
+ "usage": {
+  "resource_units": 0.15,
+  "unit": "resource_units",
+  "seconds_old_field": 9
+ },
+ "check_seconds_allocated": 6.3,
+ "check_ru_allocated": 0.10500000000000001,
+ "formula_seconds": 13.359999999999998,
+ "added_seconds_formula": 7.532,
+ "readout_job_usage": {
+  "resource_units": 0.08,
+  "unit": "resource_units",
+  "seconds_old_field": 5
+ },
+ "added_seconds_per_job": 12.532,
+ "money_per_job": 12.532
+}
