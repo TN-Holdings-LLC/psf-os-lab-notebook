@@ -19,6 +19,9 @@ of P(B = 1)), and C's success.
 
   build   DEV OUT [--thetas 1/4,1/2,3/4,1] [--phi 1] [--shots 4000] [--max-seconds S]
           [--avoid AVOID_EDGES.json]   (angles in units of pi)
+          [--place-readout READOUT.json --place-avoid LIST.json [--place-avoid LIST2.json] [--place-not-on OUT]]
+          (2026-12-22g: B, A, C by gpu/demon_place.py's rule instead of the chain rule; without these options the
+          build is unchanged)
   check   OUT DEV
   score   OUT
   fake    OUT [--seed N]
@@ -42,6 +45,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import hyp_common as H  # noqa: E402
 import split1014 as S  # noqa: E402  (read only)
+import demon_place as P  # noqa: E402  (2026-12-22g)
 
 
 def logical(dev, chain, theta, phi, ff):
@@ -87,8 +91,15 @@ def cmd_build(a):
     dev = S.load_dev(a.dev)
     if os.path.exists(a.out):
         raise SystemExit(f"STOP: {a.out} exists")
-    bad, av = H.avoid_list(a.avoid)
-    chain = H.chain_avoiding(dev, 3, bad) if av else H.chain_of(dev, 3)
+    prec = None
+    if a.place_readout:
+        if a.avoid:
+            raise SystemExit("STOP: --avoid and the placement rule's options together")
+        chain, prec = P.place(dev, a.place_readout, a.place_avoid or [], a.place_not_on, rel_to=a.out)
+        av = dict(avoided=prec["avoided_edges"], source=prec["avoid_lists"])
+    else:
+        bad, av = H.avoid_list(a.avoid)
+        chain = H.chain_avoiding(dev, 3, bad) if av else H.chain_of(dev, 3)
     thetas = [float(Fraction(x)) for x in a.thetas.split(",")]
     phi = float(Fraction(a.phi))
     items, answers = [], {}
@@ -101,8 +112,15 @@ def cmd_build(a):
             items.append((nm, qc, dict(theta_over_pi=th, phi_over_pi=phi, ff=bool(ff), chain=chain,
                                        roles=dict(A=chain[1], B=chain[0], C=chain[2]), cz_planned=ops.get("cz", 0),
                                        clbits="one register c: c[0] = B mid-circuit, c[1] = A, c[2] = C")))
+    extra = dict(avoided_edges=av["avoided"] if av else [], avoid_source=av["source"] if av else None)
+    if prec:
+        extra["placement"] = {k: v for k, v in prec.items() if k != "avoided_edges"}
     H.write_records(dev, a.out, items, "demon_night", "prereg/drafts-2026-12-07/demon_night.md", a.shots,
-                    extra_rec=dict(avoided_edges=av["avoided"] if av else [], avoid_source=av["source"] if av else None))
+                    extra_rec=extra)
+    if prec:
+        json.dump(prec, open(os.path.join(a.out, "placement.json"), "w"), indent=1)
+        for st in prec["steps"]:
+            print(f"  placement rule, {st['step']}: {st['triples']}")
     json.dump(answers, open(os.path.join(a.out, "answers.json"), "w"), indent=1)
     open(os.path.join(a.out, "answers.sha256"), "w").write(
         hashlib.sha256(open(os.path.join(a.out, "answers.json"), "rb").read()).hexdigest() + "\n")
@@ -279,6 +297,9 @@ def main():
     b.add_argument("--shots", type=int, default=4000)
     b.add_argument("--max-seconds", type=float, default=120)
     b.add_argument("--avoid", default=None, help="tools/avoid_edges.py's list: no bond on an edge with reason a, b or c")
+    b.add_argument("--place-readout", default=None, help="2026-12-22g rule: the readout job's readout.json")
+    b.add_argument("--place-avoid", action="append", default=None, help="2026-12-22g rule: an avoid list (any reason)")
+    b.add_argument("--place-not-on", action="append", default=[], help="2026-12-22g rule: another build's OUT")
     c = sub.add_parser("check")
     c.add_argument("out")
     c.add_argument("dev")
