@@ -1,0 +1,5 @@
+  listed: 478
+  readout: no qubit on the low list, every qubit measured: 420
+  no edge on the avoid lists: 228
+  no qubit of another build: 192
+demon_place: B, A, C = [2, 3, 4]; the next ones left [[2, 3, 16], [3, 4, 5], [3, 16, 23]]

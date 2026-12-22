@@ -5,7 +5,7 @@ the rule was run; its wording in the draft made exact on 2026-12-22i, the conten
 On a device record:
   1. every ordered triple (B, A, C) of three different qubits, A coupled to B and to C by working couplers, none of
      the three a failed qubit; a coupler is one undirected edge, and the working couplers are the record's couplers
-     less its failed_couplers;
+     less its failed_couplers, both compared as sorted pairs (2026-12-22j);
   2. drop a triple when any of its qubits is on the readout job's low list or was not measured by it; when B-A or A-C
      is an edge of any of the given avoid lists (every edge, whatever its reasons); when any of its qubits is used by
      another build (OUT dirs whose run records name a "chain");
@@ -43,9 +43,10 @@ def place(dev, readout, avoid_paths, not_on=(), rel_to=None):
     """(B, A, C) by the rule, and a record of every step (counts listed and left, the inputs). The other builds are
     recorded relative to rel_to (the build's own OUT), so that no local path enters a record."""
     fail = set(dev.failed_qubits)
-    # psf-os's Device.working_couplers(): the couplers less failed_couplers, compared as written; psf-os's fetch writes
-    # both lists as sorted pairs (device.failed_elements), so this is the rule's undirected reading on its records
-    work = dev.working_couplers()
+    # the rule's phrases 1 and 2 (2026-12-22j): both lists put into one undirected form (sorted pairs) before they are
+    # compared, so that [a, b] and [b, a] are the same coupler whatever the record wrote (not psf-os's working_couplers)
+    failed_c = {tuple(sorted(e)) for e in dev.failed_couplers}
+    work = {tuple(sorted(e)) for e in dev.couplers} - failed_c
     nbr = {}
     for a, b in work:
         nbr.setdefault(a, set()).add(b)
