@@ -1,13 +1,15 @@
 """The demon night's placement rule of 2026-12-22g (not declared; notes/drafts_2026-12-22g/README.md, committed before
-the rule was run). Workplace Claude, 2026-12-22; author The Architect. Placement only, never a word.
+the rule was run; its wording in the draft made exact on 2026-12-22i, the content unchanged). Workplace Claude,
+2026-12-22; author The Architect. Placement only, never a word.
 
 On a device record:
   1. every ordered triple (B, A, C) of three different qubits, A coupled to B and to C by working couplers, none of
-     the three a failed qubit;
+     the three a failed qubit; a coupler is one undirected edge, and the working couplers are the record's couplers
+     less its failed_couplers;
   2. drop a triple when any of its qubits is on the readout job's low list or was not measured by it; when B-A or A-C
-     is on any of the given avoid lists (any reason); when any of its qubits is used by another build (OUT dirs whose
-     run records name a "chain");
-  3. the first triple left in the order of (B, A, C) as numbers.
+     is an edge of any of the given avoid lists (every edge, whatever its reasons); when any of its qubits is used by
+     another build (OUT dirs whose run records name a "chain");
+  3. the triples left ordered by (B, A, C) as integers (B, then A, then C); the first is taken.
 
   python gpu/demon_place.py DEV --readout READOUT.json --avoid LIST.json [--avoid LIST2.json] [--not-on OUT_DIR]
 """
@@ -41,6 +43,8 @@ def place(dev, readout, avoid_paths, not_on=(), rel_to=None):
     """(B, A, C) by the rule, and a record of every step (counts listed and left, the inputs). The other builds are
     recorded relative to rel_to (the build's own OUT), so that no local path enters a record."""
     fail = set(dev.failed_qubits)
+    # psf-os's Device.working_couplers(): the couplers less failed_couplers, compared as written; psf-os's fetch writes
+    # both lists as sorted pairs (device.failed_elements), so this is the rule's undirected reading on its records
     work = dev.working_couplers()
     nbr = {}
     for a, b in work:

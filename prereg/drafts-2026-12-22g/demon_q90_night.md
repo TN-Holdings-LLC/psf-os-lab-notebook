@@ -19,19 +19,22 @@ builds as before), `gpu/demon_place.py` (the rule, new), `gpu/q90_rz.py` (2026-1
 `gpu/echo_night.py` (read only) and `gpu/readout_pre.py`. Run script: `notes/drafts_2026-12-22g/run_demon_q90.sh`. The
 record is physics only: "with this circuit, this number".
 
-## Placement of the demon part (the rule of `notes/drafts_2026-12-22g/README.md`, committed before it was run)
+## Placement of the demon part (the rule of `notes/drafts_2026-12-22g/README.md`, committed before it was run; its wording made exact on 2026-12-22i, the content unchanged)
 
 On the first fetch's device record:
 
 1. List every ordered triple (B, A, C) of three different qubits with A coupled to B and to C by working couplers, and
-   none of the three a failed qubit.
+   none of the three a failed qubit. A coupler is one undirected edge: written [a, b] or [b, a] in the record, it is the
+   same single coupler. The working couplers are the record's couplers less those on its `failed_couplers` list.
 2. Drop a triple when
    - any of its qubits is on the low list of the 2026-12-21 readout job (`results/echo-night-2026-12-21/pre/readout.json`,
      smaller share below 0.90: 1, 65, 83, 102, 113, 148), or was not measured by that job;
-   - B-A or A-C is on the avoid list of 2026-12-12 (`results/edge-repeat-F-2026-12-12/edges/avoid_edges.json`) or of
-     2026-12-18 (`results/avoid-pays-2026-12-18/avoid_edges_e.json`), whatever the reason (59 edges together);
+   - B-A or A-C is an edge of the avoid list of 2026-12-12 (`results/edge-repeat-F-2026-12-12/edges/avoid_edges.json`)
+     or of the avoid list of 2026-12-18 (`results/avoid-pays-2026-12-18/avoid_edges_e.json`): every edge of both lists,
+     whatever its reasons (59 edges together);
    - any of its qubits is a qubit of the qubit-90 part (its chain; that part is built first).
-3. Take the first triple left in the order of (B, A, C) as numbers.
+3. Order the triples left by (B, A, C) as integers, B first, then A, then C (the smallest B first; among equal B, the
+   smallest A; among equal B and A, the smallest C), and take the first.
 
 **On the 2026-12-21 record:** 472 triples listed; 414 left after the readout step; 226 after the avoid lists; 190 after
 the qubit-90 part (chain 84..95). **B, A, C = 2, 3, 4.** The next ones left: (2, 3, 16), (3, 4, 5), (3, 16, 23). An
