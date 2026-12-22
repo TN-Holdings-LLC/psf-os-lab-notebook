@@ -1,0 +1,12 @@
+p2d_N33_th0785_s04: chain labels 0..36 (33), 128 blocks, CZ per block [2], blocks per bond [4]; occupied at start (positions) [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31]
+  fermion checks: number not kept 1.2e-15, |11> phase vs det 4.5e-16, fewest valid frame choices in a block 16; |hop| 0.707107..0.707107
+  windows (fermion vs state vector): positions 0..17 (N 18) 6.3e-15, positions 15..32 (N 18) 6.0e-15, positions 6..25 (N 20) 6.6e-15
+  <Z> by position: -0.655330 -0.512944 -0.562500 -0.575444 +0.553998 -0.411612 +0.476333 -0.437500 +0.437500 -0.437500 +0.437500 -0.437500 +0.437500 -0.437500 +0.437500 -0.437500 +0.437500 -0.437500 +0.437500 -0.437500 +0.437500 -0.437500 +0.437500 -0.437500 +0.437500 -0.429688 +0.445313 +0.010033 +0.645757 +0.268536 +0.507813 +0.619868 +0.619868
+p2d_N33_th0785_s08: chain labels 0..36 (33), 256 blocks, CZ per block [2], blocks per bond [8]; occupied at start (positions) [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31]
+  fermion checks: number not kept 1.2e-15, |11> phase vs det 4.5e-16, fewest valid frame choices in a block 16; |hop| 0.707107..0.707107
+  windows (fermion vs state vector): positions 0..17 (N 18) 1.7e-14, positions 15..32 (N 18) 1.7e-14, positions 6..25 (N 20) 1.7e-14
+  <Z> by position: -0.633580 -0.528048 -0.572530 -0.487565 -0.473208 -0.577328 -0.074901 -0.603153 -0.297580 -0.394414 +0.560390 -0.378254 +0.422891 -0.393740 +0.394397 -0.394043 +0.394043 -0.394012 +0.394073 -0.385205 +0.400566 -0.149769 +0.502789 +0.394555 +0.500644 +0.064456 +0.627566 +0.315877 +0.518759 +0.554924 +0.495410 +0.576273 +0.619715
+p2d_N33_th0785_s12: chain labels 0..36 (33), 384 blocks, CZ per block [2], blocks per bond [12]; occupied at start (positions) [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31]
+  fermion checks: number not kept 1.2e-15, |11> phase vs det 4.5e-16, fewest valid frame choices in a block 16; |hop| 0.707107..0.707107
+  windows (fermion vs state vector): positions 0..17 (N 18) 2.6e-14, positions 15..32 (N 18) 2.1e-14, positions 6..25 (N 20) 2.6e-14
+  <Z> by position: -0.627723 -0.533590 -0.553035 -0.486311 -0.540296 -0.507726 -0.403218 -0.594585 -0.174333 -0.594582 -0.322836 -0.439226 -0.345288 -0.532705 +0.090730 -0.197040 +0.581630 +0.291010 +0.531562 +0.032718 +0.464708 +0.465095 +0.524522 +0.190603 +0.620043 +0.290883 +0.547549 +0.496144 +0.488842 +0.553241 +0.501642 +0.561631 +0.619938

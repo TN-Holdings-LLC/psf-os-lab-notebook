@@ -1,0 +1,5 @@
+circuit   qubits  max |method 1 - record| (label)   max |MPS - record| (tol, chi)
+N33_th0785_s04  33 same labels  7.3e-15 (3)   5.4e-11 (tol 1e-12, chi 174, discarded 2.2e-11, pod NVIDIA H100 80GB HBM3)
+N33_th0785_s08  33 same labels  1.5e-14 (5)   7.1e-07 (tol 1e-11, chi 2902, discarded 8.3e-10, pod NVIDIA H100 80GB HBM3)
+N33_th0785_s12  33 same labels  2.1e-14 (7)   2.9e-04 (tol 1e-09, chi 8192, discarded 4.7e-04, pod NVIDIA H100 80GB HBM3)
+differences above 1e-6 (method 1): none

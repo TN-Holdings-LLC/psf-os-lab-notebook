@@ -1,0 +1,3 @@
+p2d_N33_th0785_s04 same gates as job/circuits.qpy: True 2039
+p2d_N33_th0785_s08 same gates as job/circuits.qpy: True 3943
+p2d_N33_th0785_s12 same gates as job/circuits.qpy: True 5847
