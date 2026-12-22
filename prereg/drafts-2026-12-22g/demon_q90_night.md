@@ -16,7 +16,9 @@ Workplace Claude, 2026-12-22; author The Architect. Home's instruction of 2026-1
 
 **Not declared.** Tools: `gpu/demon_night.py` (its build takes the rule's options since 2026-12-22g; without them it
 builds as before), `gpu/demon_place.py` (the rule, new), `gpu/q90_rz.py` (2026-12-22e), with `gpu/hyp_common.py`,
-`gpu/echo_night.py` (read only) and `gpu/readout_pre.py`. Run script: `notes/drafts_2026-12-22g/run_demon_q90.sh`. The
+`gpu/echo_night.py` (read only) and `gpu/readout_pre.py`. Run script: `notes/drafts_2026-12-23/run_demon_q90_vt.sh` (2026-12-23; it also carries the third job of
+`prereg/drafts-2026-12-22l/verdict_accuracy.md`, a separate declaration, sent after this night's two jobs; a stop of
+that job leaves this night's jobs untouched; `notes/drafts_2026-12-22g/run_demon_q90.sh` is kept). The
 record is physics only: "with this circuit, this number".
 
 ## Placement of the demon part (the rule of `notes/drafts_2026-12-22g/README.md`, committed before it was run; its wording made exact on 2026-12-22i, the content unchanged)
@@ -170,6 +172,8 @@ The qubit-90 part: one chain, one device, one night; three places and three magn
 84..95 on that night only. A sign says the device returns +eps and -eps differently at that place on that night;
 which error makes it is not named by this test.
 
-The two parts share the job, not the qubits. The tools' records name the draft each tool was written for
+The two parts share the job, not the qubits. The verdict-accuracy batch of the same night is a job of its own (its
+chain and sentinel overlap the qubit-90 chain and the demon's qubits 3 and 4 on the 2026-12-21 record, so it cannot
+share this job); it is declared and scored apart. The tools' records name the draft each tool was written for
 (`prereg/drafts-2026-12-07/demon_night.md`, `prereg/drafts-2026-12-22e/q90_rz_alone.md`); when declared under
 another name, the records keep those names, as the echo night's did.

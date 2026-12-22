@@ -45,12 +45,13 @@ nights after the declaration are counted.
 picture is an assumption, the same one READ_LINE stands on; psf-verify's own caveat says it over-promises where the
 error bends the pattern (`psf_verify.words.CAVEAT`), and the mirror's docstring says a mirror cancels some errors,
 coherent ones in particular, so a healthy mirror can over-promise too. Papers 9 and 12 read the mirror against the
-user circuits on past nights; this draft did not consult their numbers to choose the rule. Whether the rule was in
-effect chosen with that past knowledge is for the owner to weigh ([OWNER] 1).
+user circuits on past nights; this draft did not consult their numbers to choose the rule. The owner weighed this
+on 2026-12-22 (decision 1 of 22n): the rule stands, with the line above on what its author knew.
 
 ## Which nights (the owner's decision 2 of 2026-12-22n: a third job on the same night)
 
-Coming nights that carry the batch below as **a third job of the night** (after the night's own jobs; built on the
+**The first night is the demon night** (`prereg/drafts-2026-12-22g/demon_q90_night.md`), run by
+`notes/drafts_2026-12-23/run_demon_q90_vt.sh`. Coming nights that carry the batch below as **a third job of the night** (after the night's own jobs; built on the
 night's first fetch's record), from the first such night after this draft is declared. Every user circuit of those
 batches is counted; none is left out after its data. A batch whose check did not pass, or which was not sent or not
 collected, counts no circuit and is written as such.

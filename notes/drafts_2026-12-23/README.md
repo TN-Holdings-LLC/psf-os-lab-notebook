@@ -18,3 +18,23 @@ P3. The three files to be declared (`prereg/drafts-2026-12-22g/demon_q90_night.m
 P4. The home procedure draft (each step with VPN; the folder renames for each kind of stop) is written.
 P5. The detection night's record template holds the three stops of 2026-12-22 as the handover's table gives them, and
     says that the readout job sent at the first stop is kept as a stop's record and used for no score.
+
+## Outcome (added after the runs)
+
+- P1 PASS: `run_demon_q90_vt.sh` (0656306e): the readout job, the joined job, then `third_job` (pasted from
+  `third_job_block.sh`) after the joined job's scores and beside lines; the third job's stops print "STOP (third job
+  only)" and return, so the script goes on to `versions.txt` and DONE.
+- P2 PASS: dry run with DECL 0656306e on the 2026-12-21 record (`dry_run_demon_q90_vt.txt`): kernel Haswell; readout,
+  qubit-90 (19 of 19), demon (8 of 8), twin and hub checks ALL PASS; "B, A, C = 2 3 4: SAME AS THE DECLARATION'S"; the
+  joined job 27 circuits; the third job 16 circuits; stopped before sending; the notebook back on work-2026-12-23.
+  Seconds: readout 4.8 s (psf-os 5.2), joined 31.7 s (33.1), third 19.8 s (20.9): 56.3 s by the formula (59.2 s), about
+  62 s with fez's 2 s per job.
+- P3 PASS: the demon draft names the new script and says the verdict batch is a job of its own; the verdict draft
+  names the demon night as its first night and the script; its last [OWNER] wording replaced by the owner's decision.
+  Rule 6: demon 17 lines, PASS 10, FAIL 0, SKIPPED 7; verdict 9 lines, PASS 5, FAIL 0, SKIPPED 4
+  (`procedure_dry_demon.txt`, `procedure_dry_verdict.txt`). The sha256 of the files to declare are in the handback.
+- P4 PASS: `今夜の手順_悪魔の晩と3つ目のジョブ.md` (VPN on each step; renames for the first and second stops; the third
+  job's stop is not re-run).
+- P5 PASS: `detect_record_README_template.md` (a copy of the 22e template, which is kept) with the three stops of
+  2026-12-22 from home's handover, and the first stop's readout job (dcl62je3bgfs73dramlg) kept as a stop's record and
+  used for no score, no word and no beside line.
