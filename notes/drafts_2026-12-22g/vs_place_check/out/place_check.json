@@ -1,0 +1,596 @@
+{
+ "sha256_ok": {
+  "avoid_edges_2026-12-12.json": true,
+  "avoid_edges_e_2026-12-18.json": true,
+  "device.json": true,
+  "readout_2026-12-21.json": true,
+  "rule_from_draft.md": true
+ },
+ "not_measured": [
+  72
+ ],
+ "failed_qubits": [
+  72
+ ],
+ "failed_couplers": [
+  [
+   32,
+   33
+  ],
+  [
+   71,
+   72
+  ],
+  [
+   72,
+   73
+  ]
+ ],
+ "couplers_written_unsorted": 0,
+ "couplers": 176,
+ "chain": [
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95
+ ],
+ "low_field_equals_computed": true,
+ "low_le_equals_computed": true,
+ "main": {
+  "counts": {
+   "listed": 472,
+   "after_readout": 414,
+   "after_avoid": 226,
+   "after_chain": 190
+  },
+  "first": [
+   2,
+   3,
+   4
+  ],
+  "next3": [
+   [
+    2,
+    3,
+    16
+   ],
+   [
+    3,
+    4,
+    5
+   ],
+   [
+    3,
+    16,
+    23
+   ]
+  ],
+  "low": [
+   1,
+   65,
+   83,
+   102,
+   113,
+   148
+  ],
+  "avoid_edges": 59
+ },
+ "variants": {
+  "working couplers: failed couplers compared as unordered pairs": {
+   "counts": {
+    "listed": 472,
+    "after_readout": 414,
+    "after_avoid": 226,
+    "after_chain": 190
+   },
+   "first": [
+    2,
+    3,
+    4
+   ],
+   "next3": [
+    [
+     2,
+     3,
+     16
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     16,
+     23
+    ]
+   ],
+   "low": [
+    1,
+    65,
+    83,
+    102,
+    113,
+    148
+   ],
+   "avoid_edges": 59
+  },
+  "working couplers: failed couplers not removed": {
+   "counts": {
+    "listed": 478,
+    "after_readout": 420,
+    "after_avoid": 228,
+    "after_chain": 192
+   },
+   "first": [
+    2,
+    3,
+    4
+   ],
+   "next3": [
+    [
+     2,
+     3,
+     16
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     16,
+     23
+    ]
+   ],
+   "low": [
+    1,
+    65,
+    83,
+    102,
+    113,
+    148
+   ],
+   "avoid_edges": 59
+  },
+  "direction: B->A and A->C only as written in the record": {
+   "counts": {
+    "listed": 184,
+    "after_readout": 160,
+    "after_avoid": 86,
+    "after_chain": 72
+   },
+   "first": [
+    2,
+    3,
+    4
+   ],
+   "next3": [
+    [
+     2,
+     3,
+     16
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     16,
+     23
+    ]
+   ],
+   "low": [
+    1,
+    65,
+    83,
+    102,
+    113,
+    148
+   ],
+   "avoid_edges": 59
+  },
+  "low list: the low_qubits field": {
+   "counts": {
+    "listed": 472,
+    "after_readout": 414,
+    "after_avoid": 226,
+    "after_chain": 190
+   },
+   "first": [
+    2,
+    3,
+    4
+   ],
+   "next3": [
+    [
+     2,
+     3,
+     16
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     16,
+     23
+    ]
+   ],
+   "low": [
+    1,
+    65,
+    83,
+    102,
+    113,
+    148
+   ],
+   "avoid_edges": 59
+  },
+  "low list: share at or below 0.90": {
+   "counts": {
+    "listed": 472,
+    "after_readout": 414,
+    "after_avoid": 226,
+    "after_chain": 190
+   },
+   "first": [
+    2,
+    3,
+    4
+   ],
+   "next3": [
+    [
+     2,
+     3,
+     16
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     16,
+     23
+    ]
+   ],
+   "low": [
+    1,
+    65,
+    83,
+    102,
+    113,
+    148
+   ],
+   "avoid_edges": 59
+  },
+  "avoid: 2026-12-12 list only": {
+   "counts": {
+    "listed": 472,
+    "after_readout": 414,
+    "after_avoid": 236,
+    "after_chain": 190
+   },
+   "first": [
+    2,
+    3,
+    4
+   ],
+   "next3": [
+    [
+     2,
+     3,
+     16
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     16,
+     23
+    ]
+   ],
+   "low": [
+    1,
+    65,
+    83,
+    102,
+    113,
+    148
+   ],
+   "avoid_edges": 51
+  },
+  "avoid: 2026-12-18 list only": {
+   "counts": {
+    "listed": 472,
+    "after_readout": 414,
+    "after_avoid": 226,
+    "after_chain": 190
+   },
+   "first": [
+    2,
+    3,
+    4
+   ],
+   "next3": [
+    [
+     2,
+     3,
+     16
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     16,
+     23
+    ]
+   ],
+   "low": [
+    1,
+    65,
+    83,
+    102,
+    113,
+    148
+   ],
+   "avoid_edges": 59
+  },
+  "avoid: reasons a or b only (not c, e)": {
+   "counts": {
+    "listed": 472,
+    "after_readout": 414,
+    "after_avoid": 250,
+    "after_chain": 204
+   },
+   "first": [
+    2,
+    3,
+    4
+   ],
+   "next3": [
+    [
+     2,
+     3,
+     16
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     16,
+     23
+    ]
+   ],
+   "low": [
+    1,
+    65,
+    83,
+    102,
+    113,
+    148
+   ],
+   "avoid_edges": 43
+  },
+  "order: as text": {
+   "counts": {
+    "listed": 472,
+    "after_readout": 414,
+    "after_avoid": 226,
+    "after_chain": 190
+   },
+   "first": [
+    10,
+    9,
+    8
+   ],
+   "next3": [
+    [
+     100,
+     101,
+     116
+    ],
+    [
+     105,
+     106,
+     107
+    ],
+    [
+     105,
+     117,
+     125
+    ]
+   ],
+   "low": [
+    1,
+    65,
+    83,
+    102,
+    113,
+    148
+   ],
+   "avoid_edges": 59
+  },
+  "order: A first, then B, C": {
+   "counts": {
+    "listed": 472,
+    "after_readout": 414,
+    "after_avoid": 226,
+    "after_chain": 190
+   },
+   "first": [
+    2,
+    3,
+    4
+   ],
+   "next3": [
+    [
+     2,
+     3,
+     16
+    ],
+    [
+     4,
+     3,
+     2
+    ],
+    [
+     4,
+     3,
+     16
+    ]
+   ],
+   "low": [
+    1,
+    65,
+    83,
+    102,
+    113,
+    148
+   ],
+   "avoid_edges": 59
+  },
+  "order: (B, A, C) and (C, A, B) one triple (B < C)": {
+   "counts": {
+    "listed": 472,
+    "after_readout": 414,
+    "after_avoid": 226,
+    "after_chain": 190,
+    "after_chain_unordered": 95
+   },
+   "first": [
+    2,
+    3,
+    4
+   ],
+   "next3": [
+    [
+     2,
+     3,
+     16
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     16,
+     23
+    ]
+   ],
+   "low": [
+    1,
+    65,
+    83,
+    102,
+    113,
+    148
+   ],
+   "avoid_edges": 59
+  },
+  "the chain step left out": {
+   "counts": {
+    "listed": 472,
+    "after_readout": 414,
+    "after_avoid": 226,
+    "after_chain": 226
+   },
+   "first": [
+    2,
+    3,
+    4
+   ],
+   "next3": [
+    [
+     2,
+     3,
+     16
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     16,
+     23
+    ]
+   ],
+   "low": [
+    1,
+    65,
+    83,
+    102,
+    113,
+    148
+   ],
+   "avoid_edges": 59
+  },
+  "chain step: also qubits coupled to the chain": {
+   "counts": {
+    "listed": 472,
+    "after_readout": 414,
+    "after_avoid": 226,
+    "after_chain": 178
+   },
+   "first": [
+    2,
+    3,
+    4
+   ],
+   "next3": [
+    [
+     2,
+     3,
+     16
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     16,
+     23
+    ]
+   ],
+   "low": [
+    1,
+    65,
+    83,
+    102,
+    113,
+    148
+   ],
+   "avoid_edges": 59
+  }
+ }
+}

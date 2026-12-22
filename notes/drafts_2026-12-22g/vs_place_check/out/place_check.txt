@@ -1,0 +1,24 @@
+place_check (workplace VS, 2026-12-22h): own code, inputs ../in/ only
+sha256 of the inputs: {'avoid_edges_2026-12-12.json': True, 'avoid_edges_e_2026-12-18.json': True, 'device.json': True, 'readout_2026-12-21.json': True, 'rule_from_draft.md': True}
+device: 176 couplers (written as [a, b] with a > b: 0); failed qubits [72]; failed couplers [[32, 33], [71, 72], [72, 73]]
+readout: not measured [72]; low list (min share < 0.90) [1, 65, 83, 102, 113, 148]; same as the low_qubits field: True; same with <= 0.90: True
+avoid edges (2026-12-12 and 2026-12-18 together): 59
+
+main reading: ordered triples (B, A, C), undirected working couplers, sorted as numbers
+  listed 472; after readout 414; after avoid 226; after the chain 84..95 190
+  first (2, 3, 4); next (2, 3, 16), (3, 4, 5), (3, 16, 23)
+
+variants (counts: listed / readout / avoid / chain; first; next 3)
+  working couplers: failed couplers compared as unordered pairs: 472 / 414 / 226 / 190; first (2, 3, 4); next (2, 3, 16), (3, 4, 5), (3, 16, 23)  [same as main]
+  working couplers: failed couplers not removed: 478 / 420 / 228 / 192; first (2, 3, 4); next (2, 3, 16), (3, 4, 5), (3, 16, 23)  [DIFFERS]
+  direction: B->A and A->C only as written in the record: 184 / 160 / 86 / 72; first (2, 3, 4); next (2, 3, 16), (3, 4, 5), (3, 16, 23)  [DIFFERS]
+  low list: the low_qubits field: 472 / 414 / 226 / 190; first (2, 3, 4); next (2, 3, 16), (3, 4, 5), (3, 16, 23)  [same as main]
+  low list: share at or below 0.90: 472 / 414 / 226 / 190; first (2, 3, 4); next (2, 3, 16), (3, 4, 5), (3, 16, 23)  [same as main]
+  avoid: 2026-12-12 list only: 472 / 414 / 236 / 190; first (2, 3, 4); next (2, 3, 16), (3, 4, 5), (3, 16, 23)  [DIFFERS]
+  avoid: 2026-12-18 list only: 472 / 414 / 226 / 190; first (2, 3, 4); next (2, 3, 16), (3, 4, 5), (3, 16, 23)  [same as main]
+  avoid: reasons a or b only (not c, e): 472 / 414 / 250 / 204; first (2, 3, 4); next (2, 3, 16), (3, 4, 5), (3, 16, 23)  [DIFFERS]
+  order: as text: 472 / 414 / 226 / 190; first (10, 9, 8); next (100, 101, 116), (105, 106, 107), (105, 117, 125)  [DIFFERS]
+  order: A first, then B, C: 472 / 414 / 226 / 190; first (2, 3, 4); next (2, 3, 16), (4, 3, 2), (4, 3, 16)  [DIFFERS]
+  order: (B, A, C) and (C, A, B) one triple (B < C): 472 / 414 / 226 / 190; first (2, 3, 4); next (2, 3, 16), (3, 4, 5), (3, 16, 23)  [DIFFERS] (unordered triples after the chain: 95)
+  the chain step left out: 472 / 414 / 226 / 226; first (2, 3, 4); next (2, 3, 16), (3, 4, 5), (3, 16, 23)  [DIFFERS]
+  chain step: also qubits coupled to the chain: 472 / 414 / 226 / 178; first (2, 3, 4); next (2, 3, 16), (3, 4, 5), (3, 16, 23)  [DIFFERS]
