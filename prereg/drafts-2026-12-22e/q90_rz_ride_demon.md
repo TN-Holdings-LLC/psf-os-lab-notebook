@@ -55,8 +55,9 @@ None. The pattern that prompts the test was read after the echo night's data.
 
 The q90 circuits go into the demon night's job (`prereg/drafts-2026-12-07/demon_night.md`, its tool
 `gpu/demon_night.py` unchanged): both are built on the first fetch's record, each checked by its own tool, then joined
-into one job by `q90_rz.py ride`. After collect, `q90_rz.py unride` writes each part's raw counts back into its own
-folder, in the shape its own scorer reads, and each part is scored by its own tool. psf-os takes one shot count per
+into one job by `q90_rz.py ride`. After collect, `q90_rz.py score OUT/q90 --unride OUT/ride OUT/demon` first writes each
+part's raw counts back into its own folder, in the shape its own scorer reads, then scores the q90 part; the demon
+part is then scored by its own tool. psf-os takes one shot count per
 job, so the q90 part takes the demon's 4 000.
 
 On made-up counts (never a result) the joined job's counts, written back, scored the same as each part on its own
@@ -80,9 +81,8 @@ python gpu/q90_rz.py build OUT/fetch_in/$DEV/dev OUT/q90
 python gpu/q90_rz.py check OUT/q90 OUT/fetch_in/$DEV/dev
 python gpu/q90_rz.py ride OUT/demon OUT/q90 OUT/ride OUT/fetch_in/$DEV/dev
 python -m psf_os submit --job OUT/ride/job ; python -m psf_os collect --job OUT/ride/job --wait-min 20
-python gpu/q90_rz.py unride OUT/ride OUT/demon OUT/q90
+python gpu/q90_rz.py score OUT/q90 --unride OUT/ride OUT/demon
 python gpu/demon_night.py score OUT/demon
-python gpu/q90_rz.py score OUT/q90
 ```
 
 Beside, no word: after the scores, the run script runs `python tools/beside_shares.py OUT/pre/readout.json

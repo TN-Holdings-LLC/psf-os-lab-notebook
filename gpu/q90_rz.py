@@ -22,7 +22,8 @@ even in eps); a coherent Z-type error at the insertion would make the two differ
   ride   A_OUT B_OUT RIDE_OUT DEV   one job holding both builds' circuits (form 2: A = the demon night's build;
                                     psf-os takes one shot count per job, so both builds need the same, 4 000)
   unride RIDE_OUT A_OUT B_OUT       after collect: each part's raw counts written back into its own OUT/job, in the
-                                    shape its own scorer reads
+                                    shape its own scorer reads (form 2 runs it as `score OUT --unride RIDE_OUT A_OUT`,
+                                    one procedure line, before the demon's score)
   fake   OUT [--seed N] [--delta D]  made-up counts (never a result): a coherent rz(D) error added at the insertion
 """
 import argparse
@@ -135,6 +136,8 @@ def cmd_check(a):
 
 
 def cmd_score(a):
+    if getattr(a, "unride", None):                # form 2: write both parts' counts back first (one procedure line)
+        cmd_unride(argparse.Namespace(ride=a.unride[0], a_out=a.unride[1], b_out=a.out))
     cnt = S._counts_by_name(a.out)
     runs = os.path.join(a.out, "runs")
     recs = {f[:-5]: json.load(open(os.path.join(runs, f))) for f in os.listdir(runs) if f.endswith(".json")}
@@ -279,6 +282,8 @@ def main():
     c.add_argument("dev")
     s = sub.add_parser("score")
     s.add_argument("out")
+    s.add_argument("--unride", nargs=2, metavar=("RIDE_OUT", "A_OUT"),
+                   help="form 2: first write the joined job's counts back into A_OUT (the demon) and OUT")
     r = sub.add_parser("ride")
     r.add_argument("a_out")
     r.add_argument("b_out")
