@@ -47,3 +47,17 @@ P6. A patch (`hyp_common_undirected.patch`, not applied to `gpu/hyp_common.py`) 
     `check.json`, `answers.json` and every run record byte for byte as the unpatched tool for the echo, demon (old and
     rule placement), qubit-90 and wall drafts; and on the made-up record with [32, 33] reversed (22j), the patched
     check refuses a CZ on 32-33 that the unpatched check lets through.
+
+### Outcome of 2-3
+
+- P6 PASS: `hyp_common_undirected.patch` adds `working_pairs(dev)` (couplers less failed couplers, both as sorted
+  pairs) and uses it in `chain_of`, `chain_avoiding` and `common_checks`; `gpu/hyp_common.py` itself is not changed.
+  On the 2026-12-21 record, builds with an unpatched and a patched copy of `gpu/` wrote the same bytes in every
+  `check.json`, `answers.json`, `placement.json` and run record: echo 102 files, wall 14, demon (old placement) 18,
+  qubit-90 40, demon (rule placement) 19; all checks ALL PASS. On the made-up record with [32, 33] written [33, 32]
+  (22j), a CZ on 32-33: unpatched check PASS, patched check FAIL [(32, 33)]; on the real record both FAIL
+  (`hyp_common_reversed_check.py`). To be applied after the demon night.
+- Not in this patch, written for the owner: other tools ask psf-os's `working_couplers()` the same way
+  (`gpu/edge_scan.py`, used by the detection night; `gpu/split1014.py`; `gpu/avoid_pays.py`; `gpu/newq_common.py`;
+  `gpu/twirl_arrow.py`, `gpu/twirl_arrow2.py`; `gpu/weekend_shared_night.py`). On psf-os's records (sorted pairs) it
+  changes nothing.
