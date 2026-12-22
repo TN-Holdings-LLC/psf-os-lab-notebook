@@ -1,0 +1,24 @@
+DRY RUN: the recorded fetch_in copied as fetch_in_vt
+queue: ibm_fez 0 pending (read 2026-12-21T11:46:23.057112+00:00); at most 3: run
+U = 0 ruler against statevector, L 2-5, steps 1-4: worst 1.8e-15
+U = 4, L 3-5, steps 1/3/5: per-site charge check |Z_up + Z_dn| worst 3.3e-16
+L 20 (40 qubits): CZ / CZ layers per step U=0 (152, 10), U=4 (192, 12); ruler at 8 steps in 0.01 s
+L 30 (60 qubits): CZ / CZ layers per step U=0 (232, 10), U=4 (292, 12); ruler at 8 steps in 0.06 s
+L 45 (90 qubits): CZ / CZ layers per step U=0 (352, 10), U=4 (442, 12); ruler at 8 steps in 0.26 s
+N33_th0785_s04: CZ 256, copy {'drow': 4, 'dcol': 0}
+N33_th0785_s08: CZ 512, copy {'drow': 4, 'dcol': 0}
+N33_th0785_s12: CZ 768, copy {'drow': 4, 'dcol': 0}
+chain by rule shape; circuits 16  model 20.9 s
+answers sha256 aba52adfad4b59308134cda54d318dab61c8201c269ec99aa5838f9ef713c2ce
+twin answers sha256 027c6a99f018e32174e80bcc00aa88eceb2da03c8a87f63a50676fcca8fc41b6
+N33_th0785_s04_twin: CZ 256, same schedule True, RZ multiples of pi/2 True, Aer stabilizer against the answers worst 0.0e+00 PASS
+N33_th0785_s08_twin: CZ 512, same schedule True, RZ multiples of pi/2 True, Aer stabilizer against the answers worst 0.0e+00 PASS
+N33_th0785_s12_twin: CZ 768, same schedule True, RZ multiples of pi/2 True, Aer stabilizer against the answers worst 0.0e+00 PASS
+ALL PASS
+N33_th0785_s04: CZ 256 depth 16; matrix_product_state against the answers worst 3.8e-11, mirror 1.5e-14 PASS
+N33_th0785_s08: CZ 512 depth 32; not simulated (deeper than --mps-steps)
+N33_th0785_s12: CZ 768 depth 48; not simulated (deeper than --mps-steps)
+ALL PASS
+aba52adfad4b59308134cda54d318dab61c8201c269ec99aa5838f9ef713c2ce  vt_answers.json
+027c6a99f018e32174e80bcc00aa88eceb2da03c8a87f63a50676fcca8fc41b6  vt_answers_twin.json
+DRY RUN: the third job built and checked in OUT/vt; stopped before sending

@@ -1,0 +1,27 @@
+MADE-UP JOB (never a result): 11 circuits (3 user, 3 floor, 3 mirror, 1 sentinel, 1 repair), 4000 shots, 9 s / 0.15 RU charged; readout job 5 s / 0.08 RU; price USD 1.60 per second (IBM Pay-As-You-Go list, 2026-12-22)
+{
+ "n_total": 11,
+ "n_user": 3,
+ "n_check": 7,
+ "n_os_work": 1,
+ "shots": 4000,
+ "os_work_seconds_formula": 1.0759999999999998,
+ "check_per_user": 2.3333333333333335,
+ "check_of_total": 0.6363636363636364,
+ "usage": {
+  "resource_units": 0.15,
+  "unit": "resource_units",
+  "seconds_old_field": 9
+ },
+ "check_seconds_allocated": 5.7272727272727275,
+ "check_ru_allocated": 0.09545454545454546,
+ "formula_seconds": 14.435999999999998,
+ "added_seconds_formula": 7.532,
+ "readout_job_usage": {
+  "resource_units": 0.08,
+  "unit": "resource_units",
+  "seconds_old_field": 5
+ },
+ "added_seconds_per_job": 12.532,
+ "money_per_job": 20.0512
+}

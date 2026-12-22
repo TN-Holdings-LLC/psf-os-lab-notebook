@@ -35,7 +35,7 @@ For each job with user circuits:
    splits into a fixed part per job and a part per circuit-shot. Checking adds only the second part:
    delta_s = 0.000269 x n_check x shots, plus the readout job's charged seconds where there is one. The fixed 2.6 s is
    the user job's own (a job is sent anyway).
-4. **Money:** delta_s x the list price per second (below).
+4. **Money:** delta_s x USD 1.60 (the list price per second, below).
 
 For each night: the sums over its jobs. Beside, no word: per device, per kind of night (user2d batch, ruler night,
 detection night), and the formula's seconds next to the charged seconds of the whole job.
@@ -54,7 +54,7 @@ detection night), and the formula's seconds next to the charged seconds of the w
   workloads, 1 RU = 1 minute of QPU compute time" (as of November 2026); the migration guide
   (https://quantum.cloud.ibm.com/docs/en/guides/migrate-to-resource-units) says "Do not convert RUs to time. There is no
   fixed rate between RUs and time." The two do not agree; the money line here uses seconds x USD 1.60 and writes the
-  RU beside, without converting ([OWNER] 3).
+  RU beside, without converting (decided 2026-12-22n).
 - "Starts at" is IBM's wording: the price a given account pays may differ.
 
 ## How the shapes of jobs differ
@@ -73,13 +73,17 @@ detection night), and the formula's seconds next to the charged seconds of the w
 
 None.
 
-## [OWNER]
+## Decided (the owner, 2026-12-22n)
 
-1. The role table's open cases (`role_table.json`, `unresolved`): the full-floor nights (2026-11-13 to 11-16), the
-   repair circuits, and the October roles seen only in manifests.
-2. Which list price is the line's (Pay-As-You-Go USD 1.60 per second, or Flex, or Premium), and whether a line in the
-   account's own currency is wanted.
-3. Whether the RU line is converted to minutes (plans overview) or left unconverted (migration guide).
+1. Floor-only nights (the `full_floor` circuits, 2026-11-13 to 11-16) are **checks**.
+2. Repair circuits (`repair2d`) are **OS work**: a column of their own, beside the checks (their circuits and formula
+   seconds written apart; not in the check share).
+3. The price line is **USD 1.60 per second** (IBM Pay-As-You-Go list, https://www.ibm.com/quantum/pricing, read
+   2026-12-22). Flex and Premium are not used.
+4. RU is **not converted** to minutes: `usage.value` (RU) and `qpu_charge_time_seconds` are both written, side by side.
+
+Still open (beside the count, not in it): the October nights' roles seen only in manifests (`off`, `tw`, `raw`, ...);
+those nights hold no user circuit with a mirror and do not enter the cost table's user jobs.
 
 ## Skeleton
 

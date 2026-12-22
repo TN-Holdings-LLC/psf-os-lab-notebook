@@ -43,15 +43,17 @@ def job_cost(man, recs, raw, table, readout_raw=None, price=None):
     n_total = len(names)
     n_user = sum(1 for n in names if cls[n] == "user circuit")
     n_check = sum(1 for n in names if cls[n] == "check")
-    if n_user + n_check != n_total:
-        raise ValueError("a job with user circuits holds circuits that are neither user nor check")
+    n_os = sum(1 for n in names if cls[n].startswith("OS work"))
+    if n_user + n_check + n_os != n_total:
+        raise ValueError("a job with user circuits holds circuits that are neither user, check nor OS work")
     shots = man["shots"]
     u = usage(raw)
     S = u["seconds_old_field"]
     added = PER_CIRCUIT_SHOT * n_check * shots
     ro = usage(readout_raw) if readout_raw else None
     per_job = added + ((ro or {}).get("seconds_old_field") or 0)
-    return dict(n_total=n_total, n_user=n_user, n_check=n_check, shots=shots,
+    return dict(n_total=n_total, n_user=n_user, n_check=n_check, n_os_work=n_os, shots=shots,
+                os_work_seconds_formula=PER_CIRCUIT_SHOT * n_os * shots,
                 check_per_user=(n_check / n_user) if n_user else None, check_of_total=n_check / n_total,
                 usage=u, check_seconds_allocated=(S * n_check / n_total) if S is not None else None,
                 check_ru_allocated=(u["resource_units"] * n_check / n_total) if u["resource_units"] is not None else None,
@@ -61,9 +63,10 @@ def job_cost(man, recs, raw, table, readout_raw=None, price=None):
 
 
 def fake():
-    """A made-up job: 3 user circuits, each with floor and mirror, one sentinel; 4000 shots; 9 s and 0.15 RU charged;
+    """A made-up job: 3 user circuits, each with floor and mirror, one sentinel, one repair circuit; 4000 shots; 9 s and 0.15 RU charged;
     a readout job of 5 s and 0.08 RU. Never a result."""
-    recs = {"sent": dict(psfos_role="sentinel", psfos_job=dict(kind="echo"), kind="psfos")}
+    recs = {"sent": dict(psfos_role="sentinel", psfos_job=dict(kind="echo"), kind="psfos"),
+            "rep": dict(psfos_role="user", psfos_job=dict(kind="repair2d"), kind="psfos")}
     for i in range(3):
         recs[f"u{i}"] = dict(psfos_role="user", psfos_job=dict(kind="user2d"), kind="psfos")
         recs[f"u{i}_floor"] = dict(psfos_role="floor", psfos_job=dict(kind="user2d_floor"), kind="psfos")
@@ -83,9 +86,9 @@ def main():
     price = float(a[a.index("--price-per-second") + 1]) if "--price-per-second" in a else None
     if a[0] == "fake":
         man, recs, raw, pre = fake()
-        print("MADE-UP JOB (never a result): 10 circuits (3 user, 3 floor, 3 mirror, 1 sentinel), 4000 shots, 9 s / "
-              "0.15 RU charged; readout job 5 s / 0.08 RU; made-up price 1.0 per second")
-        print(json.dumps(job_cost(man, recs, raw, table, readout_raw=pre, price=1.0), indent=1))
+        print("MADE-UP JOB (never a result): 11 circuits (3 user, 3 floor, 3 mirror, 1 sentinel, 1 repair), 4000 shots, 9 s / "
+              "0.15 RU charged; readout job 5 s / 0.08 RU; price USD 1.60 per second (IBM Pay-As-You-Go list, 2026-12-22)")
+        print(json.dumps(job_cost(man, recs, raw, table, readout_raw=pre, price=1.60), indent=1))
         return 0
     out = a[0]
     man = json.load(open(os.path.join(out, "job", "manifest.json")))

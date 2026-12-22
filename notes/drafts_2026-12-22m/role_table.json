@@ -36,13 +36,14 @@
   "user|None|demon_night": "device learning (no user circuit; beside only)",
   "user|None|q90_rz": "device learning (no user circuit; beside only)",
   "None|None|s2rc": "out of scope",
-  "None|None|s2re4": "out of scope"
+  "None|None|s2re4": "out of scope",
+  "user|full_floor|psfos": "check",
+  "user|repair2d|psfos": "OS work (a column of its own)"
  },
  "detect_night": "gpu/detect_night.py: circuits of arm_C (clean) are device learning; circuits of arm_P (planted) are 'planted arm (beside only)'; circuits with role readout{0,1} in its readout part follow the readout job rule (the owner, 2026-12-22m).",
  "unresolved": {
-  "user|full_floor|psfos": "a test of the floor itself (2026-11-13 to 11-16 full-floor nights): owner",
-  "user|repair2d|psfos": "repair circuits named *_floor: owner",
   "off (2026-10 nights' manifests)": "the ring-off controls of the October nights: check or device learning: owner",
   "tw, raw, floor2, mtw, mraw, btw, mbtw": "roles of one October night each: owner"
- }
+ },
+ "decided_2026-12-22n": "full_floor: check; repair2d: OS work, a column of its own (the owner, 2026-12-22n)"
 }

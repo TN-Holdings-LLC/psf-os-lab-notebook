@@ -37,6 +37,10 @@ Beside, no word: B, the card's `|M - M_exact| <= 2 SE` of M (`psf_verify.recount
   **SAYS READS** when s >= 1 - 1/sqrt(2) (0.293), else SAYS DOES NOT READ. Unweighted, so it needs no answer (a user
   of the checks would not have one).
 
+**What its author knew (the owner's decision 1 of 2026-12-22n, written as decided).** The one who made the rule knew
+that papers 9 and 12 had read mirrors beside user circuits. The rule's derivation used no past record's numbers. Only
+nights after the declaration are counted.
+
 **What it leans on.** No past record's numbers: only the two definitions above and the pure-shrink picture. The
 picture is an assumption, the same one READ_LINE stands on; psf-verify's own caveat says it over-promises where the
 error bends the pattern (`psf_verify.words.CAVEAT`), and the mirror's docstring says a mirror cancels some errors,
@@ -44,11 +48,27 @@ coherent ones in particular, so a healthy mirror can over-promise too. Papers 9 
 user circuits on past nights; this draft did not consult their numbers to choose the rule. Whether the rule was in
 effect chosen with that past knowledge is for the owner to weigh ([OWNER] 1).
 
-## Which nights
+## Which nights (the owner's decision 2 of 2026-12-22n: a third job on the same night)
 
-Coming nights that carry the batch of `notes/drafts_2026-12-22m/twin_ride_proposal.md` (user circuits with floor,
-mirror and twin in one job, answers written at build), from the first such night after this draft is declared. Every
-user circuit of those batches is counted; none is left out after its data.
+Coming nights that carry the batch below as **a third job of the night** (after the night's own jobs; built on the
+night's first fetch's record), from the first such night after this draft is declared. Every user circuit of those
+batches is counted; none is left out after its data. A batch whose check did not pass, or which was not sent or not
+collected, counts no circuit and is written as such.
+
+The batch: `gpu/ffxx91.py ... --n 33 --thetas 0.7853981633974483 --steps 4,8,12 --twin --sentinel-fallback same_qubits`
+(XX chain, free fermions; 3 user circuits, each with floor, mirror and twin; one ring sentinel; 16 circuits; 4 000
+shots). Answers written at build (`vt_answers.json`, `vt_answers_twin.json`) with their sha256 printed before sending.
+
+## When to give words, stop, or extend (the owner's decision 3 of 2026-12-22n: N = 30)
+
+- **Words** are given once, when 30 user circuits have been counted (10 batches of 3), on exactly those 30, in the
+  order of the nights. Until then every night's numbers are written without words.
+- **No early stop on the data.** The count does not stop because the numbers look settled or unsettled.
+- **Stop for other reasons only:** the batch cannot be built or checked on 3 nights in a row, or the owner ends the
+  test; then the circuits counted so far are written without words, with the reason.
+- **Extension:** none by this declaration. A longer run is a new declaration, written before its first night, and its
+  circuits are counted apart from these 30.
+- **If a night carries more than 3 user circuits** (a change of batch), only a new declaration can count them.
 
 ## What is counted
 
@@ -59,7 +79,7 @@ For each verdict (twin, mirror) separately, on the same circuits:
   READ; SEs with circuits as the unit, p = (x + 0.5) / (n + 1), SE = sqrt(p (1 - p) / n);
 - the doing-nothing reference: the share of user circuits that read at all (what trusting every result gets right).
 - Beside, no word: the two verdicts' agreement with each other; per night and per device; B.
-- Words only when [OWNER 2: N] circuits are pooled; until then, the numbers are written without words.
+- Words only when 30 circuits are pooled (above); until then, the numbers are written without words.
 
 ## Retrospective (beside only; no words)
 
@@ -76,12 +96,28 @@ are never pooled with the coming nights.
 
 None.
 
-## [OWNER]
+## Device procedure (the third job; rule 6 run 2026-12-22 on the 2026-12-21 record, `notes/drafts_2026-12-22n/`)
 
-1. Whether the mirror rule above may stand although papers 9 and 12 have read mirrors against user circuits (the rule
-   was derived from definitions, not fitted; but the author knew those papers existed).
-2. N, the number of pooled coming circuits before words are given (for example 30, about 10 nights at 3 a night).
-3. The way twins reach the coming nights (`twin_ride_proposal.md`: a third job on the same night, proposed).
+On a night that already runs its own jobs, these lines come after them; the first fetch's record is the night's own
+(OUT/fetch_in), and a fetch of its own reads the queue again before this job (at most 3 pending, or no job).
+
+```
+python gpu/daily_fetch.py OUT/fetch_in
+DEV=ibm_fez
+python gpu/daily_fetch.py OUT/fetch_in_vt
+python gpu/ohm_ruler_dd.py queue OUT/fetch_in_vt/queue.json $DEV --max-pending 3
+python gpu/ffxx91.py OUT/fetch_in/$DEV/dev OUT/vt OUT/vt_answers.json --n 33 --thetas 0.7853981633974483 --steps 4,8,12 --twin --sentinel-fallback same_qubits
+python gpu/twin_check.py OUT/vt OUT/vt_answers_twin.json
+python gpu/hub_check.py OUT/vt OUT/vt_answers.json --mps-steps 4
+python -m psf_os submit --job OUT/vt/job ; python -m psf_os collect --job OUT/vt/job --wait-min 20
+python gpu/verdict_night.py score OUT/vt OUT/vt_answers.json OUT/vt_answers_twin.json
+```
+
+The checks before sending: `twin_check.py` (each twin's non-RZ schedule identical to its user circuit, every RZ a
+multiple of pi/2, its <Z> by Aer's stabilizer method equal to the twin answers to 1e-9) and `hub_check.py
+--mps-steps 4` (the 4-step user circuit by Aer MPS against its answers; the mirrors back to all zeros), as on
+2026-11-13. psf-os's own build check runs inside `ffxx91.py`. The OpenBLAS kernel is Haswell (the run script exports
+it and checks it).
 
 ## Skeleton
 
