@@ -38,3 +38,12 @@ P5. The detection night's record template holds the three stops of 2026-12-22 as
 - P5 PASS: `detect_record_README_template.md` (a copy of the 22e template, which is kept) with the three stops of
   2026-12-22 from home's handover, and the first stop's readout job (dcl62je3bgfs73dramlg) kept as a stop's record and
   used for no score, no word and no beside line.
+
+## 2-3 (added before its work): gpu/hyp_common.py, couplers undirected (a draft patch for after the demon night)
+
+P6. A patch (`hyp_common_undirected.patch`, not applied to `gpu/hyp_common.py`) makes `chain_of`, `chain_avoiding`
+    and `common_checks` compare couplers as sorted pairs with the record's failed couplers removed (the rule of
+    `gpu/demon_place.py` since 22j). On the 2026-12-21 record, builds and checks with the patched copy write
+    `check.json`, `answers.json` and every run record byte for byte as the unpatched tool for the echo, demon (old and
+    rule placement), qubit-90 and wall drafts; and on the made-up record with [32, 33] reversed (22j), the patched
+    check refuses a CZ on 32-33 that the unpatched check lets through.
