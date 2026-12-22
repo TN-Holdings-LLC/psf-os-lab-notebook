@@ -49,3 +49,27 @@ G6. The run script's dry run (new `notes/drafts_2026-12-22g/run_demon_q90.sh`, H
 
 Not conditions: the home procedure (`今夜の手順_悪魔の晩.md`) and the instruction for the VS's second hand are written
 after G1 to G6, in the detection night's form.
+
+## Outcome (added after the runs)
+
+- G1 PASS with one honest note: the 12-07 procedure's build after the change wrote `answers.json` and all 16 files
+  under `runs/` byte for byte the same as the reference built before the change; `job/manifest.json` differs only in
+  its "written" time stamp (two builds by the unchanged tool differ the same way; the condition should have said so).
+  Checked again after the last change to `gpu/demon_place.py`.
+- G2 PASS: on the 2026-12-21 record 472 triples listed; 414 left after the readout step; 226 after the two avoid lists
+  (59 edges together; the 2026-12-18 list holds the 2026-12-12 one); 190 after the qubit-90 part's chain 84..95.
+  **B, A, C = 2, 3, 4**; next (2, 3, 16), (3, 4, 5), (3, 16, 23). A separate brute-force count over all qubit triples
+  gave the same 472 and the same first triple. None of 2, 3, 4 is on the low list or on chain 84..95; the edges 2-3
+  and 3-4 are on neither list (nor on the 2026-12-07 list).
+- G3 PASS: `check` 8 of 8 PASS (with the bit order; no CZ on the 59 edges; 3 CZ each). Seconds: demon part 11.2 s
+  (psf-os model 11.9 s); joined job 27 circuits x 4 000 shots, 31.7 s (33.1 s); readout job 4.8 s (5.2 s).
+- G4 PASS: rule 6, 17 lines, PASS 10, FAIL 0, SKIPPED 7 (`procedure_dry_demon_q90.txt`). One fix on the way, before
+  this run was kept: the placement record named the other build by a path relative to the notebook, which would put a
+  local folder into the night's record; it now names it relative to the build's own folder (`../q90`).
+- G5 PASS: made-up counts (never a result) through the joined job; after `score --unride` both parts' `score.json`
+  and `score.txt` are byte for byte the same as each part scored on its own made-up counts.
+- G6 PASS: the run script's dry run (`dry_run_demon_q90.txt`, the night's folder written as OUT): kernel Haswell;
+  the readout job's check, the q90 check (19 of 19) and the demon check (8 of 8) ALL PASS; "B, A, C = 2 3 4: SAME AS
+  THE DECLARATION'S"; the joined job 27 circuits; both beside lines came out on made-up readout counts; stopped before
+  sending; the notebook back on its branch.
+- Written after G1 to G6: `今夜の手順_悪魔の晩.md` and `VSクロードへの指示_悪魔の晩_二人目の手.md`.
