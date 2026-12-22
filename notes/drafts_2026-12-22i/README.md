@@ -16,9 +16,9 @@ lists' "source", stay as they are; records are not changed.)
 
 With these phrases the rule has one reading on the 2026-12-21 record: 472 triples listed, 414, 226, 190 left; first
 (2, 3, 4); next (2, 3, 16), (3, 4, 5), (3, 16, 23) (the workplace VS's main reading, `notes/drafts_2026-12-22g/
-vs_place_check/`, and `gpu/demon_place.py`, run again after this change: the same). Two readings remain open in the
-text and give the same numbers on this record, so they were left: the low list taken from the `low_qubits` field or
-computed from the shares, and "below 0.90" against "at or below".
+vs_place_check/`, and `gpu/demon_place.py`, run again after this change: the same). One choice remains open in the
+text only in how the low list is taken (the `low_qubits` field, or computed from the shares below 0.90); both give
+the same list on this record, so it was left as written.
 
 ## The VS's 13 readings against the exact text
 
