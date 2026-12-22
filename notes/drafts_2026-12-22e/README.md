@@ -23,3 +23,20 @@ D1. Rule 6 on `prereg/drafts-2026-12-07/demon_night.md` with the echo night's re
     README; written into the outcome as it came out).
 D2. The list of points that do not fit the tools and rules changed since 2026-12-07 is written; nothing in the draft
     is changed.
+
+## Outcome (added after the runs)
+
+- Item 1 (before this README): the six `reproduce.py` entries gave 6 of 6 SAME on a made-up record (`sim_detect.py`
+  counts, never a result; the record not committed), and rescoring in place left 112 files byte for byte the same.
+  The arms' `avoid.json` is not an entry: its "source" path differs in reproduce.py's temporary copy (checked: the only
+  differing key).
+- Q1 PASS: the exact difference between the two signs at most 6.7e-16.
+- Q2 PASS: rule 6 on form 1, 13 lines, PASS 7, FAIL 0, SKIPPED 6; chain 84..95; the eps = 0 answer equals the echo
+  night's `echo_t1_none_none_e0` (and +pi/16 on 90 equals `echo_t1_rz_middle_e1o16`).
+- Q3 PASS after one harness fix: the first rule-6 run on form 2 failed at a separate `unride` line (it needs the
+  counts); `unride` is now run by `q90_rz.py score OUT/q90 --unride OUT/ride OUT/demon` (one procedure line), and rule
+  6 gave 17 lines, PASS 10, FAIL 0, SKIPPED 7. On made-up counts, both parts' `score.json` after `unride` are byte for
+  byte the same as each part scored on its own. A second fix on the way: psf-os takes one shot count per job, so the
+  q90 part's default shots became 4 000 (the demon's) for both forms.
+- Q4: form 1, readout 4.8 s + q90 23.0 s; form 2, readout 4.8 s + joined job 31.7 s (the demon alone 11.2 s).
+- D1 PASS (13 lines, FAIL 0; run before this README). D2: `demon_check.md`.
