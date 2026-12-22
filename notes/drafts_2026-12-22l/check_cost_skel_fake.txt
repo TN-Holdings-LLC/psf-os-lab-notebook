@@ -1,0 +1,16 @@
+MADE-UP JOB (never a result): 10 circuits (3 user, 3 floor, 3 mirror, 1 sentinel), 4000 shots, 9 s charged; readout job 5 s
+{
+ "n_total": 10,
+ "n_user": 3,
+ "n_check": 7,
+ "shots": 4000,
+ "check_per_user": 2.3333333333333335,
+ "check_of_total": 0.7,
+ "charged_seconds": 9,
+ "check_seconds_allocated": 6.3,
+ "formula_seconds": 13.359999999999998,
+ "added_seconds_formula": 7.532,
+ "readout_job_seconds": 5,
+ "added_seconds_per_job": 12.532,
+ "money": "added_seconds_per_job x [UNIT PRICE, blank]"
+}

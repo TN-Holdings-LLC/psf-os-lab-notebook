@@ -1,0 +1,58 @@
+MADE-UP ROWS (never a result):
+  FAKE-1 c0: says_reads True, close True
+  FAKE-1 c1: says_reads True, close True
+  FAKE-1 c2: says_reads True, close False
+  FAKE-1 c3: says_reads True, close False
+  FAKE-1 c4: says_reads True, close False
+  FAKE-1 c5: says_reads False, close False
+  FAKE-2 c6: says_reads True, close True
+  FAKE-2 c7: says_reads True, close False
+  FAKE-2 c8: says_reads True, close True
+  FAKE-2 c9: says_reads True, close False
+{
+ "cells": {
+  "reads_close": 4,
+  "reads_not_close": 5,
+  "not_reads_not_close": 1,
+  "not_reads_close": 0
+ },
+ "n": 10,
+ "hit": {
+  "x": 5,
+  "n": 10,
+  "rate": 0.5,
+  "se": 0.15811388300841897
+ },
+ "trusted_wrongly": {
+  "x": 5,
+  "n": 9,
+  "rate": 0.5555555555555556,
+  "se": 0.16583123951776998
+ },
+ "thrown_away_wrongly": {
+  "x": 0,
+  "n": 1,
+  "rate": 0.0,
+  "se": 0.4330127018922193
+ },
+ "doing_nothing_close": {
+  "x": 4,
+  "n": 10,
+  "rate": 0.4,
+  "se": 0.15547846705897336
+ },
+ "beside_per_night": {
+  "FAKE-1 fake_dev": {
+   "reads_close": 2,
+   "reads_not_close": 3,
+   "not_reads_not_close": 1,
+   "not_reads_close": 0
+  },
+  "FAKE-2 fake_dev": {
+   "reads_close": 2,
+   "reads_not_close": 2,
+   "not_reads_not_close": 0,
+   "not_reads_close": 0
+  }
+ }
+}
