@@ -9,6 +9,8 @@ any other).
 Reads the manifest's own block:
   - echo_night: the chain; per chain qubit P(0 | |0>) and P(1 | |1>), and the qubits whose smaller share is below the
     threshold (0.9, the readout rule's);
+  - q90_rz (2026-12-22e): the chain, as echo_night;
+  - demon_night (2026-12-22e): the three qubits B, A, C, the same way;
   - detect_night: the plan's planted sites (the coupler edges' qubits, the rotation qubits, the delay qubits); per
     group the same, and the shares that group's plant acts on (rotation: P(0 | |0>); delay: P(1 | |1>)).
 """
@@ -20,11 +22,15 @@ import sys
 def groups_of(manifest):
     if "echo_night" in manifest:
         return {"chain": manifest["echo_night"]["chain"]}
+    if "q90_rz" in manifest:                      # 2026-12-22e: the qubit-90 drafts
+        return {"chain": manifest["q90_rz"]["chain"]}
+    if "demon_night" in manifest:                 # 2026-12-22e: the demon draft (B, A, C)
+        return {"demon qubits": manifest["demon_night"]["chain"]}
     if "detect_night" in manifest:
         p = manifest["detect_night"]
         return {"coupler qubits": sorted({q for e in p["edges"] for q in e}), "rotation qubits": p["rotation"],
                 "delay qubits": p["delay"]}
-    raise SystemExit("STOP: the manifest holds neither echo_night nor detect_night (keys: "
+    raise SystemExit("STOP: the manifest holds none of echo_night, q90_rz, demon_night, detect_night (keys: "
                      + ", ".join(sorted(manifest)) + ")")
 
 
