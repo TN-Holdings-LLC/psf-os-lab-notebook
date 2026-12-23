@@ -5,8 +5,17 @@ same morning: couplers read per edge by the arms' difference over its SE, the li
 numbers; the two readout kinds at three strengths. In the form of `prereg/detect_night_2026-12-22.md` (declared
 93df389c; its record `results/detect-night-2026-12-22/`, run 2026-12-23). **The readings below were formed after the
 first night's data were seen** (the home VS's note of 2026-12-23); the first night's words are not changed by them.
-**Not declared.** [OWNER] marks the open choices. Tool: `gpu/detect_night2.py`, **to be written** (it needs the edge
-scan's unrounded d, `score_raw.json`, which comes with the tool fixes after the demon night).
+**Not declared.** The open choices were decided by the owner on 2026-12-24 (home's instruction of 2026-12-24c; each
+marked "decided 2026-12-24" below); no open mark is left. Tool: `gpu/detect_night2.py`, **to be written** after the
+tool fixes that follow the demon night (decided 2026-12-24, 6).
+
+**Left before this can be declared:**
+1. Write `gpu/detect_night2.py`, after the fixes hyp_common -> edge_scan / avoid_edges (`score_raw.json`) -> logical
+   circuits (`notes/drafts_2026-12-24/tool_fixes_after_demon.md`).
+2. Rule 6 on this draft's device procedure, on the newest record.
+3. Section 3b: the sites and the 34 circuits' sha256 as the seed gives them on the newest record, and the expected
+   lists for the run script's comparison.
+4. The seconds again from a try-build (the delays' term is a guess until then).
 
 ## 1. Question
 
@@ -51,14 +60,14 @@ Plants:
 
 **Sites per strength: 8.** Reason: with circuits' sites as the unit and p = (x + 0.5) / (n + 1), the SE of a rate
 that finds every site (x = n) falls below 0.1 from n = 7 (n = 7: 0.092; n = 8: 0.081); 8 makes the three strengths
-equal and keeps 48 of the 155 working qubits planted, 107 left for false alarms. [OWNER]: 8, or 4 (12 per kind, as the
-first night; SE 0.15 at x = n).
+equal and keeps 48 of the 155 working qubits planted, 107 left for false alarms (decided 2026-12-24, 2: 8 per
+strength, 24 per kind, 48 in all).
 
 **The draw.** By `random.Random(20261224)` from the night's own device record (the first night's rule, a new seed):
 the working edges that touch no failed qubit as (smaller, larger), sorted, shuffled, and the first 12 sharing no
 qubit; then the working qubits sorted and shuffled with the same generator: the first 8 rx(0.4), the next 8 rx(0.8),
 the next 8 rx(1.2), then 8 at 5 000, 8 at 10 000, 8 at 20 000 dt. The draft's list on the 2026-12-23 record will be
-written here when the tool exists (section 3b of the first night's form). [OWNER]: the seed.
+written here when the tool exists (section 3b of the first night's form). The seed 20261224 (decided 2026-12-24, 3).
 
 Shots 4 000. **Seconds (formula, before a try-build):** 2.6 + 2.69e-4 x 34 x 4 000 = 39.2 s; the delays' term was 0.8 s
 on the first night (longest delay 10 000 dt) and is guessed here at about 1.6 s (longest 20 000 dt; 推測（測っていない）,
@@ -74,8 +83,8 @@ location-hit rate = flagged planted edges / all flagged edges.
 - **The line 4:** the rule of the pre-check (`notes/drafts_2026-12-24b/README.md`, B2, fixed before it ran): the
   smallest of 2, 3, 4 SE whose made-up false-alarm rate stays at or below 1 % with a drift between the arms up to
   +0.01 in d. 3 SE gave 1.5 % at +0.005 and 3.7 % at +0.01; 4 SE gave 0.2 % and 0.6 %. The cost, on made-up effects:
-  an effect of 0.04 in d was found at 1.00 by 3 SE and 0.78 by 4 SE. [OWNER]: 4 (by the rule), or 3 (the owner's first
-  proposal).
+  an effect of 0.04 in d was found at 1.00 by 3 SE and 0.78 by 4 SE. The line is 4 (decided 2026-12-24, 1: the line
+  the rule chose); the couplers read at 3 SE are set beside, no word.
 
 **Readout kinds.** As the first night: each arm's readout scored by `gpu/readout_pre.py` at 0.90; only new flags (in
 P, not in C) are read; eligible sites are those not flagged in C. Rates per kind and, for detection, per strength.
@@ -93,10 +102,16 @@ Words, 2 SE:
 
 Beside, no word: each rate's x of n; the couplers read by the first night's rule (reasons a or b), for comparison;
 z for every planted edge, and for 39-53 if it is drawn again (on the first night it went the other way, -4.1 SE); the
-readout kinds read by the arms' difference over its SE (> 3), the VS's proposal (on the made-up numbers it found every
-rx(0.4) site, which the 0.90 line found none of); the readout shares of the planted sites from the small readout job.
+couplers at 3 SE (the same counts and SEs, no word); the readout kinds read by the arms' difference over its SE
+(> 3), the VS's proposal; the readout shares of the planted sites from the small readout job.
 
-## 5. Predictions ([OWNER]: as below, or none; each 推測（測っていない）, a guess, not measured)
+**Why the readout words stay on the 0.90 rule (decided 2026-12-24, 5):** the night is to show the strength of the rule
+in use now (rule e, a share below 0.90, as `gpu/readout_pre.py` and the avoid lists apply it; psf-verify 0.1.1 itself
+holds no readout-share rule). On the pre-check's made-up numbers (never a result), the 0.90 rule found 0 of 24 rx(0.4) sites
+and the arms' difference over its SE (> 3) found 24 of 24, with no false alarm on 321 unplanted eligible qubits; that
+reading is therefore set beside, every count written, and gives no word.
+
+## 5. Predictions (decided 2026-12-24, 4: as drafted; each 推測（測っていない）, a guess, not measured)
 
 - Rotation: NOT SHOWN AT THIS STRENGTH at rx(0.4) (its share would stay above 0.90 on most qubits); FLAGS AT THIS
   STRENGTH at rx(0.8) and rx(1.2). 推測（測っていない）.
@@ -158,12 +173,7 @@ One device, one night, one set of sites. The rates are of these rules on these p
 are planted: finding them does not show that the rules find the faults that arise on the device by themselves. The
 rules do not abstain, so the abstention rate is 0 by construction. The coupler line was set on made-up drift, not on
 the device's; a drift larger than the pre-check's would raise the false alarms, which DN-2 then reads.
-
-## [OWNER]
-
-1. The coupler line: 4 SE (the pre-check's rule) or 3 SE.
-2. Sites per strength: 8 (proposed) or 4.
-3. The seed (20261224 proposed).
-4. Predictions as in section 5, or none.
-5. Whether the readout kinds keep the 0.90 rule as their word (as drafted) or take the arms' difference (beside here).
-6. When to write `gpu/detect_night2.py` (after the edge-scan fix, so after the demon night).
+**The 4 SE line misses weak plants more often than 3 SE would:** on the pre-check's made-up effects, an effect of 0.04
+in d was found at 1.00 by 3 SE and 0.78 by 4 SE, and an effect of 0.02 at 0.33 and 0.06 (inside the made-up model
+only; the device's effect of a tripled CZ is not known before the night). The 0.90 readout rule did not find rx(0.4)
+on the made-up numbers; a NOT SHOWN AT THIS STRENGTH there is a statement about that rule, not about the plant.
