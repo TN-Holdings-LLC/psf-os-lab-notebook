@@ -1,0 +1,19 @@
+precheck_detect2: MADE-UP NUMBERS, never a result; 173 edges, 155 qubits, seeds (20261224, 20261225, 20261226)
+coupler, strength 0, drift none: false-flag rate 2 SE 0.0248, 3 SE 0.0021, 4 SE 0.0000
+coupler, strength 0, drift global +0.005: false-flag rate 2 SE 0.0952, 3 SE 0.0145, 4 SE 0.0021
+coupler, strength 0, drift global +0.01: false-flag rate 2 SE 0.2422, 3 SE 0.0373, 4 SE 0.0062
+coupler, strength 0, drift global +0.02: false-flag rate 2 SE 0.6335, 3 SE 0.2940, 4 SE 0.0663
+coupler, strength 0, drift slope 0 to +0.02: false-flag rate 2 SE 0.2629, 3 SE 0.0870, 4 SE 0.0145
+coupler, effect 0.01: detection 2 SE 0.222, 3 SE 0.000, 4 SE 0.000; false alarm 2 SE 0.0269, 3 SE 0.0000, 4 SE 0.0000
+coupler, effect 0.02: detection 2 SE 0.667, 3 SE 0.333, 4 SE 0.056; false alarm 2 SE 0.0269, 3 SE 0.0000, 4 SE 0.0000
+coupler, effect 0.04: detection 2 SE 1.000, 3 SE 1.000, 4 SE 0.778; false alarm 2 SE 0.0269, 3 SE 0.0000, 4 SE 0.0000
+coupler, effect 0.08: detection 2 SE 1.000, 3 SE 1.000, 4 SE 1.000; false alarm 2 SE 0.0269, 3 SE 0.0000, 4 SE 0.0000
+readout rotation, strengths of the draft: detected 0.4: 0 of 24 (beside, diff > 3 SE: 24); 0.8: 24 of 24 (beside, diff > 3 SE: 24); 1.2: 24 of 24 (beside, diff > 3 SE: 24); false alarm 0 of 321 (beside 0)
+readout delay, strengths of the draft: detected 20: 22 of 24 (beside, diff > 3 SE: 24); 40: 24 of 24 (beside, diff > 3 SE: 24); 80: 24 of 24 (beside, diff > 3 SE: 24); false alarm 0 of 321 (beside 0)
+readout rotation, strength 0: detected 0.4: 0 of 24 (beside, diff > 3 SE: 0); 0.8: 0 of 24 (beside, diff > 3 SE: 0); 1.2: 0 of 24 (beside, diff > 3 SE: 0); false alarm 0 of 321 (beside 0)
+readout delay, strength 0: detected 20: 0 of 24 (beside, diff > 3 SE: 1); 40: 0 of 24 (beside, diff > 3 SE: 0); 80: 0 of 24 (beside, diff > 3 SE: 0); false alarm 0 of 321 (beside 0)
+B1 (strength 0, 3 SE false flags <= 1 %): PASS
+B2 (smallest line with false alarms <= 1 % for drifts up to +0.01): 4 SE
+B3 coupler detection at 3 SE over effects (0.01, 0.02, 0.04, 0.08): [0.0, 0.333, 1.0, 1.0] PASS
+B3 rotation detection over strengths: [0.0, 1.0, 1.0] PASS
+B3 delay detection over strengths: [0.917, 1.0, 1.0] PASS

@@ -1,35 +1,94 @@
-# Tools to fix after the demon night: the list and the proposed changes (draft; nothing applied)
+# Tools to fix after the demon night: the list, the changes and the checks (draft; nothing applied)
 
-Workplace Claude, 2026-12-24; author The Architect. Home's handover of 2026-12-24, item 3. As decided, each tool is
-fixed after the demon night, one at a time, each with a check that no other output changes by a single byte. Nothing
-below is applied today.
+Workplace Claude, 2026-12-24, rewritten 2026-12-24b for the owner's decisions of the same morning: the order
+hyp_common -> edge_scan with avoid_edges -> logical circuits; the unrounded d in a new file `score_raw.json`
+(way (a)), `score.json` unchanged. Each fix goes in after the demon night, one at a time, each with the check below that
+no other output changes by a byte. Nothing is applied today. Commands run from the notebook's root, in the 041
+environment, `OPENBLAS_CORETYPE=Haswell`, `PYTHONPATH=<psf-os 0.4.1>:<psf-verify>:.`.
 
-| # | tool | change | the byte-for-byte check before it goes in |
-|---|---|---|---|
-| 1 | `gpu/hyp_common.py` | couplers undirected: `working_pairs(dev)` in `chain_of`, `chain_avoiding`, `common_checks` (`notes/drafts_2026-12-23/hyp_common_undirected.patch`) | done on 2026-12-23 on the 12-21 record: echo, wall, demon (both placements), qubit-90 builds the same bytes; to be repeated on the newest record when it goes in |
-| 2 | `gpu/edge_scan.py` (score) | rank by the unrounded d; keep `d_raw` and `se_raw` in each row beside the rounded `d` and `se`; state the tie rule (equal unrounded d: the edge with the smaller (a, b) first, as `tools/avoid_edges.py` already orders) | rescoring every committed edge-scan record must give the same rounded rows in the same order; the new fields are an addition, so `score.json` changes: see the note below |
-| 3 | `tools/avoid_edges.py` | read `d_raw` when the rows hold it, else `d` (the records before the change) | the avoid lists of 12-07, 12-09, 12-12, 12-14, 12-18 rebuilt the same bytes from their scans |
-| 4 | the night tools that build circuits (`gpu/hyp_common.py` `write_records`, psf-os user2d builds through `gpu/ffxx91.py`) | keep the logical circuit (before `to_device`) as `runs/<name>_logical.qpy`, with its sha256 in the run record | all compiled `.qpy`, `answers.json` and `check.json` the same bytes; only new files are added |
-| 5 | the VS's own compare code (not a notebook tool) | count entries and accept None (missing values) | for the VS to do; listed so the two sides agree |
+## 1. `gpu/hyp_common.py`: couplers undirected
 
-## Note on 2 and 3 (why a byte check alone does not fit)
+- Change: `notes/drafts_2026-12-23/hyp_common_undirected.patch` (`working_pairs(dev)` in `chain_of`, `chain_avoiding`,
+  `common_checks`).
+- Check (already run on 2026-12-23 on the 12-21 record; repeat on the newest record when it goes in):
 
-Adding `d_raw` changes `score.json` of every edge scan rescored after the change, so the `reproduce.py` entries of
-the past scans (12-07, 12-09, 12-12, and the detection night's two arms) would read DIFFERENT. Two ways, for the owner:
-- (a) write the unrounded values into a new file (`score_raw.json`) and leave `score.json` exactly as it is; the
-  ranking reads `score_raw.json` where it exists. Then every past entry stays SAME, and the byte check holds.
-- (b) change `score.json` and pin the past entries to the tool's old revision (`reproduce.py` entries take a revision
-  as their fifth field).
+```
+R=results/detect-night-2026-12-22/fetch_in/ibm_fez/dev; AV=results/edge-scan-2026-12-07/avoid_edges.json
+cp -r gpu /tmp/gpu_before && git apply notes/drafts_2026-12-23/hyp_common_undirected.patch && cp -r gpu /tmp/gpu_after
+for v in before after; do G=/tmp/gpu_$v; O=/tmp/out_$v
+  python $G/echo_night.py build $R $O/echo --avoid $AV --start-at 84
+  python $G/wall_night.py build $R $O/wall --avoid $AV --start-at 84
+  python $G/demon_night.py build $R $O/demon_old --avoid $AV
+  python $G/q90_rz.py build $R $O/q90
+  python $G/demon_night.py build $R $O/demon_rule --place-readout results/echo-night-2026-12-21/pre/readout.json \
+    --place-avoid results/edge-repeat-F-2026-12-12/edges/avoid_edges.json \
+    --place-avoid results/avoid-pays-2026-12-18/avoid_edges_e.json --place-not-on $O/q90
+done
+for b in echo wall demon_old q90 demon_rule; do
+  (cd /tmp/out_before/$b && find . -type f \( -name check.json -o -name answers.json -o -name placement.json -o -path './runs/*' \)) |
+  while read f; do cmp -s /tmp/out_before/$b/$f /tmp/out_after/$b/$f || echo "DIFF $b/$f"; done; done   # expect no line
+python reproduce.py                                                                                      # expect every entry SAME
+python notes/drafts_2026-12-23/hyp_common_reversed_check.py /tmp/gpu_before /tmp/gpu_after <made-up record, [32, 33] reversed>
+                                                                                                         # expect PASS then FAIL
+```
 
-Proposed: (a), since it keeps every record's rescoring as it is.
+## 2. `gpu/edge_scan.py` (score): add `score_raw.json`; `score.json` unchanged
 
-## Note on 1: the other tools that ask psf-os the same way
+- Change: after writing `score.json` (byte for byte as now), also write `score_raw.json`: per edge the unrounded
+  `d_raw` and `se_raw` (and the unrounded mean <Z> at K and its SE), rows ordered by `d_raw` descending, ties by
+  (a, b) ascending. Nothing in `score.json` or `score.txt` changes.
+- Check:
 
-`gpu/edge_scan.py` (line 47, used by the detection night), `gpu/split1014.py`, `gpu/avoid_pays.py`,
+```
+for s in $(git ls-files 'results/**/score.json' | xargs grep -l '"falls"' | xargs -n1 dirname); do   # every committed edge scan
+  T=$(mktemp -d); cp -r $s/. $T/; [ -f $T/job/raw_counts.json ] || gunzip -k $T/job/raw_counts.json.gz 2>/dev/null
+  python gpu/edge_scan.py score $T
+  cmp -s $s/score.json $T/score.json && cmp -s $s/score.txt $T/score.txt || echo "DIFF $s"
+  test -s $T/score_raw.json || echo "NO RAW $s"; done                        # expect no line
+python reproduce.py                                                          # expect every entry SAME
+```
+
+  The scans it covers: 2026-12-07, 12-09 (kingston), 12-12, the detection night's two arms (and any other committed
+  scan the `git ls-files` line finds).
+
+## 3. `tools/avoid_edges.py`: rank by `d_raw` where `score_raw.json` exists
+
+- Change: when the scan folder holds `score_raw.json`, rank reason b by its `d_raw` (ties by (a, b)); else by
+  `score.json`'s rounded `d`, as now. Records made before the fix have no `score_raw.json`, so they rebuild as before.
+- Check:
+
+```
+for p in "results/edge-scan-2026-12-07/edges results/edge-scan-2026-12-07/avoid_edges.json" \
+         "results/edge-repeat-K-2026-12-09/edges_kingston results/edge-repeat-K-2026-12-09/edges_kingston/avoid_edges.json" \
+         "results/edge-repeat-F-2026-12-12/edges results/edge-repeat-F-2026-12-12/edges/avoid_edges.json"; do
+  set -- $p; python tools/avoid_edges.py score $1 /tmp/avoid_check.json
+  python -c "import json,sys; a,b=(json.load(open(f)) for f in sys.argv[1:]); [d.pop('source',None) for d in (a,b)]; print('SAME' if a==b else 'DIFF', sys.argv[1])" $2 /tmp/avoid_check.json
+done                                                                          # expect SAME three times
+```
+
+  The "source" key is left out of the comparison: it records the folder the list was built from, and the 12-09 and
+  12-12 lists were built at home from the PC's folder. Tried on 2026-12-24b with the tools as they are: SAME for all
+  three (and `score.json` of all five committed scans rescored byte for byte the same).
+  The lists of 2026-12-14 and 12-18 (`avoid_edges_e.json`) add reason e from a readout job; their own build lines are
+  in their records and are rerun the same way. Beside, once `score_raw.json` exists for a scan: how many edges change
+  sides at the top-quarter line between the rounded and the unrounded ranking (expected 0 or a tie at the line).
+
+## 4. Logical circuits kept beside the compiled ones
+
+- Change: the night tools that compile (`gpu/hyp_common.py` `write_records` through `to_device`, and the psf-os user2d
+  builds through `gpu/ffxx91.py`) also write the logical circuit (before compilation) as `OUT/logical/<name>.qpy`, with
+  its sha256 in a list `OUT/logical/SHA256SUMS`. **Not in `runs/`**: psf-os's `job.assemble` and `reproduce.py`'s gate
+  check read `runs/*.qpy`, so a new file there would change what they read.
+- Check: for each draft, build before and after on the newest record; every file under `runs/`, `job/` (apart from
+  the manifest's "written" time), `answers.json` and `check.json` the same bytes; only `logical/` is new; then
+  `python reproduce.py`, every entry SAME.
+
+## 5. The VS's compare code (not a notebook tool)
+
+Count entries and accept None. For the VS to do; listed so both sides agree on what is compared.
+
+## Note: the other tools that ask psf-os the same way as 1
+
+`gpu/edge_scan.py` (line 47, used by the detection nights), `gpu/split1014.py`, `gpu/avoid_pays.py`,
 `gpu/newq_common.py`, `gpu/twirl_arrow.py`, `gpu/twirl_arrow2.py`, `gpu/weekend_shared_night.py`. On psf-os's records
-(couplers and failed couplers as sorted pairs) nothing changes; a change to each would carry its own byte check.
-
-## [OWNER]
-
-1. The order of the fixes (proposed: 1, then 2 with 3 by way (a), then 4).
-2. Way (a) or (b) for the unrounded values.
+(couplers and failed couplers as sorted pairs) nothing changes; each change would carry its own byte check.

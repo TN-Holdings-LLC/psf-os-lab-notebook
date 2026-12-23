@@ -1,0 +1,169 @@
+# DRAFT (not declared): the second detection night (form B)
+
+Workplace Claude, 2026-12-24; author The Architect. Home's instruction of 2026-12-24b; the owner's decisions of the
+same morning: couplers read per edge by the arms' difference over its SE, the line set by a drift check on made-up
+numbers; the two readout kinds at three strengths. In the form of `prereg/detect_night_2026-12-22.md` (declared
+93df389c; its record `results/detect-night-2026-12-22/`, run 2026-12-23). **The readings below were formed after the
+first night's data were seen** (the home VS's note of 2026-12-23); the first night's words are not changed by them.
+**Not declared.** [OWNER] marks the open choices. Tool: `gpu/detect_night2.py`, **to be written** (it needs the edge
+scan's unrounded d, `score_raw.json`, which comes with the tool fixes after the demon night).
+
+## 1. Question
+
+As on 2026-12-22: when a fault with a known place is put on the device, do the rules flag that place, how often do
+they flag places where nothing was put, and does the flag land on the right place? New on this night: the coupler
+rule reads each edge against itself in the other arm (no rank, no fixed number), and the readout rules are asked at
+three strengths, so that the night gives where a weak fault is missed. Each number is written beside "doing nothing"
+(a run of the same circuits with no per-site check flags no site: 0 and 0). The reference is not Qiskit, nor any
+compiler's quality. No calibration number is read, here or in the pre-check.
+
+## 2. What changes from the first night, and why
+
+| | first night (2026-12-22) | this night |
+|---|---|---|
+| coupler rule | reasons a or b (top quarter by d, 43 of 173 per arm) | z = (d_P - d_C) / sqrt(SE_P^2 + SE_C^2) > 4 (section 4) |
+| coupler sites eligible | not flagged in arm C | every edge (the rule is already a difference) |
+| rotation plant | rx(0.8) on 12 qubits | rx(0.4), rx(0.8), rx(1.2) on 8 qubits each |
+| delay plant | 10 000 dt on 12 qubits | 5 000, 10 000, 20 000 dt on 8 qubits each |
+| d in the rule | rounded to 4 decimals | unrounded (`score_raw.json`) |
+
+Why (after the first night's data, the VS's note): a fixed number of top edges lets a planted edge that rises push
+another out and removes planted edges already near the top; 5 of 12 planted edges left the count that way, and 110-111
+rose from d 0.0005 to 0.146 and still fell at the line (44th, tied). One strength gives one point, not where a fault
+is missed. The rounding of d to 4 decimals could change a flag at a tie.
+
+## 3. The job (one job, 34 circuits, as the first night)
+
+Arm C (clean) and arm P (planted), the same circuits apart from the plants.
+- Scan part (15 circuits per arm): `gpu/edge_scan.py`'s circuits, k = 0, 4, 16, spacing 1, every working edge once
+  per k. Arm C is `edge_scan.circuit` itself.
+- Readout part (2 circuits per arm): `gpu/readout_pre.py`'s readout0 and readout1 on every working qubit; in readout1
+  every qubit carries a delay placed while it is in |0> in arm C (and for unplanted qubits in arm P), of the length of
+  its strength for planted qubits and 10 000 dt for the others, so both arms are equally long.
+
+Plants:
+
+| kind | sites | what is planted in arm P | ideal operation | rule |
+|---|---|---|---|---|
+| coupler | 12 edges, no two sharing a qubit | each scan CZ of the edge played 3 times (barriers between) | unchanged (CZ^3 = CZ) | section 4, z > 4 |
+| rotation | 24 qubits: 8 at rx(0.4), 8 at rx(0.8), 8 at rx(1.2) | rx just before readout0's measurement | P(1) = 0.039, 0.152, 0.318 | rule e, share P(0 \| \|0>) below 0.90 |
+| delay | 24 other qubits: 8 at 5 000, 8 at 10 000, 8 at 20 000 dt (20, 40, 80 us) | readout1's delay moved from before the x to after it | unchanged | rule e, share P(1 \| \|1>) below 0.90 |
+
+**Sites per strength: 8.** Reason: with circuits' sites as the unit and p = (x + 0.5) / (n + 1), the SE of a rate
+that finds every site (x = n) falls below 0.1 from n = 7 (n = 7: 0.092; n = 8: 0.081); 8 makes the three strengths
+equal and keeps 48 of the 155 working qubits planted, 107 left for false alarms. [OWNER]: 8, or 4 (12 per kind, as the
+first night; SE 0.15 at x = n).
+
+**The draw.** By `random.Random(20261224)` from the night's own device record (the first night's rule, a new seed):
+the working edges that touch no failed qubit as (smaller, larger), sorted, shuffled, and the first 12 sharing no
+qubit; then the working qubits sorted and shuffled with the same generator: the first 8 rx(0.4), the next 8 rx(0.8),
+the next 8 rx(1.2), then 8 at 5 000, 8 at 10 000, 8 at 20 000 dt. The draft's list on the 2026-12-23 record will be
+written here when the tool exists (section 3b of the first night's form). [OWNER]: the seed.
+
+Shots 4 000. **Seconds (formula, before a try-build):** 2.6 + 2.69e-4 x 34 x 4 000 = 39.2 s; the delays' term was 0.8 s
+on the first night (longest delay 10 000 dt) and is guessed here at about 1.6 s (longest 20 000 dt; 推測（測っていない）,
+until the try-build): about 40.8 s, 42.8 s with fez's 2 s margin; with the readout job (4.8 s + 2 s), about 49.6 s for
+the night. Below the tools' 120 s limit per job and inside the open plan's 10 minutes a month.
+
+## 4. Reading (written before any data)
+
+**Couplers.** Each arm's scan is scored by `gpu/edge_scan.py` (k = 0 against k = 16, both ends averaged), unrounded
+(`score_raw.json`). Per edge, z = (d_P - d_C) / sqrt(SE_P^2 + SE_C^2). **FLAGGED** when z > 4. Every edge is
+eligible: detection rate = planted edges flagged / 12; false-alarm rate = unplanted edges flagged / unplanted edges;
+location-hit rate = flagged planted edges / all flagged edges.
+- **The line 4:** the rule of the pre-check (`notes/drafts_2026-12-24b/README.md`, B2, fixed before it ran): the
+  smallest of 2, 3, 4 SE whose made-up false-alarm rate stays at or below 1 % with a drift between the arms up to
+  +0.01 in d. 3 SE gave 1.5 % at +0.005 and 3.7 % at +0.01; 4 SE gave 0.2 % and 0.6 %. The cost, on made-up effects:
+  an effect of 0.04 in d was found at 1.00 by 3 SE and 0.78 by 4 SE. [OWNER]: 4 (by the rule), or 3 (the owner's first
+  proposal).
+
+**Readout kinds.** As the first night: each arm's readout scored by `gpu/readout_pre.py` at 0.90; only new flags (in
+P, not in C) are read; eligible sites are those not flagged in C. Rates per kind and, for detection, per strength.
+
+SE over sites: p = (x + 0.5) / (n + 1), SE = sqrt(p (1 - p) / n), as the first night.
+
+Words, 2 SE:
+- DN-1, per kind (couplers; rotation and delay pooled over strengths): FLAGS PLANTED SITES when detection rate -
+  false-alarm rate > 2 SE (the two SEs in quadrature); otherwise NOT SHOWN.
+- DN-1s, per readout kind and strength: FLAGS AT THIS STRENGTH when that strength's detection rate - the kind's
+  false-alarm rate > 2 SE; otherwise NOT SHOWN AT THIS STRENGTH.
+- DN-2, per kind: FALSE ALARMS SEEN when the false-alarm rate > 2 SE; otherwise NO FALSE ALARM SEEN.
+- DN-3, per kind: LANDS ON PLANTED SITES when location-hit rate - 2 SE > 0.5; otherwise LOCATION NOT SHOWN; NO NEW FLAG
+  when there is no new flag.
+
+Beside, no word: each rate's x of n; the couplers read by the first night's rule (reasons a or b), for comparison;
+z for every planted edge, and for 39-53 if it is drawn again (on the first night it went the other way, -4.1 SE); the
+readout kinds read by the arms' difference over its SE (> 3), the VS's proposal (on the made-up numbers it found every
+rx(0.4) site, which the 0.90 line found none of); the readout shares of the planted sites from the small readout job.
+
+## 5. Predictions ([OWNER]: as below, or none; each 推測（測っていない）, a guess, not measured)
+
+- Rotation: NOT SHOWN AT THIS STRENGTH at rx(0.4) (its share would stay above 0.90 on most qubits); FLAGS AT THIS
+  STRENGTH at rx(0.8) and rx(1.2). 推測（測っていない）.
+- Delay: FLAGS AT THIS STRENGTH at 10 000 and 20 000 dt; no prediction at 5 000 dt. 推測（測っていない）.
+- Couplers: FLAGS PLANTED SITES; NO FALSE ALARM SEEN. 推測（測っていない）.
+
+## 6. Pre-check (made-up numbers, never a result)
+
+`notes/drafts_2026-12-24b/precheck_detect2.py`: a statistical model (every parameter in the file; no device number;
+the record gives only which edges and qubits exist), three seeds. Conditions committed before it ran (B0 to B3).
+
+| scenario | coupler false-flag rate, 2 / 3 / 4 SE |
+|---|---|
+| strength 0, no drift | 0.025 / 0.002 / 0.000 |
+| drift +0.005 | 0.095 / 0.015 / 0.002 |
+| drift +0.01 | 0.242 / 0.037 / 0.006 |
+| drift +0.02 (beside) | 0.634 / 0.294 / 0.066 |
+| slope 0 to +0.02 (beside) | 0.263 / 0.087 / 0.015 |
+
+| made-up coupler effect in d | 0.01 | 0.02 | 0.04 | 0.08 |
+|---|---|---|---|---|
+| detection at 3 SE | 0.00 | 0.33 | 1.00 | 1.00 |
+| detection at 4 SE | 0.00 | 0.06 | 0.78 | 1.00 |
+
+| readout, 0.90 rule (beside: arms' difference > 3 SE) | strength 1 | strength 2 | strength 3 | false alarm |
+|---|---|---|---|---|
+| rotation rx(0.4), rx(0.8), rx(1.2) | 0 of 24 (24) | 24 of 24 (24) | 24 of 24 (24) | 0 of 321 (0) |
+| delay 5 000, 10 000, 20 000 dt | 22 of 24 (24) | 24 of 24 (24) | 24 of 24 (24) | 0 of 321 (0) |
+
+B1 PASS (strength 0: 0.2 % at 3 SE); B2: 4 SE; B3 PASS (detection rises with the effect for couplers and both readout
+kinds). What it shows, inside the made-up model only: drift between the arms, not shot noise, sets the coupler line;
+the model's drift is in units of d, and what matters is its size against the SE of z, which this model may place
+smaller than the device does.
+
+## Device procedure (form B, as the first night; to be run through rule 6 when the tool exists)
+
+```
+python gpu/daily_fetch.py OUT/fetch_in
+DEV=ibm_fez
+python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3
+python gpu/readout_pre.py build OUT/fetch_in/$DEV/dev OUT/pre
+python gpu/readout_pre.py check OUT/pre OUT/fetch_in/$DEV/dev
+python -m psf_os submit --job OUT/pre/job ; python -m psf_os collect --job OUT/pre/job --wait-min 20
+python gpu/readout_pre.py score OUT/pre
+python gpu/daily_fetch.py OUT/fetch_in_main
+python gpu/ohm_ruler_dd.py queue OUT/fetch_in_main/queue.json $DEV --max-pending 3
+python gpu/detect_night2.py build OUT/fetch_in/$DEV/dev OUT/detect
+python gpu/detect_night2.py check OUT/detect OUT/fetch_in/$DEV/dev
+python -m psf_os submit --job OUT/detect/job ; python -m psf_os collect --job OUT/detect/job --wait-min 20
+python gpu/detect_night2.py score OUT/detect
+```
+
+The run script would be the first night's (`notes/drafts_2026-12-22/run_detect.sh`) with the tool's name changed, the
+plan comparison against this draft's lists, `PSFVERIFY` given and the 041 environment (the first night's lessons).
+
+## 7. Limits
+
+One device, one night, one set of sites. The rates are of these rules on these plants at these strengths. The faults
+are planted: finding them does not show that the rules find the faults that arise on the device by themselves. The
+rules do not abstain, so the abstention rate is 0 by construction. The coupler line was set on made-up drift, not on
+the device's; a drift larger than the pre-check's would raise the false alarms, which DN-2 then reads.
+
+## [OWNER]
+
+1. The coupler line: 4 SE (the pre-check's rule) or 3 SE.
+2. Sites per strength: 8 (proposed) or 4.
+3. The seed (20261224 proposed).
+4. Predictions as in section 5, or none.
+5. Whether the readout kinds keep the 0.90 rule as their word (as drafted) or take the arms' difference (beside here).
+6. When to write `gpu/detect_night2.py` (after the edge-scan fix, so after the demon night).
