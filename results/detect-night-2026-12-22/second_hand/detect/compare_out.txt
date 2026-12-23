@@ -1,0 +1,59 @@
+kinds: detected: 3 values, largest difference 0.0e+00
+kinds: eligible_planted: 3 values, largest difference 0.0e+00
+kinds: false_alarms: 3 values, largest difference 0.0e+00
+kinds: eligible_unplanted: 3 values, largest difference 0.0e+00
+kinds: detection_rate: 3 values, largest difference 0.0e+00
+kinds: detection_se: 3 values, largest difference 0.0e+00
+kinds: false_alarm_rate: 3 values, largest difference 0.0e+00
+kinds: false_alarm_se: 3 values, largest difference 0.0e+00
+kinds: location_hit_rate: 3 values, largest difference 0.0e+00
+kinds: location_hit_se: 3 values, largest difference 0.0e+00
+kinds: clean_flags: 3 values, largest difference 0.0e+00
+kinds: planted_flagged_clean: 3 values, largest difference 0.0e+00
+kinds: false alarms next to planted: 1 values, largest difference 0.0e+00
+reason a alone: detected: 1 values, largest difference 0.0e+00
+reason a alone: eligible_planted: 1 values, largest difference 0.0e+00
+reason a alone: false_alarms: 1 values, largest difference 0.0e+00
+reason a alone: eligible_unplanted: 1 values, largest difference 0.0e+00
+reason a alone: detection_rate: 1 values, largest difference 0.0e+00
+reason a alone: detection_se: 1 values, largest difference 0.0e+00
+reason a alone: false_alarm_rate: 1 values, largest difference 0.0e+00
+reason a alone: false_alarm_se: 1 values, largest difference 0.0e+00
+reason a alone: location_hit_rate: 1 values, largest difference 0.0e+00
+reason a alone: location_hit_se: 1 values, largest difference 0.0e+00
+reason a alone: clean_flags: 1 values, largest difference 0.0e+00
+scan d (record 4 places): 346 values, largest difference 1.0e-04
+scan SE (record 4 places): 346 values, largest difference 0.0e+00
+scan mean <Z> at k = 16 (record 4 places): 346 values, largest difference 1.0e-04
+readout shares (main job): 620 values, largest difference 1.1e-16
+readout shares (small job): 310 values, largest difference 0.0e+00
+beside.txt shares (3 places): 96 values, largest difference 0.0e+00
+one side empty where the other has a value: none
+words: 355 of 355 the same; different: none
+  coupler word_detection: mine NOT SHOWN, record NOT SHOWN
+  coupler word_false_alarm: mine NO FALSE ALARM SEEN, record NO FALSE ALARM SEEN
+  coupler word_location: mine LOCATION NOT SHOWN, record LOCATION NOT SHOWN
+  rotation word_detection: mine FLAGS PLANTED SITES, record FLAGS PLANTED SITES
+  rotation word_false_alarm: mine NO FALSE ALARM SEEN, record NO FALSE ALARM SEEN
+  rotation word_location: mine LANDS ON PLANTED SITES, record LANDS ON PLANTED SITES
+  delay word_detection: mine FLAGS PLANTED SITES, record FLAGS PLANTED SITES
+  delay word_false_alarm: mine NO FALSE ALARM SEEN, record NO FALSE ALARM SEEN
+  delay word_location: mine LANDS ON PLANTED SITES, record LANDS ON PLANTED SITES
+site lists: 17 of 17 the same; different: none
+  coupler detected_sites: same (2)
+  coupler false_alarm_sites: same (0)
+  rotation detected_sites: same (11)
+  rotation false_alarm_sites: same (0)
+  delay detected_sites: same (12)
+  delay false_alarm_sites: same (1)
+  arm C scan edges: same (173)
+  arm C NEGATIVE AT K: same (3)
+  arm C flagged by reason a or b: same (43)
+  arm C top quarter (reason b): same (43)
+  arm C readout qubits: same (155)
+  arm P scan edges: same (173)
+  arm P NEGATIVE AT K: same (4)
+  arm P flagged by reason a or b: same (43)
+  arm P top quarter (reason b): same (43)
+  arm P readout qubits: same (155)
+  small job below 0.9: same (5)

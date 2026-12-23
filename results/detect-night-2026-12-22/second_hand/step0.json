@@ -1,0 +1,68 @@
+{
+ "head": "c36676f3 Detection night 2026-12-22: record",
+ "record_files": 221,
+ "folders": [
+  {
+   "common": 162,
+   "differing": [],
+   "only_notebook": [
+    "README.md",
+    "run_log.txt"
+   ],
+   "only_pc": [],
+   "notebook_second_hand": [],
+   "as_expected": true,
+   "pc": "detect_night_2026-12-23",
+   "only_notebook_stopped": 57
+  },
+  {
+   "common": 29,
+   "differing": [],
+   "only_notebook": [
+    "run_log.txt"
+   ],
+   "only_pc": [],
+   "notebook_second_hand": [],
+   "as_expected": true,
+   "pc": "detect_night_2026-12-22_stop2_queue78",
+   "notebook": "stopped_2026-12-22/stop2_queue78"
+  },
+  {
+   "common": 8,
+   "differing": [],
+   "only_notebook": [
+    "run_log.txt"
+   ],
+   "only_pc": [],
+   "notebook_second_hand": [],
+   "as_expected": true,
+   "pc": "detect_night_2026-12-22_stop3_queue4",
+   "notebook": "stopped_2026-12-22/stop3_queue4"
+  },
+  {
+   "common": 8,
+   "differing": [],
+   "only_notebook": [
+    "run_log.txt"
+   ],
+   "only_pc": [],
+   "notebook_second_hand": [],
+   "as_expected": true,
+   "pc": "detect_night_2026-12-22_stop4_queue4",
+   "notebook": "stopped_2026-12-22/stop4_queue4"
+  },
+  {
+   "common": 8,
+   "differing": [],
+   "only_notebook": [
+    "run_log.txt"
+   ],
+   "only_pc": [],
+   "notebook_second_hand": [],
+   "as_expected": true,
+   "pc": "detect_night_2026-12-23_stop5_queue4",
+   "notebook": "stopped_2026-12-23/stop5_queue4"
+  }
+ ],
+ "record_files_accounted": 221
+}

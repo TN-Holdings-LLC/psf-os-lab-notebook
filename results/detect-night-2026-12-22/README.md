@@ -79,10 +79,25 @@ device by themselves.
   above 0.90 on both shares; of the rotation sites, qubit 113 below 0.90 (P(0 | |0>) 0.734, P(1 | |1>) 0.674), the
   rotation site already flagged in the clean arm.
 
-## Second hand (home VS, ___)
+## Second hand (home VS, 2026-12-23)
 
-`second_hand/` (the VS's own code, outputs, `SHA256SUMS`, `report_ja.md`). Computed with its own code, without the
-notebook's tools; the record's scores opened only after. ___
+`second_hand/` (`night_detect.py` with the shared code, `step0_detect.py`, outputs, `SHA256SUMS`, `report_ja.md`).
+Computed with its own code, without the notebook's tools; the record's scores opened only after (the run logs and this
+README not opened). **All agree**: the PC folders and this record the same (221 files: the night's 162, the four
+stopped tries' 53, `README.md`, `run_log.txt`; the `.qpy.gz` compared unzipped); the sites re-drawn from the device
+record by seed 20261221 the same as `plan.json` and as section 3b; the 34 circuits as declared, qubit by qubit, and
+their sha256 34 of 34 the same; the counts, rates and SEs of the three kinds and the beside lines (difference 0; the
+readout shares at most 1.1e-16); the 9 words and the 346 NEGATIVE AT K words of both arms; the 17 lists of flagged
+sites. What did not agree, as it is: d and the mean <Z> at k = 16, which the record keeps to 4 places, differ in the
+last place (1e-4) on 142 of 346 values, all at a true value on a half; the two codes add in a different order, and
+the rounding goes up in one and down in the other. The ranking of reason b is not touched: the cut lies well clear of
+it (arm C 0.1510 and 0.1458, arm P 0.1585 and 0.1460).
+
+The second hand's notes (beside, not declared): the delay kind's one false alarm is qubit 83, which also reads below
+0.90 in the small readout job (P(0 | |0>) 0.887, P(1 | |1>) 0.896); the coupler kind's new flags are 90-91 and
+133-134. The reason c in the arms' `avoid.json` was added after data were seen and is used for no word; the second
+hand left it out. And, a guess not measured: the coupler false alarms may stay at 0 because reason b takes a fixed
+43 edges, so a planted edge that enters the top pushes an unplanted one out.
 
 ## Limits
 
