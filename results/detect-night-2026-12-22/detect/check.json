@@ -1,0 +1,293 @@
+{
+ "results": {
+  "C_edges_g00_k00": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "same_as_edge_scan": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "C_edges_g00_k04": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "same_as_edge_scan": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "C_edges_g00_k16": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "same_as_edge_scan": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "C_edges_g01_k00": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "same_as_edge_scan": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "C_edges_g01_k04": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "same_as_edge_scan": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "C_edges_g01_k16": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "same_as_edge_scan": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "C_edges_g02_k00": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "same_as_edge_scan": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "C_edges_g02_k04": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "same_as_edge_scan": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "C_edges_g02_k16": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "same_as_edge_scan": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "C_edges_g03_k00": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "same_as_edge_scan": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "C_edges_g03_k04": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "same_as_edge_scan": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "C_edges_g03_k16": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "same_as_edge_scan": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "C_edges_g04_k00": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "same_as_edge_scan": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "C_edges_g04_k04": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "same_as_edge_scan": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "C_edges_g04_k16": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "same_as_edge_scan": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "C_readout_pre_ro0": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "measured": "PASS",
+   "ideal": "PASS",
+   "delay_place": "PASS",
+   "ok": true
+  },
+  "C_readout_pre_ro1": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "measured": "PASS",
+   "ideal": "PASS",
+   "delay_place": "PASS",
+   "ok": true
+  },
+  "P_edges_g00_k00": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "mult1_is_edge_scan": "PASS",
+   "as_planned": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "P_edges_g00_k04": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "mult1_is_edge_scan": "PASS",
+   "as_planned": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "P_edges_g00_k16": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "mult1_is_edge_scan": "PASS",
+   "as_planned": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "P_edges_g01_k00": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "mult1_is_edge_scan": "PASS",
+   "as_planned": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "P_edges_g01_k04": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "mult1_is_edge_scan": "PASS",
+   "as_planned": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "P_edges_g01_k16": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "mult1_is_edge_scan": "PASS",
+   "as_planned": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "P_edges_g02_k00": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "mult1_is_edge_scan": "PASS",
+   "as_planned": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "P_edges_g02_k04": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "mult1_is_edge_scan": "PASS",
+   "as_planned": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "P_edges_g02_k16": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "mult1_is_edge_scan": "PASS",
+   "as_planned": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "P_edges_g03_k00": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "mult1_is_edge_scan": "PASS",
+   "as_planned": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "P_edges_g03_k04": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "mult1_is_edge_scan": "PASS",
+   "as_planned": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "P_edges_g03_k16": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "mult1_is_edge_scan": "PASS",
+   "as_planned": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "P_edges_g04_k00": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "mult1_is_edge_scan": "PASS",
+   "as_planned": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "P_edges_g04_k04": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "mult1_is_edge_scan": "PASS",
+   "as_planned": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "P_edges_g04_k16": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "mult1_is_edge_scan": "PASS",
+   "as_planned": "PASS",
+   "cz_count": "PASS",
+   "ideal": "PASS",
+   "ok": true
+  },
+  "P_readout_pre_ro0": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "measured": "PASS",
+   "ideal": "PASS",
+   "delay_place": "PASS",
+   "ok": true
+  },
+  "P_readout_pre_ro1": {
+   "gates": "PASS",
+   "failed": "PASS",
+   "measured": "PASS",
+   "ideal": "PASS",
+   "delay_place": "PASS",
+   "ok": true
+  }
+ },
+ "covers_every_working_edge": true,
+ "grid": []
+}

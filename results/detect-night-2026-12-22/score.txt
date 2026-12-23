@@ -1,0 +1,71 @@
+detect_night split: arm_C and arm_P written
+edge_scan score: 173 edges, k = 0 against k = 16; FALLS WITH CZ on 130; beside, NEGATIVE AT K on 3: ['63-64', '102-103', '26-27']
+edge, d (SE), word, mean <Z> at K (ranked by d)
+  63-64: +1.1913 (0.0114) FALLS WITH CZ, -0.2785 NEGATIVE AT K
+  102-103: +1.1282 (0.0118) FALLS WITH CZ, -0.2150 NEGATIVE AT K
+  26-27: +0.9533 (0.0115) FALLS WITH CZ, -0.0535 NEGATIVE AT K
+  27-28: +0.9397 (0.0117) FALLS WITH CZ, +0.0092
+  6-7: +0.8962 (0.0076) FALLS WITH CZ, +0.0440
+  12-13: +0.8682 (0.0088) FALLS WITH CZ, +0.0453
+  43-56: +0.8287 (0.0106) FALLS WITH CZ, +0.0548
+  34-35: +0.8183 (0.0086) FALLS WITH CZ, +0.0988
+  0-1: +0.8152 (0.0112) FALLS WITH CZ, +0.0210
+  17-27: +0.8090 (0.0112) FALLS WITH CZ, +0.1300
+avoid_edges: 51 of 173 scored edges avoided; (a) 3, (b) 43, (c) 10 (an edge may carry more than one reason); low qubits [49, 57, 113, 149]
+readout_pre score: 155 qubits; the smaller share P(0 | |0>), P(1 | |1>) per qubit: lowest 0.668, median 0.986, highest 0.997
+  below 0.9: [51, 102, 113, 148]
+  qubit 51: P(0 | |0>) 0.984 (0.002), P(1 | |1>) 0.865 (0.005)
+  qubit 102: P(0 | |0>) 0.973 (0.003), P(1 | |1>) 0.862 (0.005)
+  qubit 113: P(0 | |0>) 0.782 (0.007), P(1 | |1>) 0.716 (0.007)
+  qubit 148: P(0 | |0>) 0.959 (0.003), P(1 | |1>) 0.668 (0.007)
+edge_scan score: 173 edges, k = 0 against k = 16; FALLS WITH CZ on 142; beside, NEGATIVE AT K on 4: ['63-64', '102-103', '26-27', '81-82']
+edge, d (SE), word, mean <Z> at K (ranked by d)
+  63-64: +1.2065 (0.0113) FALLS WITH CZ, -0.2933 NEGATIVE AT K
+  102-103: +1.1475 (0.0117) FALLS WITH CZ, -0.2310 NEGATIVE AT K
+  26-27: +1.0510 (0.0126) FALLS WITH CZ, -0.2433 NEGATIVE AT K
+  27-28: +0.9580 (0.0118) FALLS WITH CZ, -0.0203
+  6-7: +0.9107 (0.0074) FALLS WITH CZ, +0.0405
+  12-13: +0.8768 (0.0088) FALLS WITH CZ, +0.0470
+  0-1: +0.8290 (0.0112) FALLS WITH CZ, +0.0118
+  34-35: +0.8235 (0.0085) FALLS WITH CZ, +0.0910
+  43-56: +0.8147 (0.0105) FALLS WITH CZ, +0.0673
+  17-27: +0.8030 (0.0111) FALLS WITH CZ, +0.1385
+avoid_edges: 51 of 173 scored edges avoided; (a) 4, (b) 43, (c) 12 (an edge may carry more than one reason); low qubits [49, 57, 82, 113, 149]
+readout_pre score: 155 qubits; the smaller share P(0 | |0>), P(1 | |1>) per qubit: lowest 0.372, median 0.984, highest 0.996
+  below 0.9: [0, 6, 28, 36, 39, 45, 46, 49, 51, 64, 68, 70, 75, 83, 84, 85, 90, 91, 102, 108, 113, 123, 131, 132, 139, 148, 153, 154]
+  qubit 0: P(0 | |0>) 0.992 (0.001), P(1 | |1>) 0.442 (0.008)
+  qubit 6: P(0 | |0>) 0.997 (0.001), P(1 | |1>) 0.769 (0.007)
+  qubit 28: P(0 | |0>) 0.999 (0.001), P(1 | |1>) 0.594 (0.008)
+  qubit 36: P(0 | |0>) 0.859 (0.006), P(1 | |1>) 0.988 (0.002)
+  qubit 39: P(0 | |0>) 0.853 (0.006), P(1 | |1>) 0.981 (0.002)
+  qubit 45: P(0 | |0>) 0.987 (0.002), P(1 | |1>) 0.709 (0.007)
+  qubit 46: P(0 | |0>) 0.997 (0.001), P(1 | |1>) 0.530 (0.008)
+  qubit 49: P(0 | |0>) 0.996 (0.001), P(1 | |1>) 0.372 (0.008)
+  qubit 51: P(0 | |0>) 0.982 (0.002), P(1 | |1>) 0.868 (0.005)
+  qubit 64: P(0 | |0>) 0.849 (0.006), P(1 | |1>) 0.992 (0.001)
+  qubit 68: P(0 | |0>) 0.839 (0.006), P(1 | |1>) 0.993 (0.001)
+  qubit 70: P(0 | |0>) 0.998 (0.001), P(1 | |1>) 0.515 (0.008)
+  qubit 75: P(0 | |0>) 0.862 (0.005), P(1 | |1>) 0.937 (0.004)
+  qubit 83: P(0 | |0>) 0.905 (0.005), P(1 | |1>) 0.900 (0.005)
+  qubit 84: P(0 | |0>) 0.995 (0.001), P(1 | |1>) 0.804 (0.006)
+  qubit 85: P(0 | |0>) 0.861 (0.005), P(1 | |1>) 0.994 (0.001)
+  qubit 90: P(0 | |0>) 0.854 (0.006), P(1 | |1>) 0.962 (0.003)
+  qubit 91: P(0 | |0>) 0.847 (0.006), P(1 | |1>) 0.979 (0.002)
+  qubit 102: P(0 | |0>) 0.974 (0.003), P(1 | |1>) 0.861 (0.005)
+  qubit 108: P(0 | |0>) 0.851 (0.006), P(1 | |1>) 0.985 (0.002)
+  qubit 113: P(0 | |0>) 0.722 (0.007), P(1 | |1>) 0.709 (0.007)
+  qubit 123: P(0 | |0>) 0.997 (0.001), P(1 | |1>) 0.653 (0.008)
+  qubit 131: P(0 | |0>) 0.831 (0.006), P(1 | |1>) 0.935 (0.004)
+  qubit 132: P(0 | |0>) 0.998 (0.001), P(1 | |1>) 0.711 (0.007)
+  qubit 139: P(0 | |0>) 0.998 (0.001), P(1 | |1>) 0.617 (0.008)
+  qubit 148: P(0 | |0>) 0.963 (0.003), P(1 | |1>) 0.685 (0.007)
+  qubit 153: P(0 | |0>) 0.982 (0.002), P(1 | |1>) 0.786 (0.006)
+  qubit 154: P(0 | |0>) 0.849 (0.006), P(1 | |1>) 0.994 (0.001)
+detect_night score: planted arm against clean arm (new flags only); beside, doing nothing: 0 and 0
+  coupler: detection 2 of 7 = 0.286 (SE 0.175); false alarm 0 of 123 = 0.000 (SE 0.006); location-hit 1.000 (SE 0.264); clean-arm flags 43 (planted among them 5)
+      NOT SHOWN; NO FALSE ALARM SEEN; LOCATION NOT SHOWN
+      beside, no word, reason a alone (NEGATIVE AT K, no ranking): detection 1 of 11 = 0.091 (SE 0.100); false alarm 0 of 159 = 0.000 (SE 0.004); clean-arm flags 3, planted-arm flags 4
+  rotation: detection 11 of 11 = 1.000 (SE 0.060); false alarm 0 of 143 = 0.000 (SE 0.005); location-hit 1.000 (SE 0.060); clean-arm flags 1 (planted among them 1)
+      FLAGS PLANTED SITES; NO FALSE ALARM SEEN; LANDS ON PLANTED SITES
+  delay: detection 12 of 12 = 1.000 (SE 0.056); false alarm 1 of 139 = 0.007 (SE 0.009); location-hit 0.923 (SE 0.086); clean-arm flags 4 (planted among them 0)
+      FLAGS PLANTED SITES; NO FALSE ALARM SEEN; LANDS ON PLANTED SITES

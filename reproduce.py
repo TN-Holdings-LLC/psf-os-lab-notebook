@@ -366,6 +366,26 @@ RESULTS = {
                                   "pre/readout.json"),
     "echo-night-2026-12-21": ("results/echo-night-2026-12-21", ["echo"], ["gpu/echo_night.py", "score", "{T}/echo"],
                               "echo/score.json"),
+    # added 2026-12-22 at home: the detection night (form B, declared in 93df389c), by the declaration's score lines.
+    # Each step that writes a score file gets one entry. `detect_night.py score` splits the job's raw counts into
+    # arm_C/ and arm_P/ again before scoring (it rebuilds both arms), so its entry checks the whole chain; the four arm
+    # entries rescore each arm's committed split counts on their own. The arms' avoid.json is not an entry: it records
+    # its folder as a path relative to the notebook ("source"), which differs in reproduce.py's temporary copy; its
+    # content is covered by detect/score.json (the flags per kind).
+    "detect-night-2026-12-22-pre": ("results/detect-night-2026-12-22", ["pre"], ["gpu/readout_pre.py", "score", "{T}/pre"],
+                                    "pre/readout.json"),
+    "detect-night-2026-12-22": ("results/detect-night-2026-12-22", ["detect"], ["gpu/detect_night.py", "score", "{T}/detect"],
+                                "detect/score.json"),
+    "detect-night-2026-12-22-armC-scan": ("results/detect-night-2026-12-22", ["detect"],
+                                          ["gpu/edge_scan.py", "score", "{T}/detect/arm_C/scan"], "detect/arm_C/scan/score.json"),
+    "detect-night-2026-12-22-armP-scan": ("results/detect-night-2026-12-22", ["detect"],
+                                          ["gpu/edge_scan.py", "score", "{T}/detect/arm_P/scan"], "detect/arm_P/scan/score.json"),
+    "detect-night-2026-12-22-armC-readout": ("results/detect-night-2026-12-22", ["detect"],
+                                             ["gpu/readout_pre.py", "score", "{T}/detect/arm_C/readout"],
+                                             "detect/arm_C/readout/readout.json"),
+    "detect-night-2026-12-22-armP-readout": ("results/detect-night-2026-12-22", ["detect"],
+                                             ["gpu/readout_pre.py", "score", "{T}/detect/arm_P/readout"],
+                                             "detect/arm_P/readout/readout.json"),
 }
 
 

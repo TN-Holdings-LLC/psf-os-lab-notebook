@@ -1,0 +1,240 @@
+{
+ "draft": "prereg/drafts-2026-12-21/detect_night.md",
+ "plan": {
+  "seed": 20261221,
+  "edges": [
+   [
+    1,
+    2
+   ],
+   [
+    21,
+    36
+   ],
+   [
+    26,
+    27
+   ],
+   [
+    39,
+    53
+   ],
+   [
+    58,
+    71
+   ],
+   [
+    65,
+    66
+   ],
+   [
+    81,
+    82
+   ],
+   [
+    90,
+    91
+   ],
+   [
+    93,
+    94
+   ],
+   [
+    110,
+    111
+   ],
+   [
+    133,
+    134
+   ],
+   [
+    144,
+    145
+   ]
+  ],
+  "rotation": [
+   36,
+   39,
+   64,
+   68,
+   75,
+   85,
+   90,
+   91,
+   108,
+   113,
+   131,
+   154
+  ],
+  "delay": [
+   0,
+   6,
+   28,
+   45,
+   46,
+   49,
+   70,
+   84,
+   123,
+   132,
+   139,
+   153
+  ],
+  "r": 1,
+  "theta": 0.8,
+  "delay_dt": 10000,
+  "move_delay": 1,
+  "k": [
+   0,
+   4,
+   16
+  ],
+  "shots": 4000,
+  "spacing": 1,
+  "dev": "ibm_fez"
+ },
+ "kinds": {
+  "coupler": {
+   "planted": 12,
+   "planted_flagged_clean": 5,
+   "eligible_planted": 7,
+   "eligible_unplanted": 123,
+   "detected": 2,
+   "false_alarms": 0,
+   "detected_sites": [
+    [
+     90,
+     91
+    ],
+    [
+     133,
+     134
+    ]
+   ],
+   "false_alarm_sites": [],
+   "detection_rate": 0.2857142857142857,
+   "detection_se": 0.17519122205668378,
+   "false_alarm_rate": 0.0,
+   "false_alarm_se": 0.005714052681244974,
+   "location_hit_rate": 1.0,
+   "location_hit_se": 0.2635231383473649,
+   "clean_flags": 43,
+   "planted_arm_flags": 43,
+   "nothing": {
+    "detection_rate": 0.0,
+    "false_alarm_rate": 0.0,
+    "location_hit_rate": null
+   },
+   "detection_minus_false_alarm": 0.2857142857142857,
+   "detection_minus_false_alarm_se": 0.17528438231559115,
+   "word_detection": "NOT SHOWN",
+   "word_false_alarm": "NO FALSE ALARM SEEN",
+   "word_location": "LOCATION NOT SHOWN",
+   "beside_reason_a_alone": {
+    "eligible_planted": 11,
+    "eligible_unplanted": 159,
+    "detected": 1,
+    "false_alarms": 0,
+    "detection_rate": 0.09090909090909091,
+    "detection_se": 0.0997155044021832,
+    "false_alarm_rate": 0.0,
+    "false_alarm_se": 0.004426360697588622,
+    "location_hit_rate": 1.0,
+    "location_hit_se": 0.4330127018922193,
+    "clean_flags": 3,
+    "planted_arm_flags": 4
+   },
+   "false_alarms_next_to_planted": 0
+  },
+  "rotation": {
+   "planted": 12,
+   "planted_flagged_clean": 1,
+   "eligible_planted": 11,
+   "eligible_unplanted": 143,
+   "detected": 11,
+   "false_alarms": 0,
+   "detected_sites": [
+    36,
+    39,
+    64,
+    68,
+    75,
+    85,
+    90,
+    91,
+    108,
+    131,
+    154
+   ],
+   "false_alarm_sites": [],
+   "detection_rate": 1.0,
+   "detection_se": 0.06024990045676841,
+   "false_alarm_rate": 0.0,
+   "false_alarm_se": 0.004919040994048634,
+   "location_hit_rate": 1.0,
+   "location_hit_se": 0.06024990045676841,
+   "clean_flags": 1,
+   "planted_arm_flags": 12,
+   "nothing": {
+    "detection_rate": 0.0,
+    "false_alarm_rate": 0.0,
+    "location_hit_rate": null
+   },
+   "detection_minus_false_alarm": 1.0,
+   "detection_minus_false_alarm_se": 0.0604503719537906,
+   "word_detection": "FLAGS PLANTED SITES",
+   "word_false_alarm": "NO FALSE ALARM SEEN",
+   "word_location": "LANDS ON PLANTED SITES"
+  },
+  "delay": {
+   "planted": 12,
+   "planted_flagged_clean": 0,
+   "eligible_planted": 12,
+   "eligible_unplanted": 139,
+   "detected": 12,
+   "false_alarms": 1,
+   "detected_sites": [
+    0,
+    6,
+    28,
+    45,
+    46,
+    49,
+    70,
+    84,
+    123,
+    132,
+    139,
+    153
+   ],
+   "false_alarm_sites": [
+    83
+   ],
+   "detection_rate": 1.0,
+   "detection_se": 0.05551444896054092,
+   "false_alarm_rate": 0.007194244604316547,
+   "false_alarm_se": 0.008732429345422385,
+   "location_hit_rate": 0.9230769230769231,
+   "location_hit_se": 0.08578293953843952,
+   "clean_flags": 4,
+   "planted_arm_flags": 17,
+   "nothing": {
+    "detection_rate": 0.0,
+    "false_alarm_rate": 0.0,
+    "location_hit_rate": null
+   },
+   "detection_minus_false_alarm": 0.9928057553956835,
+   "detection_minus_false_alarm_se": 0.05619705833640491,
+   "word_detection": "FLAGS PLANTED SITES",
+   "word_false_alarm": "NO FALSE ALARM SEEN",
+   "word_location": "LANDS ON PLANTED SITES"
+  }
+ },
+ "rules": {
+  "coupler": "tools/avoid_edges.py reasons a or b (drop-top 0.25)",
+  "rotation": "rule e share P(0 | |0>) below 0.9",
+  "delay": "rule e share P(1 | |1>) below 0.9"
+ },
+ "se": "over sites: sqrt(p(1-p)/n), p = (x + 0.5)/(n + 1)",
+ "words": "detection: FLAGS PLANTED SITES when detection - false alarm > 2 SE (SEs in quadrature), else NOT SHOWN; false alarm: FALSE ALARMS SEEN when rate > 2 SE, else NO FALSE ALARM SEEN; location: LANDS ON PLANTED SITES when location-hit - 2 SE > 0.5, else LOCATION NOT SHOWN (NO NEW FLAG when no new flag)"
+}

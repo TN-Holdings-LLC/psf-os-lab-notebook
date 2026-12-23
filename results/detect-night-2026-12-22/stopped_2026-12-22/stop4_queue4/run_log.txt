@@ -1,0 +1,20 @@
+OpenBLAS kernel: Haswell (OPENBLAS_CORETYPE=Haswell)
+notebook at 93df389c (declaration 93df389c); psf-os 0.4.1; qiskit 2.6.2; device ibm_fez
+qiskit_runtime_service.__init__:WARNING:2026-12-22 15:16:32,312: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-22 15:16:32,312: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-22 15:16:32,998: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-22 15:16:37,761: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-22 15:16:37,761: Using instance: open-instance, plan: open
+/home/psf/nights/detect_night_2026-12-22/fetch_in/ibm_fez/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-22 15:16:39,253: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-22 15:16:40,136: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-22 15:16:44,383: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-22 15:16:44,383: Using instance: open-instance, plan: open
+/home/psf/nights/detect_night_2026-12-22/fetch_in/ibm_kingston/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-22 15:16:45,692: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-22 15:16:46,551: Using instance: open-instance, plan: open
+queue {'ibm_fez': 4, 'ibm_kingston': 7} not visible ['ibm_marrakesh'] -> chosen ['ibm_fez', 'ibm_kingston']
+fetched: ibm_fez, ibm_kingston
+queue: ibm_fez 4 pending (read 2026-12-22T14:16:33.405452+00:00); at most 3: no run
+STOP: 4 or more pending jobs on ibm_fez: neither job sent (as declared)
+notebook back at main

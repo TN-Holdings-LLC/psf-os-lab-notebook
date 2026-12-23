@@ -1,0 +1,3 @@
+detect_night build: 34 circuits x 4000 shots (15 scan circuits and 2 readout circuits per arm); planted 12 edges (each CZ x3), 12 rotations (rx 0.8), 12 moved delays (10000 dt, moved: True); formula 39.2 s, with the delays' term 40.0 s, with fez's margin 42.0 s; psf-os model 41.7 s
+detect_night check: 34 of 34 PASS; every working edge once per k and arm: True; delays off the grid: 0
+detect_night check ALL PASS
