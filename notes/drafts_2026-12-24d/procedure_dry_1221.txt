@@ -1,0 +1,16 @@
+SKIPPED     python gpu/daily_fetch.py OUT/fetch_in   (reads IBM: the recorded device folder is copied instead)
+PASS        DEV=ibm_kingston
+FAIL        python gpu/ohm_ruler_dd.py queue OUT/fetch_in/queue.json $DEV --max-pending 3   (exit 1)
+   queue: ibm_kingston 10 pending (read 2026-12-21T11:46:23.057112+00:00); at most 3: no run
+NOT REACHED python gpu/readout_pre.py build OUT/fetch_in/$DEV/dev OUT/pre
+NOT REACHED python gpu/readout_pre.py check OUT/pre OUT/fetch_in/$DEV/dev
+SKIPPED     python -m psf_os submit --job OUT/pre/job ; python -m psf_os collect --job OUT/pre/job --wait-min 20   (reaches IBM: not run)
+SKIPPED     python gpu/readout_pre.py score OUT/pre   (needs the device's counts: not run)
+SKIPPED     python gpu/daily_fetch.py OUT/fetch_in_vt   (reads IBM: the recorded device folder is copied instead)
+NOT REACHED python gpu/ohm_ruler_dd.py queue OUT/fetch_in_vt/queue.json $DEV --max-pending 3
+NOT REACHED python gpu/ffxx91.py OUT/fetch_in/$DEV/dev OUT/vt OUT/vt_answers.json --n 33 --thetas 0.7853981633974483 --steps 4,8,12 --twin --sentinel-fallback same_qubits
+NOT REACHED python gpu/twin_check.py OUT/vt OUT/vt_answers_twin.json
+NOT REACHED python gpu/hub_check.py OUT/vt OUT/vt_answers.json --mps-steps 4
+SKIPPED     python -m psf_os submit --job OUT/vt/job ; python -m psf_os collect --job OUT/vt/job --wait-min 20   (reaches IBM: not run)
+SKIPPED     python gpu/verdict_night.py score OUT/vt OUT/vt_answers.json OUT/vt_answers_twin.json   (needs the device's counts: not run)
+procedure_dry: 14 lines, PASS 1, FAIL 1, SKIPPED 6, NOT REACHED 6

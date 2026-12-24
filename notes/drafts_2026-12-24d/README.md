@@ -20,3 +20,24 @@ K3. Rule 6 (`tools/procedure_dry.py`) on the draft with a recorded fetch_in that
 K4. The try-build on that kingston record: psf-os's build check passes, `twin_check` and `hub_check --mps-steps 4`
     ALL PASS; the readout job builds and its check passes; the seconds of both (formula and psf-os model) are written.
 K5. `git diff` from 0be14b6a shows no change under `results/` and none to any declared `prereg/*.md`.
+
+## Outcome (added after the runs)
+
+- K1 PASS: the draft holds the device (ibm_kingston only), the batch, A, both lines, answers at build and no early
+  stop as fez; the queue rule on kingston; its own N and words, never pooled with fez, kingston against fez beside
+  only; kingston-only nights (readout job beside, then the batch, the batch not depending on it); the seconds (one
+  night 24.6 s by the formula, 26.1 s by psf-os's model) against the free allowance; three [OWNER] points with
+  proposals, the SE at N = 15 (0.045 / 0.094 / 0.129 at all / about 90 % / half, against 0.023 / 0.058 / 0.091 at
+  N = 30) and the fourth-job way's effects.
+- K2 PASS: `same_as_fez.py`: the three sections and the batch paragraph ALL SAME (`same_as_fez.txt`).
+- **K3 FAIL as written:** rule 6 on the 2026-12-21 record (`results/echo-night-2026-12-21/fetch_in`) stopped at the
+  queue line: kingston had 10 pending jobs at that fetch, and the rule (at most 3) stops there, so nothing would have
+  been sent (PASS 1, FAIL 1, SKIPPED 6, NOT REACHED 6; `procedure_dry_1221.txt`). The rule worked as declared; the
+  condition "no line FAIL" did not foresee a record whose queue stops the night. Beside, not in place of K3: rule 6 on
+  the newest kingston record with 3 or fewer pending, `results/qubit-first-2026-12-20/fetch_in` (0 pending), chosen
+  after the first run for that reason: PASS 8, FAIL 0, SKIPPED 6 (fetches, sends and scores), NOT REACHED 0
+  (`procedure_dry_1220_beside.txt`).
+- K4 PASS: on the 12-21 kingston record outside rule 6 (`try_build_1221.txt`) and inside rule 6 on the 12-20 record:
+  psf-os's build check passes, `twin_check` and `hub_check --mps-steps 4` ALL PASS, the readout job's check ALL PASS;
+  readout job formula 4.8 s, model 5.2 s; batch formula 19.8 s, model 20.9 s; the answers' sha256 equal fez's.
+- K5 PASS: no change under `results/` and none to a declared `prereg/*.md` since 0be14b6a.

@@ -136,7 +136,14 @@ is not known at the workplace: [OWNER], before declaring.
    no free choice but N and the way of running; if those two are decided before any fez batch numbers are seen, a
    declaration after the demon night loses nothing, and its text says which fez numbers its author had seen.
 
-## Device procedure (rule 6 run on the 2026-12-21 kingston record, `notes/drafts_2026-12-24d/`)
+## Device procedure (rule 6, `notes/drafts_2026-12-24d/`)
+
+Rule 6 on the 2026-12-21 record (`results/echo-night-2026-12-21/fetch_in`): the queue line stopped the procedure, as
+it should: kingston had 10 pending jobs at that fetch, so nothing would have been sent (PASS 1, FAIL 1, SKIPPED 6, NOT
+REACHED 6). Beside, on the newest kingston record whose queue held 3 or fewer (`results/qubit-first-2026-12-20/
+fetch_in`, 0 pending): PASS 8, FAIL 0, SKIPPED 6, NOT REACHED 0; the readout job 2 circuits (model 5.2 s), the batch
+16 circuits (model 20.9 s), `twin_check` and `hub_check` ALL PASS, answers sha256 aba52adf... and twin answers
+027c6a99..., the same as fez's (the answers do not depend on the device).
 
 ```
 python gpu/daily_fetch.py OUT/fetch_in
