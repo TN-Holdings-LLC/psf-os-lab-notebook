@@ -1,0 +1,1 @@
+q90_rz ride: one job of 27 circuits (shots [4000]); formula 31.7 s, with the delays' term 31.7 s; psf-os model 33.1 s

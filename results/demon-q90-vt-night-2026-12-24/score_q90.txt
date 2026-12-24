@@ -1,0 +1,16 @@
+q90_rz unride: 8 rows written to /home/psf/nights/demon_q90_vt_night_2026-12-24/demon/job/raw_counts.json
+q90_rz unride: 19 rows written to /home/psf/nights/demon_q90_vt_night_2026-12-24/q90/job/raw_counts.json
+q90_rz score: D = P(all 0 | +eps) - P(all 0 | -eps) per place and |eps| (2 SE)
+  q89 |eps| 0.0625 pi: D -0.0272 (0.0107): - SIGN
+  q89 |eps| 0.2500 pi: D -0.0345 (0.0111): - SIGN
+  q89 |eps| 0.1250 pi: D -0.0265 (0.0108): - SIGN
+  q90 |eps| 0.0625 pi: D -0.0132 (0.0108): NO SIGN SEEN
+  q90 |eps| 0.2500 pi: D -0.0260 (0.0111): - SIGN
+  q90 |eps| 0.1250 pi: D +0.0055 (0.0109): NO SIGN SEEN
+  q91 |eps| 0.0625 pi: D -0.0150 (0.0107): NO SIGN SEEN
+  q91 |eps| 0.2500 pi: D -0.0190 (0.0108): NO SIGN SEEN
+  q91 |eps| 0.1250 pi: D +0.0030 (0.0108): NO SIGN SEEN
+  beside, no word: q89 mean D over the |eps| -0.0294 (0.0063)
+  beside, no word: q90 mean D over the |eps| -0.0112 (0.0063)
+  beside, no word: q91 mean D over the |eps| -0.0103 (0.0062)
+  beside, no word: P(all 0 | eps = 0) 0.6502 (0.0075)

@@ -1,0 +1,1 @@
+B, A, C = 2 3 4: SAME AS THE DECLARATION'S (2 3 4)

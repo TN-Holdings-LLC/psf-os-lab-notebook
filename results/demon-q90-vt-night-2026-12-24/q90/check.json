@@ -1,0 +1,176 @@
+{
+ "results": {
+  "q90_t1_rz_e0": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  },
+  "q90_t1_rz_q89_m1o16": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  },
+  "q90_t1_rz_q89_m1o4": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  },
+  "q90_t1_rz_q89_m1o8": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  },
+  "q90_t1_rz_q89_p1o16": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  },
+  "q90_t1_rz_q89_p1o4": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  },
+  "q90_t1_rz_q89_p1o8": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  },
+  "q90_t1_rz_q90_m1o16": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  },
+  "q90_t1_rz_q90_m1o4": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  },
+  "q90_t1_rz_q90_m1o8": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  },
+  "q90_t1_rz_q90_p1o16": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  },
+  "q90_t1_rz_q90_p1o4": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  },
+  "q90_t1_rz_q90_p1o8": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  },
+  "q90_t1_rz_q91_m1o16": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  },
+  "q90_t1_rz_q91_m1o4": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  },
+  "q90_t1_rz_q91_m1o8": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  },
+  "q90_t1_rz_q91_p1o16": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  },
+  "q90_t1_rz_q91_p1o4": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  },
+  "q90_t1_rz_q91_p1o8": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "as_answers": "PASS",
+   "ok": true
+  }
+ },
+ "exact_sign_difference_max": 6.661338147750939e-16
+}

@@ -1,0 +1,160 @@
+OpenBLAS kernel: Haswell (OPENBLAS_CORETYPE=Haswell)
+notebook at f3a82054 (declaration f3a82054); psf-os 0.4.1; qiskit 2.6.2; device ibm_fez
+qiskit_runtime_service.__init__:WARNING:2026-12-24 13:36:24,808: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:36:24,809: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:36:25,367: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-24 13:36:30,000: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:36:30,000: Using instance: open-instance, plan: open
+/home/psf/nights/demon_q90_vt_night_2026-12-24/fetch_in/ibm_fez/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:36:31,545: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:36:32,425: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-24 13:36:37,106: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:36:37,106: Using instance: open-instance, plan: open
+/home/psf/nights/demon_q90_vt_night_2026-12-24/fetch_in/ibm_kingston/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:36:38,885: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:36:40,598: Using instance: open-instance, plan: open
+queue {'ibm_fez': 2, 'ibm_kingston': 0} not visible ['ibm_marrakesh'] -> chosen ['ibm_fez', 'ibm_kingston']
+fetched: ibm_fez, ibm_kingston
+queue: ibm_fez 2 pending (read 2026-12-24T12:36:25.874806+00:00); at most 3: run
+readout_pre build: 154 working qubits of 156 (failed [72, 149]); 2 circuits x 4000 shots; formula 4.8 s, with the delays' term 4.8 s; psf-os model 5.2 s
+readout_pre check 2 of 2 PASS
+readout_pre check ALL PASS
+readout_pre check 2 of 2 PASS
+readout_pre check ALL PASS
+Read the readout job's build line above. Enter sends it; Ctrl-C stops: qiskit_runtime_service.__init__:WARNING:2026-12-24 13:36:49,817: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:36:49,818: Using instance: open-instance, plan: open
+submitted job dcmh3om3bgfs73dtetj0 (stay); results: psf-os collect --job /home/psf/nights/demon_q90_vt_night_2026-12-24/pre/job
+qiskit_runtime_service.__init__:WARNING:2026-12-24 13:36:55,774: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+status DONE; raw_counts.json written
+readout_pre score: 154 qubits; the smaller share P(0 | |0>), P(1 | |1>) per qubit: lowest 0.648, median 0.985, highest 0.997
+  below 0.9: [21, 41, 55, 77, 83, 89, 90, 102, 113, 148, 152]
+  qubit 21: P(0 | |0>) 0.648 (0.008), P(1 | |1>) 0.979 (0.002)
+  qubit 41: P(0 | |0>) 0.935 (0.004), P(1 | |1>) 0.898 (0.005)
+  qubit 55: P(0 | |0>) 0.880 (0.005), P(1 | |1>) 0.905 (0.005)
+  qubit 77: P(0 | |0>) 0.804 (0.006), P(1 | |1>) 0.831 (0.006)
+  qubit 83: P(0 | |0>) 0.908 (0.005), P(1 | |1>) 0.891 (0.005)
+  qubit 89: P(0 | |0>) 0.987 (0.002), P(1 | |1>) 0.897 (0.005)
+  qubit 90: P(0 | |0>) 0.837 (0.006), P(1 | |1>) 0.829 (0.006)
+  qubit 102: P(0 | |0>) 0.948 (0.004), P(1 | |1>) 0.878 (0.005)
+  qubit 113: P(0 | |0>) 0.840 (0.006), P(1 | |1>) 0.883 (0.005)
+  qubit 148: P(0 | |0>) 0.802 (0.006), P(1 | |1>) 0.699 (0.007)
+  qubit 152: P(0 | |0>) 0.985 (0.002), P(1 | |1>) 0.705 (0.007)
+qiskit_runtime_service.__init__:WARNING:2026-12-24 13:37:32,765: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:37:32,765: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:37:33,507: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-24 13:37:37,621: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:37:37,621: Using instance: open-instance, plan: open
+/home/psf/nights/demon_q90_vt_night_2026-12-24/fetch_in_main/ibm_fez/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:37:38,969: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:37:39,937: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-24 13:37:44,463: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:37:44,463: Using instance: open-instance, plan: open
+/home/psf/nights/demon_q90_vt_night_2026-12-24/fetch_in_main/ibm_kingston/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:37:45,883: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:37:46,792: Using instance: open-instance, plan: open
+queue {'ibm_fez': 2, 'ibm_kingston': 0} not visible ['ibm_marrakesh'] -> chosen ['ibm_fez', 'ibm_kingston']
+fetched: ibm_fez, ibm_kingston
+queue: ibm_fez 2 pending (read 2026-12-24T12:37:34.098409+00:00); at most 3: run
+q90_rz build: chain 84..95, places [89, 90, 91], |eps| [0.0625, 0.125, 0.25] pi both signs: 19 circuits x 4000 shots; formula 23.0 s, with the delays' term 23.0 s; psf-os model 24.2 s
+q90_rz check 19 of 19 PASS; exact P(+eps) - P(-eps) at most 6.7e-16
+q90_rz check ALL PASS
+q90_rz check 19 of 19 PASS; exact P(+eps) - P(-eps) at most 6.7e-16
+q90_rz check ALL PASS
+  placement rule, listed: 466
+  placement rule, readout: no qubit on the low list, every qubit measured: 412
+  placement rule, no edge on the avoid lists: 226
+  placement rule, no qubit of another build: 190
+demon_night build: B, A, C = [2, 3, 4]; thetas [0.25, 0.5, 0.75, 1.0] pi, phi 1.0 pi; 8 circuits x 4000 shots; formula 11.2 s, with the delays' term 11.2 s; psf-os model 11.9 s
+bit order, noise-free demon_th1o2_ff (aer): P(C=0) 1.000 (exact 1.000), P(B=1) 0.498 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_ff (join_data): P(C=0) 1.000 (exact 1.000), P(B=1) 0.498 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_ff (join_data read backwards, must not read as exact): P(C=0) 0.502, P(B=1) 0.000: PASS
+bit order, noise-free demon_th1o2_rec (aer): P(C=0) 0.494 (exact 0.500), P(B=1) 0.506 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_rec (join_data): P(C=0) 0.494 (exact 0.500), P(B=1) 0.506 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_rec (join_data read backwards, not decisive on this arm): P(C=0) 0.494, P(B=1) 0.506: PASS
+demon_night check 8 of 8 PASS
+demon_night check ALL PASS
+bit order, noise-free demon_th1o2_ff (aer): P(C=0) 1.000 (exact 1.000), P(B=1) 0.498 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_ff (join_data): P(C=0) 1.000 (exact 1.000), P(B=1) 0.498 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_ff (join_data read backwards, must not read as exact): P(C=0) 0.502, P(B=1) 0.000: PASS
+bit order, noise-free demon_th1o2_rec (aer): P(C=0) 0.494 (exact 0.500), P(B=1) 0.506 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_rec (join_data): P(C=0) 0.494 (exact 0.500), P(B=1) 0.506 (exact 0.500): PASS
+bit order, noise-free demon_th1o2_rec (join_data read backwards, not decisive on this arm): P(C=0) 0.494, P(B=1) 0.506: PASS
+demon_night check 8 of 8 PASS
+demon_night check ALL PASS
+B, A, C = 2 3 4: SAME AS THE DECLARATION'S (2 3 4)
+q90_rz ride: one job of 27 circuits (shots [4000]); formula 31.7 s, with the delays' term 31.7 s; psf-os model 33.1 s
+Read the build lines above (B, A, C and the joined job). Enter sends the main job; Ctrl-C stops: qiskit_runtime_service.__init__:WARNING:2026-12-24 13:38:09,095: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:38:09,103: Using instance: open-instance, plan: open
+submitted job dcmh4cpkg2os73epdi4g (stay); results: psf-os collect --job /home/psf/nights/demon_q90_vt_night_2026-12-24/ride/job
+qiskit_runtime_service.__init__:WARNING:2026-12-24 13:38:17,596: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+status DONE; raw_counts.json written
+q90_rz unride: 8 rows written to /home/psf/nights/demon_q90_vt_night_2026-12-24/demon/job/raw_counts.json
+q90_rz unride: 19 rows written to /home/psf/nights/demon_q90_vt_night_2026-12-24/q90/job/raw_counts.json
+q90_rz score: D = P(all 0 | +eps) - P(all 0 | -eps) per place and |eps| (2 SE)
+  q89 |eps| 0.0625 pi: D -0.0272 (0.0107): - SIGN
+  q89 |eps| 0.2500 pi: D -0.0345 (0.0111): - SIGN
+  q89 |eps| 0.1250 pi: D -0.0265 (0.0108): - SIGN
+  q90 |eps| 0.0625 pi: D -0.0132 (0.0108): NO SIGN SEEN
+  q90 |eps| 0.2500 pi: D -0.0260 (0.0111): - SIGN
+  q90 |eps| 0.1250 pi: D +0.0055 (0.0109): NO SIGN SEEN
+  q91 |eps| 0.0625 pi: D -0.0150 (0.0107): NO SIGN SEEN
+  q91 |eps| 0.2500 pi: D -0.0190 (0.0108): NO SIGN SEEN
+  q91 |eps| 0.1250 pi: D +0.0030 (0.0108): NO SIGN SEEN
+  beside, no word: q89 mean D over the |eps| -0.0294 (0.0063)
+  beside, no word: q90 mean D over the |eps| -0.0112 (0.0063)
+  beside, no word: q91 mean D over the |eps| -0.0103 (0.0062)
+  beside, no word: P(all 0 | eps = 0) 0.6502 (0.0075)
+demon_night score: DQ-1, P(C = 0) with feed-forward against the record-only ceiling
+  theta 1.000 pi: P(C=0) FF 0.9613 against ceiling 0.0185 (SE 0.0037): BEYOND THE CEILING; A order 0.000 -> 0.958, record 0.133 bit
+  theta 0.500 pi: P(C=0) FF 0.9655 against ceiling 0.5070 (SE 0.0084): BEYOND THE CEILING; A order 0.500 -> 0.967, record 1.000 bit
+  theta 0.250 pi: P(C=0) FF 0.9683 against ceiling 0.8353 (SE 0.0065): BEYOND THE CEILING; A order 0.854 -> 0.971, record 0.646 bit
+  theta 0.750 pi: P(C=0) FF 0.9583 against ceiling 0.1580 (SE 0.0066): BEYOND THE CEILING; A order 0.146 -> 0.961, record 0.630 bit
+beside, no word (the small readout job): demon qubits [P(0 | |0>)/P(1 | |1>)]: 2 0.999/0.994, 3 0.967/0.973, 4 0.999/0.993; below 0.9: none
+beside, no word (the small readout job): chain [P(0 | |0>)/P(1 | |1>)]: 84 0.997/0.989, 85 0.998/0.990, 86 0.997/0.994, 87 0.955/0.964, 88 0.999/0.989, 89 0.987/0.897, 90 0.837/0.829, 91 0.985/0.976, 92 0.989/0.986, 93 0.989/0.984, 94 0.997/0.990, 95 0.997/0.986; below 0.9: 89, 90
+qiskit_runtime_service.__init__:WARNING:2026-12-24 13:39:25,382: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:39:25,382: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:39:25,919: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-24 13:39:30,652: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:39:30,652: Using instance: open-instance, plan: open
+/home/psf/nights/demon_q90_vt_night_2026-12-24/fetch_in_vt/ibm_fez/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:39:32,031: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:39:32,968: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-24 13:39:36,958: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:39:36,958: Using instance: open-instance, plan: open
+/home/psf/nights/demon_q90_vt_night_2026-12-24/fetch_in_vt/ibm_kingston/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:39:38,333: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:39:39,217: Using instance: open-instance, plan: open
+queue {'ibm_fez': 2, 'ibm_kingston': 0} not visible ['ibm_marrakesh'] -> chosen ['ibm_fez', 'ibm_kingston']
+fetched: ibm_fez, ibm_kingston
+queue: ibm_fez 2 pending (read 2026-12-24T12:39:26.411307+00:00); at most 3: run
+U = 0 ruler against statevector, L 2-5, steps 1-4: worst 1.8e-15
+U = 4, L 3-5, steps 1/3/5: per-site charge check |Z_up + Z_dn| worst 3.3e-16
+L 20 (40 qubits): CZ / CZ layers per step U=0 (152, 10), U=4 (192, 12); ruler at 8 steps in 0.01 s
+L 30 (60 qubits): CZ / CZ layers per step U=0 (232, 10), U=4 (292, 12); ruler at 8 steps in 0.02 s
+L 45 (90 qubits): CZ / CZ layers per step U=0 (352, 10), U=4 (442, 12); ruler at 8 steps in 0.08 s
+N33_th0785_s04: CZ 256, copy {'drow': 4, 'dcol': 0}
+N33_th0785_s08: CZ 512, copy {'drow': 4, 'dcol': 0}
+N33_th0785_s12: CZ 768, copy {'drow': 4, 'dcol': 0}
+chain by rule shape; circuits 16  model 20.9 s
+answers sha256 aba52adfad4b59308134cda54d318dab61c8201c269ec99aa5838f9ef713c2ce
+twin answers sha256 027c6a99f018e32174e80bcc00aa88eceb2da03c8a87f63a50676fcca8fc41b6
+N33_th0785_s04_twin: CZ 256, same schedule True, RZ multiples of pi/2 True, Aer stabilizer against the answers worst 0.0e+00 PASS
+N33_th0785_s08_twin: CZ 512, same schedule True, RZ multiples of pi/2 True, Aer stabilizer against the answers worst 0.0e+00 PASS
+N33_th0785_s12_twin: CZ 768, same schedule True, RZ multiples of pi/2 True, Aer stabilizer against the answers worst 0.0e+00 PASS
+ALL PASS
+N33_th0785_s04: CZ 256 depth 16; matrix_product_state against the answers worst 3.8e-11, mirror 1.5e-14 PASS
+N33_th0785_s08: CZ 512 depth 32; not simulated (deeper than --mps-steps)
+N33_th0785_s12: CZ 768 depth 48; not simulated (deeper than --mps-steps)
+ALL PASS
+aba52adfad4b59308134cda54d318dab61c8201c269ec99aa5838f9ef713c2ce  vt_answers.json
+027c6a99f018e32174e80bcc00aa88eceb2da03c8a87f63a50676fcca8fc41b6  vt_answers_twin.json
+Read the third job's build line above. Enter sends it; Ctrl-C stops: qiskit_runtime_service.__init__:WARNING:2026-12-24 13:40:17,814: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-24 13:40:17,884: Using instance: open-instance, plan: open
+submitted job dcmh5d1kg2os73epdj5g (stay); results: psf-os collect --job /home/psf/nights/demon_q90_vt_night_2026-12-24/vt/job
+qiskit_runtime_service.__init__:WARNING:2026-12-24 13:40:26,297: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+status DONE; raw_counts.json written
+N33_th0785_s04: A READS | twin r 0.678 says READS | mirror 0.540 says READS | B close False
+N33_th0785_s08: A READS | twin r 0.485 says READS | mirror 0.348 says READS | B close False
+N33_th0785_s12: A DOES NOT READ | twin r 0.332 says READS | mirror 0.198 says DOES NOT READ | B close False
+DONE: /home/psf/nights/demon_q90_vt_night_2026-12-24
+notebook back at main

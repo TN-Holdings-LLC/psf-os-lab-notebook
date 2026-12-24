@@ -386,6 +386,20 @@ RESULTS = {
     "detect-night-2026-12-22-armP-readout": ("results/detect-night-2026-12-22", ["detect"],
                                              ["gpu/readout_pre.py", "score", "{T}/detect/arm_P/readout"],
                                              "detect/arm_P/readout/readout.json"),
+    # added 2026-12-24 at home: the demon night with the qubit-90 part and the verdict batch (declared in f3a82054), by the
+    # declarations' score lines. Each step that writes a score file gets one entry. The demon part's raw counts are
+    # written back from the joined job by `q90_rz.py score --unride`; the qubit-90 entry repeats that chain from
+    # ride/, the demon entry rescores demon/ from its committed counts.
+    "demon-q90-vt-night-2026-12-24-pre": ("results/demon-q90-vt-night-2026-12-24", ["pre"], ["gpu/readout_pre.py", "score", "{T}/pre"],
+                                    "pre/readout.json"),
+    "demon-q90-vt-night-2026-12-24-demon": ("results/demon-q90-vt-night-2026-12-24", ["demon"], ["gpu/demon_night.py", "score", "{T}/demon"],
+                                      "demon/score.json"),
+    "demon-q90-vt-night-2026-12-24-q90": ("results/demon-q90-vt-night-2026-12-24", ["q90", "ride", "demon"],
+                                    ["gpu/q90_rz.py", "score", "{T}/q90", "--unride", "{T}/ride", "{T}/demon"],
+                                    "q90/score.json"),
+    "demon-q90-vt-night-2026-12-24-vt": ("results/demon-q90-vt-night-2026-12-24", ["vt", "vt_answers.json", "vt_answers_twin.json"],
+                                   ["gpu/verdict_night.py", "score", "{T}/vt", "{T}/vt_answers.json", "{T}/vt_answers_twin.json"],
+                                   "vt/verdict_scores.json"),
 }
 
 

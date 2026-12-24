@@ -1,0 +1,2 @@
+q90_rz check 19 of 19 PASS; exact P(+eps) - P(-eps) at most 6.7e-16
+q90_rz check ALL PASS

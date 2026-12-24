@@ -1,0 +1,348 @@
+{
+ "kind": "demon_night",
+ "draft": "prereg/drafts-2026-12-07/demon_night.md",
+ "psfos_role": "user",
+ "device": "ibm_fez",
+ "valid": true,
+ "shots": 4000,
+ "export": {
+  "qpy": "demon_th3o4_ff.qpy",
+  "circuits": 1,
+  "sha256": "f3dafe029e30b4b1fa5b054e6e70ee1e36d739074ff41b20d5e45cc471adbfae"
+ },
+ "theta_over_pi": 0.75,
+ "phi_over_pi": 1.0,
+ "ff": true,
+ "chain": [
+  2,
+  3,
+  4
+ ],
+ "roles": {
+  "A": 3,
+  "B": 2,
+  "C": 4
+ },
+ "cz_planned": 3,
+ "clbits": "one register c: c[0] = B mid-circuit, c[1] = A, c[2] = C",
+ "avoided_edges": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   11,
+   12
+  ],
+  [
+   11,
+   18
+  ],
+  [
+   12,
+   13
+  ],
+  [
+   13,
+   14
+  ],
+  [
+   17,
+   27
+  ],
+  [
+   18,
+   31
+  ],
+  [
+   21,
+   36
+  ],
+  [
+   23,
+   24
+  ],
+  [
+   26,
+   27
+  ],
+  [
+   27,
+   28
+  ],
+  [
+   31,
+   32
+  ],
+  [
+   33,
+   39
+  ],
+  [
+   34,
+   35
+  ],
+  [
+   36,
+   41
+  ],
+  [
+   38,
+   49
+  ],
+  [
+   39,
+   53
+  ],
+  [
+   40,
+   41
+  ],
+  [
+   41,
+   42
+  ],
+  [
+   42,
+   43
+  ],
+  [
+   43,
+   44
+  ],
+  [
+   43,
+   56
+  ],
+  [
+   44,
+   45
+  ],
+  [
+   48,
+   49
+  ],
+  [
+   49,
+   50
+  ],
+  [
+   56,
+   63
+  ],
+  [
+   63,
+   64
+  ],
+  [
+   66,
+   67
+  ],
+  [
+   67,
+   68
+  ],
+  [
+   68,
+   69
+  ],
+  [
+   69,
+   70
+  ],
+  [
+   81,
+   82
+  ],
+  [
+   82,
+   83
+  ],
+  [
+   83,
+   84
+  ],
+  [
+   83,
+   96
+  ],
+  [
+   87,
+   97
+  ],
+  [
+   89,
+   90
+  ],
+  [
+   90,
+   91
+  ],
+  [
+   96,
+   103
+  ],
+  [
+   101,
+   102
+  ],
+  [
+   102,
+   103
+  ],
+  [
+   104,
+   105
+  ],
+  [
+   112,
+   113
+  ],
+  [
+   113,
+   114
+  ],
+  [
+   113,
+   119
+  ],
+  [
+   116,
+   121
+  ],
+  [
+   123,
+   124
+  ],
+  [
+   126,
+   127
+  ],
+  [
+   127,
+   128
+  ],
+  [
+   136,
+   143
+  ],
+  [
+   145,
+   146
+  ],
+  [
+   147,
+   148
+  ],
+  [
+   148,
+   149
+  ],
+  [
+   149,
+   150
+  ],
+  [
+   153,
+   154
+  ],
+  [
+   154,
+   155
+  ]
+ ],
+ "avoid_source": [
+  "results/edge-repeat-F-2026-12-12/edges/avoid_edges.json",
+  "results/avoid-pays-2026-12-18/avoid_edges_e.json"
+ ],
+ "placement": {
+  "rule": "notes/drafts_2026-12-22g/README.md",
+  "chain": [
+   2,
+   3,
+   4
+  ],
+  "roles": {
+   "B": 2,
+   "A": 3,
+   "C": 4
+  },
+  "steps": [
+   {
+    "step": "listed",
+    "triples": 466
+   },
+   {
+    "step": "readout: no qubit on the low list, every qubit measured",
+    "triples": 412
+   },
+   {
+    "step": "no edge on the avoid lists",
+    "triples": 226
+   },
+   {
+    "step": "no qubit of another build",
+    "triples": 190
+   }
+  ],
+  "next_left": [
+   [
+    2,
+    3,
+    16
+   ],
+   [
+    3,
+    4,
+    5
+   ],
+   [
+    3,
+    16,
+    23
+   ]
+  ],
+  "readout": "results/echo-night-2026-12-21/pre/readout.json",
+  "low_qubits": [
+   1,
+   65,
+   83,
+   102,
+   113,
+   148
+  ],
+  "avoid_lists": [
+   "results/edge-repeat-F-2026-12-12/edges/avoid_edges.json",
+   "results/avoid-pays-2026-12-18/avoid_edges_e.json"
+  ],
+  "not_on": [
+   "../q90"
+  ],
+  "not_on_qubits": [
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95
+  ]
+ }
+}

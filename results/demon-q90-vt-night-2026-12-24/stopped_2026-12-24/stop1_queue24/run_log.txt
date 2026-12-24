@@ -1,0 +1,15 @@
+OpenBLAS kernel: Haswell (OPENBLAS_CORETYPE=Haswell)
+notebook at f3a82054 (declaration f3a82054); psf-os 0.4.1; qiskit 2.6.2; device ibm_fez
+qiskit_runtime_service.__init__:WARNING:2026-12-24 11:35:25,892: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-24 11:35:25,892: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-24 11:35:26,348: Using instance: open-instance, plan: open
+qiskit_runtime_service.__init__:WARNING:2026-12-24 11:35:32,351: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-24 11:35:32,351: Using instance: open-instance, plan: open
+/home/psf/nights/demon_q90_vt_night_2026-12-24/fetch_in/ibm_kingston/dev/device.json
+qiskit_runtime_service.backends:WARNING:2026-12-24 11:35:34,069: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-24 11:35:34,972: Using instance: open-instance, plan: open
+queue {'ibm_fez': 24, 'ibm_kingston': 3} not visible ['ibm_marrakesh'] -> chosen ['ibm_kingston']
+fetched: ibm_kingston
+queue: ibm_fez 24 pending (read 2026-12-24T10:35:26.940545+00:00); at most 3: no run
+STOP: 4 or more pending jobs on ibm_fez: neither job sent (as declared)
+notebook back at main

@@ -1,0 +1,142 @@
+{
+ "results": {
+  "demon_th1o1_ff": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "feed_forward": "PASS",
+   "cz_is_three": "PASS",
+   "ok": true
+  },
+  "demon_th1o1_rec": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "feed_forward": "PASS",
+   "cz_is_three": "PASS",
+   "ok": true
+  },
+  "demon_th1o2_ff": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "feed_forward": "PASS",
+   "cz_is_three": "PASS",
+   "ok": true,
+   "bit_order": "PASS"
+  },
+  "demon_th1o2_rec": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "feed_forward": "PASS",
+   "cz_is_three": "PASS",
+   "ok": true,
+   "bit_order": "PASS"
+  },
+  "demon_th1o4_ff": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "feed_forward": "PASS",
+   "cz_is_three": "PASS",
+   "ok": true
+  },
+  "demon_th1o4_rec": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "feed_forward": "PASS",
+   "cz_is_three": "PASS",
+   "ok": true
+  },
+  "demon_th3o4_ff": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "feed_forward": "PASS",
+   "cz_is_three": "PASS",
+   "ok": true
+  },
+  "demon_th3o4_rec": {
+   "gates": "PASS",
+   "cz_count": "PASS",
+   "grid": "PASS",
+   "qubits": "PASS",
+   "avoided": "PASS",
+   "feed_forward": "PASS",
+   "cz_is_three": "PASS",
+   "ok": true
+  }
+ },
+ "bit_order": {
+  "demon_th1o2_ff": {
+   "exact_p_c0": 1.0,
+   "exact_p_b1": 0.4999999999999999,
+   "ff": true,
+   "aer": {
+    "p_c0": 1.0,
+    "p_b1": 0.498,
+    "ok": true
+   },
+   "join_data": {
+    "p_c0": 1.0,
+    "p_b1": 0.498,
+    "ok": true
+   },
+   "join_data_keys": {
+    "000": 2008,
+    "001": 1992
+   },
+   "backwards": {
+    "p_c0": 0.502,
+    "p_b1": 0.0,
+    "reads_as_exact": false,
+    "required_to_fail": true,
+    "ok": true
+   },
+   "ok": true
+  },
+  "demon_th1o2_rec": {
+   "exact_p_c0": 0.5000000000000001,
+   "exact_p_b1": 0.4999999999999999,
+   "ff": false,
+   "aer": {
+    "p_c0": 0.494,
+    "p_b1": 0.506,
+    "ok": true
+   },
+   "join_data": {
+    "p_c0": 0.494,
+    "p_b1": 0.506,
+    "ok": true
+   },
+   "join_data_keys": {
+    "111": 2024,
+    "000": 1976
+   },
+   "backwards": {
+    "p_c0": 0.494,
+    "p_b1": 0.506,
+    "reads_as_exact": true,
+    "required_to_fail": false,
+    "ok": true
+   },
+   "ok": true
+  }
+ }
+}

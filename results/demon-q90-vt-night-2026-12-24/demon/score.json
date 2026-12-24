@@ -1,0 +1,106 @@
+[
+ {
+  "theta_over_pi": 1.0,
+  "p_c0_ff": 0.96125,
+  "ceiling": 0.01849999999999996,
+  "se": 0.003721766633602916,
+  "word": "BEYOND THE CEILING",
+  "p_a0_after_ff": 0.95825,
+  "p_a0_before_exact": 0.0,
+  "record_entropy_bits": 0.13293356239490434,
+  "exact": {
+   "ff": {
+    "p_b1": 1.0,
+    "p_a0_before": 0.0,
+    "p_a0_after": 1.0,
+    "p_c0": 1.0,
+    "ceiling_without_dropping": 0.0
+   },
+   "rec": {
+    "p_b1": 1.0,
+    "p_a0_before": 0.0,
+    "p_a0_after": 0.0,
+    "p_c0": 0.0,
+    "ceiling_without_dropping": 0.0
+   }
+  }
+ },
+ {
+  "theta_over_pi": 0.5,
+  "p_c0_ff": 0.9655,
+  "ceiling": 0.507,
+  "se": 0.00841517602311443,
+  "word": "BEYOND THE CEILING",
+  "p_a0_after_ff": 0.96675,
+  "p_a0_before_exact": 0.5000000000000001,
+  "record_entropy_bits": 0.9998586112670831,
+  "exact": {
+   "ff": {
+    "p_b1": 0.4999999999999999,
+    "p_a0_before": 0.5000000000000001,
+    "p_a0_after": 1.0,
+    "p_c0": 1.0,
+    "ceiling_without_dropping": 0.5000000000000001
+   },
+   "rec": {
+    "p_b1": 0.4999999999999999,
+    "p_a0_before": 0.5000000000000001,
+    "p_a0_after": 0.5000000000000001,
+    "p_c0": 0.5000000000000001,
+    "ceiling_without_dropping": 0.5000000000000001
+   }
+  }
+ },
+ {
+  "theta_over_pi": 0.25,
+  "p_c0_ff": 0.96825,
+  "ceiling": 0.83525,
+  "se": 0.006487475915176872,
+  "word": "BEYOND THE CEILING",
+  "p_a0_after_ff": 0.97125,
+  "p_a0_before_exact": 0.8535533905932737,
+  "record_entropy_bits": 0.6455529209579766,
+  "exact": {
+   "ff": {
+    "p_b1": 0.14644660940672624,
+    "p_a0_before": 0.8535533905932737,
+    "p_a0_after": 1.0,
+    "p_c0": 1.0,
+    "ceiling_without_dropping": 0.8535533905932737
+   },
+   "rec": {
+    "p_b1": 0.14644660940672624,
+    "p_a0_before": 0.8535533905932737,
+    "p_a0_after": 0.8535533905932737,
+    "p_c0": 0.8535533905932737,
+    "ceiling_without_dropping": 0.8535533905932737
+   }
+  }
+ },
+ {
+  "theta_over_pi": 0.75,
+  "p_c0_ff": 0.95825,
+  "ceiling": 0.15800000000000003,
+  "se": 0.0065772892877689355,
+  "word": "BEYOND THE CEILING",
+  "p_a0_after_ff": 0.9605,
+  "p_a0_before_exact": 0.14644660940672627,
+  "record_entropy_bits": 0.6295033782281994,
+  "exact": {
+   "ff": {
+    "p_b1": 0.8535533905932737,
+    "p_a0_before": 0.14644660940672627,
+    "p_a0_after": 1.0,
+    "p_c0": 1.0,
+    "ceiling_without_dropping": 0.14644660940672627
+   },
+   "rec": {
+    "p_b1": 0.8535533905932737,
+    "p_a0_before": 0.14644660940672627,
+    "p_a0_after": 0.14644660940672627,
+    "p_c0": 0.14644660940672627,
+    "ceiling_without_dropping": 0.14644660940672627
+   }
+  }
+ }
+]

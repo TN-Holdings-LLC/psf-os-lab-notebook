@@ -1,0 +1,3 @@
+q90_rz build: chain 84..95, places [89, 90, 91], |eps| [0.0625, 0.125, 0.25] pi both signs: 19 circuits x 4000 shots; formula 23.0 s, with the delays' term 23.0 s; psf-os model 24.2 s
+q90_rz check 19 of 19 PASS; exact P(+eps) - P(-eps) at most 6.7e-16
+q90_rz check ALL PASS
