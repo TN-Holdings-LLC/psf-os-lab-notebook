@@ -1,0 +1,6 @@
+SAME  results/detect-night-2026-12-22/detect/arm_C/scan  (raw 173 edges)
+SAME  results/detect-night-2026-12-22/detect/arm_P/scan  (raw 173 edges)
+SAME  results/edge-repeat-F-2026-12-12/edges  (raw 173 edges)
+SAME  results/edge-repeat-K-2026-12-09/edges_kingston  (raw 167 edges)
+SAME  results/edge-scan-2026-12-07/edges  (raw 173 edges)
+f2: 5 scans rescored, 0 problems

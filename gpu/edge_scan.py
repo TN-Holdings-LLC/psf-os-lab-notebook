@@ -255,6 +255,7 @@ def cmd_score(a):
         for e in r["edges"]:
             by_edge.setdefault(tuple(e), {})[r["k"]] = nm
     rows = []
+    raw = []      # 2026-12-25 (the owner's decision (a) of 2026-12-24): the same numbers unrounded, in score_raw.json
     for e in sorted(by_edge):
         n0, nK = by_edge[e][0], by_edge[e][kmax]
         ds, es, zK, sK = [], [], [], []
@@ -270,6 +271,8 @@ def cmd_score(a):
         rows.append(dict(edge=f"{e[0]}-{e[1]}", d=round(d, 4), se=round(se, 4),
                          word="FALLS WITH CZ" if d > 2 * se else "NO FALL SEEN",
                          mean_z_at_kmax=round(mK, 4), negative_at_kmax=bool(mK < -2 * seK)))
+        raw.append(dict(edge=f"{e[0]}-{e[1]}", a=int(e[0]), b=int(e[1]), d_raw=d, se_raw=se,
+                        mean_z_at_kmax_raw=mK, se_mean_z_at_kmax_raw=seK))
     rows.sort(key=lambda r: -r["d"])
     out = dict(k=ks, edges=len(rows), falls=sum(r["word"] == "FALLS WITH CZ" for r in rows),
                negative_at_kmax=[r["edge"] for r in rows if r["negative_at_kmax"]], rows=rows)
@@ -280,6 +283,10 @@ def cmd_score(a):
     lines += [f"  {r['edge']}: {r['d']:+.4f} ({r['se']:.4f}) {r['word']}, {r['mean_z_at_kmax']:+.4f}"
               + (" NEGATIVE AT K" if r["negative_at_kmax"] else "") for r in rows]
     open(os.path.join(a.out, "score.txt"), "w").write("\n".join(lines) + "\n")
+    raw.sort(key=lambda r: (-r["d_raw"], r["a"], r["b"]))
+    json.dump(dict(k=ks, kmax=kmax, edges=len(raw),
+                   note="score.json's d, se and mean <Z> at K before rounding; rows by d_raw descending, ties by (a, b)",
+                   rows=raw), open(os.path.join(a.out, "score_raw.json"), "w"), indent=1)
     print("\n".join(lines[:12]))
     return 0
 
