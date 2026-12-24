@@ -1,8 +1,9 @@
 # DRAFT (not declared): do the checks' verdicts come true on a second device (ibm_kingston)?
 
-Workplace Claude, 2026-12-24; author The Architect. Home's instruction of 2026-12-24d (the owner's decision of the
-afternoon). **Not declared.** [OWNER] marks the three open choices. No raw counts or scores of any record were opened
-for this draft.
+Workplace Claude, 2026-12-24, finished 2026-12-25; author The Architect. Home's instruction of 2026-12-24d (the
+owner's decision of the afternoon) and home's handover of 2026-12-25, task 4. **Not declared.** [OWNER] marks the three
+open choices; home's recommendation (N = 30, kingston-only nights, declared now that the demon night's words are out)
+is written beside each, not yet decided. No raw counts or scores of any record were opened for this draft.
 
 This draft is `prereg/verdict_accuracy_2026-12-24.md` (fez) with **the device changed and nothing else**: the same
 batch, the same measure A, the same two verdict lines, answers written at build, no early stop on the data. The
@@ -60,12 +61,16 @@ user circuits on past nights; this draft did not consult their numbers to choose
 on 2026-12-22 (decision 1 of 22n): the rule stands, with the line above on what its author knew.
 
 The three sections above are as fez. The author of this draft knew, as for fez, that papers 9 and 12 had read mirrors
-beside user circuits; and knew that the 2026-12-24 demon night (fez) carries the first fez batch. If this draft is
-declared after that night, the declaration will say which fez numbers its author had seen (see [OWNER] 3).
+beside user circuits. **Before finishing this draft (2026-12-25) its author read the summary of fez's batch 1 of 10**
+(home's handover of 2026-12-25; the scores themselves were not opened): A READS at 4 and 8 steps and DOES NOT READ at
+12 steps (by 0.0014); the twin line SAYS READS for all three; the mirror line agrees with A for all three. Nothing in
+this draft was chosen after that: the design is fez's, and N and the way of running are left to the owner (below).
 
 ## Which nights
 
 **Kingston-only nights:** a night that runs, on ibm_kingston, the small readout job and then the batch, nothing else.
+This draft defines its own nights, so the batch here is the night's second job; fez's words "a third job of the night"
+do not bind it (`notes/drafts_2026-12-25/verdict_nights/README.md`).
 The readout job is read **beside only** (no word, no placement; the readout shares of the batch's qubits written next
 to the verdicts); the batch does not depend on it: a readout job that is not sent or not collected does not stop the
 batch. Every user circuit of those batches is counted, from the first kingston-only night after this draft is
@@ -132,11 +137,16 @@ is not known at the workplace: [OWNER], before declaring.
    kingston stop leaves fez's three jobs as they are (and a fez stop before the third job does not send kingston's);
    the night takes up to two more 20-minute collects; the declared demon-night script is not changed, so this would
    start on a later fez night's script.
-3. **When to declare: after the demon night's words (proposed), with N and the way fixed before.** The design leaves
-   no free choice but N and the way of running; if those two are decided before any fez batch numbers are seen, a
-   declaration after the demon night loses nothing, and its text says which fez numbers its author had seen.
+3. **When to declare: now (home's recommendation, 2026-12-25), the demon night's words being out.** The design leaves
+   no free choice but N and the way of running. Fez's batch 1 numbers are now known (above, "what its author knew"):
+   one circuit of three DOES NOT READ, and the twin line said READS for it. If N and the way are chosen after this, the
+   declaration says so in the same place; the workplace sees no way those numbers favour one N or one way, but writes
+   that this is its own judgement.
 
-## Device procedure (rule 6, `notes/drafts_2026-12-24d/`)
+## Device procedure (rule 6, `notes/drafts_2026-12-24d/`, and on the newest record `notes/drafts_2026-12-25/`)
+
+On the newest kingston record (the 2026-12-24 demon night's `fetch_in`, kingston 0 pending): PASS 8, FAIL 0, SKIPPED 6
+(fetches, sends and scores), NOT REACHED 0 (`notes/drafts_2026-12-25/kingston_procedure_dry_1224.txt`).
 
 Rule 6 on the 2026-12-21 record (`results/echo-night-2026-12-21/fetch_in`): the queue line stopped the procedure, as
 it should: kingston had 10 pending jobs at that fetch, so nothing would have been sent (PASS 1, FAIL 1, SKIPPED 6, NOT
