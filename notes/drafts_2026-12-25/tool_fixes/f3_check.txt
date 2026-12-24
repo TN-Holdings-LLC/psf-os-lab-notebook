@@ -1,0 +1,6 @@
+(a) SAME results/edge-scan-2026-12-07/avoid_edges.json
+(b) beside: reason b by d_raw against by rounded d: out [] in [] results/edge-scan-2026-12-07/edges
+(a) SAME results/edge-repeat-K-2026-12-09/edges_kingston/avoid_edges.json
+(b) beside: reason b by d_raw against by rounded d: out [] in [] results/edge-repeat-K-2026-12-09/edges_kingston
+(a) SAME results/edge-repeat-F-2026-12-12/edges/avoid_edges.json
+(b) beside: reason b by d_raw against by rounded d: out [] in [] results/edge-repeat-F-2026-12-12/edges

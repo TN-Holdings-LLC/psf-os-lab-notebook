@@ -9,7 +9,9 @@ An edge is avoided for one or more reasons:
   (a) NEGATIVE AT K in the scan's score.json;
   (b) among the top share --drop-top of the scored edges by d (the scan's d as score.json writes it, 4 decimals,
       sorted from the largest, ties broken by the edge's qubit numbers; the number taken is round(share x edges), the
-      rule of gpu/newq_common.bad_edges_from);
+      rule of gpu/newq_common.bad_edges_from); since 2026-12-25 (the owner's decision (a) of 2026-12-24), when the scan
+      folder holds score_raw.json (written by gpu/edge_scan.py score from that day on), by its unrounded d_raw
+      instead, ties again by the qubit numbers; a folder without it ranks as before;
   (c) it touches a qubit whose own <Z> in the k = 0 circuits (sx, the wait, sx-dagger; ideal +1) is below
       --z0-below, as the mean over that qubit's k = 0 readings (one per scanned edge it is on; read here from runs/
       and job/raw_counts.json with split1014's reader). Every scanned edge touching such a qubit is avoided, whatever
@@ -37,6 +39,12 @@ def main(edges_dir, out, drop_top, z0_below):
     sc = json.load(open(os.path.join(edges_dir, "score.json")))
     # ranked by score.json's d as written (4 decimals), ties broken by the edge's qubit numbers (workplace VS, return 32)
     rows = sorted(sc["rows"], key=lambda r: (-r["d"], edge_key(r["edge"])))
+    raw_path = os.path.join(edges_dir, "score_raw.json")
+    by = "d"
+    if os.path.exists(raw_path):     # 2026-12-25: rank reason b by the unrounded d where the scan wrote it
+        d_raw = {edge_key(r["edge"]): r["d_raw"] for r in json.load(open(raw_path))["rows"]}
+        rows = sorted(sc["rows"], key=lambda r: (-d_raw[edge_key(r["edge"])], edge_key(r["edge"])))
+        by = "d unrounded (score_raw.json)"
     scored = {edge_key(r["edge"]) for r in rows}
     reasons = {}
     for e in sc.get("negative_at_kmax", []):
@@ -65,7 +73,7 @@ def main(edges_dir, out, drop_top, z0_below):
     doc = dict(
         source=os.path.relpath(os.path.abspath(edges_dir), ROOT),
         rule=dict(a="NEGATIVE AT K in score.json",
-                  b=f"the top {drop_top} of the {len(rows)} scored edges by d ({k} edges)",
+                  b=f"the top {drop_top} of the {len(rows)} scored edges by {by} ({k} edges)",
                   c=f"touches a qubit whose mean <Z> over its k = 0 readings is below {z0_below}"),
         note_c="(c) is a rule added after the data were seen: for placing circuits only, never a word of a declaration",
         low_qubits=low,
