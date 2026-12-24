@@ -1,0 +1,265 @@
+{
+ "diff": {
+  "DQ-1 P(C=0) FF": 1.1102230246251565e-16,
+  "DQ-1 ceiling": 1.1102230246251565e-16,
+  "DQ-1 SE": 1.734723475976807e-18,
+  "beside: A order after (FF)": 1.1102230246251565e-16,
+  "beside: A order before (exact)": 2.7755575615628914e-17,
+  "beside: record entropy (record-only arm)": 0.0,
+  "exact demon values": 6.661338147750939e-16,
+  "QR-1 p_plus": 0.0,
+  "QR-1 p_minus": 0.0,
+  "QR-1 D": 0.0,
+  "QR-1 se": 1.734723475976807e-18,
+  "beside: R": 0.0,
+  "beside: mean D": 0.0,
+  "beside: mean D SE": 0.0,
+  "beside: P(all 0 | eps = 0)": 0.0,
+  "beside: SE of P(all 0 | eps = 0)": 0.0,
+  "small readout job shares": 0.0,
+  "beside.txt / beside_q90.txt (3 places)": 0.0
+ },
+ "count": {
+  "DQ-1 P(C=0) FF": 4,
+  "DQ-1 ceiling": 4,
+  "DQ-1 SE": 4,
+  "beside: A order after (FF)": 4,
+  "beside: A order before (exact)": 4,
+  "beside: record entropy (record-only arm)": 4,
+  "exact demon values": 40,
+  "QR-1 p_plus": 9,
+  "QR-1 p_minus": 9,
+  "QR-1 D": 9,
+  "QR-1 se": 9,
+  "beside: R": 18,
+  "beside: mean D": 3,
+  "beside: mean D SE": 3,
+  "beside: P(all 0 | eps = 0)": 1,
+  "beside: SE of P(all 0 | eps = 0)": 1,
+  "small readout job shares": 308,
+  "beside.txt / beside_q90.txt (3 places)": 30
+ },
+ "words": [
+  [
+   "DQ-1",
+   "th1o4",
+   "BEYOND THE CEILING",
+   "BEYOND THE CEILING",
+   true
+  ],
+  [
+   "DQ-1",
+   "th1o2",
+   "BEYOND THE CEILING",
+   "BEYOND THE CEILING",
+   true
+  ],
+  [
+   "DQ-1",
+   "th3o4",
+   "BEYOND THE CEILING",
+   "BEYOND THE CEILING",
+   true
+  ],
+  [
+   "DQ-1",
+   "th1o1",
+   "BEYOND THE CEILING",
+   "BEYOND THE CEILING",
+   true
+  ],
+  [
+   "QR-1",
+   "q89 |eps| 0.0625 pi",
+   "- SIGN",
+   "- SIGN",
+   true
+  ],
+  [
+   "QR-1",
+   "q89 |eps| 0.25 pi",
+   "- SIGN",
+   "- SIGN",
+   true
+  ],
+  [
+   "QR-1",
+   "q89 |eps| 0.125 pi",
+   "- SIGN",
+   "- SIGN",
+   true
+  ],
+  [
+   "QR-1",
+   "q90 |eps| 0.0625 pi",
+   "NO SIGN SEEN",
+   "NO SIGN SEEN",
+   true
+  ],
+  [
+   "QR-1",
+   "q90 |eps| 0.25 pi",
+   "- SIGN",
+   "- SIGN",
+   true
+  ],
+  [
+   "QR-1",
+   "q90 |eps| 0.125 pi",
+   "NO SIGN SEEN",
+   "NO SIGN SEEN",
+   true
+  ],
+  [
+   "QR-1",
+   "q91 |eps| 0.0625 pi",
+   "NO SIGN SEEN",
+   "NO SIGN SEEN",
+   true
+  ],
+  [
+   "QR-1",
+   "q91 |eps| 0.25 pi",
+   "NO SIGN SEEN",
+   "NO SIGN SEEN",
+   true
+  ],
+  [
+   "QR-1",
+   "q91 |eps| 0.125 pi",
+   "NO SIGN SEEN",
+   "NO SIGN SEEN",
+   true
+  ]
+ ],
+ "lists": [
+  [
+   "placement (B, A, C)",
+   [
+    2,
+    3,
+    4
+   ],
+   [
+    2,
+    3,
+    4
+   ],
+   true
+  ],
+  [
+   "placement counts after each step",
+   [
+    466,
+    412,
+    226,
+    190
+   ],
+   [
+    466,
+    412,
+    226,
+    190
+   ],
+   true
+  ],
+  [
+   "placement next three",
+   [
+    [
+     2,
+     3,
+     16
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     16,
+     23
+    ]
+   ],
+   [
+    [
+     2,
+     3,
+     16
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     16,
+     23
+    ]
+   ],
+   true
+  ],
+  [
+   "avoided edges (count)",
+   59,
+   59,
+   true
+  ],
+  [
+   "unride demon/job/raw_counts.json vs own split",
+   8,
+   8,
+   true
+  ],
+  [
+   "  same keys as written (no spaces to strip)",
+   true,
+   true,
+   true
+  ],
+  [
+   "unride q90/job/raw_counts.json vs own split",
+   19,
+   19,
+   true
+  ],
+  [
+   "  same keys as written (no spaces to strip)",
+   true,
+   true,
+   true
+  ],
+  [
+   "small job below 0.9",
+   [
+    21,
+    41,
+    55,
+    77,
+    83,
+    89,
+    90,
+    102,
+    113,
+    148,
+    152
+   ],
+   [
+    21,
+    41,
+    55,
+    77,
+    83,
+    89,
+    90,
+    102,
+    113,
+    148,
+    152
+   ],
+   true
+  ]
+ ]
+}

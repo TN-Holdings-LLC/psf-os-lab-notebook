@@ -74,9 +74,23 @@ read.
   chain 84..95 all at or above 0.90 except **89 (0.987/0.897) and 90 (0.837/0.829)** (`beside.txt`, `beside_q90.txt`).
 - The check cost is not counted here; `prereg/check_cost_2026-12-24.md` counts it later from the records.
 
-## Second hand (home VS, ___)
+## Second hand (home VS, 2026-12-24)
 
-___
+`second_hand/` (its own code, outputs, `SHA256SUMS`, `report_ja.md`; the batch's part in `second_hand/vt/`). Computed
+with its own code, without the notebook's tools or psf-verify; the record's scores and `demon/placement.json` opened
+only after (the run logs and this README not opened). Before placing, it saw the `chain` field (2, 3, 4) in the open
+side's run records, and says so in its report. **All agree; the largest difference in any number is 6.7e-16:** the 235
+files of this record the same as the PC folders; the placement rule, implemented on its own, gives (2, 3, 4) with the
+night's counts 466, 412, 226, 190 (the night's record adds failed qubit 149; on the 2026-12-21 record the same code
+gives the declaration's 472, 414, 226, 190); the circuits; the 13 words (DQ-1 4, QR-1 9) and the beside numbers; the
+joined job split on its own the same as the tool's write-back (8 and 19 rows); the batch's circuits and answers the
+same bytes as its free-fermion check of 2026-12-22, the twin answers 0 from its own stabilizer run, and the three
+circuits' A, twin and mirror verdicts the same (A at 12 steps misses the line by 0.0014).
+
+Its notes (beside, not declared): the record's `score_q90.txt` and `vt/report.json` hold the night's local path, as
+32 earlier records' logs do; kept as run. The chain's readout was low this night (qubit 90 about 0.84 on both shares,
+89's P(1 | |1>) 0.897); a guess, not measured: the - SIGN words gathering on 89 may relate to it, which this test
+cannot separate.
 
 ## Limits
 

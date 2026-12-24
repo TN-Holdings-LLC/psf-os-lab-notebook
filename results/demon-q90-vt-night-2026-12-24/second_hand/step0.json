@@ -1,0 +1,32 @@
+{
+ "head": "c307f092 Demon night with the qubit-90 part and the verdict batch 2026-12-24: record",
+ "record_files": 235,
+ "folders": [
+  {
+   "common": 227,
+   "differing": [],
+   "only_notebook": [
+    "README.md",
+    "run_log.txt"
+   ],
+   "only_pc": [],
+   "notebook_second_hand": [],
+   "as_expected": true,
+   "pc": "demon_q90_vt_night_2026-12-24",
+   "only_notebook_stopped": 6
+  },
+  {
+   "common": 5,
+   "differing": [],
+   "only_notebook": [
+    "run_log.txt"
+   ],
+   "only_pc": [],
+   "notebook_second_hand": [],
+   "as_expected": true,
+   "pc": "demon_q90_vt_night_2026-12-24_stop1_queue24",
+   "notebook": "stopped_2026-12-24/stop1_queue24"
+  }
+ ],
+ "record_files_accounted": 235
+}

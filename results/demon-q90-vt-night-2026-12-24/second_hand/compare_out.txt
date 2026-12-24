@@ -1,0 +1,42 @@
+DQ-1 P(C=0) FF: 4 values, largest difference 1.1e-16
+DQ-1 ceiling: 4 values, largest difference 1.1e-16
+DQ-1 SE: 4 values, largest difference 1.7e-18
+beside: A order after (FF): 4 values, largest difference 1.1e-16
+beside: A order before (exact): 4 values, largest difference 2.8e-17
+beside: record entropy (record-only arm): 4 values, largest difference 0.0e+00
+exact demon values: 40 values, largest difference 6.7e-16
+QR-1 p_plus: 9 values, largest difference 0.0e+00
+QR-1 p_minus: 9 values, largest difference 0.0e+00
+QR-1 D: 9 values, largest difference 0.0e+00
+QR-1 se: 9 values, largest difference 1.7e-18
+beside: R: 18 values, largest difference 0.0e+00
+beside: mean D: 3 values, largest difference 0.0e+00
+beside: mean D SE: 3 values, largest difference 0.0e+00
+beside: P(all 0 | eps = 0): 1 values, largest difference 0.0e+00
+beside: SE of P(all 0 | eps = 0): 1 values, largest difference 0.0e+00
+small readout job shares: 308 values, largest difference 0.0e+00
+beside.txt / beside_q90.txt (3 places): 30 values, largest difference 0.0e+00
+words: 13 of 13 the same; different: none
+  DQ-1 th1o4: mine BEYOND THE CEILING, record BEYOND THE CEILING
+  DQ-1 th1o2: mine BEYOND THE CEILING, record BEYOND THE CEILING
+  DQ-1 th3o4: mine BEYOND THE CEILING, record BEYOND THE CEILING
+  DQ-1 th1o1: mine BEYOND THE CEILING, record BEYOND THE CEILING
+  QR-1 q89 |eps| 0.0625 pi: mine - SIGN, record - SIGN
+  QR-1 q89 |eps| 0.25 pi: mine - SIGN, record - SIGN
+  QR-1 q89 |eps| 0.125 pi: mine - SIGN, record - SIGN
+  QR-1 q90 |eps| 0.0625 pi: mine NO SIGN SEEN, record NO SIGN SEEN
+  QR-1 q90 |eps| 0.25 pi: mine - SIGN, record - SIGN
+  QR-1 q90 |eps| 0.125 pi: mine NO SIGN SEEN, record NO SIGN SEEN
+  QR-1 q91 |eps| 0.0625 pi: mine NO SIGN SEEN, record NO SIGN SEEN
+  QR-1 q91 |eps| 0.25 pi: mine NO SIGN SEEN, record NO SIGN SEEN
+  QR-1 q91 |eps| 0.125 pi: mine NO SIGN SEEN, record NO SIGN SEEN
+placement and lists: 9 of 9 the same; different: none
+  placement (B, A, C): mine [2, 3, 4], record [2, 3, 4]
+  placement counts after each step: mine [466, 412, 226, 190], record [466, 412, 226, 190]
+  placement next three: mine [[2, 3, 16], [3, 4, 5], [3, 16, 23]], record [[2, 3, 16], [3, 4, 5], [3, 16, 23]]
+  avoided edges (count): mine 59, record 59
+  unride demon/job/raw_counts.json vs own split: mine 8, record 8
+    same keys as written (no spaces to strip): mine True, record True
+  unride q90/job/raw_counts.json vs own split: mine 19, record 19
+    same keys as written (no spaces to strip): mine True, record True
+  small job below 0.9: mine [21, 41, 55, 77, 83, 89, 90, 102, 113, 148, 152], record [21, 41, 55, 77, 83, 89, 90, 102, 113, 148, 152]
