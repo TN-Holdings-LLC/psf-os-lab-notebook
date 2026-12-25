@@ -1,0 +1,214 @@
+{
+ "seed": 20261224,
+ "edges": [
+  [
+   33,
+   39
+  ],
+  [
+   51,
+   52
+  ],
+  [
+   57,
+   67
+  ],
+  [
+   62,
+   63
+  ],
+  [
+   64,
+   65
+  ],
+  [
+   83,
+   84
+  ],
+  [
+   88,
+   89
+  ],
+  [
+   91,
+   98
+  ],
+  [
+   93,
+   94
+  ],
+  [
+   102,
+   103
+  ],
+  [
+   113,
+   119
+  ],
+  [
+   126,
+   127
+  ]
+ ],
+ "rotation": {
+  "7": 0.4,
+  "16": 0.4,
+  "37": 1.2,
+  "46": 0.8,
+  "52": 0.8,
+  "55": 0.8,
+  "56": 0.4,
+  "58": 1.2,
+  "62": 0.8,
+  "64": 1.2,
+  "66": 0.4,
+  "71": 0.8,
+  "85": 0.4,
+  "96": 0.4,
+  "107": 0.4,
+  "108": 1.2,
+  "110": 1.2,
+  "111": 1.2,
+  "120": 0.8,
+  "128": 0.8,
+  "136": 1.2,
+  "139": 0.8,
+  "141": 1.2,
+  "146": 0.4
+ },
+ "delay": {
+  "0": 20000,
+  "1": 5000,
+  "3": 20000,
+  "6": 5000,
+  "22": 10000,
+  "24": 10000,
+  "29": 10000,
+  "30": 20000,
+  "38": 5000,
+  "59": 20000,
+  "63": 10000,
+  "75": 10000,
+  "86": 10000,
+  "88": 20000,
+  "100": 5000,
+  "114": 5000,
+  "115": 5000,
+  "122": 10000,
+  "125": 20000,
+  "129": 20000,
+  "133": 5000,
+  "137": 20000,
+  "138": 5000,
+  "144": 10000
+ },
+ "rotation_by_strength": {
+  "0.4": [
+   7,
+   16,
+   56,
+   66,
+   85,
+   96,
+   107,
+   146
+  ],
+  "0.8": [
+   46,
+   52,
+   55,
+   62,
+   71,
+   120,
+   128,
+   139
+  ],
+  "1.2": [
+   37,
+   58,
+   64,
+   108,
+   110,
+   111,
+   136,
+   141
+  ]
+ },
+ "delay_by_strength": {
+  "5000": [
+   1,
+   6,
+   38,
+   100,
+   114,
+   115,
+   133,
+   138
+  ],
+  "10000": [
+   22,
+   24,
+   29,
+   63,
+   75,
+   86,
+   122,
+   144
+  ],
+  "20000": [
+   0,
+   3,
+   30,
+   59,
+   88,
+   125,
+   129,
+   137
+  ]
+ },
+ "r": 1,
+ "k": [
+  0,
+  4,
+  16
+ ],
+ "shots": 4000,
+ "record": "results/demon-q90-vt-night-2026-12-24/fetch_in/ibm_fez/dev (fetched 2026-12-24)",
+ "note": "Section 3b of prereg/drafts-2026-12-24/detect_night2.md: the draw and the 34 circuits' sha256 as gpu/detect_night2.py build gives them on this record (qiskit 2.6.2, psf-os 0.4.1). A night on a newer record draws again; tools/compare_detect_plan.py writes the difference beside, no word.",
+ "circuits_sha256": {
+  "C_edges_g00_k00": "4a00d7a057c7cede0ac86d7d720a52c72c66e5d84eb9d66a32c1819bdbf00f80",
+  "C_edges_g00_k04": "c3256715b535bd10db81e6240fe07a5dcd059ac1c4edbfef2e3a943afd5e8e91",
+  "C_edges_g00_k16": "2ad90068384a412938aa4350e22838729a06e099ec1876fa20315a755cfa374a",
+  "C_edges_g01_k00": "a67205151baeb5227d496219f7f669df4b9d7ba8da659a31e6aa70ebfffa99ac",
+  "C_edges_g01_k04": "cd33b905c423a631a546e78a8bb776886086b278a7f54cba7b5f65b29310e0e4",
+  "C_edges_g01_k16": "5a0622c88d037ad6be657f7610763ce30d539745d636bbde942ada3def17207b",
+  "C_edges_g02_k00": "83ee5709a924eda5c6450fd0fa544f12d75c49c51966503121dac26d2ae0b20b",
+  "C_edges_g02_k04": "aa4147f481652cdb36683be9a006dbc4e3dbea6664dadde951d503e127b0f961",
+  "C_edges_g02_k16": "8c2a68d8c9c59afa9fa18f80a570aa63c2b16349db4c7d77c30f8971b13c0dad",
+  "C_edges_g03_k00": "526d9bbe474888e733315cd02f5e38ef50f810542b84358e2116c3f31c6ca611",
+  "C_edges_g03_k04": "9bb720329972701f0f844ff1c087575b6441f6283638120be5ad379f8c0130dd",
+  "C_edges_g03_k16": "bd2f45b368ebeed00e3c621fb33546f1d8d7662816d3c26a4c703c1ac26e53be",
+  "C_edges_g04_k00": "a41910603ca6da53daa5c5384a8450e80620ec3a236aafea670ea5ea00c85044",
+  "C_edges_g04_k04": "d6c5c7ec5a9139400bbd993a5e8991591ae4ad4931b048d52f72686d755bc668",
+  "C_edges_g04_k16": "c16c862fb5049380d2e167fe018210d19fbeca11f19384c459fc1b3cd7b8b57d",
+  "C_readout_pre_ro0": "b12dc0c3836aa3410133a6a42f98a3b51ccd5f87d33e8805a6b7bf37f2056911",
+  "C_readout_pre_ro1": "5a9a24e19a6764afb3780e2385f48e158d5daf3e841a1a2f08bcc6ba303c8ce1",
+  "P_edges_g00_k00": "a348ebd62b6630257270bc38fe71ec89c6def00f532d9f396f1b4315bd18a35b",
+  "P_edges_g00_k04": "9cbe58fbd34faee42005bb3f30331e6fb5709b350610c98ee4089a6dd06ec78c",
+  "P_edges_g00_k16": "aa2b5cd32293170cd1a3b23dd45e8e9a7eefcd0365b4f302650287ee5a75801c",
+  "P_edges_g01_k00": "d06fcff63ff8df6831d12f06ab2e25782af6d869626ea9b96de9fcd1dae78f0a",
+  "P_edges_g01_k04": "8a32a34553ec1611d0188a64311898af711dce0af80ccc9895bca418b098c277",
+  "P_edges_g01_k16": "eb35544513c02324d3a00f89b03ba3c70b87c2d903ddd7846c2a7b1d9c116c64",
+  "P_edges_g02_k00": "b3586f0a8e36de21dadacfd99f813ede184c28205ae4efd50cacb34b1f901a5e",
+  "P_edges_g02_k04": "a89740cfe9b4c5b79c7a88bb71ac8812f2699983541e5b56df2006525c98ff86",
+  "P_edges_g02_k16": "7ffe0360a28100dbf821dcb7d43b43d50fffe4fb0daa792f65057fb94b80b870",
+  "P_edges_g03_k00": "299736cdb199886520737b16bf70a4f57ecb53eb1e9113e1b11466f0f82b154a",
+  "P_edges_g03_k04": "b26da5a6a15d27acee6a47e70e844b49d61f1ac6ebf4f4eabac82d8fe733e1ae",
+  "P_edges_g03_k16": "6ac804634ee86050e9fcd026551ff5a6476501b0254b607bb296c402b7c8f946",
+  "P_edges_g04_k00": "52cf9ffc8a24bea2250d77b3ad29bb3ba3d9322711cb2e17d7902e34175ebde9",
+  "P_edges_g04_k04": "d09e09139261a5b8c3b2b4828025c45ab13a0d8a846ff293a49f7f2bb115582b",
+  "P_edges_g04_k16": "b30e5ff254335641121fc583290008011e6819607617bc3a343f0f8595bfdec8",
+  "P_readout_pre_ro0": "22591ba516e99adac450e3b605c0c46a6dd67efa29e39c7cd3e86cd5451b7301",
+  "P_readout_pre_ro1": "81fa235aee4c13c5dcb4ba6728edd48c46e31f2930df12d2a61b3da3c095586d"
+ }
+}

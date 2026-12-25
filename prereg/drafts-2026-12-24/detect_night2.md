@@ -6,16 +6,18 @@ numbers; the two readout kinds at three strengths. In the form of `prereg/detect
 93df389c; its record `results/detect-night-2026-12-22/`, run 2026-12-23). **The readings below were formed after the
 first night's data were seen** (the home VS's note of 2026-12-23); the first night's words are not changed by them.
 **Not declared.** The open choices were decided by the owner on 2026-12-24 (home's instruction of 2026-12-24c; each
-marked "decided 2026-12-24" below); no open mark is left. Tool: `gpu/detect_night2.py`, **to be written** after the
+marked "decided 2026-12-24" below); one open mark was added on 2026-12-25 when the tool was written (section
+3b: readout0's delays). Tool: `gpu/detect_night2.py`, **to be written** after the
 tool fixes that follow the demon night (decided 2026-12-24, 6).
 
-**Left before this can be declared:**
-1. Write `gpu/detect_night2.py`, after the fixes hyp_common -> edge_scan / avoid_edges (`score_raw.json`) -> logical
-   circuits (`notes/drafts_2026-12-24/tool_fixes_after_demon.md`).
-2. Rule 6 on this draft's device procedure, on the newest record.
-3. Section 3b: the sites and the 34 circuits' sha256 as the seed gives them on the newest record, and the expected
-   lists for the run script's comparison.
-4. The seconds again from a try-build (the delays' term is a guess until then).
+**Left before this can be declared:** (2026-12-25, workplace: items 1 to 4 done, `notes/drafts_2026-12-25/detect_night2/`)
+1. Done: `gpu/detect_night2.py` (build, check, fake, score), written after the four tool fixes of 2026-12-25.
+2. Done: rule 6 on the 2026-12-24 record: PASS 7, FAIL 0, SKIPPED 6, NOT REACHED 0.
+3. Done: section 3b below and `prereg/drafts-2026-12-24/detect_night2_expected.json` (the draw and the 34 circuits'
+   sha256 on the 2026-12-24 record).
+4. Done: the seconds from the try-build (section 3).
+5. Left: the run script (the first night's with the tool's name, the expected file and the 041 environment), and the
+   owner's declaration.
 
 ## 1. Question
 
@@ -69,10 +71,22 @@ qubit; then the working qubits sorted and shuffled with the same generator: the 
 the next 8 rx(1.2), then 8 at 5 000, 8 at 10 000, 8 at 20 000 dt. The draft's list on the 2026-12-23 record will be
 written here when the tool exists (section 3b of the first night's form). The seed 20261224 (decided 2026-12-24, 3).
 
-Shots 4 000. **Seconds (formula, before a try-build):** 2.6 + 2.69e-4 x 34 x 4 000 = 39.2 s; the delays' term was 0.8 s
-on the first night (longest delay 10 000 dt) and is guessed here at about 1.6 s (longest 20 000 dt; 推測（測っていない）,
-until the try-build): about 40.8 s, 42.8 s with fez's 2 s margin; with the readout job (4.8 s + 2 s), about 49.6 s for
-the night. Below the tools' 120 s limit per job and inside the open plan's 10 minutes a month.
+**3b. The draw on the 2026-12-24 record** (`results/demon-q90-vt-night-2026-12-24/fetch_in/ibm_fez/dev`; the 34
+circuits' sha256 in `prereg/drafts-2026-12-24/detect_night2_expected.json`; a night on a newer record draws again,
+and `tools/compare_detect_plan.py` writes any difference beside, no word):
+- coupler edges: 33-39, 51-52, 57-67, 62-63, 64-65, 83-84, 88-89, 91-98, 93-94, 102-103, 113-119, 126-127;
+- rx(0.4): 7, 16, 56, 66, 85, 96, 107, 146; rx(0.8): 46, 52, 55, 62, 71, 120, 128, 139; rx(1.2): 37, 58, 64, 108,
+  110, 111, 136, 141;
+- 5 000 dt: 1, 6, 38, 100, 114, 115, 133, 138; 10 000 dt: 22, 24, 29, 63, 75, 86, 122, 144; 20 000 dt: 0, 3, 30, 59,
+  88, 125, 129, 137.
+- readout0 carries no delay (section 3 names readout1 only; the first night had the delay in both readout circuits).
+  [OWNER]: keep (as written), or put the same delays into readout0 as on the first night.
+
+Shots 4 000. **Seconds (the try-build on the 2026-12-24 record, 2026-12-25):** formula 2.6 + 2.69e-4 x 34 x 4 000 =
+39.2 s; with the delays' term 40.0 s (0.8 s, as on the first night: readout0 carries no delay here, readout1's longest
+is 20 000 dt); 42.0 s with fez's 2 s margin; psf-os model 41.8 s. With the readout job (4.8 s + 2 s), about 48.8 s for
+the night. Below the tools' 120 s limit per job and inside the open plan's allowance. (Before the try-build this
+paragraph guessed the delays' term at about 1.6 s and the night at about 49.6 s.)
 
 ## 4. Reading (written before any data)
 

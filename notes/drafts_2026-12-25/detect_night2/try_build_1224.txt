@@ -1,0 +1,4 @@
+python gpu/detect_night2.py build results/demon-q90-vt-night-2026-12-24/fetch_in/ibm_fez/dev OUT/detect (workplace, 2026-12-25)
+detect_night2 build: 34 circuits x 4000 shots (15 scan and 2 readout circuits per arm); planted 12 edges (each CZ x3), rotations {'0.4': 8, '0.8': 8, '1.2': 8}, delays {'5000': 8, '10000': 8, '20000': 8}; formula 39.2 s, with the delays' term 40.0 s, with fez's margin 42.0 s; psf-os model 41.8 s
+detect_night2 check: 34 of 34 PASS; plan as drawn: True; every working edge once per k and arm: True; delays off the grid: 0
+detect_night2 check ALL PASS

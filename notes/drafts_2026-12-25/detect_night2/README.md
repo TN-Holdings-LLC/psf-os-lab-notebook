@@ -22,3 +22,19 @@ D3. Section 3b: the sites and the 34 circuits' sha256 on the newest record writt
     the run script's plan comparison.
 D4. Rule 6 (`tools/procedure_dry.py`) on the draft with the newest record: no line FAIL.
 D5. The seconds from the try-build (formula with the delays' term, psf-os model) written.
+
+## Outcome (added after the runs)
+
+- D1 PASS: on the 2026-12-24 record, 34 circuits; check 34 of 34 PASS, plan as drawn, every working edge once per k
+  and arm, no delay off the grid (`try_build_1224.txt`). The draw: section 3b of the draft.
+- D2 PASS: on made-up counts (`fake_score.txt`, never a result): couplers 12 of 12 flagged, 0 of 159 false alarms;
+  rotation rx(0.4) 0 of 8 (NOT SHOWN AT THIS STRENGTH), rx(0.8) and rx(1.2) 8 of 8; delay 8 of 8 at each strength;
+  DN-1, DN-1s, DN-2, DN-3 and the beside lines written (3 SE, the first night's rule, z of the planted edges and of
+  39-53, the arms' difference for readout).
+- D3 PASS: `prereg/drafts-2026-12-24/detect_night2_expected.json` (34 sha256); `tools/compare_detect_plan.py` on the
+  try-build: SAME AS THE DECLARATION'S LISTS.
+- D4 PASS: rule 6 on the 2026-12-24 record: PASS 7, FAIL 0, SKIPPED 6, NOT REACHED 0 (`procedure_dry_1224.txt`).
+- D5 PASS: formula 39.2 s, with the delays' term 40.0 s, with fez's margin 42.0 s, psf-os model 41.8 s; with the
+  readout job about 48.8 s.
+- Found while writing: the draft's section 3 puts the delays in readout1 only; the first night had them in both
+  readout circuits. The tool follows the draft; [OWNER] in section 3b.
