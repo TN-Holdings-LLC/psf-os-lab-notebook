@@ -1,0 +1,19 @@
+{
+ "N33_th0785_s04": {
+  "cz": 256,
+  "cz_depth": 16,
+  "method": "matrix_product_state",
+  "worst": 3.7953751252928214e-11,
+  "mirror_worst": 1.509903313490213e-14,
+  "ok": true
+ },
+ "N33_th0785_s08": {
+  "cz": 512,
+  "cz_depth": 32
+ },
+ "N33_th0785_s12": {
+  "cz": 768,
+  "cz_depth": 48
+ },
+ "ALL": "PASS"
+}

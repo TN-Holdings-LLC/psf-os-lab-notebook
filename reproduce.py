@@ -407,6 +407,13 @@ RESULTS = {
     "vt-fez-night-2026-12-25-vt": ("results/vt-fez-night-2026-12-25", ["vt", "vt_answers.json", "vt_answers_twin.json"],
                                    ["gpu/verdict_night.py", "score", "{T}/vt", "{T}/vt_answers.json", "{T}/vt_answers_twin.json"],
                                    "vt/verdict_scores.json"),
+    # added 2026-12-25 at home: the kingston night (declared in f5bd0062, prereg/verdict_accuracy_kingston_2026-12-25.md),
+    # by the declaration's score lines.
+    "vt-kingston-night-2026-12-25-pre": ("results/vt-kingston-night-2026-12-25", ["pre"], ["gpu/readout_pre.py", "score", "{T}/pre"],
+                                         "pre/readout.json"),
+    "vt-kingston-night-2026-12-25-vt": ("results/vt-kingston-night-2026-12-25", ["vt", "vt_answers.json", "vt_answers_twin.json"],
+                                        ["gpu/verdict_night.py", "score", "{T}/vt", "{T}/vt_answers.json", "{T}/vt_answers_twin.json"],
+                                        "vt/verdict_scores.json"),
 }
 
 
