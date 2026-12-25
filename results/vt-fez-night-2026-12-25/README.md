@@ -43,3 +43,26 @@ mirror 5 hits and 1 thrown away wrongly (batch 2, s12); the doing-nothing refere
 - The night's local paths (/home/psf/...) in `run_log.txt` and `vt/report.json` are kept as run, as in earlier records.
 - The kingston night of the same evening stopped at the queue as declared (ibm_kingston 4, then 148 pending; neither
   job sent); its record goes with the kingston night when it runs.
+
+## Second hand (home VS, 2026-12-25)
+
+`second_hand/` (its own code, outputs, `SHA256SUMS`, `report_ja.md`). Computed with its own code (its 2026-12-24 code
+for the batch reused, as it says), without the notebook's tools or psf-verify; the record's scores opened only after.
+**All agree; the largest difference in any number is 1.1e-16, the readout shares differ by 0:** the 78 files of this
+record the same as the PC folder (`run_log.txt` the same bytes as the night's log; the two answer files the same bytes
+as 2026-12-24's); the 16 circuits (3 user, 3 floors, 3 mirrors, 3 twins, 4 sentinels), the twins' RZ all multiples of
+pi/2 and their CZ order the user's, the twin answers 0 from its own stabilizer run; the three circuits' A, twin and
+mirror verdicts and B the same (A at 12 steps inside the line by 0.0169); the four cells over the 6 circuits counted so
+far the same as above; the readout job's seven qubits below 0.90 the same.
+
+Its notes (beside, not differences): the record keeps the night's local path in `vt/report.json` (2) and `run_log.txt`
+(7), as earlier records do; its own 2026-12-24 report (`results/demon-q90-vt-night-2026-12-24/second_hand/report_ja.md`)
+quoted such a path, left as committed; the declared addendum's first line still reads "DRAFT (not declared)", as the
+2026-12-24 declarations do (copied from the drafts unchanged; the commit f5bd0062 is the declaration).
+
+## Limits
+
+As declared. The verdict batch: 6 of 30 circuits counted, no words; one circuit at three depths on ibm_fez on two nights.
+The readout job is read beside only.
+
+psf-os 0.4.2 was released the same evening (PyPI; Zenodo version DOI 10.5281/zenodo.25627317); this night ran on 0.4.1.

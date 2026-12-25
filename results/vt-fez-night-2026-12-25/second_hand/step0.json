@@ -1,0 +1,31 @@
+{
+ "head": "8ea9f72f Fez night of the readout job and the verdict batch 2026-12-25: record",
+ "record_files": 78,
+ "folder": {
+  "common": 76,
+  "differing": [],
+  "only_notebook": [
+   "README.md",
+   "run_log.txt"
+  ],
+  "only_pc": [],
+  "notebook_second_hand": [],
+  "as_expected": true,
+  "only_pc_logical": [
+   "pre/logical/SHA256SUMS",
+   "pre/logical/readout_pre_ro0.qpy",
+   "pre/logical/readout_pre_ro1.qpy",
+   "vt/logical/N33_th0785_s04.qpy",
+   "vt/logical/N33_th0785_s08.qpy",
+   "vt/logical/N33_th0785_s12.qpy",
+   "vt/logical/SHA256SUMS"
+  ]
+ },
+ "run_log_same_as_pc_vt_fez_run_log": true,
+ "record_files_accounted": 78,
+ "answers_same_as_2026_12_24_record": {
+  "vt_answers.json": true,
+  "vt_answers_twin.json": true
+ },
+ "answers_sha256_file_matches": true
+}

@@ -1,0 +1,31 @@
+vt job: 16 circuits x 4000 shots, 13 run files
+16 circuits by role: sentinel 4, user 3, floor 3, mirror 3, twin 3 (total 16; sentinel pubs from 1 run file)
+  s04 twin: 936 rz, all multiples of pi/2 True; CZ 256, sequence same as user True; beside: whole non-rz schedule same True, measured qubits same True
+  s08 twin: 1820 rz, all multiples of pi/2 True; CZ 512, sequence same as user True; beside: whole non-rz schedule same True, measured qubits same True
+  s12 twin: 2704 rz, all multiples of pi/2 True; CZ 768, sequence same as user True; beside: whole non-rz schedule same True, measured qubits same True
+  vt/runs = the job's circuits, pub by pub: 16 of 16
+  twin answers by own stabilizer run, max |diff| vs vt_answers_twin.json: s04 0.0e+00, s08 0.0e+00, s12 0.0e+00
+
+tag   MSE      ms/2     A             r_twin   twin verdict        s_mirror  mirror verdict      | B: M - M_exact (2 SE indep / per-shot)
+s04   0.0249   0.1119   READS         0.6959   SAYS READS          0.6062    SAYS READS          | -0.0066 (0.0052 / 0.0034) False/False
+s08   0.0559   0.1062   READS         0.5035   SAYS READS          0.3853    SAYS READS          | -0.0253 (0.0053 / 0.0042) False/False
+s12   0.0949   0.1118   READS         0.3412   SAYS READS          0.2494    SAYS DOES NOT READ  | -0.0453 (0.0054 / 0.0048) False/False
+line 1 - 1/sqrt(2) = 0.292893
+
+four cells (no words; N = 30 not reached):  hit&reads  trusted wrongly  hit&not  thrown away wrongly | reads share
+  batch 2 (tonight, 3)   twin    3          0                0        0                   | 3/3
+  batch 2 (tonight, 3)   mirror  2          0                0        1                   | 3/3
+  batches 1+2 (6)        twin    5          1                0        0                   | 5/6
+  batches 1+2 (6)        mirror  4          0                1        1                   | 5/6
+  batch 2 (tonight, 3) twin rates (p=(x+.5)/(n+1), SE): hit 3/3 p 0.875 SE 0.191; trusted_wrongly_among_says_reads 0/3 p 0.125 SE 0.191; thrown_away_wrongly_among_says_not -
+  batch 2 (tonight, 3) mirror rates (p=(x+.5)/(n+1), SE): hit 2/3 p 0.625 SE 0.280; trusted_wrongly_among_says_reads 0/2 p 0.167 SE 0.264; thrown_away_wrongly_among_says_not 1/1 p 0.750 SE 0.433
+  batch 2 (tonight, 3): twin and mirror agree on 2 of 3
+  batches 1+2 (6) twin rates (p=(x+.5)/(n+1), SE): hit 5/6 p 0.786 SE 0.168; trusted_wrongly_among_says_reads 1/6 p 0.214 SE 0.168; thrown_away_wrongly_among_says_not -
+  batches 1+2 (6) mirror rates (p=(x+.5)/(n+1), SE): hit 5/6 p 0.786 SE 0.168; trusted_wrongly_among_says_reads 0/4 p 0.100 SE 0.150; thrown_away_wrongly_among_says_not 1/2 p 0.500 SE 0.354
+  batches 1+2 (6): twin and mirror agree on 4 of 6
+
+small readout job (beside, no words): 154 qubits
+  p0_given_0: min 0.6880, median 0.9929, max 1.0000
+  p1_given_1: min 0.6675, median 0.9852, max 0.9965
+  below 0.90 (smaller of the two): 7 qubits: [83, 102, 113, 123, 141, 143, 148]
+  83 0.8995/0.8875, 102 0.9455/0.8638, 113 0.8952/0.8958, 123 0.6880/0.7272, 141 0.9610/0.8452, 143 0.9290/0.7680, 148 0.9590/0.6675
