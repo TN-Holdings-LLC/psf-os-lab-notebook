@@ -400,6 +400,13 @@ RESULTS = {
     "demon-q90-vt-night-2026-12-24-vt": ("results/demon-q90-vt-night-2026-12-24", ["vt", "vt_answers.json", "vt_answers_twin.json"],
                                    ["gpu/verdict_night.py", "score", "{T}/vt", "{T}/vt_answers.json", "{T}/vt_answers_twin.json"],
                                    "vt/verdict_scores.json"),
+    # added 2026-12-25 at home: the fez night of the readout job and the batch (declared in f5bd0062: the addendum lets
+    # such a night carry the batch, counted in the same 30), by the declarations' score lines.
+    "vt-fez-night-2026-12-25-pre": ("results/vt-fez-night-2026-12-25", ["pre"], ["gpu/readout_pre.py", "score", "{T}/pre"],
+                                    "pre/readout.json"),
+    "vt-fez-night-2026-12-25-vt": ("results/vt-fez-night-2026-12-25", ["vt", "vt_answers.json", "vt_answers_twin.json"],
+                                   ["gpu/verdict_night.py", "score", "{T}/vt", "{T}/vt_answers.json", "{T}/vt_answers_twin.json"],
+                                   "vt/verdict_scores.json"),
 }
 
 
