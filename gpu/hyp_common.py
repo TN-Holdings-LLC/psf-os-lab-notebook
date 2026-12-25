@@ -80,13 +80,18 @@ def avoided_cz_check(qc, avoided):
     return "PASS" if not hit else f"FAIL CZ on avoided edges {hit[:4]}"
 
 
+_LOGICAL = {}   # 2026-12-25 (fix 4): id of a compiled circuit -> (that circuit, its logical circuit), for write_records
+
+
 def to_device(qc):
     from qiskit.circuit.equivalence_library import SessionEquivalenceLibrary
     from qiskit.transpiler import PassManager
     from qiskit.transpiler.passes import BasisTranslator
     pm = PassManager([BasisTranslator(SessionEquivalenceLibrary, ["cz", "rz", "sx", "x", "measure", "barrier",
                                                                    "delay", "if_else"])])
-    return pm.run(qc)
+    out = pm.run(qc)
+    _LOGICAL[id(out)] = (out, qc)
+    return out
 
 
 def count_ops_deep(qc):
@@ -114,6 +119,10 @@ def write_records(dev, out, items, kind, draft, shots, extra_rec=None):
         rec.update(fields)
         rec.update(extra_rec or {})
         json.dump(rec, open(os.path.join(runs, name + ".json"), "w"), indent=1)
+    # 2026-12-25 (fix 4): the logical circuits of those made by to_device, in OUT/logical/ (never in runs/)
+    import logical_keep
+    logical_keep.write(out, [(name, _LOGICAL[id(qc)][1]) for name, qc, _ in items
+                             if id(qc) in _LOGICAL and _LOGICAL[id(qc)][0] is qc])
     return [i[0] for i in items]
 
 

@@ -52,6 +52,8 @@ def main():
     HB._mirror_from_compiled(dev, U)
     rep = U.build_batch(dev, items, a.out, shots=4000, max_seconds=a.max_seconds,
                         sentinel_spec=HB.sentinel_spec_of(a.sentinel_fallback), **(dict(twin=True) if a.twin else {}))
+    import logical_keep   # 2026-12-25 (fix 4): the user circuits before compilation, in OUT/logical/ (never in runs/)
+    logical_keep.write(a.out, items)
     cz = {t: r["cz"] for t, r in rep["items"].items()}
     json.dump(answers, open(a.ans_out, "w"), indent=1, sort_keys=True)
     json.dump(dict(device=dev.name, chains={str(a.n): dict(labels=labels, **how)}, cz=cz, circuits=rep["circuits"],
