@@ -73,8 +73,9 @@ this draft was chosen after that: the design is fez's; N and the way of running 
 **Kingston-only nights:** a night that runs, on ibm_kingston, the small readout job and then the batch, nothing else.
 This draft defines its own nights, so the batch here is the night's second job; fez's words "a third job of the night"
 do not bind it (`notes/drafts_2026-12-25/verdict_nights/README.md`).
-The readout job is read **beside only** (no word, no placement; the readout shares of the batch's qubits written next
-to the verdicts); the batch does not depend on it: a readout job that is not sent or not collected does not stop the
+The readout job is read **beside only** (no word, no placement; its record is kept; the readout shares of the batch's
+qubits are read beside later, by hand or by a tool written then: `tools/beside_shares.py` does not read the batch's
+manifest, as the run script's dry run of 2026-12-25 showed); the batch does not depend on it: a readout job that is not sent or not collected does not stop the
 batch. Every user circuit of those batches is counted, from the first kingston-only night after this draft is
 declared; none is left out after its data. A batch whose check did not pass, or which was not sent or not collected,
 counts no circuit and is written as such.

@@ -121,16 +121,12 @@ batch_job() {
     echo "STOP (batch): a check did not pass: not sent"; return 0; fi
   sha256sum "$OUT/vt_answers.json" "$OUT/vt_answers_twin.json" | sed "s#$OUT/##" | tee "$OUT/vt_answers.sha256"
   if [ -n "$DRY_FETCH_IN" ]; then
-    if [ -s "$OUT/pre/readout.json" ]; then python tools/beside_shares.py "$OUT/pre/readout.json" "$OUT/vt/job/manifest.json" 2>&1 | tee "$OUT/dry_beside_vt.txt" || true; fi
     echo "DRY RUN: the batch built and checked in $OUT/vt; stopped before sending"; return 0; fi
   if [ "$CONFIRM" = "1" ]; then read -r -p "Read the batch's build line above. Enter sends it; Ctrl-C stops: " _; fi
   SENT=1
   python -m psf_os submit --job "$OUT/vt/job"
   python -m psf_os collect --job "$OUT/vt/job" --wait-min 20
   python gpu/verdict_night.py score "$OUT/vt" "$OUT/vt_answers.json" "$OUT/vt_answers_twin.json" 2>&1 | tee "$OUT/score_vt.txt"
-  # beside, no word: the readout shares of the batch's qubits from the small readout job, when it was scored
-  if [ -s "$OUT/pre/readout.json" ]; then
-    python tools/beside_shares.py "$OUT/pre/readout.json" "$OUT/vt/job/manifest.json" 2>&1 | tee "$OUT/beside_vt.txt" || true; fi
 }
 batch_job
 pip list 2>/dev/null | grep -i -E "^(qiskit|qiskit-aer|qiskit-ibm-runtime|numpy) " > "$OUT/versions.txt" || true
