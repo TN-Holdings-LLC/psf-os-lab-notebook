@@ -1,4 +1,4 @@
-psf_os 0.4.2 /home/claude/w1225/ivenv/lib/python3.12/site-packages/psf_os/__init__.py
+psf_os 0.4.2 <new venv>/lib/python3.12/site-packages/psf_os/__init__.py (the installed wheel)
 p6-fez-2026-11-04                SAME
 p6-marrakesh-2026-11-04          SAME
 os2d-fez-2026-11-04              SAME

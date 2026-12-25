@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # F1 harness (workplace 2026-12-25): builds before/after the hyp_common patch on two records; prints DIFF lines.
 set -uo pipefail
-cd "$NB"; F=/home/claude/w1225/f1; rm -rf $F/gpu_before $F/gpu_after $F/out_*
+cd "$NB"; F=${SCRATCH:?set SCRATCH to a scratch folder}/f1; rm -rf $F/gpu_before $F/gpu_after $F/out_*
 mkdir -p $F/gpu_before && git archive e09d4ad9 gpu | tar -x -C $F/gpu_before --strip-components=1; cp -r gpu $F/gpu_after
 cmp -s $F/gpu_before/hyp_common.py $F/gpu_after/hyp_common.py && { echo "BEFORE == AFTER?"; exit 1; }
 AV=results/edge-scan-2026-12-07/avoid_edges.json

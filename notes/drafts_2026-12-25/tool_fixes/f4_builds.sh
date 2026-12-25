@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # F4: builds before (commit 6524bf1a's gpu/) and after (the working tree's gpu/) on the newest fez record
 set -uo pipefail
-cd "$NB"; F=/home/claude/w1225/f4; rm -rf $F; mkdir -p $F/gpu_before
+cd "$NB"; F=${SCRATCH:?set SCRATCH to a scratch folder}/f4; rm -rf $F; mkdir -p $F/gpu_before
 git archive 6524bf1a gpu | tar -x -C $F/gpu_before --strip-components=1; cp -r gpu $F/gpu_after
 R=results/demon-q90-vt-night-2026-12-24/fetch_in/ibm_fez/dev; AV=results/edge-scan-2026-12-07/avoid_edges.json
 # both builds write into the same folder ($F/run, then moved), so paths written into reports are the same
