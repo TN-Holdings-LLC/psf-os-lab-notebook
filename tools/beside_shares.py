@@ -12,7 +12,8 @@ Reads the manifest's own block:
   - q90_rz (2026-12-22e): the chain, as echo_night;
   - demon_night (2026-12-22e): the three qubits B, A, C, the same way;
   - detect_night: the plan's planted sites (the coupler edges' qubits, the rotation qubits, the delay qubits); per
-    group the same, and the shares that group's plant acts on (rotation: P(0 | |0>); delay: P(1 | |1>)).
+    group the same, and the shares that group's plant acts on (rotation: P(0 | |0>); delay: P(1 | |1>));
+  - detect_night2 (2026-12-25b): the coupler edges' qubits, and the rotation and delay qubits per strength.
 """
 import argparse
 import json
@@ -30,7 +31,15 @@ def groups_of(manifest):
         p = manifest["detect_night"]
         return {"coupler qubits": sorted({q for e in p["edges"] for q in e}), "rotation qubits": p["rotation"],
                 "delay qubits": p["delay"]}
-    raise SystemExit("STOP: the manifest holds none of echo_night, q90_rz, demon_night, detect_night (keys: "
+    if "detect_night2" in manifest:               # 2026-12-25b: the second detection night (sites by strength)
+        p = manifest["detect_night2"]
+        g = {"coupler qubits": sorted({q for e in p["edges"] for q in e})}
+        for t, qs in p["rotation_by_strength"].items():
+            g[f"rotation rx({t}) qubits"] = qs
+        for d, qs in p["delay_by_strength"].items():
+            g[f"delay {d} dt qubits"] = qs
+        return g
+    raise SystemExit("STOP: the manifest holds none of echo_night, q90_rz, demon_night, detect_night, detect_night2 (keys: "
                      + ", ".join(sorted(manifest)) + ")")
 
 
