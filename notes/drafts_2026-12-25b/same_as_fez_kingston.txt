@@ -1,0 +1,5 @@
+SAME       The measure (382 bytes)
+SAME       Verdict 1 (283 bytes)
+SAME       Verdict 2 (2136 bytes)
+SAME       the batch paragraph (353 bytes)
+same_as_fez ALL SAME

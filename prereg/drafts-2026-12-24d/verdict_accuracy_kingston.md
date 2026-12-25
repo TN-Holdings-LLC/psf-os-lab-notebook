@@ -1,9 +1,10 @@
 # DRAFT (not declared): do the checks' verdicts come true on a second device (ibm_kingston)?
 
 Workplace Claude, 2026-12-24, finished 2026-12-25; author The Architect. Home's instruction of 2026-12-24d (the
-owner's decision of the afternoon) and home's handover of 2026-12-25, task 4. **Not declared.** [OWNER] marks the three
-open choices; home's recommendation (N = 30, kingston-only nights, declared now that the demon night's words are out)
-is written beside each, not yet decided. No raw counts or scores of any record were opened for this draft.
+owner's decision of the afternoon), home's handover of 2026-12-25, task 4, and home's instruction of 2026-12-25b.
+**Not declared.** The three open choices were decided by the owner on 2026-12-25 (morning), as home recommended: N =
+30, kingston-only nights, declared now that the demon night's words are out (each marked "decided 2026-12-25" below).
+No raw counts or scores of any record were opened for this draft.
 
 This draft is `prereg/verdict_accuracy_2026-12-24.md` (fez) with **the device changed and nothing else**: the same
 batch, the same measure A, the same two verdict lines, answers written at build, no early stop on the data. The
@@ -64,7 +65,8 @@ The three sections above are as fez. The author of this draft knew, as for fez, 
 beside user circuits. **Before finishing this draft (2026-12-25) its author read the summary of fez's batch 1 of 10**
 (home's handover of 2026-12-25; the scores themselves were not opened): A READS at 4 and 8 steps and DOES NOT READ at
 12 steps (by 0.0014); the twin line SAYS READS for all three; the mirror line agrees with A for all three. Nothing in
-this draft was chosen after that: the design is fez's, and N and the way of running are left to the owner (below).
+this draft was chosen after that: the design is fez's; N and the way of running were decided by the owner on
+2026-12-25 (below).
 
 ## Which nights
 
@@ -86,8 +88,8 @@ not sent (at most 3 pending, `--max-pending 3`).
 
 ## When to give words, stop, or extend
 
-- **N = [OWNER] 1** (proposed 30, as fez). Words are given once, when N user circuits have been counted (N / 3
-  batches), on exactly those N, in the order of the nights. Until then every night's numbers are written without words.
+- **N = 30** (decided 2026-12-25, as fez). Words are given once, when 30 user circuits have been counted (10
+  batches), on exactly those 30, in the order of the nights. Until then every night's numbers are written without words.
 - **No early stop on the data**, as fez.
 - **Stop for other reasons only:** the batch cannot be built or checked on 3 nights in a row, or the owner ends the
   test; then the circuits counted so far are written without words, with the reason.
@@ -122,26 +124,20 @@ The free allowance (Open Plan, IBM's plans page as read 2026-12-23): about 10 mi
 the time-limited extra of 180 minutes over 12 months that the project is using. N = 30 is 10 nights, about 246 s by
 the formula (261 s by the model); N = 15 is 5 nights, about 123 s (about 130 s). Fez's ten nights alone, at about 62 s each on the
 demon night's form, come to about 620 s; with kingston's 246 s, about 866 s. The 10 minutes of one 28-day window
-cannot hold both counts, so they lean on the 180-minute extra (10 800 s). How much of the extra is left
-is not known at the workplace: [OWNER], before declaring.
+cannot hold both counts, so they lean on the 180-minute extra (10 800 s). (2026-12-25: with the fez addendum, fez's
+remaining nights may be readout-and-batch nights of about 24.6 s each, so fez's nine more nights come to about 221 s
+and both counts together to about 467 s by the formula.) How much of the extra is left is not known at the workplace;
+home reads it before declaring.
 
-## [OWNER]
+## Decided 2026-12-25 (the owner, morning; the three choices of 2026-12-24d, as home recommended)
 
-1. **N on kingston: 30 (proposed) or fewer (for example 15).** Proposed 30: the same N as fez gives both devices the
-   same SE, so the comparison beside reads cleanly; at 15 the SE at the middle is 0.129 against 0.091, and an
-   all-correct count shows SE 0.045 against 0.023. 30 costs about 246 s by the formula over 10 nights.
-2. **How to run: kingston-only nights (proposed) or a fourth job on fez's nights.** Proposed kingston-only: a stop on
-   one device then never touches the other, and the fez nights' scripts are not changed. As a fourth job on a fez
-   night instead: the night adds 24.6 s (19.8 s without kingston's readout job), so on the demon night's form 56.3 s
-   becomes 80.9 s by the formula; kingston needs its own fetch and queue read, and the script needs a rule that a
-   kingston stop leaves fez's three jobs as they are (and a fez stop before the third job does not send kingston's);
-   the night takes up to two more 20-minute collects; the declared demon-night script is not changed, so this would
-   start on a later fez night's script.
-3. **When to declare: now (home's recommendation, 2026-12-25), the demon night's words being out.** The design leaves
-   no free choice but N and the way of running. Fez's batch 1 numbers are now known (above, "what its author knew"):
-   one circuit of three DOES NOT READ, and the twin line said READS for it. If N and the way are chosen after this, the
-   declaration says so in the same place; the workplace sees no way those numbers favour one N or one way, but writes
-   that this is its own judgement.
+1. **N = 30 on kingston**, the same N as fez, so both devices' rates have the same SE and the comparison beside reads
+   cleanly; about 246 s by the formula over 10 nights.
+2. **Kingston-only nights** (the readout job, then the batch): a stop on one device never touches the other, and the
+   fez nights' scripts are not changed. Run script: `notes/drafts_2026-12-25b/run_vt_kingston.sh`.
+3. **Declared now**, the demon night's words being out. Fez's batch 1 numbers were known when this was decided
+   ("what its author knew", above): one circuit of three DOES NOT READ, and the twin line said READS for it. The
+   workplace sees no way those numbers favour one N or one way of running; that is its own judgement, written here.
 
 ## Device procedure (rule 6, `notes/drafts_2026-12-24d/`, and on the newest record `notes/drafts_2026-12-25/`)
 
@@ -173,9 +169,11 @@ python gpu/verdict_night.py score OUT/vt OUT/vt_answers.json OUT/vt_answers_twin
 ```
 
 The checks before sending are fez's (`twin_check.py`, `hub_check.py --mps-steps 4`, psf-os's build check inside
-`ffxx91.py`); the readout job's check is `readout_pre.py check`. A run script would be written from the fez third
-job's block (`notes/drafts_2026-12-22n/third_job_block.sh`) with DEV set to ibm_kingston and the readout job before
-it; it is not written yet.
+`ffxx91.py`); the readout job's check is `readout_pre.py check`. Run script: `notes/drafts_2026-12-25b/run_vt_kingston.sh`
+(made from the demon night's script: its readout job and its third-job block with DEV=ibm_kingston; the readout job
+beside only, the batch not depending on it, the queue rule before each job). Rule 6 and the script's dry run on the
+2026-12-24 record: `notes/drafts_2026-12-25b/`. The batch's build now also writes the logical circuits into
+`OUT/vt/logical/` (the tool fix of 2026-12-25); nothing under `runs/` or `job/` changes.
 
 ## Predictions
 
