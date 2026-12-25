@@ -7,7 +7,7 @@ numbers; the two readout kinds at three strengths. In the form of `prereg/detect
 first night's data were seen** (the home VS's note of 2026-12-23); the first night's words are not changed by them.
 **Not declared.** The open choices were decided by the owner on 2026-12-24 (home's instruction of 2026-12-24c; each
 marked "decided 2026-12-24" below); one open mark was added on 2026-12-25 when the tool was written (section
-3b: readout0's delays). Tool: `gpu/detect_night2.py`, **to be written** after the
+3b: readout0's delays), and decided on 2026-12-25: none is left. Tool: `gpu/detect_night2.py`, **to be written** after the
 tool fixes that follow the demon night (decided 2026-12-24, 6).
 
 **Left before this can be declared:** (2026-12-25, workplace: items 1 to 4 done, `notes/drafts_2026-12-25/detect_night2/`)
@@ -48,9 +48,10 @@ is missed. The rounding of d to 4 decimals could change a flag at a tie.
 Arm C (clean) and arm P (planted), the same circuits apart from the plants.
 - Scan part (15 circuits per arm): `gpu/edge_scan.py`'s circuits, k = 0, 4, 16, spacing 1, every working edge once
   per k. Arm C is `edge_scan.circuit` itself.
-- Readout part (2 circuits per arm): `gpu/readout_pre.py`'s readout0 and readout1 on every working qubit; in readout1
+- Readout part (2 circuits per arm): `gpu/readout_pre.py`'s readout0 and readout1 on every working qubit; in both
   every qubit carries a delay placed while it is in |0> in arm C (and for unplanted qubits in arm P), of the length of
-  its strength for planted qubits and 10 000 dt for the others, so both arms are equally long.
+  its strength for the delay qubits and 10 000 dt for the others, so both arms are equally long; in readout0 the delay
+  comes first, before any rx (decided 2026-12-25: delays in both readout circuits, as on the first night).
 
 Plants:
 
@@ -79,13 +80,12 @@ and `tools/compare_detect_plan.py` writes any difference beside, no word):
   110, 111, 136, 141;
 - 5 000 dt: 1, 6, 38, 100, 114, 115, 133, 138; 10 000 dt: 22, 24, 29, 63, 75, 86, 122, 144; 20 000 dt: 0, 3, 30, 59,
   88, 125, 129, 137.
-- readout0 carries no delay (section 3 names readout1 only; the first night had the delay in both readout circuits).
-  [OWNER]: keep (as written), or put the same delays into readout0 as on the first night.
+- readout0 carries the same delays as readout1 (decided 2026-12-25, as on the first night); the sites did not change,
+  the two readout0 circuits' sha256 did (remade 2026-12-25b).
 
-Shots 4 000. **Seconds (the try-build on the 2026-12-24 record, 2026-12-25):** formula 2.6 + 2.69e-4 x 34 x 4 000 =
-39.2 s; with the delays' term 40.0 s (0.8 s, as on the first night: readout0 carries no delay here, readout1's longest
-is 20 000 dt); 42.0 s with fez's 2 s margin; psf-os model 41.8 s. With the readout job (4.8 s + 2 s), about 48.8 s for
-the night. Below the tools' 120 s limit per job and inside the open plan's allowance. (Before the try-build this
+Shots 4 000. **Seconds (the try-build on the 2026-12-24 record, 2026-12-25b, delays in both readout circuits):**
+formula 2.6 + 2.69e-4 x 34 x 4 000 = 39.2 s; with the delays' term 40.6 s (1.4 s); 42.6 s with fez's 2 s margin;
+psf-os model 42.4 s. With the readout job (4.8 s + 2 s), about 49.4 s for the night. Below the tools' 120 s limit per job and inside the open plan's allowance. (Before the try-build this
 paragraph guessed the delays' term at about 1.6 s and the night at about 49.6 s.)
 
 ## 4. Reading (written before any data)

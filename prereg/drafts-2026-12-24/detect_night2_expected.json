@@ -174,7 +174,7 @@
  ],
  "shots": 4000,
  "record": "results/demon-q90-vt-night-2026-12-24/fetch_in/ibm_fez/dev (fetched 2026-12-24)",
- "note": "Section 3b of prereg/drafts-2026-12-24/detect_night2.md: the draw and the 34 circuits' sha256 as gpu/detect_night2.py build gives them on this record (qiskit 2.6.2, psf-os 0.4.1). A night on a newer record draws again; tools/compare_detect_plan.py writes the difference beside, no word.",
+ "note": "Section 3b of prereg/drafts-2026-12-24/detect_night2.md: the draw and the 34 circuits' sha256 as gpu/detect_night2.py build gives them on this record (qiskit 2.6.2, psf-os 0.4.1). A night on a newer record draws again; tools/compare_detect_plan.py writes the difference beside, no word. Remade 2026-12-25b: readout0 now carries the delays too (the owner's decision of 2026-12-25); the sites are unchanged, the two readout0 circuits' sha256 changed.",
  "circuits_sha256": {
   "C_edges_g00_k00": "4a00d7a057c7cede0ac86d7d720a52c72c66e5d84eb9d66a32c1819bdbf00f80",
   "C_edges_g00_k04": "c3256715b535bd10db81e6240fe07a5dcd059ac1c4edbfef2e3a943afd5e8e91",
@@ -191,7 +191,7 @@
   "C_edges_g04_k00": "a41910603ca6da53daa5c5384a8450e80620ec3a236aafea670ea5ea00c85044",
   "C_edges_g04_k04": "d6c5c7ec5a9139400bbd993a5e8991591ae4ad4931b048d52f72686d755bc668",
   "C_edges_g04_k16": "c16c862fb5049380d2e167fe018210d19fbeca11f19384c459fc1b3cd7b8b57d",
-  "C_readout_pre_ro0": "b12dc0c3836aa3410133a6a42f98a3b51ccd5f87d33e8805a6b7bf37f2056911",
+  "C_readout_pre_ro0": "84bff2c91c2d19631ea31c52d0f6402e4f2c4ec7f0069501b2159b934cf33309",
   "C_readout_pre_ro1": "5a9a24e19a6764afb3780e2385f48e158d5daf3e841a1a2f08bcc6ba303c8ce1",
   "P_edges_g00_k00": "a348ebd62b6630257270bc38fe71ec89c6def00f532d9f396f1b4315bd18a35b",
   "P_edges_g00_k04": "9cbe58fbd34faee42005bb3f30331e6fb5709b350610c98ee4089a6dd06ec78c",
@@ -208,7 +208,7 @@
   "P_edges_g04_k00": "52cf9ffc8a24bea2250d77b3ad29bb3ba3d9322711cb2e17d7902e34175ebde9",
   "P_edges_g04_k04": "d09e09139261a5b8c3b2b4828025c45ab13a0d8a846ff293a49f7f2bb115582b",
   "P_edges_g04_k16": "b30e5ff254335641121fc583290008011e6819607617bc3a343f0f8595bfdec8",
-  "P_readout_pre_ro0": "22591ba516e99adac450e3b605c0c46a6dd67efa29e39c7cd3e86cd5451b7301",
+  "P_readout_pre_ro0": "d270682a593ec09f6d723a7c1882a8bae44d73b1af2a91308d50ec420e34a89c",
   "P_readout_pre_ro1": "81fa235aee4c13c5dcb4ba6728edd48c46e31f2930df12d2a61b3da3c095586d"
  }
 }

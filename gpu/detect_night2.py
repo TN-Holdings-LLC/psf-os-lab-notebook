@@ -14,8 +14,9 @@ Plants (sites drawn by random.Random(seed) from the device record before any dat
   - rotation: 8 qubits each at rx(0.4), rx(0.8), rx(1.2), just before readout0's measurement. Read: rule e on
     P(0 | |0>), new flags only (eligible: not flagged in C).
   - delay: 8 other qubits each at 5 000, 10 000, 20 000 dt: readout1's delay moved from before the x to after it.
-    Every qubit of readout1 carries a delay, in both arms: its strength's length on the delay qubits, 10 000 dt on the
-    others. readout0 carries no delay (the draft's section 3 names readout1 only; the first night had one in both).
+    Every qubit of both readout circuits carries a delay, in both arms: its strength's length on the delay qubits,
+    10 000 dt on the others; in readout0 it comes first (idle in |0>, before any rx), as on the first night (the
+    owner's decision of 2026-12-25).
 
   build  DEV OUT [--seed 20261224] [--k 0,4,16] [--shots 4000] [--max-seconds 60]
   check  OUT DEV
@@ -96,8 +97,8 @@ def plan_sites(dev, seed):
 
 
 def readout_circuit(dev, qubits, ones, delay_of=None, late=(), rot=None):
-    """readout_pre's circuit; in readout1 a delay of delay_of[q] dt on every qubit, before the x (idle in |0>) or
-    after it for the qubits in `late` (idle in |1>); in readout0 an rx(rot[q]) before the measurement where given."""
+    """readout_pre's circuit with a delay of delay_of[q] dt on every qubit: in readout1 before the x (idle in |0>), or
+    after it for the qubits in `late` (idle in |1>); in readout0 first, then an rx(rot[q]) where given."""
     from qiskit import ClassicalRegister, QuantumCircuit
     from qiskit.circuit import Delay
     qc = QuantumCircuit(dev.num_qubits)
@@ -111,8 +112,10 @@ def readout_circuit(dev, qubits, ones, delay_of=None, late=(), rot=None):
             else:
                 qc.append(Delay(d, "dt"), [q])
                 qc.x(q)
-        elif rot and q in rot:
-            qc.rx(rot[q], q)
+        else:
+            qc.append(Delay(delay_of[q], "dt"), [q])
+            if rot and q in rot:
+                qc.rx(rot[q], q)
     qc.barrier(*qubits)
     for k, q in enumerate(qubits):
         qc.measure(q, k)
@@ -159,7 +162,7 @@ def cmd_build(a):
             items.append((f"{arm}_readout_pre_ro{ones}", qc,
                           dict(part="readout", arm=arm, role=f"readout{ones}", chain=qs, measured=qs,
                                planted_rotation={str(q): t for q, t in sorted(r0.items())}, planted_delay=late,
-                               delays_dt={str(q): delay_of[q] for q in qs} if ones else {})))
+                               delays_dt={str(q): delay_of[q] for q in qs})))
     os.makedirs(a.out)
     json.dump(plan, open(os.path.join(a.out, "plan.json"), "w"), indent=1)
     H.write_records(dev, a.out, items, "detect_night2", DRAFT, a.shots)
@@ -254,7 +257,7 @@ def cmd_check(a):
             if r["arm"] == "P" and ones and want_late != {int(q) for q in plan["delay"]}:
                 c["delay_sites"] = "FAIL"
             c["delay_place"] = "PASS" if late == want_late else f"FAIL {sorted(late ^ want_late)[:4]}"
-            want_len = {q: delay_of[q] for q in qs} if ones else {}
+            want_len = {q: delay_of[q] for q in qs}
             c["delay_length"] = "PASS" if dlen == want_len else \
                 f"FAIL {[q for q in set(dlen) | set(want_len) if dlen.get(q) != want_len.get(q)][:4]}"
         c["ok"] = all(v == "PASS" for v in c.values())
