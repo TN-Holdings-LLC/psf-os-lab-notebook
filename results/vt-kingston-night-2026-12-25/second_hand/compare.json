@@ -1,0 +1,186 @@
+{
+ "diff": {
+  "line": 0.0,
+  "A: mean square error": 3.469446951953614e-18,
+  "A: mean square of the answer": 5.551115123125783e-17,
+  "r_twin": 1.1102230246251565e-16,
+  "mirror shrink s": 1.1102230246251565e-16,
+  "beside: the record's A r (user circuit, sum z e / sum e^2)": 1.1102230246251565e-16,
+  "readout p0_given_0": 0.0,
+  "readout p1_given_1": 0.0
+ },
+ "count": {
+  "line": 1,
+  "A: mean square error": 3,
+  "A: mean square of the answer": 3,
+  "r_twin": 3,
+  "mirror shrink s": 3,
+  "beside: the record's A r (user circuit, sum z e / sum e^2)": 3,
+  "readout p0_given_0": 153,
+  "readout p1_given_1": 153
+ },
+ "words": [
+  [
+   "N33_th0785_s04",
+   "A",
+   "READS",
+   "READS",
+   true
+  ],
+  [
+   "N33_th0785_s04",
+   "A (bool)",
+   true,
+   true,
+   true
+  ],
+  [
+   "N33_th0785_s04",
+   "twin verdict",
+   true,
+   true,
+   true
+  ],
+  [
+   "N33_th0785_s04",
+   "mirror verdict",
+   true,
+   true,
+   true
+  ],
+  [
+   "N33_th0785_s04",
+   "beside B close (SE of the mean, qubits independent)",
+   true,
+   true,
+   true
+  ],
+  [
+   "N33_th0785_s04",
+   "beside B close (SE of the mean, per shot)",
+   true,
+   true,
+   true
+  ],
+  [
+   "N33_th0785_s08",
+   "A",
+   "READS",
+   "READS",
+   true
+  ],
+  [
+   "N33_th0785_s08",
+   "A (bool)",
+   true,
+   true,
+   true
+  ],
+  [
+   "N33_th0785_s08",
+   "twin verdict",
+   true,
+   true,
+   true
+  ],
+  [
+   "N33_th0785_s08",
+   "mirror verdict",
+   true,
+   true,
+   true
+  ],
+  [
+   "N33_th0785_s08",
+   "beside B close (SE of the mean, qubits independent)",
+   true,
+   true,
+   true
+  ],
+  [
+   "N33_th0785_s08",
+   "beside B close (SE of the mean, per shot)",
+   true,
+   true,
+   true
+  ],
+  [
+   "N33_th0785_s12",
+   "A",
+   "READS",
+   "READS",
+   true
+  ],
+  [
+   "N33_th0785_s12",
+   "A (bool)",
+   true,
+   true,
+   true
+  ],
+  [
+   "N33_th0785_s12",
+   "twin verdict",
+   true,
+   true,
+   true
+  ],
+  [
+   "N33_th0785_s12",
+   "mirror verdict",
+   true,
+   true,
+   true
+  ],
+  [
+   "N33_th0785_s12",
+   "beside B close (SE of the mean, qubits independent)",
+   true,
+   true,
+   true
+  ],
+  [
+   "N33_th0785_s12",
+   "beside B close (SE of the mean, per shot)",
+   true,
+   true,
+   true
+  ],
+  [
+   "pre",
+   "qubits below 0.90",
+   [
+    131,
+    132
+   ],
+   [
+    131,
+    132
+   ],
+   true
+  ],
+  [
+   "pre",
+   "line",
+   0.9,
+   0.9,
+   true
+  ],
+  [
+   "pre",
+   "smaller share min/median/max (3 decimals) vs README 0.876/0.986/0.996",
+   [
+    0.876,
+    0.986,
+    0.996
+   ],
+   [
+    0.876,
+    0.986,
+    0.996
+   ],
+   true
+  ]
+ ],
+ "readout_keys_same": true
+}

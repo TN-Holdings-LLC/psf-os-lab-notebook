@@ -43,3 +43,24 @@ Counted so far on kingston, 3 of 30: twin 3 hits; mirror 3 hits; the doing-nothi
   shares of the batch's qubits are read beside later, as the declaration says.
 - The night's local paths (/home/psf/...) in `run_log.txt` and `vt/report.json` are kept as run, as in earlier records.
 - The same evening's fez night is `results/vt-fez-night-2026-12-25/`; the two counts are not pooled.
+
+## Second hand (home VS, 2026-12-25)
+
+`second_hand/` (its own code, outputs, `SHA256SUMS`, `report_ja.md`). Computed with its own code (its fez code of the
+same evening reused), without the notebook's tools or psf-verify; the record's scores opened only after. **All agree;
+the largest difference in any number is 1.1e-16, the readout shares differ by 0:** the 93 files of this record the same
+as the PC folders (76 of the run, 15 of the stopped first try, README and run_log); no stale file of the first try in
+the run's folder (the names the two share are either overwritten or the same bytes as the run's); the two answer files
+the same bytes as fez's; the 16 circuits (3 user, 3 floors, 3 mirrors, 3 twins, 4 sentinels), the twins' RZ all
+multiples of pi/2 and their CZ order the user's, the twin answers 0 from its own stabilizer run; the copy offset (0, 0)
+(the 12 circuits are fez's pattern moved up 4 rows, fez's copy being (4, 0); it says its first comparison by qubit was
+the wrong ruler and wrote so); the three circuits' A, twin and mirror verdicts and B the same; the four cells on
+kingston's 3 circuits the same; the readout job's two qubits below 0.90 the same.
+
+Its notes (beside, not differences): the local paths kept as run (`vt/report.json`, `run_log.txt`, the first try's
+`run_log.txt`); the declaration's first line "DRAFT (not declared)", as fez's.
+
+## Limits
+
+As declared. 3 of 30 circuits on ibm_kingston counted, no words; one circuit at three depths on one night. Not pooled
+with fez. The readout job is read beside only.

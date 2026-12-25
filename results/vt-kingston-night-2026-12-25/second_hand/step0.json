@@ -1,0 +1,57 @@
+{
+ "head": "5f342483 Kingston night of the readout job and the verdict batch 2026-12-25: record",
+ "record_files": 93,
+ "main": {
+  "common": 76,
+  "differing": [],
+  "only_notebook": [
+   "README.md",
+   "run_log.txt"
+  ],
+  "only_pc": [],
+  "notebook_second_hand": [],
+  "as_expected": true,
+  "only_notebook_stopped": 15,
+  "only_pc_logical": [
+   "pre/logical/SHA256SUMS",
+   "pre/logical/readout_pre_ro0.qpy",
+   "pre/logical/readout_pre_ro1.qpy",
+   "vt/logical/N33_th0785_s04.qpy",
+   "vt/logical/N33_th0785_s08.qpy",
+   "vt/logical/N33_th0785_s12.qpy",
+   "vt/logical/SHA256SUMS"
+  ]
+ },
+ "stop1": {
+  "common": 15,
+  "differing": [],
+  "only_notebook": [],
+  "only_pc": [],
+  "notebook_second_hand": [],
+  "as_expected": true
+ },
+ "stopped_names_in_main": {
+  "fetch_in/ibm_fez/dev/device.json": "overwritten",
+  "fetch_in/ibm_fez/dt.txt": "same bytes as the stopped run",
+  "fetch_in/ibm_fez/timing.json": "same bytes as the stopped run",
+  "fetch_in/ibm_kingston/dev/device.json": "overwritten",
+  "fetch_in/ibm_kingston/dt.txt": "same bytes as the stopped run",
+  "fetch_in/ibm_kingston/timing.json": "same bytes as the stopped run",
+  "fetch_in/queue.json": "overwritten",
+  "fetch_in_vt/ibm_fez/dev/device.json": "overwritten",
+  "fetch_in_vt/ibm_fez/dt.txt": "same bytes as the stopped run",
+  "fetch_in_vt/ibm_fez/timing.json": "same bytes as the stopped run",
+  "fetch_in_vt/queue.json": "overwritten",
+  "queue_pre.txt": "overwritten",
+  "queue_vt.txt": "overwritten",
+  "run_log.txt": "absent from main",
+  "versions.txt": "same bytes as the stopped run"
+ },
+ "run_log_same_as_pc_vt_kingston_run_log2": true,
+ "record_files_accounted": 93,
+ "answers_same_as_fez_record": {
+  "vt_answers.json": true,
+  "vt_answers_twin.json": true
+ },
+ "answers_sha256_file_matches": true
+}

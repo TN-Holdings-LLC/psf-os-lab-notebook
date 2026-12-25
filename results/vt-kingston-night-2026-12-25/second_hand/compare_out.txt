@@ -1,0 +1,32 @@
+line: 1 values, largest difference 0.0e+00
+A: mean square error: 3 values, largest difference 3.5e-18
+A: mean square of the answer: 3 values, largest difference 5.6e-17
+r_twin: 3 values, largest difference 1.1e-16
+mirror shrink s: 3 values, largest difference 1.1e-16
+beside: the record's A r (user circuit, sum z e / sum e^2): 3 values, largest difference 1.1e-16
+readout p0_given_0: 153 values, largest difference 0.0e+00
+readout p1_given_1: 153 values, largest difference 0.0e+00
+readout: the same 153 qubit keys: True
+verdicts and lists: 21 of 21 the same; different: none
+  N33_th0785_s04 A: mine READS, record READS
+  N33_th0785_s04 A (bool): mine True, record True
+  N33_th0785_s04 twin verdict: mine True, record True
+  N33_th0785_s04 mirror verdict: mine True, record True
+  N33_th0785_s04 beside B close (SE of the mean, qubits independent): mine True, record True
+  N33_th0785_s04 beside B close (SE of the mean, per shot): mine True, record True
+  N33_th0785_s08 A: mine READS, record READS
+  N33_th0785_s08 A (bool): mine True, record True
+  N33_th0785_s08 twin verdict: mine True, record True
+  N33_th0785_s08 mirror verdict: mine True, record True
+  N33_th0785_s08 beside B close (SE of the mean, qubits independent): mine True, record True
+  N33_th0785_s08 beside B close (SE of the mean, per shot): mine True, record True
+  N33_th0785_s12 A: mine READS, record READS
+  N33_th0785_s12 A (bool): mine True, record True
+  N33_th0785_s12 twin verdict: mine True, record True
+  N33_th0785_s12 mirror verdict: mine True, record True
+  N33_th0785_s12 beside B close (SE of the mean, qubits independent): mine True, record True
+  N33_th0785_s12 beside B close (SE of the mean, per shot): mine True, record True
+  pre qubits below 0.90: mine [131, 132], record [131, 132]
+  pre line: mine 0.9, record 0.9
+  pre smaller share min/median/max (3 decimals) vs README 0.876/0.986/0.996: mine [0.876, 0.986, 0.996], record [0.876, 0.986, 0.996]
+not compared: the record's A 'agrees' (its meaning is not in the declaration); the record holds no four cells
