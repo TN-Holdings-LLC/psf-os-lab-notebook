@@ -16,8 +16,9 @@ tool fixes that follow the demon night (decided 2026-12-24, 6).
 3. Done: section 3b below and `prereg/drafts-2026-12-24/detect_night2_expected.json` (the draw and the 34 circuits'
    sha256 on the 2026-12-24 record).
 4. Done: the seconds from the try-build (section 3).
-5. Left: the run script (the first night's with the tool's name, the expected file and the 041 environment), and the
-   owner's declaration.
+5. Done 2026-12-25b: the run script `notes/drafts_2026-12-25b/run_detect2.sh` (the first night's with the tool's name,
+   the expected file and the folder's name changed); its dry run on the 2026-12-24 record stops before sending with
+   both jobs built and checked and the plan the same as the expected lists. Left: the owner's declaration.
 
 ## 1. Question
 

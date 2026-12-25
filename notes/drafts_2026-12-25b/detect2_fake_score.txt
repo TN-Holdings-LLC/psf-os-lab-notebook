@@ -1,0 +1,17 @@
+MADE-UP COUNTS (detect_night2.py fake, seed 20261225): never a result. Delays in both readout circuits (2026-12-25b).
+detect_night2 score: arm P against arm C; beside, doing nothing: 0 and 0
+  coupler: detection 12 of 12 = 1.000 (SE 0.056); false alarm 0 of 159 = 0.000 (SE 0.004); location-hit 1.000 (SE 0.056)
+      DN-1 FLAGS PLANTED SITES; DN-2 NO FALSE ALARM SEEN; DN-3 LANDS ON PLANTED SITES
+      beside, no word, 3 SE: detection 12, false alarms 0; first night's rule: detection 10 of 10, false alarms 22; z of planted edges {'33-39': 19.6706, '51-52': 16.3161, '57-67': 19.1473, '62-63': 17.5426, '64-65': 20.691, '83-84': 17.7729, '88-89': 16.5604, '91-98': 18.6044, '93-94': 18.0963, '102-103': 17.5265, '113-119': 18.1294, '126-127': 17.61}; z 39-53 -1.2578
+  rotation: detection 16 of 24 = 0.667 (SE 0.097); false alarm 0 of 130 = 0.000 (SE 0.005); location-hit 1.000 (SE 0.042)
+      DN-1 FLAGS PLANTED SITES; DN-2 NO FALSE ALARM SEEN; DN-3 LANDS ON PLANTED SITES
+      DN-1s 0.4: 0 of 8 = 0.000 (SE 0.081): NOT SHOWN AT THIS STRENGTH
+      DN-1s 0.8: 8 of 8 = 1.000 (SE 0.081): FLAGS AT THIS STRENGTH
+      DN-1s 1.2: 8 of 8 = 1.000 (SE 0.081): FLAGS AT THIS STRENGTH
+      beside, no word, arms' difference > 3.0 SE: detection 24 (by strength {'0.4': 8, '0.8': 8, '1.2': 8}), false alarms 0
+  delay: detection 24 of 24 = 1.000 (SE 0.029); false alarm 0 of 130 = 0.000 (SE 0.005); location-hit 1.000 (SE 0.029)
+      DN-1 FLAGS PLANTED SITES; DN-2 NO FALSE ALARM SEEN; DN-3 LANDS ON PLANTED SITES
+      DN-1s 5000: 8 of 8 = 1.000 (SE 0.081): FLAGS AT THIS STRENGTH
+      DN-1s 10000: 8 of 8 = 1.000 (SE 0.081): FLAGS AT THIS STRENGTH
+      DN-1s 20000: 8 of 8 = 1.000 (SE 0.081): FLAGS AT THIS STRENGTH
+      beside, no word, arms' difference > 3.0 SE: detection 24 (by strength {'5000': 8, '10000': 8, '20000': 8}), false alarms 0
