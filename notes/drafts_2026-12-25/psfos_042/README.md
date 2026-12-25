@@ -31,7 +31,8 @@ Two branches on top of `pypi-0.4.2` (be5d621, home's branch):
 - The tests against the installed wheel (a copy of `tests/` run outside the source tree, CI's selection `-m "not
   slow"`, with `qiskit-ibm-runtime` installed as `[sim]` gives it): **408 passed, 26 skipped, 23 deselected**. A first
   run without `qiskit-ibm-runtime` failed in `test_chain.py` (the module missing), which is CI's `[sim]` extra.
-- The lab notebook's `reproduce.py` against the installed wheel: see `reproduce_042wheel.txt` (added when it ends).
+- The lab notebook's `reproduce.py` (at 0fcccdd9) against the installed wheel of 819b40a (qiskit 2.6.3, as pip chose;
+  numpy 2.5.5, qiskit-aer 0.18.4): **136 of 136 SAME** (`reproduce_042wheel.txt`).
 
 ## The GitHub Release text (to paste; English)
 
