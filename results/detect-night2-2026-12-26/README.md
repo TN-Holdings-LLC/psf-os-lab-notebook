@@ -53,3 +53,23 @@ device by themselves.
   in both arms.
 - The planted sites' readout from the small readout job (`beside.txt`): of the coupler qubits, 83, 102 and 113 below
   0.90; of the rotation and delay qubits, none.
+
+## Second hand (home VS, 2026-12-26, the three nights of the evening)
+
+`second_hand/` holds the second hand of all three nights of 2026-12-26: `detect2/` for this night, `vt_fez/` and
+`vt_kingston/` for `results/vt-fez-night-2026-12-26/` and `results/vt-kingston-night-2026-12-26/`; `step0.json`,
+`report_ja.md`, `SHA256SUMS` once for the three. Computed with its own code (its code of 2026-12-23 and 2026-12-25
+reused, as it says), without the notebook's tools; the records' scores opened only after.
+
+**This night, all agree** (the largest difference in an unrounded number 2.2e-16): the 172 files of this record the same
+as the PC folder; the planted sites re-drawn by the declaration's seed the same as `plan.json`, the expected lists and
+section 3b; the 34 circuits as declared, sha256 34 of 34 the same; the three kinds' counts, rates, SEs, the 15 words
+and DN-1s, the 342 NEGATIVE AT K words and the 23 lists the same. What did not agree, as it is: the record's d to 4
+places differs in the last place (1e-4) on 98 values, all at a true value on a half (rounding order, as on 2026-12-23);
+this night's rule uses the unrounded d, so no word is touched.
+
+Its notes (beside, not differences; not declared): the coupler kind's one false alarm is 103-104; of the five planted
+coupler edges not found, 102-103 and 113-119 moved the other way (z -10.1 and -4.73), and read on both sides the
+detection would be 9 of 12, a guess not measured (CZ x3 may turn the change to the side this night's one-sided rule
+does not see), not the declared rule; the declaration's first line "DRAFT (not declared)" (copied unchanged); local
+paths kept as run.

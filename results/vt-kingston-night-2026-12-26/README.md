@@ -30,3 +30,13 @@ doing-nothing reference 6 of 6 read.
 - The small readout job (`score_pre.txt`): 153 qubits; the smaller share per qubit: lowest 0.877, median 0.986, highest
   0.997; below 0.90: 58, 130, 131. Read beside only.
 - Local paths in `run_log.txt` and `vt/report.json` kept as run.
+
+## Second hand (home VS, 2026-12-26)
+
+In `results/detect-night2-2026-12-26/second_hand/vt_kingston/` (the evening's three nights checked together; `step0.json`,
+`report_ja.md` and `SHA256SUMS` there). Computed with its own code, without the notebook's tools; the record's scores
+opened only after. The 78 files of this record the same as the PC folder; the answers the same bytes as 2026-12-24's.
+**All agree on the declared readings** (A, twin, mirror, the four cells over 6 circuits; copy offset (0, 0)). Of 21
+compared items 20 are the same; the one that differs is B at 4 steps under the second hand's own extra SE per shot
+(outside), while under the SE that treats qubits as independent it is inside, as the record says; the record's B agrees
+with that reading on all 15 circuits since 2026-12-24. B is beside, no word.

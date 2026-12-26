@@ -1,0 +1,3389 @@
+{
+ "diff": {
+  "coupler: detected": 0.0,
+  "coupler: false_alarms": 0.0,
+  "coupler: detection_rate": 0.0,
+  "coupler: detection_se": 0.0,
+  "coupler: false_alarm_rate": 0.0,
+  "coupler: false_alarm_se": 0.0,
+  "coupler: location_hit_rate": 0.0,
+  "coupler: location_hit_se": 0.0,
+  "coupler: eligible_planted": 0.0,
+  "coupler: eligible_unplanted": 0.0,
+  "coupler: clean_flags": 0.0,
+  "coupler: planted_flagged_clean": 0.0,
+  "coupler: planted_arm_flags": 0.0,
+  "coupler: planted": 0.0,
+  "coupler: detection - false alarm": 0.0,
+  "coupler: its SE": 0.0,
+  "rotation: detected": 0.0,
+  "rotation: false_alarms": 0.0,
+  "rotation: detection_rate": 0.0,
+  "rotation: detection_se": 0.0,
+  "rotation: false_alarm_rate": 0.0,
+  "rotation: false_alarm_se": 0.0,
+  "rotation: location_hit_rate": 0.0,
+  "rotation: location_hit_se": 0.0,
+  "rotation: eligible_planted": 0.0,
+  "rotation: eligible_unplanted": 0.0,
+  "rotation: clean_flags": 0.0,
+  "rotation: planted_flagged_clean": 0.0,
+  "rotation: planted_arm_flags": 0.0,
+  "rotation: planted": 0.0,
+  "rotation: detection - false alarm": 0.0,
+  "rotation: its SE": 0.0,
+  "rotation by strength: detected": 0.0,
+  "rotation by strength: eligible": 0.0,
+  "rotation by strength: detection_rate": 0.0,
+  "rotation by strength: detection_se": 0.0,
+  "rotation by strength: detection - false alarm": 0.0,
+  "rotation by strength: its SE": 0.0,
+  "delay: detected": 0.0,
+  "delay: false_alarms": 0.0,
+  "delay: detection_rate": 0.0,
+  "delay: detection_se": 0.0,
+  "delay: false_alarm_rate": 0.0,
+  "delay: false_alarm_se": 0.0,
+  "delay: location_hit_rate": 0.0,
+  "delay: location_hit_se": 0.0,
+  "delay: eligible_planted": 0.0,
+  "delay: eligible_unplanted": 0.0,
+  "delay: clean_flags": 0.0,
+  "delay: planted_flagged_clean": 0.0,
+  "delay: planted_arm_flags": 0.0,
+  "delay: planted": 0.0,
+  "delay: detection - false alarm": 0.0,
+  "delay: its SE": 3.469446951953614e-18,
+  "delay by strength: detected": 0.0,
+  "delay by strength: eligible": 0.0,
+  "delay by strength: detection_rate": 0.0,
+  "delay by strength: detection_se": 0.0,
+  "delay by strength: detection - false alarm": 0.0,
+  "delay by strength: its SE": 1.3877787807814457e-17,
+  "beside 3 SE: detected": 0.0,
+  "beside 3 SE: false_alarms": 0.0,
+  "beside 3 SE: detection_rate": 0.0,
+  "beside 3 SE: detection_se": 0.0,
+  "beside 3 SE: false_alarm_rate": 0.0,
+  "beside 3 SE: false_alarm_se": 0.0,
+  "beside 3 SE: location_hit_rate": 0.0,
+  "beside 3 SE: location_hit_se": 0.0,
+  "beside 3 SE: planted_arm_flags": 0.0,
+  "beside first night's rule: detected": 0.0,
+  "beside first night's rule: false_alarms": 0.0,
+  "beside first night's rule: detection_rate": 0.0,
+  "beside first night's rule: detection_se": 0.0,
+  "beside first night's rule: false_alarm_rate": 0.0,
+  "beside first night's rule: false_alarm_se": 0.0,
+  "beside first night's rule: location_hit_rate": 0.0,
+  "beside first night's rule: location_hit_se": 0.0,
+  "beside first night's rule: planted_arm_flags": 0.0,
+  "beside first night's rule: eligible_planted": 0.0,
+  "beside first night's rule: eligible_unplanted": 0.0,
+  "z of planted edges (record 4 places)": 0.0,
+  "z of 39-53 (record 3 places)": 0.0,
+  "beside arms' difference rotation: detected": 0.0,
+  "beside arms' difference rotation: false_alarms": 0.0,
+  "beside arms' difference rotation: detection_rate": 0.0,
+  "beside arms' difference rotation: detection_se": 0.0,
+  "beside arms' difference rotation: false_alarm_rate": 0.0,
+  "beside arms' difference rotation: false_alarm_se": 0.0,
+  "beside arms' difference rotation: location_hit_rate": 0.0,
+  "beside arms' difference rotation: location_hit_se": 0.0,
+  "beside arms' difference rotation: planted_arm_flags": 0.0,
+  "beside arms' difference rotation by strength": 0.0,
+  "beside arms' difference delay: detected": 0.0,
+  "beside arms' difference delay: false_alarms": 0.0,
+  "beside arms' difference delay: detection_rate": 0.0,
+  "beside arms' difference delay: detection_se": 0.0,
+  "beside arms' difference delay: false_alarm_rate": 0.0,
+  "beside arms' difference delay: false_alarm_se": 0.0,
+  "beside arms' difference delay: location_hit_rate": 0.0,
+  "beside arms' difference delay: location_hit_se": 0.0,
+  "beside arms' difference delay: planted_arm_flags": 0.0,
+  "beside arms' difference delay by strength": 0.0,
+  "scan d (unrounded)": 2.220446049250313e-16,
+  "scan SE (unrounded)": 5.204170427930421e-18,
+  "scan mean <Z> at k = 16 (unrounded)": 1.1102230246251565e-16,
+  "scan SE of mean <Z> at k = 16 (unrounded)": 4.336808689942018e-18,
+  "scan d (record 4 places)": 0.0001000000000000445,
+  "readout shares (main job)": 1.1102230246251565e-16,
+  "readout shares' SE (main job)": 4.7704895589362195e-18,
+  "readout shares (small job)": 0.0,
+  "beside.txt shares (3 places)": 0.0
+ },
+ "count": {
+  "coupler: detected": 1,
+  "coupler: false_alarms": 1,
+  "coupler: detection_rate": 1,
+  "coupler: detection_se": 1,
+  "coupler: false_alarm_rate": 1,
+  "coupler: false_alarm_se": 1,
+  "coupler: location_hit_rate": 1,
+  "coupler: location_hit_se": 1,
+  "coupler: eligible_planted": 1,
+  "coupler: eligible_unplanted": 1,
+  "coupler: clean_flags": 1,
+  "coupler: planted_flagged_clean": 1,
+  "coupler: planted_arm_flags": 1,
+  "coupler: planted": 1,
+  "coupler: detection - false alarm": 1,
+  "coupler: its SE": 1,
+  "rotation: detected": 1,
+  "rotation: false_alarms": 1,
+  "rotation: detection_rate": 1,
+  "rotation: detection_se": 1,
+  "rotation: false_alarm_rate": 1,
+  "rotation: false_alarm_se": 1,
+  "rotation: location_hit_rate": 1,
+  "rotation: location_hit_se": 1,
+  "rotation: eligible_planted": 1,
+  "rotation: eligible_unplanted": 1,
+  "rotation: clean_flags": 1,
+  "rotation: planted_flagged_clean": 1,
+  "rotation: planted_arm_flags": 1,
+  "rotation: planted": 1,
+  "rotation: detection - false alarm": 1,
+  "rotation: its SE": 1,
+  "rotation by strength: detected": 3,
+  "rotation by strength: eligible": 3,
+  "rotation by strength: detection_rate": 3,
+  "rotation by strength: detection_se": 3,
+  "rotation by strength: detection - false alarm": 3,
+  "rotation by strength: its SE": 3,
+  "delay: detected": 1,
+  "delay: false_alarms": 1,
+  "delay: detection_rate": 1,
+  "delay: detection_se": 1,
+  "delay: false_alarm_rate": 1,
+  "delay: false_alarm_se": 1,
+  "delay: location_hit_rate": 1,
+  "delay: location_hit_se": 1,
+  "delay: eligible_planted": 1,
+  "delay: eligible_unplanted": 1,
+  "delay: clean_flags": 1,
+  "delay: planted_flagged_clean": 1,
+  "delay: planted_arm_flags": 1,
+  "delay: planted": 1,
+  "delay: detection - false alarm": 1,
+  "delay: its SE": 1,
+  "delay by strength: detected": 3,
+  "delay by strength: eligible": 3,
+  "delay by strength: detection_rate": 3,
+  "delay by strength: detection_se": 3,
+  "delay by strength: detection - false alarm": 3,
+  "delay by strength: its SE": 3,
+  "beside 3 SE: detected": 1,
+  "beside 3 SE: false_alarms": 1,
+  "beside 3 SE: detection_rate": 1,
+  "beside 3 SE: detection_se": 1,
+  "beside 3 SE: false_alarm_rate": 1,
+  "beside 3 SE: false_alarm_se": 1,
+  "beside 3 SE: location_hit_rate": 1,
+  "beside 3 SE: location_hit_se": 1,
+  "beside 3 SE: planted_arm_flags": 1,
+  "beside first night's rule: detected": 1,
+  "beside first night's rule: false_alarms": 1,
+  "beside first night's rule: detection_rate": 1,
+  "beside first night's rule: detection_se": 1,
+  "beside first night's rule: false_alarm_rate": 1,
+  "beside first night's rule: false_alarm_se": 1,
+  "beside first night's rule: location_hit_rate": 1,
+  "beside first night's rule: location_hit_se": 1,
+  "beside first night's rule: planted_arm_flags": 1,
+  "beside first night's rule: eligible_planted": 1,
+  "beside first night's rule: eligible_unplanted": 1,
+  "z of planted edges (record 4 places)": 12,
+  "z of 39-53 (record 3 places)": 1,
+  "beside arms' difference rotation: detected": 1,
+  "beside arms' difference rotation: false_alarms": 1,
+  "beside arms' difference rotation: detection_rate": 1,
+  "beside arms' difference rotation: detection_se": 1,
+  "beside arms' difference rotation: false_alarm_rate": 1,
+  "beside arms' difference rotation: false_alarm_se": 1,
+  "beside arms' difference rotation: location_hit_rate": 1,
+  "beside arms' difference rotation: location_hit_se": 1,
+  "beside arms' difference rotation: planted_arm_flags": 1,
+  "beside arms' difference rotation by strength": 3,
+  "beside arms' difference delay: detected": 1,
+  "beside arms' difference delay: false_alarms": 1,
+  "beside arms' difference delay: detection_rate": 1,
+  "beside arms' difference delay: detection_se": 1,
+  "beside arms' difference delay: false_alarm_rate": 1,
+  "beside arms' difference delay: false_alarm_se": 1,
+  "beside arms' difference delay: location_hit_rate": 1,
+  "beside arms' difference delay: location_hit_se": 1,
+  "beside arms' difference delay: planted_arm_flags": 1,
+  "beside arms' difference delay by strength": 3,
+  "scan d (unrounded)": 342,
+  "scan SE (unrounded)": 342,
+  "scan mean <Z> at k = 16 (unrounded)": 342,
+  "scan SE of mean <Z> at k = 16 (unrounded)": 342,
+  "scan d (record 4 places)": 342,
+  "readout shares (main job)": 616,
+  "readout shares' SE (main job)": 616,
+  "readout shares (small job)": 308,
+  "beside.txt shares (3 places)": 144
+ },
+ "none_mismatch": [],
+ "words": [
+  [
+   "coupler",
+   "word_detection",
+   "FLAGS PLANTED SITES",
+   "FLAGS PLANTED SITES",
+   true
+  ],
+  [
+   "coupler",
+   "word_false_alarm",
+   "NO FALSE ALARM SEEN",
+   "NO FALSE ALARM SEEN",
+   true
+  ],
+  [
+   "coupler",
+   "word_location",
+   "LANDS ON PLANTED SITES",
+   "LANDS ON PLANTED SITES",
+   true
+  ],
+  [
+   "rotation",
+   "word_detection",
+   "FLAGS PLANTED SITES",
+   "FLAGS PLANTED SITES",
+   true
+  ],
+  [
+   "rotation",
+   "word_false_alarm",
+   "NO FALSE ALARM SEEN",
+   "NO FALSE ALARM SEEN",
+   true
+  ],
+  [
+   "rotation",
+   "word_location",
+   "LANDS ON PLANTED SITES",
+   "LANDS ON PLANTED SITES",
+   true
+  ],
+  [
+   "rotation 0.4",
+   "DN-1s",
+   "NOT SHOWN AT THIS STRENGTH",
+   "NOT SHOWN AT THIS STRENGTH",
+   true
+  ],
+  [
+   "rotation 0.8",
+   "DN-1s",
+   "FLAGS AT THIS STRENGTH",
+   "FLAGS AT THIS STRENGTH",
+   true
+  ],
+  [
+   "rotation 1.2",
+   "DN-1s",
+   "FLAGS AT THIS STRENGTH",
+   "FLAGS AT THIS STRENGTH",
+   true
+  ],
+  [
+   "delay",
+   "word_detection",
+   "FLAGS PLANTED SITES",
+   "FLAGS PLANTED SITES",
+   true
+  ],
+  [
+   "delay",
+   "word_false_alarm",
+   "NO FALSE ALARM SEEN",
+   "NO FALSE ALARM SEEN",
+   true
+  ],
+  [
+   "delay",
+   "word_location",
+   "LANDS ON PLANTED SITES",
+   "LANDS ON PLANTED SITES",
+   true
+  ],
+  [
+   "delay 5000",
+   "DN-1s",
+   "FLAGS AT THIS STRENGTH",
+   "FLAGS AT THIS STRENGTH",
+   true
+  ],
+  [
+   "delay 10000",
+   "DN-1s",
+   "FLAGS AT THIS STRENGTH",
+   "FLAGS AT THIS STRENGTH",
+   true
+  ],
+  [
+   "delay 20000",
+   "DN-1s",
+   "FLAGS AT THIS STRENGTH",
+   "FLAGS AT THIS STRENGTH",
+   true
+  ],
+  [
+   "arm C edge 63-64",
+   "NEGATIVE AT K",
+   true,
+   true,
+   true
+  ],
+  [
+   "arm C edge 102-103",
+   "NEGATIVE AT K",
+   true,
+   true,
+   true
+  ],
+  [
+   "arm C edge 27-28",
+   "NEGATIVE AT K",
+   true,
+   true,
+   true
+  ],
+  [
+   "arm C edge 26-27",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 136-143",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 6-7",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 12-13",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 34-35",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 43-56",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 0-1",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 83-96",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 123-124",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 96-103",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 43-44",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 13-14",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 11-12",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 82-83",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 17-27",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 31-32",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 41-42",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 56-63",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 69-70",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 33-39",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 66-67",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 39-53",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 11-18",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 18-31",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 87-97",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 40-41",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 49-50",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 23-24",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 132-133",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 147-148",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 5-6",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 146-147",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 1-2",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 67-68",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 68-69",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 104-105",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 126-127",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 154-155",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 57-67",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 42-43",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 103-104",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 44-45",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 21-36",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 19-35",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 4-5",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 69-78",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 122-123",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 121-122",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 135-139",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 10-11",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 131-132",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 7-17",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 153-154",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 47-57",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 86-87",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 21-22",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 30-31",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 101-102",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 73-74",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 119-133",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 20-21",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 81-82",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 134-135",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 139-155",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 100-101",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 3-16",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 138-151",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 29-38",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 85-86",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 62-63",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 127-137",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 7-8",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 83-84",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 2-3",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 61-76",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 123-136",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 128-129",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 90-91",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 73-79",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 105-117",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 150-151",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 151-152",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 145-146",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 113-114",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 78-89",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 101-116",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 15-19",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 36-41",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 124-125",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 125-126",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 133-134",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 76-81",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 112-113",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 107-108",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 109-110",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 33-34",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 109-118",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 118-129",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 25-37",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 51-58",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 77-85",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 93-94",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 3-4",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 70-71",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 137-147",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 28-29",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 92-93",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 65-66",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 95-99",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 120-121",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 16-23",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 74-75",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 108-109",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 38-49",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 129-130",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 99-115",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 116-121",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 127-128",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 91-98",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 91-92",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 130-131",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 143-144",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 152-153",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 94-95",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 114-115",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 88-89",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 117-125",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 50-51",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 80-81",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 131-138",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 37-45",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 45-46",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 105-106",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 29-30",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 60-61",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 25-26",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 97-107",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 53-54",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 58-71",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 22-23",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 55-59",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 14-15",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 84-85",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 111-112",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 113-119",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 48-49",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 61-62",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 141-142",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 87-88",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 52-53",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 106-107",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 64-65",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 54-55",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 24-25",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 9-10",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 59-75",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 79-93",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 110-111",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 142-143",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 46-47",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 65-77",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 140-141",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 144-145",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 89-90",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 98-111",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 51-52",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 8-9",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm C edge 47-48",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 63-64",
+   "NEGATIVE AT K",
+   true,
+   true,
+   true
+  ],
+  [
+   "arm P edge 27-28",
+   "NEGATIVE AT K",
+   true,
+   true,
+   true
+  ],
+  [
+   "arm P edge 26-27",
+   "NEGATIVE AT K",
+   true,
+   true,
+   true
+  ],
+  [
+   "arm P edge 136-143",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 102-103",
+   "NEGATIVE AT K",
+   true,
+   true,
+   true
+  ],
+  [
+   "arm P edge 6-7",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 12-13",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 43-56",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 33-39",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 34-35",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 0-1",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 83-96",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 123-124",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 96-103",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 13-14",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 43-44",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 126-127",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 11-12",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 57-67",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 82-83",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 17-27",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 31-32",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 41-42",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 56-63",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 66-67",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 69-70",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 39-53",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 11-18",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 18-31",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 87-97",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 49-50",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 40-41",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 23-24",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 132-133",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 5-6",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 147-148",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 83-84",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 1-2",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 146-147",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 88-89",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 67-68",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 104-105",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 68-69",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 103-104",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 154-155",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 62-63",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 44-45",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 42-43",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 21-36",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 135-139",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 10-11",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 19-35",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 7-17",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 47-57",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 4-5",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 69-78",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 122-123",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 121-122",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 153-154",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 86-87",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 134-135",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 20-21",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 21-22",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 30-31",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 139-155",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 90-91",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 119-133",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 2-3",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 3-16",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 81-82",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 85-86",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 91-98",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 127-137",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 133-134",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 124-125",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 29-38",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 101-102",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 73-74",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 125-126",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 137-147",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 131-132",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 138-151",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 150-151",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 73-79",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 76-81",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 108-109",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 28-29",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 123-136",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 105-117",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 101-116",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 64-65",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 53-54",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 100-101",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 38-49",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 93-94",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 112-113",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 128-129",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 3-4",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 70-71",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 78-89",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 151-152",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 109-110",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 51-58",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 127-128",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 51-52",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 61-76",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 36-41",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 15-19",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 109-118",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 61-62",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 55-59",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 94-95",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 58-71",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 99-115",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 74-75",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 118-129",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 52-53",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 105-106",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 77-85",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 95-99",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 107-108",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 113-114",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 16-23",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 33-34",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 152-153",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 50-51",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 145-146",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 7-8",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 29-30",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 65-66",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 65-77",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 114-115",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 24-25",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 116-121",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 87-88",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 117-125",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 129-130",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 80-81",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 141-142",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 37-45",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 14-15",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 25-37",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 131-138",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 91-92",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 9-10",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 25-26",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 22-23",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 111-112",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 92-93",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 143-144",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 89-90",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 106-107",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 45-46",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 97-107",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 120-121",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 79-93",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 144-145",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 59-75",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 84-85",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 60-61",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 130-131",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 48-49",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 46-47",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 140-141",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 142-143",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 110-111",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 54-55",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 98-111",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 8-9",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 47-48",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ],
+  [
+   "arm P edge 113-119",
+   "NEGATIVE AT K",
+   false,
+   false,
+   true
+  ]
+ ],
+ "lists": [
+  [
+   "coupler",
+   "detected_sites",
+   [
+    "126-127",
+    "33-39",
+    "51-52",
+    "57-67",
+    "62-63",
+    "83-84",
+    "88-89"
+   ],
+   [
+    "126-127",
+    "33-39",
+    "51-52",
+    "57-67",
+    "62-63",
+    "83-84",
+    "88-89"
+   ],
+   true
+  ],
+  [
+   "coupler",
+   "false_alarm_sites",
+   [
+    "103-104"
+   ],
+   [
+    "103-104"
+   ],
+   true
+  ],
+  [
+   "rotation",
+   "detected_sites",
+   [
+    "108",
+    "110",
+    "111",
+    "120",
+    "128",
+    "136",
+    "139",
+    "141",
+    "37",
+    "46",
+    "52",
+    "55",
+    "58",
+    "62",
+    "64",
+    "71"
+   ],
+   [
+    "108",
+    "110",
+    "111",
+    "120",
+    "128",
+    "136",
+    "139",
+    "141",
+    "37",
+    "46",
+    "52",
+    "55",
+    "58",
+    "62",
+    "64",
+    "71"
+   ],
+   true
+  ],
+  [
+   "rotation",
+   "false_alarm_sites",
+   [],
+   [],
+   true
+  ],
+  [
+   "rotation 0.4",
+   "detected_sites",
+   [],
+   [],
+   true
+  ],
+  [
+   "rotation 0.8",
+   "detected_sites",
+   [
+    "120",
+    "128",
+    "139",
+    "46",
+    "52",
+    "55",
+    "62",
+    "71"
+   ],
+   [
+    "120",
+    "128",
+    "139",
+    "46",
+    "52",
+    "55",
+    "62",
+    "71"
+   ],
+   true
+  ],
+  [
+   "rotation 1.2",
+   "detected_sites",
+   [
+    "108",
+    "110",
+    "111",
+    "136",
+    "141",
+    "37",
+    "58",
+    "64"
+   ],
+   [
+    "108",
+    "110",
+    "111",
+    "136",
+    "141",
+    "37",
+    "58",
+    "64"
+   ],
+   true
+  ],
+  [
+   "delay",
+   "detected_sites",
+   [
+    "0",
+    "1",
+    "100",
+    "114",
+    "115",
+    "122",
+    "125",
+    "129",
+    "133",
+    "137",
+    "138",
+    "144",
+    "22",
+    "24",
+    "29",
+    "3",
+    "30",
+    "38",
+    "59",
+    "6",
+    "63",
+    "75",
+    "86",
+    "88"
+   ],
+   [
+    "0",
+    "1",
+    "100",
+    "114",
+    "115",
+    "122",
+    "125",
+    "129",
+    "133",
+    "137",
+    "138",
+    "144",
+    "22",
+    "24",
+    "29",
+    "3",
+    "30",
+    "38",
+    "59",
+    "6",
+    "63",
+    "75",
+    "86",
+    "88"
+   ],
+   true
+  ],
+  [
+   "delay",
+   "false_alarm_sites",
+   [],
+   [],
+   true
+  ],
+  [
+   "delay 5000",
+   "detected_sites",
+   [
+    "1",
+    "100",
+    "114",
+    "115",
+    "133",
+    "138",
+    "38",
+    "6"
+   ],
+   [
+    "1",
+    "100",
+    "114",
+    "115",
+    "133",
+    "138",
+    "38",
+    "6"
+   ],
+   true
+  ],
+  [
+   "delay 10000",
+   "detected_sites",
+   [
+    "122",
+    "144",
+    "22",
+    "24",
+    "29",
+    "63",
+    "75",
+    "86"
+   ],
+   [
+    "122",
+    "144",
+    "22",
+    "24",
+    "29",
+    "63",
+    "75",
+    "86"
+   ],
+   true
+  ],
+  [
+   "delay 20000",
+   "detected_sites",
+   [
+    "0",
+    "125",
+    "129",
+    "137",
+    "3",
+    "30",
+    "59",
+    "88"
+   ],
+   [
+    "0",
+    "125",
+    "129",
+    "137",
+    "3",
+    "30",
+    "59",
+    "88"
+   ],
+   true
+  ],
+  [
+   "arm C",
+   "scan edges",
+   171,
+   171,
+   true
+  ],
+  [
+   "arm C",
+   "NEGATIVE AT K",
+   [
+    "102-103",
+    "27-28",
+    "63-64"
+   ],
+   [
+    "102-103",
+    "27-28",
+    "63-64"
+   ],
+   true
+  ],
+  [
+   "arm C",
+   "first night's rule: reason a or b",
+   [
+    "0-1",
+    "1-2",
+    "102-103",
+    "104-105",
+    "11-12",
+    "11-18",
+    "12-13",
+    "123-124",
+    "126-127",
+    "13-14",
+    "132-133",
+    "136-143",
+    "146-147",
+    "147-148",
+    "154-155",
+    "17-27",
+    "18-31",
+    "23-24",
+    "26-27",
+    "27-28",
+    "31-32",
+    "33-39",
+    "34-35",
+    "39-53",
+    "40-41",
+    "41-42",
+    "42-43",
+    "43-44",
+    "43-56",
+    "49-50",
+    "5-6",
+    "56-63",
+    "57-67",
+    "6-7",
+    "63-64",
+    "66-67",
+    "67-68",
+    "68-69",
+    "69-70",
+    "82-83",
+    "83-96",
+    "87-97",
+    "96-103"
+   ],
+   [
+    "0-1",
+    "1-2",
+    "102-103",
+    "104-105",
+    "11-12",
+    "11-18",
+    "12-13",
+    "123-124",
+    "126-127",
+    "13-14",
+    "132-133",
+    "136-143",
+    "146-147",
+    "147-148",
+    "154-155",
+    "17-27",
+    "18-31",
+    "23-24",
+    "26-27",
+    "27-28",
+    "31-32",
+    "33-39",
+    "34-35",
+    "39-53",
+    "40-41",
+    "41-42",
+    "42-43",
+    "43-44",
+    "43-56",
+    "49-50",
+    "5-6",
+    "56-63",
+    "57-67",
+    "6-7",
+    "63-64",
+    "66-67",
+    "67-68",
+    "68-69",
+    "69-70",
+    "82-83",
+    "83-96",
+    "87-97",
+    "96-103"
+   ],
+   true
+  ],
+  [
+   "arm C",
+   "readout qubits",
+   154,
+   154,
+   true
+  ],
+  [
+   "arm C",
+   "readout below 0.9",
+   [
+    53,
+    102,
+    148
+   ],
+   [
+    53,
+    102,
+    148
+   ],
+   true
+  ],
+  [
+   "arm P",
+   "scan edges",
+   171,
+   171,
+   true
+  ],
+  [
+   "arm P",
+   "NEGATIVE AT K",
+   [
+    "102-103",
+    "26-27",
+    "27-28",
+    "63-64"
+   ],
+   [
+    "102-103",
+    "26-27",
+    "27-28",
+    "63-64"
+   ],
+   true
+  ],
+  [
+   "arm P",
+   "first night's rule: reason a or b",
+   [
+    "0-1",
+    "1-2",
+    "102-103",
+    "104-105",
+    "11-12",
+    "11-18",
+    "12-13",
+    "123-124",
+    "126-127",
+    "13-14",
+    "132-133",
+    "136-143",
+    "146-147",
+    "147-148",
+    "17-27",
+    "18-31",
+    "23-24",
+    "26-27",
+    "27-28",
+    "31-32",
+    "33-39",
+    "34-35",
+    "39-53",
+    "40-41",
+    "41-42",
+    "43-44",
+    "43-56",
+    "49-50",
+    "5-6",
+    "56-63",
+    "57-67",
+    "6-7",
+    "63-64",
+    "66-67",
+    "67-68",
+    "68-69",
+    "69-70",
+    "82-83",
+    "83-84",
+    "83-96",
+    "87-97",
+    "88-89",
+    "96-103"
+   ],
+   [
+    "0-1",
+    "1-2",
+    "102-103",
+    "104-105",
+    "11-12",
+    "11-18",
+    "12-13",
+    "123-124",
+    "126-127",
+    "13-14",
+    "132-133",
+    "136-143",
+    "146-147",
+    "147-148",
+    "17-27",
+    "18-31",
+    "23-24",
+    "26-27",
+    "27-28",
+    "31-32",
+    "33-39",
+    "34-35",
+    "39-53",
+    "40-41",
+    "41-42",
+    "43-44",
+    "43-56",
+    "49-50",
+    "5-6",
+    "56-63",
+    "57-67",
+    "6-7",
+    "63-64",
+    "66-67",
+    "67-68",
+    "68-69",
+    "69-70",
+    "82-83",
+    "83-84",
+    "83-96",
+    "87-97",
+    "88-89",
+    "96-103"
+   ],
+   true
+  ],
+  [
+   "arm P",
+   "readout qubits",
+   154,
+   154,
+   true
+  ],
+  [
+   "arm P",
+   "readout below 0.9",
+   [
+    0,
+    1,
+    3,
+    6,
+    22,
+    24,
+    29,
+    30,
+    37,
+    38,
+    46,
+    52,
+    53,
+    55,
+    58,
+    59,
+    62,
+    63,
+    64,
+    71,
+    75,
+    86,
+    88,
+    100,
+    102,
+    108,
+    110,
+    111,
+    114,
+    115,
+    120,
+    122,
+    125,
+    128,
+    129,
+    133,
+    136,
+    137,
+    138,
+    139,
+    141,
+    144,
+    148
+   ],
+   [
+    0,
+    1,
+    3,
+    6,
+    22,
+    24,
+    29,
+    30,
+    37,
+    38,
+    46,
+    52,
+    53,
+    55,
+    58,
+    59,
+    62,
+    63,
+    64,
+    71,
+    75,
+    86,
+    88,
+    100,
+    102,
+    108,
+    110,
+    111,
+    114,
+    115,
+    120,
+    122,
+    125,
+    128,
+    129,
+    133,
+    136,
+    137,
+    138,
+    139,
+    141,
+    144,
+    148
+   ],
+   true
+  ],
+  [
+   "small job",
+   "below 0.9",
+   [
+    53,
+    83,
+    102,
+    113,
+    148
+   ],
+   [
+    53,
+    83,
+    102,
+    113,
+    148
+   ],
+   true
+  ]
+ ]
+}

@@ -33,3 +33,11 @@ doing-nothing reference 8 of 9 read.
 - The small readout job (`score_pre.txt`): 154 qubits; the smaller share per qubit: lowest 0.624, median 0.986, highest
   0.995; below 0.90: 53, 83, 90, 102, 113, 148. Read beside only.
 - Local paths in `run_log.txt` and `vt/report.json` kept as run.
+
+## Second hand (home VS, 2026-12-26)
+
+In `results/detect-night2-2026-12-26/second_hand/vt_fez/` (the evening's three nights checked together; `step0.json`,
+`report_ja.md` and `SHA256SUMS` there). Computed with its own code, without the notebook's tools; the record's scores
+opened only after. The 78 files of this record the same as the PC folder; the answers the same bytes as 2026-12-24's.
+**All agree** (21 of 21 verdicts and lists): copy offset (4, 0); the four cells over the 9 circuits the same as above
+(the three misses all at 12 steps).

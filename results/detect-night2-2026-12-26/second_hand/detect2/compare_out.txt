@@ -1,0 +1,152 @@
+coupler: detected: 1 values, largest difference 0.0e+00
+coupler: false_alarms: 1 values, largest difference 0.0e+00
+coupler: detection_rate: 1 values, largest difference 0.0e+00
+coupler: detection_se: 1 values, largest difference 0.0e+00
+coupler: false_alarm_rate: 1 values, largest difference 0.0e+00
+coupler: false_alarm_se: 1 values, largest difference 0.0e+00
+coupler: location_hit_rate: 1 values, largest difference 0.0e+00
+coupler: location_hit_se: 1 values, largest difference 0.0e+00
+coupler: eligible_planted: 1 values, largest difference 0.0e+00
+coupler: eligible_unplanted: 1 values, largest difference 0.0e+00
+coupler: clean_flags: 1 values, largest difference 0.0e+00
+coupler: planted_flagged_clean: 1 values, largest difference 0.0e+00
+coupler: planted_arm_flags: 1 values, largest difference 0.0e+00
+coupler: planted: 1 values, largest difference 0.0e+00
+coupler: detection - false alarm: 1 values, largest difference 0.0e+00
+coupler: its SE: 1 values, largest difference 0.0e+00
+rotation: detected: 1 values, largest difference 0.0e+00
+rotation: false_alarms: 1 values, largest difference 0.0e+00
+rotation: detection_rate: 1 values, largest difference 0.0e+00
+rotation: detection_se: 1 values, largest difference 0.0e+00
+rotation: false_alarm_rate: 1 values, largest difference 0.0e+00
+rotation: false_alarm_se: 1 values, largest difference 0.0e+00
+rotation: location_hit_rate: 1 values, largest difference 0.0e+00
+rotation: location_hit_se: 1 values, largest difference 0.0e+00
+rotation: eligible_planted: 1 values, largest difference 0.0e+00
+rotation: eligible_unplanted: 1 values, largest difference 0.0e+00
+rotation: clean_flags: 1 values, largest difference 0.0e+00
+rotation: planted_flagged_clean: 1 values, largest difference 0.0e+00
+rotation: planted_arm_flags: 1 values, largest difference 0.0e+00
+rotation: planted: 1 values, largest difference 0.0e+00
+rotation: detection - false alarm: 1 values, largest difference 0.0e+00
+rotation: its SE: 1 values, largest difference 0.0e+00
+rotation by strength: detected: 3 values, largest difference 0.0e+00
+rotation by strength: eligible: 3 values, largest difference 0.0e+00
+rotation by strength: detection_rate: 3 values, largest difference 0.0e+00
+rotation by strength: detection_se: 3 values, largest difference 0.0e+00
+rotation by strength: detection - false alarm: 3 values, largest difference 0.0e+00
+rotation by strength: its SE: 3 values, largest difference 0.0e+00
+delay: detected: 1 values, largest difference 0.0e+00
+delay: false_alarms: 1 values, largest difference 0.0e+00
+delay: detection_rate: 1 values, largest difference 0.0e+00
+delay: detection_se: 1 values, largest difference 0.0e+00
+delay: false_alarm_rate: 1 values, largest difference 0.0e+00
+delay: false_alarm_se: 1 values, largest difference 0.0e+00
+delay: location_hit_rate: 1 values, largest difference 0.0e+00
+delay: location_hit_se: 1 values, largest difference 0.0e+00
+delay: eligible_planted: 1 values, largest difference 0.0e+00
+delay: eligible_unplanted: 1 values, largest difference 0.0e+00
+delay: clean_flags: 1 values, largest difference 0.0e+00
+delay: planted_flagged_clean: 1 values, largest difference 0.0e+00
+delay: planted_arm_flags: 1 values, largest difference 0.0e+00
+delay: planted: 1 values, largest difference 0.0e+00
+delay: detection - false alarm: 1 values, largest difference 0.0e+00
+delay: its SE: 1 values, largest difference 3.5e-18
+delay by strength: detected: 3 values, largest difference 0.0e+00
+delay by strength: eligible: 3 values, largest difference 0.0e+00
+delay by strength: detection_rate: 3 values, largest difference 0.0e+00
+delay by strength: detection_se: 3 values, largest difference 0.0e+00
+delay by strength: detection - false alarm: 3 values, largest difference 0.0e+00
+delay by strength: its SE: 3 values, largest difference 1.4e-17
+beside 3 SE: detected: 1 values, largest difference 0.0e+00
+beside 3 SE: false_alarms: 1 values, largest difference 0.0e+00
+beside 3 SE: detection_rate: 1 values, largest difference 0.0e+00
+beside 3 SE: detection_se: 1 values, largest difference 0.0e+00
+beside 3 SE: false_alarm_rate: 1 values, largest difference 0.0e+00
+beside 3 SE: false_alarm_se: 1 values, largest difference 0.0e+00
+beside 3 SE: location_hit_rate: 1 values, largest difference 0.0e+00
+beside 3 SE: location_hit_se: 1 values, largest difference 0.0e+00
+beside 3 SE: planted_arm_flags: 1 values, largest difference 0.0e+00
+beside first night's rule: detected: 1 values, largest difference 0.0e+00
+beside first night's rule: false_alarms: 1 values, largest difference 0.0e+00
+beside first night's rule: detection_rate: 1 values, largest difference 0.0e+00
+beside first night's rule: detection_se: 1 values, largest difference 0.0e+00
+beside first night's rule: false_alarm_rate: 1 values, largest difference 0.0e+00
+beside first night's rule: false_alarm_se: 1 values, largest difference 0.0e+00
+beside first night's rule: location_hit_rate: 1 values, largest difference 0.0e+00
+beside first night's rule: location_hit_se: 1 values, largest difference 0.0e+00
+beside first night's rule: planted_arm_flags: 1 values, largest difference 0.0e+00
+beside first night's rule: eligible_planted: 1 values, largest difference 0.0e+00
+beside first night's rule: eligible_unplanted: 1 values, largest difference 0.0e+00
+z of planted edges (record 4 places): 12 values, largest difference 0.0e+00
+z of 39-53 (record 3 places): 1 values, largest difference 0.0e+00
+beside arms' difference rotation: detected: 1 values, largest difference 0.0e+00
+beside arms' difference rotation: false_alarms: 1 values, largest difference 0.0e+00
+beside arms' difference rotation: detection_rate: 1 values, largest difference 0.0e+00
+beside arms' difference rotation: detection_se: 1 values, largest difference 0.0e+00
+beside arms' difference rotation: false_alarm_rate: 1 values, largest difference 0.0e+00
+beside arms' difference rotation: false_alarm_se: 1 values, largest difference 0.0e+00
+beside arms' difference rotation: location_hit_rate: 1 values, largest difference 0.0e+00
+beside arms' difference rotation: location_hit_se: 1 values, largest difference 0.0e+00
+beside arms' difference rotation: planted_arm_flags: 1 values, largest difference 0.0e+00
+beside arms' difference rotation by strength: 3 values, largest difference 0.0e+00
+beside arms' difference delay: detected: 1 values, largest difference 0.0e+00
+beside arms' difference delay: false_alarms: 1 values, largest difference 0.0e+00
+beside arms' difference delay: detection_rate: 1 values, largest difference 0.0e+00
+beside arms' difference delay: detection_se: 1 values, largest difference 0.0e+00
+beside arms' difference delay: false_alarm_rate: 1 values, largest difference 0.0e+00
+beside arms' difference delay: false_alarm_se: 1 values, largest difference 0.0e+00
+beside arms' difference delay: location_hit_rate: 1 values, largest difference 0.0e+00
+beside arms' difference delay: location_hit_se: 1 values, largest difference 0.0e+00
+beside arms' difference delay: planted_arm_flags: 1 values, largest difference 0.0e+00
+beside arms' difference delay by strength: 3 values, largest difference 0.0e+00
+scan d (unrounded): 342 values, largest difference 2.2e-16
+scan SE (unrounded): 342 values, largest difference 5.2e-18
+scan mean <Z> at k = 16 (unrounded): 342 values, largest difference 1.1e-16
+scan SE of mean <Z> at k = 16 (unrounded): 342 values, largest difference 4.3e-18
+scan d (record 4 places): 342 values, largest difference 1.0e-04
+readout shares (main job): 616 values, largest difference 1.1e-16
+readout shares' SE (main job): 616 values, largest difference 4.8e-18
+readout shares (small job): 308 values, largest difference 0.0e+00
+beside.txt shares (3 places): 144 values, largest difference 0.0e+00
+one side empty where the other has a value: none
+words: 357 of 357 the same (with NEGATIVE AT K per edge and arm); different: none
+  coupler word_detection: mine FLAGS PLANTED SITES, record FLAGS PLANTED SITES
+  coupler word_false_alarm: mine NO FALSE ALARM SEEN, record NO FALSE ALARM SEEN
+  coupler word_location: mine LANDS ON PLANTED SITES, record LANDS ON PLANTED SITES
+  rotation word_detection: mine FLAGS PLANTED SITES, record FLAGS PLANTED SITES
+  rotation word_false_alarm: mine NO FALSE ALARM SEEN, record NO FALSE ALARM SEEN
+  rotation word_location: mine LANDS ON PLANTED SITES, record LANDS ON PLANTED SITES
+  rotation 0.4 DN-1s: mine NOT SHOWN AT THIS STRENGTH, record NOT SHOWN AT THIS STRENGTH
+  rotation 0.8 DN-1s: mine FLAGS AT THIS STRENGTH, record FLAGS AT THIS STRENGTH
+  rotation 1.2 DN-1s: mine FLAGS AT THIS STRENGTH, record FLAGS AT THIS STRENGTH
+  delay word_detection: mine FLAGS PLANTED SITES, record FLAGS PLANTED SITES
+  delay word_false_alarm: mine NO FALSE ALARM SEEN, record NO FALSE ALARM SEEN
+  delay word_location: mine LANDS ON PLANTED SITES, record LANDS ON PLANTED SITES
+  delay 5000 DN-1s: mine FLAGS AT THIS STRENGTH, record FLAGS AT THIS STRENGTH
+  delay 10000 DN-1s: mine FLAGS AT THIS STRENGTH, record FLAGS AT THIS STRENGTH
+  delay 20000 DN-1s: mine FLAGS AT THIS STRENGTH, record FLAGS AT THIS STRENGTH
+site lists: 23 of 23 the same; different: none
+  coupler detected_sites: same (7)
+  coupler false_alarm_sites: same (1)
+  rotation detected_sites: same (16)
+  rotation false_alarm_sites: same (0)
+  rotation 0.4 detected_sites: same (0)
+  rotation 0.8 detected_sites: same (8)
+  rotation 1.2 detected_sites: same (8)
+  delay detected_sites: same (24)
+  delay false_alarm_sites: same (0)
+  delay 5000 detected_sites: same (8)
+  delay 10000 detected_sites: same (8)
+  delay 20000 detected_sites: same (8)
+  arm C scan edges: same (171)
+  arm C NEGATIVE AT K: same (3)
+  arm C first night's rule: reason a or b: same (43)
+  arm C readout qubits: same (154)
+  arm C readout below 0.9: same (3)
+  arm P scan edges: same (171)
+  arm P NEGATIVE AT K: same (4)
+  arm P first night's rule: reason a or b: same (43)
+  arm P readout qubits: same (154)
+  arm P readout below 0.9: same (43)
+  small job below 0.9: same (5)

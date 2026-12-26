@@ -1,0 +1,74 @@
+{
+ "head": "a2156dbe Three nights of 2026-12-26 (the second detection night, fez's batch 3, kingston's batch 2): records",
+ "nights": [
+  {
+   "common": 170,
+   "differing": [],
+   "only_notebook": [
+    "README.md",
+    "run_log.txt"
+   ],
+   "only_pc": [],
+   "notebook_second_hand": [],
+   "as_expected": true,
+   "pc": "detect_night2_2026-12-26",
+   "record": "results/detect-night2-2026-12-26",
+   "only_pc_logical": 8,
+   "record_files": 172,
+   "run_log_same_as_pc": true,
+   "accounted": 172
+  },
+  {
+   "common": 76,
+   "differing": [],
+   "only_notebook": [
+    "README.md",
+    "run_log.txt"
+   ],
+   "only_pc": [],
+   "notebook_second_hand": [],
+   "as_expected": true,
+   "pc": "vt_night_fez_2026-12-26",
+   "record": "results/vt-fez-night-2026-12-26",
+   "only_pc_logical": 7,
+   "record_files": 78,
+   "run_log_same_as_pc": true,
+   "accounted": 78
+  },
+  {
+   "common": 76,
+   "differing": [],
+   "only_notebook": [
+    "README.md",
+    "run_log.txt"
+   ],
+   "only_pc": [],
+   "notebook_second_hand": [],
+   "as_expected": true,
+   "pc": "vt_night_kingston_2026-12-26",
+   "record": "results/vt-kingston-night-2026-12-26",
+   "only_pc_logical": 7,
+   "record_files": 78,
+   "run_log_same_as_pc": true,
+   "accounted": 78
+  }
+ ],
+ "answers": {
+  "fez vt_answers.json": {
+   "same_as_previous_night": true,
+   "same_as_2026_12_24": true
+  },
+  "fez vt_answers_twin.json": {
+   "same_as_previous_night": true,
+   "same_as_2026_12_24": true
+  },
+  "kingston vt_answers.json": {
+   "same_as_previous_night": true,
+   "same_as_2026_12_24": true
+  },
+  "kingston vt_answers_twin.json": {
+   "same_as_previous_night": true,
+   "same_as_2026_12_24": true
+  }
+ }
+}
