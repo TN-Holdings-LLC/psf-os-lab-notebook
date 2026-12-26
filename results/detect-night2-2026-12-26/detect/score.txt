@@ -1,0 +1,16 @@
+detect_night2 score: arm P against arm C; beside, doing nothing: 0 and 0
+  coupler: detection 7 of 12 = 0.583 (SE 0.143); false alarm 1 of 159 = 0.006 (SE 0.008); location-hit 0.875 (SE 0.132)
+      DN-1 FLAGS PLANTED SITES; DN-2 NO FALSE ALARM SEEN; DN-3 LANDS ON PLANTED SITES
+      beside, no word, 3 SE: detection 8, false alarms 1; first night's rule: detection 2 of 8, false alarms 0; z of planted edges {'33-39': 25.8028, '51-52': 4.4587, '57-67': 25.2079, '62-63': 5.4488, '64-65': 2.429, '83-84': 12.9378, '88-89': 17.1825, '91-98': 3.0536, '93-94': 0.7274, '102-103': -10.0589, '113-119': -4.7346, '126-127': 38.6241}; z 39-53 -0.091
+  rotation: detection 16 of 24 = 0.667 (SE 0.097); false alarm 0 of 129 = 0.000 (SE 0.005); location-hit 1.000 (SE 0.042)
+      DN-1 FLAGS PLANTED SITES; DN-2 NO FALSE ALARM SEEN; DN-3 LANDS ON PLANTED SITES
+      DN-1s 0.4: 0 of 8 = 0.000 (SE 0.081): NOT SHOWN AT THIS STRENGTH
+      DN-1s 0.8: 8 of 8 = 1.000 (SE 0.081): FLAGS AT THIS STRENGTH
+      DN-1s 1.2: 8 of 8 = 1.000 (SE 0.081): FLAGS AT THIS STRENGTH
+      beside, no word, arms' difference > 3.0 SE: detection 24 (by strength {'0.4': 8, '0.8': 8, '1.2': 8}), false alarms 0
+  delay: detection 24 of 24 = 1.000 (SE 0.029); false alarm 0 of 127 = 0.000 (SE 0.006); location-hit 1.000 (SE 0.029)
+      DN-1 FLAGS PLANTED SITES; DN-2 NO FALSE ALARM SEEN; DN-3 LANDS ON PLANTED SITES
+      DN-1s 5000: 8 of 8 = 1.000 (SE 0.081): FLAGS AT THIS STRENGTH
+      DN-1s 10000: 8 of 8 = 1.000 (SE 0.081): FLAGS AT THIS STRENGTH
+      DN-1s 20000: 8 of 8 = 1.000 (SE 0.081): FLAGS AT THIS STRENGTH
+      beside, no word, arms' difference > 3.0 SE: detection 24 (by strength {'5000': 8, '10000': 8, '20000': 8}), false alarms 0

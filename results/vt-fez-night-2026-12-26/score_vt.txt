@@ -1,0 +1,3 @@
+N33_th0785_s04: A READS | twin r 0.707 says READS | mirror 0.643 says READS | B close True
+N33_th0785_s08: A READS | twin r 0.513 says READS | mirror 0.397 says READS | B close False
+N33_th0785_s12: A READS | twin r 0.357 says READS | mirror 0.264 says DOES NOT READ | B close False

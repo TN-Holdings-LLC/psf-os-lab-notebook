@@ -1,0 +1,4 @@
+N33_th0785_s04: CZ 256 depth 16; matrix_product_state against the answers worst 3.8e-11, mirror 1.5e-14 PASS
+N33_th0785_s08: CZ 512 depth 32; not simulated (deeper than --mps-steps)
+N33_th0785_s12: CZ 768 depth 48; not simulated (deeper than --mps-steps)
+ALL PASS

@@ -414,6 +414,26 @@ RESULTS = {
     "vt-kingston-night-2026-12-25-vt": ("results/vt-kingston-night-2026-12-25", ["vt", "vt_answers.json", "vt_answers_twin.json"],
                                         ["gpu/verdict_night.py", "score", "{T}/vt", "{T}/vt_answers.json", "{T}/vt_answers_twin.json"],
                                         "vt/verdict_scores.json"),
+    # added 2026-12-26 at home: the second detection night (declared in 6fbf6482), the fez night of batch 3 and the
+    # kingston night of batch 2 (declared in f5bd0062), by the declarations' score lines.
+    "detect-night2-2026-12-26-pre": ("results/detect-night2-2026-12-26", ["pre"], ["gpu/readout_pre.py", "score", "{T}/pre"], "pre/readout.json"),
+    "detect-night2-2026-12-26": ("results/detect-night2-2026-12-26", ["detect"], ["gpu/detect_night2.py", "score", "{T}/detect"], "detect/score.json"),
+    "detect-night2-2026-12-26-armC-scan": ("results/detect-night2-2026-12-26", ["detect"], ["gpu/edge_scan.py", "score", "{T}/detect/arm_C/scan"],
+                                           "detect/arm_C/scan/score.json"),
+    "detect-night2-2026-12-26-armP-scan": ("results/detect-night2-2026-12-26", ["detect"], ["gpu/edge_scan.py", "score", "{T}/detect/arm_P/scan"],
+                                           "detect/arm_P/scan/score.json"),
+    "detect-night2-2026-12-26-armC-readout": ("results/detect-night2-2026-12-26", ["detect"], ["gpu/readout_pre.py", "score", "{T}/detect/arm_C/readout"],
+                                              "detect/arm_C/readout/readout.json"),
+    "detect-night2-2026-12-26-armP-readout": ("results/detect-night2-2026-12-26", ["detect"], ["gpu/readout_pre.py", "score", "{T}/detect/arm_P/readout"],
+                                              "detect/arm_P/readout/readout.json"),
+    "vt-fez-night-2026-12-26-pre": ("results/vt-fez-night-2026-12-26", ["pre"], ["gpu/readout_pre.py", "score", "{T}/pre"], "pre/readout.json"),
+    "vt-fez-night-2026-12-26-vt": ("results/vt-fez-night-2026-12-26", ["vt", "vt_answers.json", "vt_answers_twin.json"],
+                                   ["gpu/verdict_night.py", "score", "{T}/vt", "{T}/vt_answers.json", "{T}/vt_answers_twin.json"],
+                                   "vt/verdict_scores.json"),
+    "vt-kingston-night-2026-12-26-pre": ("results/vt-kingston-night-2026-12-26", ["pre"], ["gpu/readout_pre.py", "score", "{T}/pre"], "pre/readout.json"),
+    "vt-kingston-night-2026-12-26-vt": ("results/vt-kingston-night-2026-12-26", ["vt", "vt_answers.json", "vt_answers_twin.json"],
+                                   ["gpu/verdict_night.py", "score", "{T}/vt", "{T}/vt_answers.json", "{T}/vt_answers_twin.json"],
+                                   "vt/verdict_scores.json"),
 }
 
 

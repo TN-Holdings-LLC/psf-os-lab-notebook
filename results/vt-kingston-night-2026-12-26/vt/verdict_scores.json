@@ -1,0 +1,51 @@
+{
+ "draft": "prereg/drafts-2026-12-22l/verdict_accuracy.md",
+ "line": 0.29289321881345254,
+ "circuits": {
+  "N33_th0785_s04": {
+   "measure_A": true,
+   "A": {
+    "mse": 0.008095714543375475,
+    "mean_square": 0.22385301626115497,
+    "reads": "READS",
+    "agrees": 7,
+    "r": 0.8222636753505013
+   },
+   "beside_B_close": true,
+   "r_twin": 0.8555909090909091,
+   "twin_says_reads": true,
+   "mirror_shrink": 0.7882287007719382,
+   "mirror_says_reads": true
+  },
+  "N33_th0785_s08": {
+   "measure_A": true,
+   "A": {
+    "mse": 0.016425647696085552,
+    "mean_square": 0.21245163233976022,
+    "reads": "READS",
+    "agrees": 3,
+    "r": 0.7334638612960278
+   },
+   "beside_B_close": true,
+   "r_twin": 0.7416666666666666,
+   "twin_says_reads": true,
+   "mirror_shrink": 0.5767620972808077,
+   "mirror_says_reads": true
+  },
+  "N33_th0785_s12": {
+   "measure_A": true,
+   "A": {
+    "mse": 0.03154358325692178,
+    "mean_square": 0.22363163231491698,
+    "reads": "READS",
+    "agrees": 5,
+    "r": 0.6339770724369194
+   },
+   "beside_B_close": false,
+   "r_twin": 0.6548181818181817,
+   "twin_says_reads": true,
+   "mirror_shrink": 0.4421822070027642,
+   "mirror_says_reads": true
+  }
+ }
+}

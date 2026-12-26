@@ -1,0 +1,1384 @@
+{
+ "k": [
+  0,
+  4,
+  16
+ ],
+ "edges": 171,
+ "falls": 139,
+ "negative_at_kmax": [
+  "63-64",
+  "102-103",
+  "27-28"
+ ],
+ "rows": [
+  {
+   "edge": "63-64",
+   "d": 1.1678,
+   "se": 0.0117,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": -0.2908,
+   "negative_at_kmax": true
+  },
+  {
+   "edge": "102-103",
+   "d": 1.0695,
+   "se": 0.0118,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": -0.1555,
+   "negative_at_kmax": true
+  },
+  {
+   "edge": "27-28",
+   "d": 1.0,
+   "se": 0.0117,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": -0.051,
+   "negative_at_kmax": true
+  },
+  {
+   "edge": "26-27",
+   "d": 0.9502,
+   "se": 0.0112,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": -0.0145,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "136-143",
+   "d": 0.9352,
+   "se": 0.0101,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": -0.002,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "6-7",
+   "d": 0.896,
+   "se": 0.0076,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.0413,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "12-13",
+   "d": 0.8578,
+   "se": 0.0096,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.034,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "34-35",
+   "d": 0.8255,
+   "se": 0.0085,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.099,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "43-56",
+   "d": 0.8212,
+   "se": 0.0104,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.0715,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "0-1",
+   "d": 0.8075,
+   "se": 0.0112,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": -0.0065,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "83-96",
+   "d": 0.7963,
+   "se": 0.0101,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.0318,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "123-124",
+   "d": 0.7757,
+   "se": 0.0079,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.1785,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "96-103",
+   "d": 0.7667,
+   "se": 0.0089,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.155,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "43-44",
+   "d": 0.727,
+   "se": 0.0103,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.1462,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "13-14",
+   "d": 0.7198,
+   "se": 0.0095,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.1925,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "11-12",
+   "d": 0.578,
+   "se": 0.0109,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.301,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "82-83",
+   "d": 0.5543,
+   "se": 0.0108,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.2685,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "17-27",
+   "d": 0.5297,
+   "se": 0.0108,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.417,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "31-32",
+   "d": 0.479,
+   "se": 0.0114,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.3853,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "41-42",
+   "d": 0.4775,
+   "se": 0.0111,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.349,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "56-63",
+   "d": 0.455,
+   "se": 0.0104,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.4358,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "69-70",
+   "d": 0.426,
+   "se": 0.0105,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.4895,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "33-39",
+   "d": 0.4038,
+   "se": 0.01,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.521,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "66-67",
+   "d": 0.4017,
+   "se": 0.0112,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.42,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "39-53",
+   "d": 0.3693,
+   "se": 0.0116,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.3593,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "11-18",
+   "d": 0.3397,
+   "se": 0.01,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.586,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "18-31",
+   "d": 0.3275,
+   "se": 0.0099,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.5825,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "87-97",
+   "d": 0.3143,
+   "se": 0.0091,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.6122,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "40-41",
+   "d": 0.296,
+   "se": 0.0106,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.5202,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "49-50",
+   "d": 0.2958,
+   "se": 0.0091,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.6327,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "23-24",
+   "d": 0.2812,
+   "se": 0.0102,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.602,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "132-133",
+   "d": 0.2755,
+   "se": 0.0087,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.6677,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "147-148",
+   "d": 0.2487,
+   "se": 0.0126,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.4457,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "5-6",
+   "d": 0.24,
+   "se": 0.009,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.6907,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "146-147",
+   "d": 0.2238,
+   "se": 0.0101,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.6482,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "1-2",
+   "d": 0.2165,
+   "se": 0.0081,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7328,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "67-68",
+   "d": 0.196,
+   "se": 0.0104,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.621,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "68-69",
+   "d": 0.1905,
+   "se": 0.0089,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7232,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "104-105",
+   "d": 0.187,
+   "se": 0.0076,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7705,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "126-127",
+   "d": 0.1557,
+   "se": 0.0078,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7873,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "154-155",
+   "d": 0.15,
+   "se": 0.0074,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.802,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "57-67",
+   "d": 0.1415,
+   "se": 0.0107,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.656,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "42-43",
+   "d": 0.1288,
+   "se": 0.009,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7475,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "103-104",
+   "d": 0.1215,
+   "se": 0.0071,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.829,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "44-45",
+   "d": 0.1122,
+   "se": 0.0091,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7535,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "21-36",
+   "d": 0.1065,
+   "se": 0.0083,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7968,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "19-35",
+   "d": 0.096,
+   "se": 0.0076,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8275,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "4-5",
+   "d": 0.0945,
+   "se": 0.0077,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.825,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "69-78",
+   "d": 0.0927,
+   "se": 0.0087,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7877,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "122-123",
+   "d": 0.0895,
+   "se": 0.0072,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8438,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "121-122",
+   "d": 0.088,
+   "se": 0.0077,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.828,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "135-139",
+   "d": 0.087,
+   "se": 0.0073,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8423,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "10-11",
+   "d": 0.086,
+   "se": 0.0068,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.857,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "131-132",
+   "d": 0.0833,
+   "se": 0.0083,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8053,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "7-17",
+   "d": 0.0832,
+   "se": 0.0069,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8562,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "153-154",
+   "d": 0.0787,
+   "se": 0.0064,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.874,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "47-57",
+   "d": 0.0783,
+   "se": 0.0089,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7845,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "86-87",
+   "d": 0.0772,
+   "se": 0.0067,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8648,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "21-22",
+   "d": 0.0755,
+   "se": 0.0074,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8433,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "30-31",
+   "d": 0.0687,
+   "se": 0.007,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8618,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "101-102",
+   "d": 0.0665,
+   "se": 0.0093,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7748,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "73-74",
+   "d": 0.0662,
+   "se": 0.0066,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.875,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "119-133",
+   "d": 0.0657,
+   "se": 0.006,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.89,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "20-21",
+   "d": 0.0642,
+   "se": 0.0067,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8718,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "81-82",
+   "d": 0.0637,
+   "se": 0.0079,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.833,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "134-135",
+   "d": 0.0617,
+   "se": 0.0068,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8682,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "139-155",
+   "d": 0.0615,
+   "se": 0.0069,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.869,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "100-101",
+   "d": 0.0585,
+   "se": 0.0083,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8202,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "3-16",
+   "d": 0.0555,
+   "se": 0.0076,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8448,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "138-151",
+   "d": 0.0512,
+   "se": 0.0064,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.888,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "29-38",
+   "d": 0.051,
+   "se": 0.0089,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8003,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "85-86",
+   "d": 0.0505,
+   "se": 0.0058,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9045,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "62-63",
+   "d": 0.05,
+   "se": 0.0087,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.81,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "127-137",
+   "d": 0.05,
+   "se": 0.0055,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9133,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "7-8",
+   "d": 0.049,
+   "se": 0.0077,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8475,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "83-84",
+   "d": 0.0488,
+   "se": 0.0086,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8065,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "2-3",
+   "d": 0.0478,
+   "se": 0.0074,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.857,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "61-76",
+   "d": 0.0478,
+   "se": 0.0092,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7888,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "123-136",
+   "d": 0.0467,
+   "se": 0.0053,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.918,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "128-129",
+   "d": 0.0455,
+   "se": 0.0071,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8708,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "90-91",
+   "d": 0.0433,
+   "se": 0.0073,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8655,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "73-79",
+   "d": 0.0423,
+   "se": 0.0078,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8468,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "105-117",
+   "d": 0.0413,
+   "se": 0.0052,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9227,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "150-151",
+   "d": 0.0413,
+   "se": 0.0085,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8142,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "151-152",
+   "d": 0.0397,
+   "se": 0.0055,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.917,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "145-146",
+   "d": 0.0385,
+   "se": 0.0065,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8912,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "113-114",
+   "d": 0.0382,
+   "se": 0.0093,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7797,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "78-89",
+   "d": 0.0378,
+   "se": 0.0071,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.874,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "101-116",
+   "d": 0.0368,
+   "se": 0.0079,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8462,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "15-19",
+   "d": 0.0362,
+   "se": 0.0064,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.896,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "36-41",
+   "d": 0.0358,
+   "se": 0.0092,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.7885,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "124-125",
+   "d": 0.0355,
+   "se": 0.0065,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.894,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "125-126",
+   "d": 0.0345,
+   "se": 0.0068,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.886,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "133-134",
+   "d": 0.0325,
+   "se": 0.0055,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9203,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "76-81",
+   "d": 0.032,
+   "se": 0.0078,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8535,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "112-113",
+   "d": 0.0313,
+   "se": 0.0095,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.772,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "107-108",
+   "d": 0.031,
+   "se": 0.0062,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9038,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "109-110",
+   "d": 0.031,
+   "se": 0.0074,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8658,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "33-34",
+   "d": 0.0303,
+   "se": 0.0069,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8838,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "109-118",
+   "d": 0.03,
+   "se": 0.0075,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8638,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "118-129",
+   "d": 0.0297,
+   "se": 0.0065,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8953,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "25-37",
+   "d": 0.0282,
+   "se": 0.0059,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.913,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "51-58",
+   "d": 0.028,
+   "se": 0.0068,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8892,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "77-85",
+   "d": 0.028,
+   "se": 0.0074,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.867,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "93-94",
+   "d": 0.028,
+   "se": 0.0061,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.908,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "3-4",
+   "d": 0.0275,
+   "se": 0.0078,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8555,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "70-71",
+   "d": 0.0275,
+   "se": 0.0062,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9067,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "137-147",
+   "d": 0.0265,
+   "se": 0.0061,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9098,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "28-29",
+   "d": 0.0262,
+   "se": 0.0063,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.902,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "92-93",
+   "d": 0.0257,
+   "se": 0.0063,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9045,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "65-66",
+   "d": 0.025,
+   "se": 0.0086,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8233,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "95-99",
+   "d": 0.024,
+   "se": 0.006,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.913,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "120-121",
+   "d": 0.024,
+   "se": 0.0054,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9285,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "16-23",
+   "d": 0.0237,
+   "se": 0.0054,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9285,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "74-75",
+   "d": 0.0237,
+   "se": 0.0085,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8237,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "108-109",
+   "d": 0.0237,
+   "se": 0.007,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8842,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "38-49",
+   "d": 0.0232,
+   "se": 0.0082,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.841,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "129-130",
+   "d": 0.0232,
+   "se": 0.0057,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.92,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "99-115",
+   "d": 0.0217,
+   "se": 0.0064,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9042,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "116-121",
+   "d": 0.0215,
+   "se": 0.0059,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9175,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "127-128",
+   "d": 0.0215,
+   "se": 0.006,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9135,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "91-98",
+   "d": 0.0208,
+   "se": 0.0062,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9098,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "91-92",
+   "d": 0.0198,
+   "se": 0.0058,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9207,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "130-131",
+   "d": 0.0195,
+   "se": 0.0071,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8825,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "143-144",
+   "d": 0.019,
+   "se": 0.0055,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9278,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "152-153",
+   "d": 0.0187,
+   "se": 0.0061,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9143,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "94-95",
+   "d": 0.0182,
+   "se": 0.0049,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9423,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "114-115",
+   "d": 0.0182,
+   "se": 0.0056,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9265,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "88-89",
+   "d": 0.0175,
+   "se": 0.0051,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9367,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "117-125",
+   "d": 0.0175,
+   "se": 0.0054,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.932,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "50-51",
+   "d": 0.0172,
+   "se": 0.0062,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9093,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "80-81",
+   "d": 0.0167,
+   "se": 0.0067,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.8953,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "131-138",
+   "d": 0.0163,
+   "se": 0.0079,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.857,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "37-45",
+   "d": 0.0157,
+   "se": 0.0067,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.896,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "45-46",
+   "d": 0.0155,
+   "se": 0.0087,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8265,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "105-106",
+   "d": 0.0147,
+   "se": 0.0056,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9287,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "29-30",
+   "d": 0.0143,
+   "se": 0.0064,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9055,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "60-61",
+   "d": 0.0143,
+   "se": 0.0081,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8498,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "25-26",
+   "d": 0.014,
+   "se": 0.006,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.9183,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "97-107",
+   "d": 0.0137,
+   "se": 0.0059,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.92,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "53-54",
+   "d": 0.0128,
+   "se": 0.0109,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.6905,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "58-71",
+   "d": 0.0125,
+   "se": 0.0057,
+   "word": "FALLS WITH CZ",
+   "mean_z_at_kmax": 0.926,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "22-23",
+   "d": 0.012,
+   "se": 0.0063,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.9118,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "55-59",
+   "d": 0.011,
+   "se": 0.0076,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8705,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "14-15",
+   "d": 0.0102,
+   "se": 0.0062,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.9143,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "84-85",
+   "d": 0.0095,
+   "se": 0.005,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.943,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "111-112",
+   "d": 0.0095,
+   "se": 0.0065,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.9073,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "113-119",
+   "d": 0.0093,
+   "se": 0.0087,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8225,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "48-49",
+   "d": 0.0087,
+   "se": 0.0069,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8945,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "61-62",
+   "d": 0.0085,
+   "se": 0.009,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8187,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "141-142",
+   "d": 0.0075,
+   "se": 0.0053,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.9373,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "87-88",
+   "d": 0.0058,
+   "se": 0.0059,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.9252,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "52-53",
+   "d": 0.0055,
+   "se": 0.0115,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.6623,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "106-107",
+   "d": 0.0053,
+   "se": 0.0056,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.9323,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "64-65",
+   "d": 0.0052,
+   "se": 0.0088,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8213,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "54-55",
+   "d": 0.005,
+   "se": 0.0073,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8825,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "24-25",
+   "d": 0.0042,
+   "se": 0.0075,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8793,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "9-10",
+   "d": 0.004,
+   "se": 0.0061,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.9207,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "59-75",
+   "d": 0.004,
+   "se": 0.0084,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.84,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "79-93",
+   "d": 0.0037,
+   "se": 0.0072,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8885,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "110-111",
+   "d": 0.0027,
+   "se": 0.0062,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.9193,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "142-143",
+   "d": 0.0022,
+   "se": 0.0055,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.9358,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "46-47",
+   "d": 0.0015,
+   "se": 0.0086,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8395,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "65-77",
+   "d": -0.0002,
+   "se": 0.0099,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.7772,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "140-141",
+   "d": -0.001,
+   "se": 0.005,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.948,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "144-145",
+   "d": -0.0012,
+   "se": 0.0044,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.9617,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "89-90",
+   "d": -0.0072,
+   "se": 0.007,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8995,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "98-111",
+   "d": -0.008,
+   "se": 0.006,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.928,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "51-52",
+   "d": -0.0182,
+   "se": 0.0072,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8985,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "8-9",
+   "d": -0.027,
+   "se": 0.0071,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.9075,
+   "negative_at_kmax": false
+  },
+  {
+   "edge": "47-48",
+   "d": -0.0358,
+   "se": 0.0075,
+   "word": "NO FALL SEEN",
+   "mean_z_at_kmax": 0.8972,
+   "negative_at_kmax": false
+  }
+ ]
+}
