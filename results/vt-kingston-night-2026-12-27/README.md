@@ -31,3 +31,11 @@ doing-nothing reference 9 of 9 read.
 - The small readout job (`score_pre.txt`): 153 qubits; the smaller share per qubit: lowest 0.804, median 0.986, highest
   0.996; below 0.90: 87, 103. Read beside only. The readout job ran on an earlier calibration time than the batch.
 - Local paths in `run_log.txt` and `vt/report.json` kept as run.
+
+## Second hand (home VS, 2026-12-27)
+
+In `results/vt-fez-night-2026-12-27/second_hand/vt_kingston/` (both nights of the evening checked together). **All
+agree on the declared readings** (A, twin, mirror; copy offset (0, 0); the four cells over 9 circuits; the readout
+shares). Of 21 compared items 20 are the same; the one that differs is B at 12 steps under the second hand's own extra
+SE per shot, while under the SE that treats qubits as independent it is the same as the record (the record's B agrees
+with that reading on all 21 circuits so far; the same kind as 2026-12-26's at 4 steps). B is beside, no word.

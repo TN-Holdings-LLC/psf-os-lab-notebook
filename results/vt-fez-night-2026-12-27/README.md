@@ -33,3 +33,17 @@ doing-nothing reference 11 of 12 read.
 - The small readout job (`score_pre.txt`): 154 qubits; the smaller share per qubit: lowest 0.592, median 0.985, highest
   0.996; below 0.90: 1, 21, 35, 41, 83, 102, 126, 148. Read beside only.
 - Local paths in `run_log.txt` and `vt/report.json` kept as run.
+
+## Second hand (home VS, 2026-12-27, both nights of the evening)
+
+`second_hand/` holds the second hand of both nights: `vt_fez/` for this night and `vt_kingston/` for
+`results/vt-kingston-night-2026-12-27/`; `step0.json`, `report_ja.md`, `SHA256SUMS` once for the two. Computed with its
+own code, without the notebook's tools; the records' scores opened only after. **All agree** (the largest difference
+1.1e-16; 21 of 21 verdicts and lists the same): the 78 files of this record the same as the PC folder; the answers the
+same bytes as 2026-12-24's and 2026-12-26's; no change in `prereg/` since f5bd0062 but the detection night's two
+files; copy offset (4, 0); the four cells over 12 circuits the same as above.
+
+Its notes (beside, not differences; a guess not measured): on fez the mirror said DOES NOT READ at 12 steps on all four
+nights; it was right only on 2026-12-24 (when A also did not read) and threw away wrongly on the other three; at 12
+steps the mirror's shrink may come out stricter than A. The declarations' first line "DRAFT (not declared)"; local
+paths kept as run.
