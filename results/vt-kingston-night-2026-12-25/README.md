@@ -41,7 +41,7 @@ Counted so far on kingston, 3 of 30: twin 3 hits; mirror 3 hits; the doing-nothi
 - The small readout job (`score_pre.txt`): 153 qubits; the smaller of P(0 | |0>) and P(1 | |1>) per qubit: lowest
   0.876, median 0.986, highest 0.996; below 0.90: 131, 132. Read beside only (no word, no placement); the readout
   shares of the batch's qubits are read beside later, as the declaration says.
-- The night's local paths (/home/psf/...) in `run_log.txt` and `vt/report.json` are kept as run, as in earlier records.
+- The night's local paths (~/...) in `run_log.txt` and `vt/report.json` are kept as run, as in earlier records.
 - The same evening's fez night is `results/vt-fez-night-2026-12-25/`; the two counts are not pooled.
 
 ## Second hand (home VS, 2026-12-25)

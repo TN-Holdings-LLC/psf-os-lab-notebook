@@ -40,7 +40,7 @@ mirror 5 hits and 1 thrown away wrongly (batch 2, s12); the doing-nothing refere
 - The small readout job (`score_pre.txt`): 154 qubits; the smaller of P(0 | |0>) and P(1 | |1>) per qubit: lowest
   0.667, median 0.985, highest 0.997; below 0.90: 83, 102, 113, 123, 141, 143, 148. Read beside only (no word, no
   placement), as the addendum says; the batch does not depend on it.
-- The night's local paths (/home/psf/...) in `run_log.txt` and `vt/report.json` are kept as run, as in earlier records.
+- The night's local paths (~/...) in `run_log.txt` and `vt/report.json` are kept as run, as in earlier records.
 - The kingston night of the same evening stopped at the queue as declared (ibm_kingston 4, then 148 pending; neither
   job sent); its record goes with the kingston night when it runs.
 

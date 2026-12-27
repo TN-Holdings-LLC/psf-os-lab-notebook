@@ -60,7 +60,7 @@ git push origin main
 cp <研究ノート>/notes/drafts_2026-12-23/run_demon_q90_vt.sh ~/run_demon_q90_vt.sh     # 研究ノートの外にコピーしてから流す
 source ~/psf_zero_wsl_env_041/bin/activate
 python -c "import qiskit; print(qiskit.__version__)"                                  # 2.6.x であること
-NB=<研究ノート> PSFOS=<psf-os 0.4.1> PSFVERIFY=<psf-verify 0.1.x> OUT_ROOT=/home/psf/nights \
+NB=<研究ノート> PSFOS=<psf-os 0.4.1> PSFVERIFY=<psf-verify 0.1.x> OUT_ROOT=~/nights \
   DECL=<宣言のコミット> NIGHT_MACHINE=home bash ~/run_demon_q90_vt.sh 2>&1 | tee ~/demon_q90_vt_run_log.txt
 ```
 
@@ -68,13 +68,13 @@ NB=<研究ノート> PSFOS=<psf-os 0.4.1> PSFVERIFY=<psf-verify 0.1.x> OUT_ROOT=
 - 止まったときの名前の付け替えは、`notes/drafts_2026-12-23/今夜の手順_悪魔の晩と3つ目のジョブ.md` の「止まったとき」のとおりです。
   - 1 回目・2 回目の止まり：名前を付け替えて流し直します。
   - 3 つ目のジョブの止まり：流し直しません。その晩は数えません。
-- 終わると「DONE: /home/psf/nights/demon_q90_vt_night_<日付>」と出ます。
+- 終わると「DONE: ~/nights/demon_q90_vt_night_<日付>」と出ます。
 
 ## 4. VPN はどちらでもよい：コピー
 
 ```
-cp -r /home/psf/nights/demon_q90_vt_night_<日付> <PC のフォルダ>/
-cp -r /home/psf/nights/demon_q90_vt_night_<日付>_stop* <PC のフォルダ>/ 2>/dev/null
+cp -r ~/nights/demon_q90_vt_night_<日付> <PC のフォルダ>/
+cp -r ~/nights/demon_q90_vt_night_<日付>_stop* <PC のフォルダ>/ 2>/dev/null
 cp ~/demon_q90_vt_run_log.txt <PC のフォルダ>/demon_q90_vt_night_<日付>/run_log.txt
 ```
 

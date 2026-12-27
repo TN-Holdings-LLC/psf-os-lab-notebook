@@ -98,3 +98,7 @@ As declared. The demon part: these three qubits on this night only; a "beyond th
 acted within the circuit, nothing about thermodynamics beyond the counts. The qubit-90 part: chain 84..95 on this
 night only; a sign says the device returns +eps and -eps differently at that place on that night, and does not name
 the error that makes it. The verdict batch: 3 of 30 circuits, no words.
+
+(2026-12-27, home) In `second_hand/report_ja.md` the local path it quoted (line 121) was replaced by `~/...` and the
+user name taken out of that line; `second_hand/SHA256SUMS` was updated for that one file. Nothing else in the record
+changed; the run's own files (`run_log.txt`, `score_q90.txt`, `vt/report.json`) keep the paths as run.
