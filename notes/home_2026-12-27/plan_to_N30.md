@@ -55,3 +55,16 @@ before any night is sent.
   card does (qubits taken as independent, `psf_verify.recount._card`), and the second hand also shows an SE per shot
   beside. The two disagreed on 2 of 21 B's so far (2026-12-26 kingston 4 steps, 2026-12-27 kingston 12 steps).
 - What goes into a product's specification from the words (outside this notebook).
+
+## Decided by the owner (2026-12-27, evening), for after 30
+
+- **Output-only changes to the night's tools, all together after both devices reach 30** (no verdict changes; each
+  followed by a full `reproduce.py` rescore and a rule-6 dry run before use): local paths written as `~` at the one
+  place files are written; a list in each record of what was left out and what was added; the copy offset in
+  `build.json`; a flag when the readout job and the main job ran on different calibration times (times only, no
+  calibration number); the unrounded d kept beside the rounded one.
+- **For the next declarations** (after the words on 30): B's SE (qubits as independent, per shot, or both); a mirror
+  line with depth, if any; the detection night's coupler rule read on both sides; what the card's `agrees` field is.
+- **A declaration's first line:** from the next declaration on, when a draft is declared its first line is changed to
+  "Declared on <date> (the commit that adds this file)"; the check against the draft becomes "the same bytes but the
+  first line". Declarations already made keep their first line as committed.
