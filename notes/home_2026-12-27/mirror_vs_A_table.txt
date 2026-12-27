@@ -1,0 +1,32 @@
+# Read from each record's vt/verdict_scores.json only (no raw counts reopened, no calibration number).
+# A.r = sum z e / sum e^2 of the user circuit; s = the mirror's shrink; line = 1 - 1/sqrt(2) = 0.293.
+device       night       steps A               A.r  twin r  mirror s   s/A.r  twin/A.r  mirror says
+ibm_fez      2026-12-24  04    READS         0.656   0.678     0.540   0.823     1.033  READS
+ibm_fez      2026-12-24  08    READS         0.440   0.485     0.348   0.791     1.101  READS
+ibm_fez      2026-12-24  12    DOES NOT READ  0.300   0.332     0.198   0.659     1.108  DOES NOT READ
+ibm_fez      2026-12-25  04    READS         0.708   0.696     0.606   0.856     0.983  READS
+ibm_fez      2026-12-25  08    READS         0.521   0.503     0.385   0.740     0.967  READS
+ibm_fez      2026-12-25  12    READS         0.370   0.341     0.249   0.675     0.923  DOES NOT READ
+ibm_fez      2026-12-26  04    READS         0.729   0.707     0.643   0.882     0.969  READS
+ibm_fez      2026-12-26  08    READS         0.528   0.513     0.397   0.751     0.971  READS
+ibm_fez      2026-12-26  12    READS         0.393   0.357     0.264   0.672     0.909  DOES NOT READ
+ibm_fez      2026-12-27  04    READS         0.701   0.707     0.571   0.814     1.007  READS
+ibm_fez      2026-12-27  08    READS         0.479   0.507     0.351   0.733     1.059  READS
+ibm_fez      2026-12-27  12    READS         0.366   0.367     0.209   0.571     1.004  DOES NOT READ
+ibm_kingston 2026-12-25  04    READS         0.840   0.852     0.797   0.949     1.014  READS
+ibm_kingston 2026-12-25  08    READS         0.732   0.759     0.581   0.794     1.037  READS
+ibm_kingston 2026-12-25  12    READS         0.642   0.665     0.445   0.694     1.037  READS
+ibm_kingston 2026-12-26  04    READS         0.822   0.856     0.788   0.959     1.041  READS
+ibm_kingston 2026-12-26  08    READS         0.733   0.742     0.577   0.786     1.011  READS
+ibm_kingston 2026-12-26  12    READS         0.634   0.655     0.442   0.697     1.033  READS
+ibm_kingston 2026-12-27  04    READS         0.821   0.841     0.751   0.915     1.025  READS
+ibm_kingston 2026-12-27  08    READS         0.694   0.723     0.518   0.746     1.041  READS
+ibm_kingston 2026-12-27  12    READS         0.584   0.655     0.396   0.678     1.122  READS
+
+# s / A.r by device and depth (mean, min, max over nights)
+ibm_fez      04 steps: mean 0.844, min 0.814, max 0.882, n 4
+ibm_fez      08 steps: mean 0.754, min 0.733, max 0.791, n 4
+ibm_fez      12 steps: mean 0.644, min 0.571, max 0.675, n 4
+ibm_kingston 04 steps: mean 0.941, min 0.915, max 0.959, n 3
+ibm_kingston 08 steps: mean 0.775, min 0.746, max 0.794, n 3
+ibm_kingston 12 steps: mean 0.690, min 0.678, max 0.697, n 3
