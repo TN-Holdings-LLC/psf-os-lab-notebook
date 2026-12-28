@@ -36,3 +36,10 @@ doing-nothing reference 12 of 12 read.
 - The small readout job (`score_pre.txt`): 153 qubits; the smaller share per qubit: lowest 0.744, median 0.986,
   highest 0.996; below 0.90: 130, 138. Read beside only.
 - Local paths in `run_log.txt` and `vt/report.json` kept as run.
+
+## Second hand (home VS, 2026-12-28)
+
+In `results/vt-fez-night-2026-12-28/second_hand/vt_kingston/` (both nights of the evening checked together). **All
+agree:** the 112 files of this record the same as the PC folder (the 34 of the stopped first try among them, also the
+same as that try's own folder); copy offset (0, 0); the verdicts and lists 21 of 21 the same; the four cells over 12
+circuits the same as above.

@@ -34,3 +34,18 @@ doing-nothing reference 14 of 15 read.
   0.994; below 0.90: 1, 21, 83, 102, 113, 126, 148. Read beside only.
 - Local paths in `run_log.txt` and `vt/report.json` kept as run (the change to `~` comes with the output-only tool
   changes after 30, as decided on 2026-12-27).
+
+## Second hand (home VS, 2026-12-28, both nights of the evening)
+
+`second_hand/` holds the second hand of both nights: `vt_fez/` for this night and `vt_kingston/` for
+`results/vt-kingston-night-2026-12-28/`; `step0.json`, `report_ja.md`, `SHA256SUMS` once for the two. Computed with its
+own code, without the notebook's tools; the records' scores opened only after. **All agree** (the largest difference in
+an unrounded number 2.2e-16): the 78 files of this record the same as the PC folder; the answers the same bytes as
+earlier nights'; f5bd0062 unchanged; copy offset (4, 0); the verdicts and lists 20 of 21 the same, the one that differs
+being B at 4 steps under its own extra SE per shot (under the SE that treats qubits as independent it is the same as
+the record, as on all 27 circuits so far; B is beside, no word); the four cells over 15 circuits the same as above.
+
+Its notes (beside, not differences): to reach this evening's commits it joined the 2026-12-27 bundle into its own copy
+only (home's notebook copy was one commit behind); on fez the mirror said DOES NOT READ at 12 steps on all five nights,
+right only on 2026-12-24; at 12 steps A's MSE here is 0.1007 against its line 0.1118; the run's own files keep the
+local paths, as decided; the declaration's first line as committed.
