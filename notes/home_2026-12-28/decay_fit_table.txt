@@ -1,0 +1,14 @@
+# From each record's vt/verdict_scores.json only. Least squares of ln(value) on steps 4, 8, 12:
+#   value(steps) = f * q**steps;  s* = ln(0.293 / f) / ln(q), the steps where the value meets the read line.
+# A = the user circuit's r (sum z e / sum e^2); twin = r_twin; mirror = the mirror's shrink s.
+# Last column: the twin's steps 4 and 8 alone extrapolated to 12, against A.r at 12.
+device       night          A f     A q   A s*  twin f  twin q twin s*  mir f   mir q mir s* mir q/A q twin->12  A.r 12
+ibm_fez      2026-12-24   0.968  0.9068   12.2   0.975  0.9147    13.5  0.913  0.8818    9.0    0.9725    0.347   0.300
+ibm_fez      2026-12-25   0.985  0.9220   14.9   1.005  0.9148    13.8  0.942  0.8949   10.5    0.9706    0.364   0.370
+ibm_fez      2026-12-26   0.990  0.9255   15.7   1.002  0.9181    14.4  0.992  0.8945   10.9    0.9665    0.372   0.393
+ibm_fez      2026-12-27   0.954  0.9218   14.5   0.979  0.9214    14.7  0.950  0.8817    9.4    0.9566    0.364   0.366
+ibm_fez      2026-12-28   1.008  0.9129   13.6   0.991  0.9143    13.6  0.908  0.8852    9.3    0.9696    0.351   0.339
+ibm_kingston 2026-12-25   0.960  0.9669   35.3   0.966  0.9696    38.7  1.058  0.9297   17.6    0.9615    0.677   0.642
+ibm_kingston 2026-12-26   0.941  0.9680   35.9   0.975  0.9671    36.0  1.044  0.9303   17.6    0.9610    0.643   0.634
+ibm_kingston 2026-12-27   0.974  0.9583   28.2   0.945  0.9691    37.4  1.017  0.9230   15.5    0.9632    0.622   0.584
+ibm_kingston 2026-12-28   0.965  0.9648   33.3   0.994  0.9653    34.6  1.030  0.9232   15.7    0.9568    0.665   0.628
