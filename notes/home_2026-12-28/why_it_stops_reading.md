@@ -61,3 +61,23 @@ measured: the mirror, U then U-dagger, counts every error as a failure to return
 while the user circuit's <Z> pattern loses only part of what each error does; the twin, with the user circuit's
 schedule and read the same way, follows the user circuit within a few percent. The devices' ratios lie inside the
 simulated range at p = 0.005 to 0.01; that is set beside, not a reading of the devices' kind of error.
+
+## First-order sensitivities (home VS, 2026-12-28 later; exploratory; `sensitivity/`)
+
+Exact first-order sensitivity of A's r, the twin's r and the mirror's s to one Pauli error at each place (state vector,
+no shots), same circuits; amplitude damping added by density matrix at N = 12. What it did differently from its
+instruction is at the top of its report (the mirror's s is not linear in <Z>, so it used a linearised first order for
+kappa and shows the instruction's definition beside). Predictions fixed before running:
+
+- Q1, first-order kappa = S_A / S_mirror within 10 percent of the simulation's ln q_A / ln q_mirror: **2 of 6**.
+- Q2, S_twin / S_A within 0.9 to 1.1: **0 of 6**.
+- Q3, the mirror more sensitive than A for every kind of error (kappa < 1): **6 of 6**; 2 to 8 times.
+
+What it shows: the twin's sensitivity is constant per step (about 7.4), and exponentiated it gives the simulation's
+twin q within 0.005 for Z and X/Y. A's is not proportional to steps (at 12 steps the exact pattern is small and A's r
+leans on its shape), and the simulated A does not shrink in proportion to p: A's shrink is not predicted at first
+order. A guess, not measured: the twin follows A not because their first-order sensitivities agree, but because A's
+higher-order loss and the twin's first-order loss come out alike for this pattern. Amplitude damping (N = 12): the floor
+stays 1.000, the mirror falls behind A (0.975, 0.962 per step), the twin follows A (1.000, 1.003). The devices'
+ln q_A / ln q_mirror (ibm_fez 0.65 to 0.78, ibm_kingston 0.45 to 0.53) cannot be read as a kind of error: in the model
+the ratio moves more with N than with the kind of error.

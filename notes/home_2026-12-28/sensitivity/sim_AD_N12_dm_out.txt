@@ -1,0 +1,2 @@
+N12 AD p0.005: A f 0.963 q 0.9815 | twin f 1.003 q 0.9815 | mirror f 1.016 q 0.9566 | mirror/A 0.9747 twin/A 1.0000  (15 s)
+N12 AD p0.01: A f 0.937 q 0.9614 | twin f 0.999 q 0.9640 | mirror f 0.997 q 0.9244 | mirror/A 0.9615 twin/A 1.0027  (27 s)

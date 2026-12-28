@@ -1,0 +1,18 @@
+N 12 steps 4: 176 user locations; checks {'user_vs_exact': 1.1546319456101628e-14, 'floor_ideal': 1.021405182655144e-14, 'mirror_ideal': 1.865174681370263e-14, 'cz': {'user': 88, 'twin': 88, 'floor': 88, 'mirror': 176}, 'twin_cz_same_as_user': True, 'floor_cz_same_as_user': True}  (8 s)
+N 12 steps 8: 352 user locations; checks {'user_vs_exact': 1.5765166949677223e-14, 'floor_ideal': 1.687538997430238e-14, 'mirror_ideal': 3.907985046680551e-14, 'cz': {'user': 176, 'twin': 176, 'floor': 176, 'mirror': 352}, 'twin_cz_same_as_user': True, 'floor_cz_same_as_user': True}  (34 s)
+N 12 steps 12: 528 user locations; checks {'user_vs_exact': 2.8005375796169574e-14, 'floor_ideal': 2.6645352591003757e-14, 'mirror_ideal': 5.861977570020827e-14, 'cz': {'user': 264, 'twin': 264, 'floor': 264, 'mirror': 528}, 'twin_cz_same_as_user': True, 'floor_cz_same_as_user': True}  (88 s)
+  N 12 noise_Z  : slope A 0.325 twin 7.333 mirror 26.388 (literal 39.649) | kappa 0.0123 (literal 0.0082) twin/A 22.5358
+  N 12 noise_XY : slope A 5.636 twin 7.333 mirror 23.513 (literal 31.192) | kappa 0.2397 (literal 0.1807) twin/A 1.3012
+  N 12 noise_dep: slope A 3.866 twin 7.333 mirror 24.472 (literal 34.011) | kappa 0.1580 (literal 0.1137) twin/A 1.8970
+  N 12 X        : slope A 7.149 twin 5.500 mirror 23.212 (literal 31.095) | kappa 0.3080 (literal 0.2299) twin/A 0.7693
+  N 12 Y        : slope A 4.123 twin 9.167 mirror 23.815 (literal 31.290) | kappa 0.1731 (literal 0.1318) twin/A 2.2235
+  N 12 Z        : slope A 0.325 twin 7.333 mirror 26.388 (literal 39.649) | kappa 0.0123 (literal 0.0082) twin/A 22.5358
+N 14 steps 4: 208 user locations; checks {'user_vs_exact': 1.2212453270876722e-14, 'floor_ideal': 1.1546319456101628e-14, 'mirror_ideal': 2.1760371282653068e-14, 'cz': {'user': 104, 'twin': 104, 'floor': 104, 'mirror': 208}, 'twin_cz_same_as_user': True, 'floor_cz_same_as_user': True}  (116 s)
+N 14 steps 8: 416 user locations; checks {'user_vs_exact': 2.0761170560490427e-14, 'floor_ideal': 1.9539925233402755e-14, 'mirror_ideal': 4.618527782440651e-14, 'cz': {'user': 208, 'twin': 208, 'floor': 208, 'mirror': 416}, 'twin_cz_same_as_user': True, 'floor_cz_same_as_user': True}  (224 s)
+N 14 steps 12: 624 user locations; checks {'user_vs_exact': 1.8207657603852567e-14, 'floor_ideal': 3.8191672047105385e-14, 'mirror_ideal': 6.88338275267597e-14, 'cz': {'user': 312, 'twin': 312, 'floor': 312, 'mirror': 624}, 'twin_cz_same_as_user': True, 'floor_cz_same_as_user': True}  (465 s)
+  N 14 noise_Z  : slope A 18.535 twin 7.429 mirror 31.579 (literal 47.409) | kappa 0.5870 (literal 0.3910) twin/A 0.4008
+  N 14 noise_XY : slope A 14.921 twin 7.429 mirror 26.249 (literal 34.982) | kappa 0.5685 (literal 0.4265) twin/A 0.4979
+  N 14 noise_dep: slope A 16.126 twin 7.429 mirror 28.025 (literal 39.124) | kappa 0.5754 (literal 0.4122) twin/A 0.4607
+  N 14 X        : slope A 12.035 twin 5.571 mirror 25.965 (literal 34.972) | kappa 0.4635 (literal 0.3441) twin/A 0.4629
+  N 14 Y        : slope A 17.807 twin 9.286 mirror 26.532 (literal 34.991) | kappa 0.6712 (literal 0.5089) twin/A 0.5215
+  N 14 Z        : slope A 18.535 twin 7.429 mirror 31.579 (literal 47.409) | kappa 0.5870 (literal 0.3910) twin/A 0.4008

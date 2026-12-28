@@ -1,0 +1,130 @@
+First-order sensitivities (sum over the error locations of the circuit(s); slope over steps 4, 8, 12 = per step)
+N   kind      steps | S_A      S_twin   S_mir    S_mir lit | kappa   twin/A 
+12  noise_Z   4     |   34.391   29.333   73.729   113.819 | 0.4665  0.8529
+12  noise_Z   8     |   70.880   58.667  194.033   297.147 | 0.3653  0.8277
+12  noise_Z   12    |   36.994   88.000  284.835   431.008 | 0.1299  2.3787
+12  noise_Z   slope |    0.325    7.333   26.388    39.649 | 0.0123  22.5358   (kappa literal 0.0082)
+12  noise_XY  4     |   43.297   29.333   79.078   100.025 | 0.5475  0.6775
+12  noise_XY  8     |   82.634   58.667  179.539   235.440 | 0.4603  0.7100
+12  noise_XY  12    |   88.384   88.000  267.185   349.564 | 0.3308  0.9957
+12  noise_XY  slope |    5.636    7.333   23.513    31.192 | 0.2397  1.3012   (kappa literal 0.1807)
+12  noise_dep 4     |   40.328   29.333   77.295   104.623 | 0.5217  0.7274
+12  noise_dep 8     |   78.716   58.667  184.370   256.009 | 0.4269  0.7453
+12  noise_dep 12    |   71.254   88.000  273.068   376.712 | 0.2609  1.2350
+12  noise_dep slope |    3.866    7.333   24.472    34.011 | 0.1580  1.8970   (kappa literal 0.1137)
+12  X         4     |   43.525   22.000   77.233    98.716 | 0.5636  0.5055
+12  X         8     |   78.562   44.000  175.981   233.257 | 0.4464  0.5601
+12  X         12    |  100.719   66.000  262.927   347.473 | 0.3831  0.6553
+12  X         slope |    7.149    5.500   23.212    31.095 | 0.3080  0.7693   (kappa literal 0.2299)
+12  Y         4     |   43.069   36.667   80.924   101.334 | 0.5322  0.8513
+12  Y         8     |   86.706   73.333  183.096   237.623 | 0.4736  0.8458
+12  Y         12    |   76.049  110.000  271.442   351.655 | 0.2802  1.4464
+12  Y         slope |    4.123    9.167   23.815    31.290 | 0.1731  2.2235   (kappa literal 0.1318)
+12  Z         4     |   34.391   29.333   73.729   113.819 | 0.4665  0.8529
+12  Z         8     |   70.880   58.667  194.033   297.147 | 0.3653  0.8277
+12  Z         12    |   36.994   88.000  284.835   431.008 | 0.1299  2.3787
+12  Z         slope |    0.325    7.333   26.388    39.649 | 0.0123  22.5358   (kappa literal 0.0082)
+
+14  noise_Z   4     |   35.289   29.714   76.853   119.052 | 0.4592  0.8420
+14  noise_Z   8     |   67.479   59.429  216.600   333.670 | 0.3115  0.8807
+14  noise_Z   12    |  183.572   89.143  329.486   498.327 | 0.5571  0.4856
+14  noise_Z   slope |   18.535    7.429   31.579    47.409 | 0.5870  0.4008   (kappa literal 0.3910)
+14  noise_XY  4     |   44.288   29.714   81.399   103.418 | 0.5441  0.6709
+14  noise_XY  8     |   81.436   59.429  192.305   254.272 | 0.4235  0.7298
+14  noise_XY  12    |  163.659   89.143  291.388   383.271 | 0.5617  0.5447
+14  noise_XY  slope |   14.921    7.429   26.249    34.982 | 0.5685  0.4979   (kappa literal 0.4265)
+14  noise_dep 4     |   41.289   29.714   79.884   108.629 | 0.5169  0.7197
+14  noise_dep 8     |   76.784   59.429  200.403   280.738 | 0.3831  0.7740
+14  noise_dep 12    |  170.296   89.143  304.087   421.623 | 0.5600  0.5235
+14  noise_dep slope |   16.126    7.429   28.025    39.124 | 0.5754  0.4607   (kappa literal 0.4122)
+14  X         4     |   44.612   22.286   79.531   102.096 | 0.5609  0.4996
+14  X         8     |   77.835   44.571  188.420   251.947 | 0.4131  0.5726
+14  X         12    |  140.894   66.857  287.252   381.871 | 0.4905  0.4745
+14  X         slope |   12.035    5.571   25.965    34.972 | 0.4635  0.4629   (kappa literal 0.3441)
+14  Y         4     |   43.965   37.143   83.266   104.740 | 0.5280  0.8448
+14  Y         8     |   85.036   74.286  196.190   256.597 | 0.4334  0.8736
+14  Y         12    |  186.423  111.429  295.523   384.670 | 0.6308  0.5977
+14  Y         slope |   17.807    9.286   26.532    34.991 | 0.6712  0.5215   (kappa literal 0.5089)
+14  Z         4     |   35.289   29.714   76.853   119.052 | 0.4592  0.8420
+14  Z         8     |   67.479   59.429  216.600   333.670 | 0.3115  0.8807
+14  Z         12    |  183.572   89.143  329.486   498.327 | 0.5571  0.4856
+14  Z         slope |   18.535    7.429   31.579    47.409 | 0.5870  0.4008   (kappa literal 0.3910)
+
+Q1: kappa (first order) against the simulation's ln q_A / ln q_mirror at p = 0.005 (within 10%)
+  N 12 Z   vs trajectories   (counted): kappa 0.0123, sim 0.3841, ratio 0.032 -> does not hold | predicted q A 0.9984 mirror 0.8764; sim q A 0.9730 mirror 0.9313
+  N 12 Z   vs density matrix (beside) : kappa 0.0123, sim 0.3790, ratio 0.033 -> does not hold | predicted q A 0.9984 mirror 0.8764; sim q A 0.9721 mirror 0.9282
+  N 12 XY  vs trajectories   (counted): kappa 0.2397, sim 0.4034, ratio 0.594 -> does not hold | predicted q A 0.9722 mirror 0.8891; sim q A 0.9628 mirror 0.9104
+  N 12 XY  vs density matrix (beside) : kappa 0.2397, sim 0.3997, ratio 0.600 -> does not hold | predicted q A 0.9722 mirror 0.8891; sim q A 0.9625 mirror 0.9087
+  N 12 dep vs trajectories   (counted): kappa 0.1580, sim 0.3107, ratio 0.508 -> does not hold | predicted q A 0.9856 mirror 0.9123; sim q A 0.9841 mirror 0.9497
+  N 12 dep vs density matrix (beside) : kappa 0.1580, sim 0.2995, ratio 0.527 -> does not hold | predicted q A 0.9856 mirror 0.9123; sim q A 0.9846 mirror 0.9496
+  N 14 Z   vs density matrix (counted): kappa 0.5870, sim 0.7365, ratio 0.797 -> does not hold | predicted q A 0.9115 mirror 0.8539; sim q A 0.9443 mirror 0.9252
+  N 14 XY  vs density matrix (counted): kappa 0.5685, sim 0.6194, ratio 0.918 -> holds | predicted q A 0.9281 mirror 0.8770; sim q A 0.9397 mirror 0.9044
+  N 14 dep vs density matrix (counted): kappa 0.5754, sim 0.5628, ratio 1.022 -> holds | predicted q A 0.9413 mirror 0.9002; sim q A 0.9688 mirror 0.9453
+  Q1 counted: holds 2 of 6
+
+Q2: S_twin / S_A in [0.9, 1.1]
+  N 12 noise_Z  : 22.5358 -> does not hold
+  N 12 noise_XY : 1.3012 -> does not hold
+  N 12 noise_dep: 1.8970 -> does not hold
+  N 14 noise_Z  : 0.4008 -> does not hold
+  N 14 noise_XY : 0.4979 -> does not hold
+  N 14 noise_dep: 0.4607 -> does not hold
+  Q2: holds 0 of 6
+
+Q3: kappa < 1 for each error kind (X, Y, Z alone); noise kinds beside
+  N 12 X        : kappa 0.3080 -> holds
+  N 12 Y        : kappa 0.1731 -> holds
+  N 12 Z        : kappa 0.0123 -> holds
+  N 12 noise_Z  : kappa 0.0123 -> holds (beside)
+  N 12 noise_XY : kappa 0.2397 -> holds (beside)
+  N 12 noise_dep: kappa 0.1580 -> holds (beside)
+  N 14 X        : kappa 0.4635 -> holds
+  N 14 Y        : kappa 0.6712 -> holds
+  N 14 Z        : kappa 0.5870 -> holds
+  N 14 noise_Z  : kappa 0.5870 -> holds (beside)
+  N 14 noise_XY : kappa 0.5685 -> holds (beside)
+  N 14 noise_dep: kappa 0.5754 -> holds (beside)
+  Q3 counted: holds 6 of 6
+
+Device nights beside (ln q_A / ln q_mirror from decay_fit_table.txt; the kappas of N 12 and N 14 for comparison)
+  ibm_fez       2026-12-24: q_A 0.9068 q_mirror 0.8818 -> ln q_A / ln q_mirror 0.778
+  ibm_fez       2026-12-25: q_A 0.9220 q_mirror 0.8949 -> ln q_A / ln q_mirror 0.731
+  ibm_fez       2026-12-26: q_A 0.9255 q_mirror 0.8945 -> ln q_A / ln q_mirror 0.694
+  ibm_fez       2026-12-27: q_A 0.9218 q_mirror 0.8817 -> ln q_A / ln q_mirror 0.647
+  ibm_fez       2026-12-28: q_A 0.9129 q_mirror 0.8852 -> ln q_A / ln q_mirror 0.747
+  ibm_kingston  2026-12-25: q_A 0.9669 q_mirror 0.9297 -> ln q_A / ln q_mirror 0.462
+  ibm_kingston  2026-12-26: q_A 0.9680 q_mirror 0.9303 -> ln q_A / ln q_mirror 0.450
+  ibm_kingston  2026-12-27: q_A 0.9583 q_mirror 0.9230 -> ln q_A / ln q_mirror 0.532
+  ibm_kingston  2026-12-28: q_A 0.9648 q_mirror 0.9232 -> ln q_A / ln q_mirror 0.448
+  kappas: N12 noise_Z 0.012, N12 noise_XY 0.240, N12 noise_dep 0.158, N14 noise_Z 0.587, N14 noise_XY 0.568, N14 noise_dep 0.575
+  ibm_fez: 0.647 to 0.778 over 5 nights
+  ibm_kingston: 0.448 to 0.532 over 4 nights
+  simulations' ln q_A / ln q_mirror at p 0.005: N12 Z (trajectories) 0.384, N12 XY (trajectories) 0.403, N12 dep (trajectories) 0.311, N12 Z (density matrix) 0.379, N12 XY (density matrix) 0.400, N12 dep (density matrix) 0.299, N14 Z (density matrix) 0.736, N14 XY (density matrix) 0.619, N14 dep (density matrix) 0.563
+
+Beside (not asked): first order made exponential, against the simulations' q at every p
+  A, twin: Q(steps) = exp(-p w S(steps)); mirror per qubit: s(steps) = mean_i exp(-p w (dF_i + dM_i) / 2), dF_i, dM_i the
+  summed per-qubit changes of <Z_i>; w: Z -> Z; XY -> (X + Y)/2; dep -> 0.75 (X + Y + Z)/3 (the simulation's 2-qubit p).
+  Fit ln Q over steps 4, 8, 12 as in the simulation. A |S| sum shows how much A's signed sum cancels.
+  N 12 Z   p 0.005 (trajectories  ): q A 0.9984/0.9730  twin 0.9640/0.9640  mirror 0.8887/0.9313  (predicted/sim) | A signed/|S| sum at 12 steps +0.404
+  N 12 Z   p 0.01  (trajectories  ): q A 0.9968/0.9310  twin 0.9293/0.9285  mirror 0.8112/0.8966  (predicted/sim) | A signed/|S| sum at 12 steps +0.404
+  N 12 Z   p 0.02  (trajectories  ): q A 0.9935/0.8526  twin 0.8636/0.8613  mirror 0.7116/0.8396  (predicted/sim) | A signed/|S| sum at 12 steps +0.404
+  N 12 XY  p 0.005 (trajectories  ): q A 0.9722/0.9628  twin 0.9640/0.9640  mirror 0.8936/0.9104  (predicted/sim) | A signed/|S| sum at 12 steps +0.747
+  N 12 XY  p 0.01  (trajectories  ): q A 0.9452/0.9167  twin 0.9293/0.9286  mirror 0.8071/0.8479  (predicted/sim) | A signed/|S| sum at 12 steps +0.747
+  N 12 XY  p 0.02  (trajectories  ): q A 0.8934/0.8171  twin 0.8636/0.8605  mirror 0.6789/0.7446  (predicted/sim) | A signed/|S| sum at 12 steps +0.747
+  N 12 dep p 0.005 (trajectories  ): q A 0.9856/0.9841  twin 0.9729/0.9819  mirror 0.9161/0.9497  (predicted/sim) | A signed/|S| sum at 12 steps +0.651
+  N 12 dep p 0.01  (trajectories  ): q A 0.9714/0.9629  twin 0.9465/0.9638  mirror 0.8467/0.9111  (predicted/sim) | A signed/|S| sum at 12 steps +0.651
+  N 12 dep p 0.02  (trajectories  ): q A 0.9437/0.9214  twin 0.8958/0.9291  mirror 0.7413/0.8532  (predicted/sim) | A signed/|S| sum at 12 steps +0.651
+  N 14 Z   p 0.005 (density matrix): q A 0.9115/0.9443  twin 0.9635/0.9631  mirror 0.8720/0.9252  (predicted/sim) | A signed/|S| sum at 12 steps +0.995
+  N 14 Z   p 0.01  (density matrix): q A 0.8308/0.9117  twin 0.9284/0.9275  mirror 0.7910/0.8920  (predicted/sim) | A signed/|S| sum at 12 steps +0.995
+  N 14 Z   p 0.02  (density matrix): q A 0.6902/0.8445  twin 0.8619/0.8577  mirror 0.6947/0.7931  (predicted/sim) | A signed/|S| sum at 12 steps +0.995
+  N 14 XY  p 0.005 (density matrix): q A 0.9281/0.9397  twin 0.9635/0.9631  mirror 0.8829/0.9044  (predicted/sim) | A signed/|S| sum at 12 steps +0.986
+  N 14 XY  p 0.01  (density matrix): q A 0.8614/0.8946  twin 0.9284/0.9272  mirror 0.7911/0.8343  (predicted/sim) | A signed/|S| sum at 12 steps +0.986
+  N 14 XY  p 0.02  (density matrix): q A 0.7420/0.8165  twin 0.8619/0.8617  mirror 0.6614/0.7307  (predicted/sim) | A signed/|S| sum at 12 steps +0.986
+  N 14 dep p 0.005 (density matrix): q A 0.9413/0.9688  twin 0.9725/0.9814  mirror 0.9056/0.9453  (predicted/sim) | A signed/|S| sum at 12 steps +0.989
+  N 14 dep p 0.01  (density matrix): q A 0.8861/0.9401  twin 0.9458/0.9636  mirror 0.8304/0.9064  (predicted/sim) | A signed/|S| sum at 12 steps +0.989
+  N 14 dep p 0.02  (density matrix): q A 0.7851/0.8996  twin 0.8946/0.9285  mirror 0.7225/0.8489  (predicted/sim) | A signed/|S| sum at 12 steps +0.989
+
+Amplitude damping (simulation only; N 12; not in the first-order formula: not a Pauli error)
+  run                        gamma  | A f    A q     | twin f twin q  | mir f  mir q   | mir/A   twin/A  | ln qA/ln qM | s12 floor, mirror
+  N12 AD density matrix      0.005  | 0.963  0.9815 | 1.003  0.9815 | 1.016  0.9566 | 0.9747  1.0000 | 0.422 | 1.0000, 0.3632
+  N12 AD density matrix      0.01   | 0.937  0.9614 | 0.999  0.9640 | 0.997  0.9244 | 0.9615  1.0027 | 0.500 | 1.0000, 0.1562
