@@ -1,0 +1,14 @@
+Simulation failed and returned the following error message:
+ERROR:  [Experiment 0] ChunkContainer::Execute in CX : cudaErrorInvalidResourceHandle
+Traceback (most recent call last):
+  File "/workspace/kit/sim_mirror.py", line 153, in <module>
+    main()
+  File "/workspace/kit/sim_mirror.py", line 130, in main
+    z[role] = zs(sim.run(cs[role], shots=a.shots, seed_simulator=seed).result().get_counts(), N)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv/lib/python3.11/site-packages/qiskit/result/result.py", line 256, in get_counts
+    exp = self._get_experiment(key)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv/lib/python3.11/site-packages/qiskit/result/result.py", line 385, in _get_experiment
+    raise QiskitError(result_status, ", ", exp_status)
+qiskit.exceptions.QiskitError: 'ERROR:  [Experiment 0] ChunkContainer::Execute in CX : cudaErrorInvalidResourceHandle ,  ERROR: ChunkContainer::Execute in CX : cudaErrorInvalidResourceHandle'

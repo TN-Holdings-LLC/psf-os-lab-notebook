@@ -1,0 +1,390 @@
+{
+ "runs": {
+  "N12 trajectories": {
+   "file": "sim_N12.json",
+   "method": "statevector",
+   "shots": 20000,
+   "seconds": 1384.0779778957367
+  },
+  "N12 density matrix": {
+   "file": "sim_N12_dm.json",
+   "method": "density_matrix",
+   "shots": 20000,
+   "seconds": 102.77040123939514
+  },
+  "N14 density matrix": {
+   "file": "pod_N14/sim_N14_dm.json",
+   "method": "density_matrix",
+   "shots": 20000,
+   "seconds": 631.6299920082092
+  }
+ },
+ "predictions": {
+  "P1": [
+   {
+    "run": "N12 trajectories",
+    "noise": "Z",
+    "p": 0.005,
+    "mirror_over_A": 0.9570939409995728,
+    "twin_over_A": 0.9907370231581185,
+    "holds": true
+   },
+   {
+    "run": "N12 trajectories",
+    "noise": "Z",
+    "p": 0.01,
+    "mirror_over_A": 0.9630351407589773,
+    "twin_over_A": 0.9972859329156417,
+    "holds": true
+   },
+   {
+    "run": "N12 trajectories",
+    "noise": "Z",
+    "p": 0.02,
+    "mirror_over_A": 0.9847629295577686,
+    "twin_over_A": 1.010208930845965,
+    "holds": false
+   },
+   {
+    "run": "N12 density matrix",
+    "noise": "Z",
+    "p": 0.005,
+    "mirror_over_A": 0.9547700308181811,
+    "twin_over_A": 0.9913391748447223,
+    "holds": true
+   },
+   {
+    "run": "N12 density matrix",
+    "noise": "Z",
+    "p": 0.01,
+    "mirror_over_A": 0.9636059520885626,
+    "twin_over_A": 1.000068771101286,
+    "holds": true
+   },
+   {
+    "run": "N12 density matrix",
+    "noise": "Z",
+    "p": 0.02,
+    "mirror_over_A": 0.9510464294043465,
+    "twin_over_A": 1.0047522373289763,
+    "holds": true
+   },
+   {
+    "run": "N14 density matrix",
+    "noise": "Z",
+    "p": 0.005,
+    "mirror_over_A": 0.9797082654193148,
+    "twin_over_A": 1.019857735038573,
+    "holds": true
+   },
+   {
+    "run": "N14 density matrix",
+    "noise": "Z",
+    "p": 0.01,
+    "mirror_over_A": 0.9783558239588821,
+    "twin_over_A": 1.017349903880667,
+    "holds": true
+   },
+   {
+    "run": "N14 density matrix",
+    "noise": "Z",
+    "p": 0.02,
+    "mirror_over_A": 0.9391518455966825,
+    "twin_over_A": 1.0156802728540955,
+    "holds": true
+   }
+  ],
+  "P2": [
+   {
+    "run": "N12 trajectories",
+    "noise": "XY",
+    "p": 0.005,
+    "mirror_over_A": 0.9455120122304098,
+    "twin_over_A": 1.0012475977565047,
+    "holds": false
+   },
+   {
+    "run": "N12 trajectories",
+    "noise": "XY",
+    "p": 0.01,
+    "mirror_over_A": 0.9248968773605606,
+    "twin_over_A": 1.012928097895462,
+    "holds": false
+   },
+   {
+    "run": "N12 trajectories",
+    "noise": "XY",
+    "p": 0.02,
+    "mirror_over_A": 0.911302021805219,
+    "twin_over_A": 1.053121854769626,
+    "holds": false
+   },
+   {
+    "run": "N12 density matrix",
+    "noise": "XY",
+    "p": 0.005,
+    "mirror_over_A": 0.9441523728967435,
+    "twin_over_A": 1.0013659829545163,
+    "holds": false
+   },
+   {
+    "run": "N12 density matrix",
+    "noise": "XY",
+    "p": 0.01,
+    "mirror_over_A": 0.9141394222039056,
+    "twin_over_A": 1.0121617999125656,
+    "holds": false
+   },
+   {
+    "run": "N12 density matrix",
+    "noise": "XY",
+    "p": 0.02,
+    "mirror_over_A": 0.8598779719992443,
+    "twin_over_A": 1.0518742608431426,
+    "holds": false
+   },
+   {
+    "run": "N14 density matrix",
+    "noise": "XY",
+    "p": 0.005,
+    "mirror_over_A": 0.9624840805946123,
+    "twin_over_A": 1.0248959552911452,
+    "holds": false
+   },
+   {
+    "run": "N14 density matrix",
+    "noise": "XY",
+    "p": 0.01,
+    "mirror_over_A": 0.932577429564909,
+    "twin_over_A": 1.0363394866144706,
+    "holds": false
+   },
+   {
+    "run": "N14 density matrix",
+    "noise": "XY",
+    "p": 0.02,
+    "mirror_over_A": 0.8948854193559929,
+    "twin_over_A": 1.0553203226117178,
+    "holds": false
+   }
+  ],
+  "P3": [
+   {
+    "run": "N12 trajectories",
+    "noise": "Z",
+    "p": 0.005,
+    "mirror_over_A": 0.9570939409995728,
+    "twin_over_A": 0.9907370231581185,
+    "holds": true
+   },
+   {
+    "run": "N12 trajectories",
+    "noise": "Z",
+    "p": 0.01,
+    "mirror_over_A": 0.9630351407589773,
+    "twin_over_A": 0.9972859329156417,
+    "holds": true
+   },
+   {
+    "run": "N12 trajectories",
+    "noise": "Z",
+    "p": 0.02,
+    "mirror_over_A": 0.9847629295577686,
+    "twin_over_A": 1.010208930845965,
+    "holds": true
+   },
+   {
+    "run": "N12 trajectories",
+    "noise": "XY",
+    "p": 0.005,
+    "mirror_over_A": 0.9455120122304098,
+    "twin_over_A": 1.0012475977565047,
+    "holds": true
+   },
+   {
+    "run": "N12 trajectories",
+    "noise": "XY",
+    "p": 0.01,
+    "mirror_over_A": 0.9248968773605606,
+    "twin_over_A": 1.012928097895462,
+    "holds": true
+   },
+   {
+    "run": "N12 trajectories",
+    "noise": "XY",
+    "p": 0.02,
+    "mirror_over_A": 0.911302021805219,
+    "twin_over_A": 1.053121854769626,
+    "holds": false
+   },
+   {
+    "run": "N12 trajectories",
+    "noise": "dep",
+    "p": 0.005,
+    "mirror_over_A": 0.9650218719956631,
+    "twin_over_A": 0.9977415965466678,
+    "holds": true
+   },
+   {
+    "run": "N12 trajectories",
+    "noise": "dep",
+    "p": 0.01,
+    "mirror_over_A": 0.9461317945551373,
+    "twin_over_A": 1.000915373292649,
+    "holds": true
+   },
+   {
+    "run": "N12 trajectories",
+    "noise": "dep",
+    "p": 0.02,
+    "mirror_over_A": 0.9260628351719805,
+    "twin_over_A": 1.0083730814868541,
+    "holds": true
+   },
+   {
+    "run": "N12 density matrix",
+    "noise": "Z",
+    "p": 0.005,
+    "mirror_over_A": 0.9547700308181811,
+    "twin_over_A": 0.9913391748447223,
+    "holds": true
+   },
+   {
+    "run": "N12 density matrix",
+    "noise": "Z",
+    "p": 0.01,
+    "mirror_over_A": 0.9636059520885626,
+    "twin_over_A": 1.000068771101286,
+    "holds": true
+   },
+   {
+    "run": "N12 density matrix",
+    "noise": "Z",
+    "p": 0.02,
+    "mirror_over_A": 0.9510464294043465,
+    "twin_over_A": 1.0047522373289763,
+    "holds": true
+   },
+   {
+    "run": "N12 density matrix",
+    "noise": "XY",
+    "p": 0.005,
+    "mirror_over_A": 0.9441523728967435,
+    "twin_over_A": 1.0013659829545163,
+    "holds": true
+   },
+   {
+    "run": "N12 density matrix",
+    "noise": "XY",
+    "p": 0.01,
+    "mirror_over_A": 0.9141394222039056,
+    "twin_over_A": 1.0121617999125656,
+    "holds": true
+   },
+   {
+    "run": "N12 density matrix",
+    "noise": "XY",
+    "p": 0.02,
+    "mirror_over_A": 0.8598779719992443,
+    "twin_over_A": 1.0518742608431426,
+    "holds": false
+   },
+   {
+    "run": "N12 density matrix",
+    "noise": "dep",
+    "p": 0.005,
+    "mirror_over_A": 0.9643937774711865,
+    "twin_over_A": 0.9972683345145774,
+    "holds": true
+   },
+   {
+    "run": "N12 density matrix",
+    "noise": "dep",
+    "p": 0.01,
+    "mirror_over_A": 0.9439109164259174,
+    "twin_over_A": 0.9988561684820472,
+    "holds": true
+   },
+   {
+    "run": "N12 density matrix",
+    "noise": "dep",
+    "p": 0.02,
+    "mirror_over_A": 0.9237432464280603,
+    "twin_over_A": 1.0042743899854534,
+    "holds": true
+   },
+   {
+    "run": "N14 density matrix",
+    "noise": "Z",
+    "p": 0.005,
+    "mirror_over_A": 0.9797082654193148,
+    "twin_over_A": 1.019857735038573,
+    "holds": true
+   },
+   {
+    "run": "N14 density matrix",
+    "noise": "Z",
+    "p": 0.01,
+    "mirror_over_A": 0.9783558239588821,
+    "twin_over_A": 1.017349903880667,
+    "holds": true
+   },
+   {
+    "run": "N14 density matrix",
+    "noise": "Z",
+    "p": 0.02,
+    "mirror_over_A": 0.9391518455966825,
+    "twin_over_A": 1.0156802728540955,
+    "holds": true
+   },
+   {
+    "run": "N14 density matrix",
+    "noise": "XY",
+    "p": 0.005,
+    "mirror_over_A": 0.9624840805946123,
+    "twin_over_A": 1.0248959552911452,
+    "holds": false
+   },
+   {
+    "run": "N14 density matrix",
+    "noise": "XY",
+    "p": 0.01,
+    "mirror_over_A": 0.932577429564909,
+    "twin_over_A": 1.0363394866144706,
+    "holds": false
+   },
+   {
+    "run": "N14 density matrix",
+    "noise": "XY",
+    "p": 0.02,
+    "mirror_over_A": 0.8948854193559929,
+    "twin_over_A": 1.0553203226117178,
+    "holds": false
+   },
+   {
+    "run": "N14 density matrix",
+    "noise": "dep",
+    "p": 0.005,
+    "mirror_over_A": 0.9757006319863207,
+    "twin_over_A": 1.0130296276603161,
+    "holds": true
+   },
+   {
+    "run": "N14 density matrix",
+    "noise": "dep",
+    "p": 0.01,
+    "mirror_over_A": 0.9641126877127709,
+    "twin_over_A": 1.025002588303839,
+    "holds": false
+   },
+   {
+    "run": "N14 density matrix",
+    "noise": "dep",
+    "p": 0.02,
+    "mirror_over_A": 0.9436286978384026,
+    "twin_over_A": 1.032069867171291,
+    "holds": false
+   }
+  ]
+ }
+}

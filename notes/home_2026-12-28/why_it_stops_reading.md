@@ -40,3 +40,24 @@ nights (no raw count reopened, no calibration number). Table: `decay_fit_table.t
 - If the guess holds, a next declaration could (a) state a readable-depth prediction from the twin at two depths and
   count how often it is right, and (b) either correct the mirror for the errors the final Z cannot see or not use the
   mirror for circuits read in Z; each fixed before its own nights' data, these nine nights beside as retrospective only.
+
+## The simulation (home VS, 2026-12-28 evening; exploratory; `sim_mirror/`)
+
+The guess above was put to a noisy simulation of the same pattern (the XX chain of `gpu/ff_xx.py`, theta = pi/4,
+N = 12 and 14, steps 4, 8, 12; floor by the records' `floor_of`; mirror U, barrier, U-dagger; twin by `psf_os.twin`;
+errors after each CZ on both qubits: Z only, X/Y only, or two-qubit depolarizing, p = 0.005, 0.01, 0.02; no readout
+error; 20 000 shots; N = 14 by density matrix). Its predictions were fixed in its instruction before running:
+
+- P1, Z errors only make the mirror's q fall below the user circuit's (mirror q / A q < 0.98): **held 8 of 9** (the
+  one miss, 0.985, is p = 0.02 by trajectories, where the 12-step mirror is near 0; by density matrix 0.951). With Z
+  errors only the floor reads 1.000 everywhere: the mirror does pick up errors the user circuit's Z reading cannot see.
+- P2, X/Y errors only keep the mirror's q with the user circuit's (>= 0.98): **held 0 of 9** (0.86 to 0.96).
+- P3, the twin's q within 0.98 to 1.02 of the user circuit's under every noise: **held 8 of 9 at N = 12, 4 of 9 at
+  N = 14** (largest 1.055).
+
+So the guess explains part of the mirror's strictness but not all of it: under every kind of error tried the mirror's
+q falls 2 to 14 percent per step below the user circuit's, as on the devices (2.7 to 4.3 percent). A guess, not
+measured: the mirror, U then U-dagger, counts every error as a failure to return, a quantity close to a fidelity,
+while the user circuit's <Z> pattern loses only part of what each error does; the twin, with the user circuit's
+schedule and read the same way, follows the user circuit within a few percent. The devices' ratios lie inside the
+simulated range at p = 0.005 to 0.01; that is set beside, not a reading of the devices' kind of error.
