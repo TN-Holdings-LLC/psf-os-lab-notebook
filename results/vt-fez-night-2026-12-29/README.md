@@ -33,3 +33,19 @@ doing-nothing reference 17 of 18 read.
 - The small readout job (`score_pre.txt`): 154 qubits; the smaller share per qubit: lowest 0.651, median 0.986, highest
   0.997; below 0.90: 5, 11, 35, 41, 83, 90, 102, 113, 126, 148. Read beside only.
 - Local paths in `run_log.txt` and `vt/report.json` kept as run.
+
+## Second hand (home VS, 2026-12-29, both nights of the evening)
+
+`second_hand/` holds the second hand of both nights: `vt_fez/` for this night and `vt_kingston/` for
+`results/vt-kingston-night-2026-12-29/`; `step0.json`, `report_ja.md`, `SHA256SUMS` once for the two. Computed with its
+own code (that of 2026-12-28), without the notebook's tools; the records' scores opened only after. **All agree** (the
+largest difference in an unrounded number 2.2e-16): the 78 files of this record the same as the PC folder; the answers
+the same bytes as earlier nights'; f5bd0062 unchanged; copy offset (4, 0); the verdicts and lists 20 of 21 the same, the
+one that differs being B at 4 steps under its own extra SE per shot (under the SE that treats qubits as independent it
+is the same as the record, as on all 33 circuits so far; B is beside, no word); the four cells over 18 circuits the
+same as above. The 12-step mirror unrounded: 0.29792387834785283 (record 0.2979238783478529), 0.00503 over the line.
+
+Its notes: home's instruction to it said, before it computed, that the 12-step mirror was close to the line, so it knew
+part of a result in advance; it says so in its report (home's mistake, not repeated in later instructions). The
+12-step mirror's READS is 0.005 from the line; its SE was not measured. The run's own files keep the local paths, as
+decided; the declaration's first line as committed.
