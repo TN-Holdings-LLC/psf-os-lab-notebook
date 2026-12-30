@@ -40,3 +40,20 @@ mirror 17 hits and 4 thrown away wrongly; the doing-nothing reference 19 of 21 r
 - The small readout job (`score_pre.txt`): 154 qubits; the smaller share per qubit: lowest 0.674, median 0.986, highest
   0.995; below 0.90: 25, 27, 53, 65, 83, 89, 90, 102, 113, 129, 148. Read beside only.
 - Local paths in `run_log.txt` and `vt/report.json` kept as run.
+
+## Second hand (home VS, 2026-12-30, both nights of the evening)
+
+`second_hand/` holds the second hand of both nights: `vt_fez/` for this night and `vt_kingston/` for
+`results/vt-kingston-night-2026-12-30/`; `step0.json`, `report_ja.md`, `SHA256SUMS` once for the two. Computed with its
+own code, without the notebook's tools; the records' scores opened only after. **All agree** (21 of 21 verdicts and
+lists; the largest difference in an unrounded number 2.2e-16): the 112 files of this record the same as the PC folder
+(the 34 of the stopped first try among them, also the same as that try's own folder); the answers the same bytes as
+earlier nights'; f5bd0062 an ancestor with `prereg/` unchanged; copy offset (4, 0). At 12 steps unrounded: A's MSE
+0.11989249006872703 against 0.11181581615745852, DOES NOT READ; the twin's r 0.293469696969697 (record
+0.29346969696969705), 0.00058 over the line, READS; the mirror's s 0.1948, DOES NOT READ. Its extra B under an SE per
+shot agrees with the record on all six circuits this time (the record's B agrees with the independent-qubit reading on
+all 39 so far). The four cells over 21 circuits the same as above.
+
+Its notes: the 12-step twin's READS is 0.00058 from the line, closer than the 12-step mirror's on 2026-12-29; its SE
+was not measured. The run's own files keep the local paths, as decided; the declaration's first line as committed;
+this evening's instruction said nothing of results in advance.

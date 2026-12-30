@@ -1,0 +1,74 @@
+{
+ "head": "962a0b89 The fez night of 2026-12-30 (fez's batch 7, second try; the first try's batch stopped at the queue): record",
+ "nights": [
+  {
+   "common": 76,
+   "differing": [],
+   "only_notebook": [
+    "README.md",
+    "run_log.txt"
+   ],
+   "only_pc": [],
+   "notebook_second_hand": [],
+   "as_expected": true,
+   "pc": "vt_night_fez_2026-12-30",
+   "record": "results/vt-fez-night-2026-12-30",
+   "only_pc_logical": 7,
+   "record_files": 112,
+   "stopped_try_files_set_apart": 34,
+   "run_log_same_as_pc": true,
+   "accounted": 112
+  },
+  {
+   "common": 76,
+   "differing": [],
+   "only_notebook": [
+    "README.md",
+    "run_log.txt"
+   ],
+   "only_pc": [],
+   "notebook_second_hand": [],
+   "as_expected": true,
+   "pc": "vt_night_kingston_2026-12-30",
+   "record": "results/vt-kingston-night-2026-12-30",
+   "only_pc_logical": 7,
+   "record_files": 78,
+   "stopped_try_files_set_apart": 0,
+   "run_log_same_as_pc": true,
+   "accounted": 78
+  },
+  {
+   "common": 34,
+   "differing": [],
+   "only_notebook": [],
+   "only_pc": [],
+   "notebook_second_hand": [],
+   "as_expected": true,
+   "pc": "vt_night_fez_2026-12-30_stop1_batch_queue7",
+   "record": "results/vt-fez-night-2026-12-30/stopped_2026-12-30/stop1_batch_queue7",
+   "only_pc_logical": 3,
+   "record_files": 34,
+   "stopped_try_files_set_apart": 0,
+   "run_log_same_as_pc": true,
+   "accounted": 34
+  }
+ ],
+ "answers": {
+  "fez vt_answers.json": {
+   "same_as_previous_night": true,
+   "same_as_2026_12_24": true
+  },
+  "fez vt_answers_twin.json": {
+   "same_as_previous_night": true,
+   "same_as_2026_12_24": true
+  },
+  "kingston vt_answers.json": {
+   "same_as_previous_night": true,
+   "same_as_2026_12_24": true
+  },
+  "kingston vt_answers_twin.json": {
+   "same_as_previous_night": true,
+   "same_as_2026_12_24": true
+  }
+ }
+}
