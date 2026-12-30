@@ -467,6 +467,11 @@ RESULTS = {
     "vt-kingston-night-2026-12-30-vt": ("results/vt-kingston-night-2026-12-30", ["vt", "vt_answers.json", "vt_answers_twin.json"],
                                    ["gpu/verdict_night.py", "score", "{T}/vt", "{T}/vt_answers.json", "{T}/vt_answers_twin.json"],
                                    "vt/verdict_scores.json"),
+    # added 2026-12-30 at home: fez's batch 7 (declared in f5bd0062), the second try of the evening.
+    "vt-fez-night-2026-12-30-pre": ("results/vt-fez-night-2026-12-30", ["pre"], ["gpu/readout_pre.py", "score", "{T}/pre"], "pre/readout.json"),
+    "vt-fez-night-2026-12-30-vt": ("results/vt-fez-night-2026-12-30", ["vt", "vt_answers.json", "vt_answers_twin.json"],
+                                   ["gpu/verdict_night.py", "score", "{T}/vt", "{T}/vt_answers.json", "{T}/vt_answers_twin.json"],
+                                   "vt/verdict_scores.json"),
 }
 
 
