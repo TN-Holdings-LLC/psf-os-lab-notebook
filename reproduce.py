@@ -462,6 +462,11 @@ RESULTS = {
     "vt-kingston-night-2026-12-29-vt": ("results/vt-kingston-night-2026-12-29", ["vt", "vt_answers.json", "vt_answers_twin.json"],
                                    ["gpu/verdict_night.py", "score", "{T}/vt", "{T}/vt_answers.json", "{T}/vt_answers_twin.json"],
                                    "vt/verdict_scores.json"),
+    # added 2026-12-30 at home: kingston's batch 6 (declared in f5bd0062).
+    "vt-kingston-night-2026-12-30-pre": ("results/vt-kingston-night-2026-12-30", ["pre"], ["gpu/readout_pre.py", "score", "{T}/pre"], "pre/readout.json"),
+    "vt-kingston-night-2026-12-30-vt": ("results/vt-kingston-night-2026-12-30", ["vt", "vt_answers.json", "vt_answers_twin.json"],
+                                   ["gpu/verdict_night.py", "score", "{T}/vt", "{T}/vt_answers.json", "{T}/vt_answers_twin.json"],
+                                   "vt/verdict_scores.json"),
 }
 
 
