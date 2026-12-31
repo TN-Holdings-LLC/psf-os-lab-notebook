@@ -39,3 +39,27 @@ mirror 19 hits and 5 thrown away wrongly; the doing-nothing reference 22 of 24 r
 - The small readout job (`score_pre.txt`): 154 qubits; the smaller share per qubit: lowest 0.538, median 0.986, highest
   0.996; below 0.90: 55, 65, 83, 90, 102, 113, 148. Read beside only.
 - Local paths in `run_log.txt` and `vt/report.json` kept as run.
+
+## Second hand (home VS, 2026-12-31, both nights of the evening)
+
+`second_hand/` holds the second hand of both nights: `vt_fez/` for this night and `vt_kingston/` for
+`results/vt-kingston-night-2026-12-31/`; `step0.json`, `report_ja.md`, `SHA256SUMS` once for the two (18 files; the
+sums check). Computed with its own code, without the notebook's tools; the records' scores opened only after. **The
+verdicts agree on both nights** (A, twin and mirror on all six circuits; the largest difference in an unrounded number
+1.1e-16): step0 78 of 78 files the same as the PC folder on each night; `run_log.txt` the same bytes as the PC log; the
+answers the same bytes as on 2026-12-24 and 2026-12-30; f5bd0062 an ancestor with `prereg/` unchanged; copy offset
+(4, 0) here and (0, 0) on kingston; the twin answers recomputed with difference 0. At 12 steps the mirror's s
+0.24593767749267945 against the line 0.2928932188134524, the record's value with difference 0. The four cells over 24
+circuits on fez and 21 on kingston the same as in the two READMEs.
+
+20 of 21 items the same on each night; the one item that differs on each is not a verdict:
+- Here, the small readout job's median of the smaller share: the second hand 0.985, the record 0.986. All 154 values
+  agree; with an even count the second hand took the mean of the two middle values (0.98525), the record takes the
+  upper one (`mins[len(mins) // 2]` in `gpu/readout_pre.py`, read by the second hand after its own numbers were placed,
+  not run). A difference in how the median is taken, not in a number; it can recur on nights with an even count.
+- On kingston, the second hand's extra B under an SE per shot at 4 steps (the kind seen since 2026-12-26); the record's
+  B agrees with the independent-qubit reading on all 45 circuits so far.
+
+Its notes: the median rule for an even count could be written into a declaration or the record; the declaration's
+first line still reads as committed; the run's own files keep the local paths, as decided; this evening's instruction
+said nothing of results in advance.
