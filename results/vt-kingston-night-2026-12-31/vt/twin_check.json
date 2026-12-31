@@ -1,0 +1,24 @@
+{
+ "N33_th0785_s04": {
+  "same_schedule": true,
+  "rz_quarter_turns": true,
+  "worst": 0.0,
+  "cz": 256,
+  "ok": true
+ },
+ "N33_th0785_s08": {
+  "same_schedule": true,
+  "rz_quarter_turns": true,
+  "worst": 0.0,
+  "cz": 512,
+  "ok": true
+ },
+ "N33_th0785_s12": {
+  "same_schedule": true,
+  "rz_quarter_turns": true,
+  "worst": 0.0,
+  "cz": 768,
+  "ok": true
+ },
+ "ALL": "PASS"
+}
