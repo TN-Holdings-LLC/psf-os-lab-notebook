@@ -36,3 +36,23 @@ mirror 21 hits and 6 thrown away wrongly; the doing-nothing reference 25 of 27 r
   0.996 (the median with an even count is the upper middle value, as on 2026-12-31); below 0.90: 25, 83, 102, 131, 148.
   Read beside only.
 - Local paths in `run_log.txt` and `vt/report.json` kept as run.
+
+## Second hand (home VS, 2027-01-01, both nights of the evening)
+
+`second_hand/` holds the second hand of both nights: `vt_fez/` for this night and `vt_kingston/` for
+`results/vt-kingston-night-2027-01-01/`; `step0.json`, `report_ja.md`, `SHA256SUMS` once for the two (18 files; the
+sums check). Computed with its own code, without the notebook's tools; the records' scores opened only after. **21 of
+21 items the same on each night, the verdicts included** (the largest difference in an unrounded number 2.2e-16):
+step0 78 of 78 files the same as the PC folder on each night; `run_log.txt` the same bytes as the PC log; the answers
+the same bytes as on 2026-12-24 and 2026-12-31; f5bd0062 an ancestor with `prereg/` unchanged; copy offset (4, 0)
+here and (0, 0) on kingston; the twin answers recomputed with difference 0. At 12 steps the mirror's s
+0.25322308452493725 against the record's 0.2532230845249373 (difference 5.6e-17). Tonight its extra B under an SE per
+shot also agreed on all six circuits. The four cells over 27 circuits on fez and 24 on kingston the same as in the two
+READMEs.
+
+As asked, it placed beside the 21 items the readout median taken the record's way (`[n // 2]`, three places): 0.985
+here (154 qubits; the two middle values 0.985 and 0.98525 give 0.985 either way) and 0.987 on kingston (153 qubits),
+both the same as the records.
+
+Its notes: the declaration's first line still reads as committed; the run's own files keep the local paths, as
+decided; the instruction and the commit title said nothing of results in advance.
